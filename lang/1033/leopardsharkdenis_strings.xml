@@ -9,7 +9,7 @@
             <b>레오파드 상어</b>
          </color>
          <br/>
-         Click to select and place the Leopard Shark.
+         레오파드 상어를 선택한 다음 수조에 배치합니다.
       </leopardsharkdenis_ltt>
       <!--gift names-->
       <leopardsharkdenis_Gift>레오파드 상어 가방</leopardsharkdenis_Gift>
@@ -19,11 +19,11 @@
          <color r="255" g="248" b="178">
             <b>레오파드 상어 가방</b>
          </color>
-         <br/>Guests who like to see the Leopard Shark, want to buy this gift.
+         <br/>레오파드 상어를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </leopardsharkdenis_Gift_ltt>
 </entityname>
 <zoopedia_leopardsharkdenis>
- <entry>Shark, Leopard</entry>
+ <entry>레오파드 상어</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -48,26 +48,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Conservation status:
+                     보존 상태:
                      <br/>
                         <color r="255" g="255" b="255">
-                      Low Risk
+                      비교적 양호
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Coastal<br/></color>
+     <color r="255" g="255" b="255">연안<br/></color>
      <img src="ui/icon_biomes/icon_coastal.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">West coast, North America<br/></color> 
+     <color r="255" g="255" b="255">북아메리카 서부 연안<br/></color> 
      <img src="ui/icon_maplocations/coastal_east_pacific_coast.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: Cartilaginous fishes <i>(Chondricthyes)</i><br/>Order: Ground sharks<i>(Carcharhiniformes)</i><br/>Family: Predator sharks <i>(Carcharhinidae)</i><br/>Genus: <i>Triakis</i><br/>Species: <i>T. semifasciata</i>
+     <color r="255" g="255" b="255">강: 연골어류 <i>(Chondrichthyes)</i><br/>목: 흉상어목 <i>(Carcharhiniformes)</i><br/>과: 흉상어과 <i>(Carcharhinidae)</i><br/>속: <i>Triakis</i><br/>종: <i>T. semifasciata</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -82,9 +82,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Leopard Shark Facts</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">레오파드 상어에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -94,36 +94,35 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">The leopard shark inhabits the coast, sometimes the depth of that coast is about 12 in. (30 cm).</color>
+     <color r="255" g="255" b="255">레오파드 상어는 연안에 서식하며, 때로는 수심 약 30 cm (12 in) 정도의 얕은 물가에서도 지냅니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">This species can grow up to 7 ft. (2.1 m.).</color>
+     <color r="255" g="255" b="255">이 종은 최대 약 2.1 m (7 ft)까지 자랄 수 있습니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>        
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">His diet contains mainly fish, octopus and shellfish.</color>
+     <color r="255" g="255" b="255">주요 먹이는 물고기와 문어, 갑각류 및 조개류입니다.</color>
        
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178">
-    In Challenge and Campaign mode the leopard shark will be available when your zoo has reached 0.5 stars.  
+    챌린지 또는 캠페인 게임에서 레오파드 상어를 입양하려면 동물원 명성이 별 반 개에 도달해야 합니다.  
    </color>
-   <p/> The leopard shark is a middle-length shark, who gets his name from the distinctive marks. These marks are brown with dark surroundings and placed on a light-brown body. He has powerful jaws and his teeth are slim and sharp. Leopard sharks catch different species of prey, but their skill is to track down prey who are hidden in the sand. They pull the prey with high speed from their hiding place.
-<p/> Like many shark pups, the leopard shark pups are born alive.
-<p/> The leopard shark lives along the west coast of North America. It grows up to 7 ft and weighs 15 lb. (32 kg.) His diet contains mainly fish, octopus and shellfish. 
-
+   <p/>레오파드 상어는 중간 크기의 상어로, 독특한 반점 무늬에서 이름이 유래했습니다. 연한 갈색 바탕의 몸에 어두운 테두리를 두른 갈색 반점이 뚜렷하며, 턱 힘이 강하고 이빨은 가늘고 날카롭습니다. 다양한 먹이를 사냥하지만 특히 모래 속에 숨어 있는 먹이를 찾아내는 데 능숙하며, 은신처에서 먹이를 빠른 속도로 끌어내어 잡아먹습니다.
+<p/>다른 많은 상어들과 마찬가지로 레오파드 상어의 새끼도 어미 몸속에서 부화해 살아 있는 상태로 태어납니다.
+<p/>북아메리카 서부 해안을 따라 서식합니다. 몸길이는 최대 2.1 m (7 ft), 몸무게는 약 32 kg까지 자라며, 주로 물고기와 문어, 갑각류 및 조개류를 먹습니다.
 </cell>
   <p/>
   <cell width="260"/>
   <cell width="620">
-   Information from: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Luipaardhaai</color>  Coded and recolor by Dennis1991! <color r="0" g="0" b="0"></color>
+   정보 출처: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Luipaardhaai</color>  코딩 및 색 재구성: Dennis1991 <color r="0" g="0" b="0"></color>
   </cell>
  </text>
 </zoopedia_leopardsharkdenis>

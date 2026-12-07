@@ -10,10 +10,10 @@
             <b>발리스네리아 기간티아</b>
          </color>
          <br/>
-        Klik om de Vallisneria Gigantea te plaatsen.
+         발리스네리아 기간티아를 적당한 위치에 심으세요.
       </reuzenvallis_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_reuzenvallis:entry">Vallisneria Gigantea</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_reuzenvallis:entry">발리스네리아 기간티아</LOC_STRING>
       <LOC_STRING _locID="zoopedia_reuzenvallis:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,14 +22,9 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/foliage/reuzenvallis/reuzenvallis_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> Vallisneria gigantea is one of the biggest, commonly grow aquatic plants. As the others Vallisneria is really modest to water parameters and nutrients and without some problems, it is growing even there, where the other aquatic plants starts stagnate because of poor levels of nutrients in gravel or water.
-
-
-
-<p/> Made by Dennis1991
-
-
- <br/>
+                  <p/>발리스네리아 기간티아(Vallisneria gigantea)는 수족관에서 흔히 기르는 수초 가운데 가장 크게 자라는 종 중 하나입니다. 다른 나사말류와 마찬가지로 수질과 영양분에 까다롭지 않아, 바닥재나 물속 영양분이 부족해 다른 수초들이 성장을 멈추는 환경에서도 아무런 문제 없이 잘 자랍니다.
+                  <p/>제작: Dennis1991
+                  <br/>
                </color>
             </cell>
          </cell>

@@ -10,10 +10,10 @@
             <b>잉어</b>
          </color>
          <br/>
-        Click to select and place the European carp.
+         잉어를 선택하여 배치합니다.
       </kar_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_kar:entry">Carp, European</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_kar:entry">잉어</LOC_STRING>
       <LOC_STRING _locID="zoopedia_kar:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,13 +22,10 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/kar/kar_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> The Common carp or European carp (Cyprinus carpio) is a widespread freshwater fish related to the common goldfish (Carassius auratus), with which it is capable of interbreeding. It gives its name to the carp family Cyprinidae. Common carp are native to Asia and Eastern Europe. It has been introduced into environments worldwide. It can grow to a maximum length of 5 feet (1.5 meters), a maximum weight of over 80lb (37.3 kg), and an oldest recorded age of at least 65 years.
-
-
-
-<p/>
-Information from: http://en.wikipedia.org/wiki/Common_carp!
-<p/> Made by: Dennis1991!               </color>
+                  <p/>잉어(Cyprinus carpio)는 널리 분포하는 담수어로, 서로 교배가 가능한 금붕어(Carassius auratus)와 가까운 친척 관계에 있습니다. 잉어과(Cyprinidae)의 이름도 이 종에서 유래하였습니다. 잉어는 아시아와 동유럽이 원산지이지만, 전 세계 여러 환경으로 도입되었습니다. 최대 몸길이 1.5m, 최대 몸무게 37.3kg 이상까지 자라며, 기록된 최고 수명은 최소 65년에 달합니다.
+                  <p/>정보 출처: http://en.wikipedia.org/wiki/Common_carp
+                  <p/>제작: Dennis1991
+               </color>
             </cell>
          </cell>
       </LOC_STRING>

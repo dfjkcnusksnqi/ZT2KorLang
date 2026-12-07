@@ -9,7 +9,7 @@
             <b>아메리카주걱철갑상어</b>
          </color>
          <br/>
-         Click to select the American paddlefish.
+         아메리카주걱철갑상어를 선택한 다음 배치합니다.
       </amerikaans_ltt>
       <!--gift names-->
       <amerikaans_Gift>아메리카주걱철갑상어 가방</amerikaans_Gift>
@@ -23,7 +23,7 @@
       </amerikaans_Gift_ltt>
 </entityname>
 <zoopedia_amerikaans>
- <entry>Pddlefish, American</entry>
+ <entry>아메리카주걱철갑상어</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -48,26 +48,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Conservationstatus:
+                     보존 상태:
                      <br/>
                         <color r="255" g="255" b="255">
-                     Vulnerable
+                     취약
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Wetlands<br/></color>
+     <color r="255" g="255" b="255">습지대<br/></color>
      <img src="ui/icon_biomes/icon_Wetlands.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">Missisipi<br/></color> 
+     <color r="255" g="255" b="255">미시시피<br/></color> 
      <img src="ui/icon_maplocations/Wetlands_missisipi.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: <i>(Actinopterygii)</i><br/>Order: Sturgeon <i>(Acipenseriformes)</i><br/>Family: Paddlefish <i>(Polyodontidae)</i><br/>genus: <i>Polyodon spathula</i>
+     <color r="255" g="255" b="255">강: 조기어류 <i>(Actinopterygii)</i><br/>목: 철갑상어목 <i>(Acipenseriformes)</i><br/>과: 주걱철갑상어과 <i>(Polyodontidae)</i><br/>속: <i>Polyodon spathula</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -82,9 +82,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun American paddlefish Facts</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">아메리카주걱철갑상어에 대한<br/>재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -94,32 +94,32 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Also called the Mississippi paddlefish or spoonbill.</color>
+     <color r="255" g="255" b="255">미시시피주걱철갑상어 또는 스푼빌이라고도 불립니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Polyodon spathula is one of two living species of Paddlefish.</color>     
+     <color r="255" g="255" b="255">현존하는 두 종의 주걱철갑상어 중 하나입니다.</color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178">
-     The American paddlefish is availble in Challenge or Campaign Mode as soon as your zoo reaches 4 stars.
+     챌린지 또는 캠페인 게임에서 아메리카주걱철갑상어를 입양하려면 동물원 명성을 별 4개까지 올려야 합니다.
    </color>
-   <p/> The American paddlefish, Polyodon spathula, also called the Mississippi paddlefish or spoonbill, lives in slow flowing waters of the Mississippi River drainage system. It appears to have been extirpated from Lake Erie and its tributaries. They are closely related to the sturgeons. This large Chondrostian freshwater fish may grow to 220 cm (7 feet) and weigh up to 100 kg (220 pounds). The paddlefish takes its common and scientific names from its distinctive snout, which is greatly elongated and flattened into a paddle shape. The American paddlefish is believed to use sensitive electroreceptors on its paddle to detect prey, as well as to navigate while migrating to spawning sites. The paddlefish feeds primarily on zooplankton but also feeds on crustaceans and bivalves.
-<p/> Once common throughout the Midwest, overfishing and habitat changes have caused major population declines; both the meat and roe of the paddlefish are desirable as food. Dams and other barriers can prevent the fish from recolonizing places where they once occurred and can deny them access to important critical habitats such as spawning areas. Until about 1900, the paddlefish was also found in the Lake Erie and in river systems tributary thereto in the US and Canada. Invasive species such as zebra mussels have reduced the number of zooplankton in the Great Lakes to such low levels that any hypothetical reintroduction program would seem likely to fail. Recently, paddlefish were spotted in the Danube river. It has not been determined whether these fished escaped from Romanian or Bulgarian fish farms during the 2006 European floods, or whether they were let into the Danube earlier and matured in the river.
-<p/> The American paddlefish is a popular sport fish in states with sufficient populations. Since they are filter-feeders, paddlefish will not accept bait or lures and must be caught by snagging. Several states, including Missouri, have enacted stocking programs for these fish in reservoirs where the resident populations were low or nonexistent, or in areas where historical populations are no longer naturally sustainable.
-<p/> Polyodon spathula is one of two living species of Paddlefish.
+   <p/> 아메리카주걱철갑상어(학명: Polyodon spathula)는 미시시피주걱철갑상어 또는 스푼빌이라고도 불리며, 미시시피강 수계의 유속이 느린 물에 서식합니다. 이리호와 그 지류에서는 자취를 감춘 것으로 보입니다. 철갑상어와 가까운 친척이며, 이 커다란 민물고기는 몸길이가 최대 220 cm(7 ft), 몸무게가 최대 100 kg(220 lb)까지 자랍니다. 일반명과 학명은 모두 노처럼 길고 납작하게 뻗은 독특한 주둥이에서 유래했습니다. 아메리카주걱철갑상어는 노 모양의 주둥이에 있는 민감한 전기수용기를 이용해 먹이를 찾고 산란지로 회유할 때 방향을 잡는 것으로 여겨집니다. 주로 동물성 플랑크톤을 먹지만 갑각류와 이매패류도 먹습니다.
+<p/> 한때 미국 중서부 전역에 흔했으나 남획과 서식지 변화로 개체 수가 크게 감소했습니다. 고기와 알이 모두 식용으로 인기가 높기 때문입니다. 댐을 비롯한 인공 구조물은 과거 서식지로의 재정착을 가로막고 산란장과 같은 핵심 서식지 접근을 차단합니다. 1900년경까지는 미국과 캐나다의 이리호와 그 지류 하천에서도 발견되었습니다. 얼룩무늬담치 같은 외래 침입종이 오대호의 동물성 플랑크톤을 극도로 줄여 놓아 재도입 사업이 이루어지더라도 성공하기 어려워 보입니다. 최근에는 다뉴브강에서도 주걱철갑상어가 목격되었는데, 2006년 유럽 홍수 당시 루마니아나 불가리아의 양어장에서 탈출한 것인지 이전에 강에 방류되어 자란 것인지는 밝혀지지 않았습니다.
+<p/> 개체 수가 충분한 주에서는 인기 있는 스포츠 낚시 대상어입니다. 여과 섭식자이기 때문에 미끼나 루어를 물지 않으므로 걸어채기 방식으로 잡아야 합니다. 미주리주 등 여러 주에서는 자연 개체군이 적거나 사라진 저수지와 하천을 중심으로 치어 방류 사업을 시행하고 있습니다.
+<p/> 아메리카주걱철갑상어(Polyodon spathula)는 현존하는 두 종의 주걱철갑상어 중 하나입니다.
 
    
   </cell>
   <p/>
   <cell width="260"/>
   <cell width="620">
-   Information from: <color r="255" g="231" b="135">http://en.wikipedia.org/wiki/American_paddlefish</color> Made by Dennis1991!<color r="0" g="0" b="0"></color>
+   자료 출처: <color r="255" g="231" b="135">http://en.wikipedia.org/wiki/American_paddlefish</color> 제작: Dennis1991<color r="0" g="0" b="0"></color>
   </cell>
  </text>
 </zoopedia_amerikaans>

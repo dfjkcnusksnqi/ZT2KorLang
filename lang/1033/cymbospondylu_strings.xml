@@ -9,7 +9,7 @@
             <b>심보스폰딜루스</b>
          </color>
          <br/>
-         Click to select and then place an Cymbospondylus, a marine lizard.
+         심보스폰딜루스를 선택한 다음 배치합니다. 바다에 살던 해양 파충류입니다.
       </cymbospondylu_ltt>
       <!--gift names-->
       <cymbospondylu_Gift>심보스폰딜루스 셔츠</cymbospondylu_Gift>
@@ -25,7 +25,7 @@
    
    <!--zoopedia entries-->
    <zoopedia_cymbospondylu version="2">
-      <entry>Cymbospondylus</entry>
+      <entry>심보스폰딜루스</entry>
       <text>
          <cell pady="0" width="1000"/>
          <p/>
@@ -51,26 +51,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Conservation Status:
+                     보존 상태:
                      <br/>
                         <color r="255" g="255" b="255">
-                     Extinct
+                     멸종
                         </color>
                      </color>                  
                   </cell>
                </cell>            
             
                <cell width="128">
-                  <color r="255" g="255" b="255">Pelagic<br/></color>
+                  <color r="255" g="255" b="255">원양<br/></color>
                   <img src="ui/icon_biomes/icon_pelagic.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
                </cell>
                <cell width="128">
-                  <color r="255" g="255" b="255">Global Warm Oceans<br/></color>
+                  <color r="255" g="255" b="255">전 세계의 따뜻한 바다<br/></color>
                   <img src="ui/icon_maplocations/pelagic_warm_oceans_worldwide.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
                </cell>
                <br/>
                <cell width="284" pady="10">
-                  <color r="255" g="255" b="255">Class: <i>Sauropsida</i><br/>Order: <i>Ichthyosauria</i><br/>Family: <i>Ichthyosauridae</i><br/>Genus: <i>Cymbospondylus</i></color>
+                  <color r="255" g="255" b="255">강: 용궁류 <i>Sauropsida</i><br/>목: 어룡목 <i>Ichthyosauria</i><br/>과: 어룡과 <i>Ichthyosauridae</i><br/>속: <i>Cymbospondylus</i></color>
                </cell>
                <cell width="256" pady="10">
                   <img src="UI/zoopedia/biome/pelagic_zoopedia_biomebrush.dds" sx="0" sy="0" sw="256" sh="85"/>
@@ -84,9 +84,9 @@
             <cell width="64">
                <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
             </cell>
-            <cell width="176">
+            <cell width="236">
                <color r="255" g="255" b="255">
-                  <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Cymbospondylus Facts</font>
+                  <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">심보스폰딜루스에 대한<br/>재밌는 사실</font>
                </color>
             </cell>
             <p/>
@@ -96,40 +96,36 @@
                   <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
                </cell>
                <cell width="202" pady="10">
-                  <color r="255" g="255" b="255">like resemblance have led to speculation as to whether Cymbospondylus was a true Ichthyosaur.
-
-</color>
+                  <color r="255" g="255" b="255">장어처럼 생긴 몸 형태 때문에 심보스폰딜루스가 진정한 어룡이었는지에 대한 학계의 추측이 제기되었습니다.</color>
                </cell>
                <cell width="32" pady="10">
                   <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
                </cell>
                <cell width="202" pady="10">
-                  <color r="255" g="255" b="255">The eel-like tail of Cymbospondylus made up almost half the total body length.</color>
+                  <color r="255" g="255" b="255">심보스폰딜루스의 장어 같은 꼬리는 전체 몸길이의 거의 절반을 차지했습니다.</color>
                </cell>
                <cell width="32" pady="10">
                   <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
                </cell>
                <cell width="202" pady="10">
-                  <color r="255" g="255" b="255">Like present day sea snakes, Cymbospondylus probably swam by wriggling its body from side to side.</color>
+                  <color r="255" g="255" b="255">오늘날의 바다뱀처럼 몸을 좌우로 흔들며 헤엄쳤을 것으로 추정됩니다.</color>
                </cell>
                <cell width="32" pady="10">
                   <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
                </cell>
                <cell width="202" pady="10">
-                  <color r="255" g="255" b="255">Cymbospondylus fossils have been found in both Germany and Nevada, and the first species was named by Joseph Leidy in 1868.
-
-</color>
+                  <color r="255" g="255" b="255">화석은 독일과 미국 네바다주에서 모두 발견되었으며, 첫 종은 1868년 조지프 라이디가 명명했습니다.</color>
                </cell>
             </cell>
          </cell>
          <cell width="340">
-         <color r="255" g="248" b="178">To unlock the cymbospondylu in challenge or campaign games, you must earn a 3-star zoo fame rating for your zoo.</color>
-         <p/>Cymbospondylus was a primitive early Ichthyosaur that lived in the middle of the Triassic period (220 million years ago). Despite its primitive nature, it was also one of the largest Ichthyosaurs, and fossils range from 6 m (18 ft) up to 10 m (30 ft) long. It was one of the least fish like of the Ichthyosaurs, lacking a dorsal fin and fluked tail. It did, however, have an elongated snout like other Ichthyosaurs, although still classified as an Ichthyosaur of the primitive shastasaurid group, its eel like resemblance have led to speculation as to whether Cymbospondylus was a true Ichthyosaur.
-         <p/>The eel like tail of Cymbospondylus made up almost half the total body length, and it is possible that the tail was used as a primary swimming mechanism. Like present day sea snakes, Cymbospondylus probably swam by wriggling its body from side to side. The paddle like limbs Cymbospondylus had were serving use primarily as underwater stabilizers and slowing down the Ichthyosaurs swimming speed.
+         <color r="255" g="248" b="178">챌린지 또는 캠페인 게임에서 심보스폰딜루스를 입양하려면 동물원 명성을 별 3개까지 올려야 합니다.</color>
+         <p/>심보스폰딜루스는 트라이아스기 중기(약 2억 2,000만 년 전)에 살았던 원시적인 초기 어룡입니다. 원시적인 특징에도 불구하고 가장 거대한 어룡 가운데 하나였으며, 화석으로 확인되는 몸길이는 6 m(18 ft)에서 최대 10 m(30 ft)에 달합니다. 등지느러미와 초승달 모양의 꼬리지느러미가 없어 어룡 가운데 물고기와 가장 덜 닮은 형태를 띠었습니다. 그래도 다른 어룡들처럼 길쭉한 주둥이를 가지고 있었습니다. 원시적인 샤스타사우루스류 어룡으로 분류되지만, 장어를 닮은 생김새 때문에 진정한 어룡인지에 대해 여러 추측이 제기되기도 했습니다.
+         <p/>장어 같은 꼬리는 전체 몸길이의 거의 절반을 차지했으며, 주된 추진 기관으로 쓰였을 가능성이 큽니다. 오늘날의 바다뱀과 마찬가지로 몸을 좌우로 구불거리며 헤엄쳤을 것으로 보입니다. 노 모양의 네 다리는 주로 물속에서 균형을 잡는 안정판 역할을 하며 헤엄치는 속도를 늦추는 데 쓰였습니다.
 
 
 
-         <p/>Cymbospondylus fossils have been found in both Germany and Nevada, and the first species was named by Joseph Leidy in 1868.
+         <p/>심보스폰딜루스의 화석은 독일과 미국 네바다주에서 모두 발견되었으며, 최초의 종은 1868년 조지프 라이디에 의해 명명되었습니다.
 
 
 
@@ -146,8 +142,8 @@
          </cell>
          <p/>
          <cell width="260"/>
-         <cell width="620">Made by <u><color r="255" g="231" b="135">Dennis1991</color></u>.
-         <br/>With Great Thanks To <u><color r="255" g="231" b="135">Papa Panda</color></u>.
+         <cell width="620">제작: <u><color r="255" g="231" b="135">Dennis1991</color></u>.
+         <br/>특별 감사: <u><color r="255" g="231" b="135">Papa Panda</color></u>.
          </cell>
       </text>
    </zoopedia_cymbospondylu>

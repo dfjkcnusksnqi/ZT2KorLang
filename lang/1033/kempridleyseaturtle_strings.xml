@@ -9,7 +9,7 @@
             <b>켐프각시바다거북</b>
          </color>
          <br/>
-         Click to select and place the Kemps Ridley.
+         켐프각시바다거북을 선택한 다음 수조에 배치합니다.
       </kempridleyseaturtle_ltt>
 <!--egg names-->
       <kempridleyseaturtle_Egg>켐프각시바다거북 알</kempridleyseaturtle_Egg>
@@ -20,7 +20,7 @@
             <b>켐프각시바다거북 알</b>
          </color>
          <br/>
-         Click on this icon to select the Kemps Ridley egg, Move the mouse en click to place the Kemps Ridley Egg.
+         켐프각시바다거북 알을 선택하려면 아이콘을 클릭하세요. 마우스를 옮긴 뒤 클릭하면 켐프각시바다거북 알을 원하는 곳에 놓을 수 있습니다.
        </kempridleyseaturtle_Egg_ltt>
       <!--gift names-->
       <kempridleyseaturtle_Gift>켐프각시바다거북 셔츠</kempridleyseaturtle_Gift>
@@ -30,11 +30,11 @@
          <color r="255" g="248" b="178">
             <b>켐프각시바다거북 셔츠</b>
          </color>
-         <br/>Gasten die genieten van het kijken naar de Kemps Ridley zullen dit souvernir kopen.
+         <br/>켐프각시바다거북을 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </kempridleyseaturtle_Gift_ltt>
 </entityname>
 <zoopedia_kempridleyseaturtle>
- <entry>Schildpad, Kemps</entry>
+ <entry>켐프각시바다거북</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -59,26 +59,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Status in het wild:
+                     보존 상태:
                      <br/>
                         <color r="255" g="255" b="0">
-                      Critical
+                      멸종 위기
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Reef and Coastal<br/></color>
+     <color r="255" g="255" b="255">암초와 연안<br/></color>
      <img src="ui/icon_biomes/icon_reef.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">Gulf of Mexico<br/></color> 
+     <color r="255" g="255" b="255">멕시코만<br/></color> 
      <img src="ui/icon_maplocations/coastal_carribean_atlantic_ocean.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: Reptiles <i>(Reptilia)</i><br/>Order: Turtles <i>(Testudines)</i><br/>Family: Seaturtles <i>(Cheloniidae)</i><br/>Genus: <i>Lepidochelys</i><br/>Species: <i>Kempii</i>
+     <color r="255" g="255" b="255">강: 파충류 <i>(Reptilia)</i><br/>목: 거북목 <i>(Testudines)</i><br/>과: 바다거북과 <i>(Cheloniidae)</i><br/>속: <i>Lepidochelys</i><br/>종: <i>L. kempii</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -93,9 +93,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Kemps Ridley Facts</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">켐프각시바다거북에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -105,88 +105,48 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Their range includes the Atlantic Ocean and the Gulf of Mexico. Almost all females return each year to a single beach, Rancho Nuevo in the Mexican state of Tamaulipas, to lay their eggs.</color>
+     <color r="255" g="255" b="255">서식 범위는 대서양과 멕시코만에 걸쳐 있으며, 거의 모든 암컷이 매년 멕시코 타마울리파스주의 란초 누에보 해변 한 곳으로 돌아와 알을 낳습니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">These turtles are called Kemps Ridley because Richard Kemp (of Key West) was the first to send in a specimen of the species to Samuel Garman at Harvard.
-
-
+     <color r="255" g="255" b="255">키웨스트의 리처드 켐프가 하버드 대학교의 새뮤얼 가먼에게 처음으로 이 종의 표본을 보내면서 '켐프각시바다거북'이라는 이름이 붙었습니다.
 </color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">In the past their numbers were severely depleted through hunting, but today major threats include loss of habitat, pollution, and entanglement in fishing (shrimping) nets.
+     <color r="255" g="255" b="255">과거에는 무분별한 사냥으로 개체 수가 크게 줄었으며, 오늘날에는 서식지 파괴와 환경오염, 새우잡이 그물 등 어구에 걸리는 사고가 주요 위협 요인입니다.
 </color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178">
-    To unlock the Kemps Ridley in challenge or campaign games, you must earn a 1-star zoo fame rating for your zoo.
+    챌린지 또는 캠페인 게임에서 켐프각시바다거북을 입양하려면 동물원 명성이 별 1개에 도달해야 합니다.
    </color>
   
- <p/>Kemps Ridley (Lepidochelys kempii) is a critically endangered species of sea turtle.
-
- <p/>They are the smallest sea turtle species, growing less than a meter long and averaging only 45 kilograms (100 lb) as an adult.
-
-
- <p/>On its head it has a beak of sorts used to grab and break up crabs on which it prefers to feed.
-
-
- <p/>Their range includes the Atlantic Ocean and the Gulf of Mexico. Almost all females return each year to a single beach, Rancho Nuevo in the Mexican state of Tamaulipas, to lay their eggs.
-
-
- <p/>Kemps Ridley sea turtle changes color with its development. As hatchlings they are almost entirely a dark grey black but when they become adults (the age of adulthood is debated, some say they reach maturity at the age of 7 to 15 but others claim that sexual maturity does not occur until the age of 35) they have a yellow green or white plastron and a grey green carapace.
-
-
- <p/>The estimated number of nesting females in the year of 1947 was 42,000 but it dove to an estimated 1,000 by the mid 1980s.
-
-
- <p/>The nesting season for these turtles is between April to June, though some nest as late as July or August. They nest mostly in the Mexican state of Tamaulipas, but they sometimes on Padre Island in the U.S. state of Texas. The adult sea turtles mate offshore and when a powerful wind blows from the north the females land in groups on the beach (they prefer areas with dunes followed by swamps). They are the only species of sea turtle known to lay their eggs during the day.
-
-
- <p/>Females nest three times during a season with roughly 10 to 28 days between nestings. Incubation can take anywhere from 45 to 70 days. There are, on average, around 110 eggs per nesting.
-
-
- <p/>The sex of hatchlings is decided by the temperature in the area during incubation. If the temperature is below 29.5 degrees Celsius the offspring will be mainly male.
-
-
- <p/>The Kemps Ridley sea turtle is a sub species of the green sea turtle.
-
-
- <p/>These turtles are called Kemps Ridley because Richard Kemp (of Key West) was the first to send in a specimen of the species to Samuel Garman at Harvard.
-
-
- <p/>Kemps Ridley sea turtles are nicknamed the Heartbreak Turtle because when they died on deck of boats they would lie on their backs so fishermen would say that it died of a broken heart.
-
-
- <p/>In the past their numbers were severely depleted through hunting, but today major threats include loss of habitat, pollution, and entanglement in fishing (shrimping) nets.
-
-
- <p/>It was listed as endangered for the first time in the United States on December 2, 1970 and has received protection in Mexico since the 1960s. One of the suggested mechanisms to assist the population in its regrowth is the Turtle Excluder Device (TED). Due to the fact that the biggest hit to the population of Kemps Ridley sea turtles is shrimp trawls, this device is attached to the shrimp trawl. It is a grid of bars with an opening at the top or bottom. It is fitted into the neck of the shrimp trawl in a manner as to allow small animals to slip through the bars and be caught in the bag while larger animals such as sea turtles may strike the bars and be ejected through the opening thus avoiding possible drowning.
- 
-<p/>On September, 2007, Corpus Christi, Texas wildlife officials found a record of 128 Kemps ridley sea turtle nests on Texas beaches, including 81 on North Padre Island (Padre Island National Seashore) and 4 on Mustang Island. Wildlife officials released 10,594 Kemps ridleys hatchlings along the Texas coast this year. The turtles are popular in Mexico as boot material and food.
-
-
-
-
-
-
-
-
-
-
-
-  </cell>
+ <p/>켐프각시바다거북(Lepidochelys kempii)은 심각한 멸종 위기에 놓인 바다거북 종입니다.
+<p/>바다거북 가운데 몸집이 가장 작은 종으로, 다 자라도 몸길이가 1 m 미만이고 평균 몸무게는 약 45 kg (100 lb)에 불과합니다.
+<p/>머리에는 즐겨 먹는 게를 붙잡아 부수는 데 쓰는 부리 모양의 입이 있습니다.
+<p/>대서양과 멕시코만에 걸쳐 서식하며, 거의 모든 암컷이 매년 멕시코 타마울리파스주에 있는 란초 누에보 해변 한 곳으로 되돌아와 알을 낳습니다.
+<p/>켐프각시바다거북은 성장하면서 색깔이 변합니다. 갓 부화한 새끼는 거의 온몸이 짙은 회흑색이지만, 성체가 되면(성숙 시기는 7~15년이라는 견해와 35년이라는 견해가 엇갈립니다) 노란빛이 도는 녹색 또는 흰색 배딱지와 회록색 등딱지를 띠게 됩니다.
+<p/>1947년 산란기 암컷 개체 수는 약 42,000마리로 추정되었으나, 1980년대 중반에는 약 1,000마리 수준으로 급감했습니다.
+<p/>산란기는 보통 4월부터 6월 사이이며 일부는 7월이나 8월까지도 알을 낳습니다. 주로 멕시코 타마울리파스주에서 산란하지만 미국 텍사스주의 파드레섬에서 산란하기도 합니다. 다 자란 거북들은 연안에서 짝짓기를 한 뒤 강한 북풍이 불면 암컷들이 무리를 지어 모래언덕과 습지가 이어진 해변으로 올라옵니다. 바다거북 중에서 유일하게 낮에 알을 낳는 종으로 알려져 있습니다.
+<p/>암컷은 한 번식기에 약 10~28일 간격으로 세 차례 알을 낳습니다. 부화 기간은 45~70일 정도이며 한 번에 평균 약 110개의 알을 낳습니다.
+<p/>새끼의 성별은 부화 기간 동안 둥지 주변의 온도에 따라 결정됩니다. 온도가 섭씨 29.5도 미만이면 대부분 수컷이 태어납니다.
+<p/>과거에는 켐프각시바다거북을 푸른바다거북의 아종으로 보기도 했습니다.
+<p/>키웨스트의 리처드 켐프가 하버드 대학교의 새뮤얼 가먼에게 처음으로 이 종의 표본을 보내면서 '켐프각시바다거북'이라는 이름이 붙었습니다.
+<p/>이 거북은 어선 갑판 위에서 죽을 때 등을 대고 뒤집힌 채 누워 있어 어부들이 상심해 죽었다고 말한 데서 '하트브레이크 터틀'이라는 별명도 얻었습니다.
+<p/>과거에는 사냥으로 개체 수가 심각하게 줄어들었으며, 현재는 서식지 상실과 오염, 새우잡이 그물 등 어망 혼획이 가장 큰 위협이 되고 있습니다.
+<p/>미국에서는 1970년 12월 2일 처음으로 멸종위기종으로 지정되었고, 멕시코에서도 1960년대부터 보호받고 있습니다. 개체 수 회복을 돕기 위해 도입된 장치 중 하나가 바다거북 탈출 장치입니다. 켐프각시바다거북 개체 수 감소의 가장 큰 원인이 새우 저인망 어업이기 때문에 그물 목 부분에 위나 아래로 열리는 창살을 설치합니다. 작은 해양 생물은 창살 사이를 통과해 그물자루에 잡히지만, 바다거북처럼 큰 동물은 창살에 부딪혀 탈출구로 빠져나와 익사를 피할 수 있습니다.
+<p/>2007년 9월 미국 텍사스주 코퍼스크리스티 야생동물 당국은 노스 파드레섬 81곳과 머스탱섬 4곳을 포함해 텍사스 해변에서 역대 최다인 128개의 켐프각시바다거북 둥지를 확인했고, 그해 텍사스 연안에 10,594마리의 새끼 거북을 방류했습니다. 한편 멕시코에서는 장화 가죽 재료와 식용으로 인기가 높았습니다.</cell>
   <p/>
   <cell width="260"/>
   <cell width="620">
-   Made by <color r="255" g="231" b="135">Dennis1991</color><br/>
+   제작: <color r="255" g="231" b="135">Dennis1991</color><br/>
   </cell>
  </text>
 </zoopedia_kempridleyseaturtle>

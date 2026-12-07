@@ -10,10 +10,10 @@
             <b>파우더 블루탱</b>
          </color>
          <br/>
-        Click to select and place the Powder Blue Tang.
+         파우더 블루탱을 선택하여 배치합니다.
       </TangPowderBlue_Koi_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_tangpowderblue_koi:entry">Tang, Powder Blue</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_tangpowderblue_koi:entry">파우더 블루탱</LOC_STRING>
       <LOC_STRING _locID="zoopedia_tangpowderblue_koi:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,14 +22,9 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/TangPowderBlue/TangPowderBlue_Koi_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/>This gorgeous fish is sky blue overall, with a yellow dorsal fin, a white anal fin, a black head and a white band behind the head. It is perhaps the most beautiful members of the genus. Like most tangs, it is very susceptible to ich and the aquarist should be prepared for these inevitable infestations. Despite this, it is one of the most popular of all marine aquarium fishes. It is similar to, and slightly sturdier than the closely related Powder Brown Tang. Both can be shy when introduced to the aquarium and will require plenful hiding places to refuge in if threatened. A tank with a flourishing algae crop or live rock will help this fish adapt to the aquarium. Like most surgeonfish, this species can be aggressive toward surgeonfish tankmates once it acclimates, especially members of its own kind (keep only one per tank). Provide this active fish with plenty of swimming room, as well plenty of hiding places.
-
-
-
-
-
-<p/>
-Made by Dennis1991!               </color>
+                  <p/>이 아름다운 물고기는 전체적으로 하늘색을 띠며 노란색 등지느러미, 흰색 뒷지느러미, 검은색 머리와 머리 뒤쪽의 흰 띠가 특징입니다. 같은 속에서도 가장 아름다운 종 가운데 하나입니다. 대부분의 양쥐돔류와 마찬가지로 백점병에 매우 취약하므로 사육자는 이러한 감염에 대비해야 합니다. 그럼에도 불구하고 모든 해수 관상어 가운데 가장 인기가 높은 어종 중 하나입니다. 가까운 친척인 파우더 브라운 탱과 닮았으면서도 그보다 조금 더 튼튼한 편입니다. 두 종 모두 수조에 처음 들어왔을 때는 수줍음이 많아 위협을 느끼면 숨을 수 있는 은신처가 넉넉히 필요합니다. 해조류가 풍성히 자란 수조나 라이브 락을 마련해 주면 수조 환경에 적응하는 데 도움이 됩니다. 대부분의 양쥐돔류가 그렇듯 한 번 적응하고 나면 같은 수조의 다른 양쥐돔류에게 공격성을 보일 수 있으며, 특히 같은 종끼리는 더욱 심하므로 수조당 한 마리만 기르는 것이 좋습니다. 활발히 헤엄치는 어종이므로 넉넉한 유영 공간과 충분한 은신처를 함께 제공해야 합니다.
+                  <p/>제작: Dennis1991
+               </color>
             </cell>
          </cell>
       </LOC_STRING>

@@ -2,18 +2,18 @@
    <!--entity names-->
    <entityname>
       <!--scenery object names-->
-      <Aquarium_pusocto>큰 파란 고리 문어</Aquarium_pusocto>
-      <Aquarium_pusocto_stt>큰 파란 고리 문어</Aquarium_pusocto_stt>
-      <Aquarium_pusocto_lower>큰 파란 고리 문어</Aquarium_pusocto_lower>
+      <Aquarium_pusocto>큰파란고리문어</Aquarium_pusocto>
+      <Aquarium_pusocto_stt>큰파란고리문어</Aquarium_pusocto_stt>
+      <Aquarium_pusocto_lower>큰파란고리문어</Aquarium_pusocto_lower>
       <Aquarium_pusocto_ltt>
          <color r="255" g="248" b="178">
-            <b>큰 파란 고리 문어</b>
+            <b>큰파란고리문어</b>
          </color>
          <br/>
-         Click to select and place the Greater Blue Ringed Octopus.
+         큰파란고리문어를 선택하여 배치합니다.
       </Aquarium_pusocto_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_Aquarium_pusocto:entry">Octopus, Greater Blue Ringed</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_Aquarium_pusocto:entry">큰파란고리문어</LOC_STRING>
       <LOC_STRING _locID="zoopedia_Aquarium_pusocto:text">
          <cell pady="0" width="1000"/>
          <p/>

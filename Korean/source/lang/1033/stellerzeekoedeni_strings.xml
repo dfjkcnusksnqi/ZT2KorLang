@@ -10,7 +10,7 @@
             <b>스텔러바다소</b>
          </color>
          <br />
-         Click to select and place the Steller Sea Cow.
+         스텔러바다소를 선택한 다음 배치합니다.
       </stellerzeekoedeni_ltt>
 <!--egg names-->
       <stellerzeekoedeni_Egg>스텔러바다소 알</stellerzeekoedeni_Egg>
@@ -21,7 +21,7 @@
             <b>스텔러바다소 알</b>
          </color>
          <br />
-         Klik op deze icoon om de Steller Sea Cow ei te plaatsen. Beweeg je muis en klik op de plaats waar je de Steller Sea Cow ei wilt plaatsen.
+         스텔러바다소 알을 선택하려면 이 아이콘을 클릭하세요. 마우스를 움직여 원하는 위치에서 클릭하면 스텔러바다소 알을 놓을 수 있습니다.
        </stellerzeekoedeni_Egg_ltt>
       <!--gift names-->
       <stellerzeekoedeni_Gift>스텔러바다소 인형</stellerzeekoedeni_Gift>
@@ -35,7 +35,7 @@
       </stellerzeekoedeni_Gift_ltt>
 </entityname>
 <zoopedia_stellerzeekoedeni>
- <entry>Sea Cow, Steller</entry>
+ <entry>스텔러바다소</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -60,26 +60,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation Status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="0"><font name="Gulim" size="10">
-                      Extinct
+                      멸종
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Tundra</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">툰드라</font><br /></color>
      <img src="ui/icon_biomes/icon_tundra.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Bering Sea</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">베링해</font><br /></color> 
      <img src="ui/icon_maplocations/tundra_arctic_ocean.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: Mammal </font><i><font name="Gulim" size="10">(Mammalia)</font></i><br /><font name="Gulim" size="10">Order: Dugongs </font><i><font name="Gulim" size="10">(Sirenia)</font></i><br /><font name="Gulim" size="10">Family: manatee </font><i><font name="Gulim" size="10">(Trichechidae)</font></i><br /><font name="Gulim" size="10">Genus: </font><i><font name="Gulim" size="10">Hydrodamalis</font></i><br /><font name="Gulim" size="10">Species: </font><i><font name="Gulim" size="10">gigas</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 포유류 </font><i><font name="Gulim" size="10">(Mammalia)</font></i><br /><font name="Gulim" size="10">목: 바다소목 </font><i><font name="Gulim" size="10">(Sirenia)</font></i><br /><font name="Gulim" size="10">과: 바다소과 </font><i><font name="Gulim" size="10">(Trichechidae)</font></i><br /><font name="Gulim" size="10">속: </font><i><font name="Gulim" size="10">Hydrodamalis</font></i><br /><font name="Gulim" size="10">종: </font><i><font name="Gulim" size="10">gigas</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -94,9 +94,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Steller Sea Cow Facts</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">스텔러바다소에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -106,33 +106,33 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">There are still sporadic reports of sea cow-like animals from the Bering area and Greenland. </font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">베링해 지역과 그린란드에서는 지금도 바다소와 비슷한 동물을 보았다는 목격담이 간간이 전해집니다. </font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Fossils indicate that Steller Sea Cow was formerly widespread along the North Pacific coast, reaching south to Japan and California.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">화석 기록에 따르면 스텔러바다소는 과거 일본과 캘리포니아 남부까지 북태평양 연안 전역에 널리 서식했던 것으로 보입니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The sea cow grew up to 7.9 meters (25.9 ft) long and weighed up to three tons, much larger than the manatee or dugong.</font></color>     
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">스텔러바다소는 몸길이가 최대 7.9m(25.9피트), 몸무게는 최대 3톤까지 자라 매너티나 듀공보다 훨씬 컸습니다.</font></color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178"><font name="Gulim" size="10">
-    To unlock the Steller Sea Cow in challenge or campaign games, you must earn a 1-1/2 star zoo fame rating for your zoo.
+    챌린지 또는 캠페인 게임에서 스텔러바다소를 입양하려면 동물원 명성을 별 1개 반까지 올려야 합니다.
    </font></color>
-   <p /><font name="Gulim" size="10"> Steller Sea Cow (Hydrodamalis gigas) is an extinct, large sirenian mammal formerly found near the Asiatic coast of the Bering Sea. It was discovered in the Commander Islands in 1741 by the German naturalist Georg Steller, who was traveling with the explorer Vitus Bering. A small population lived in the arctic waters around Bering Island and nearby Copper Island. However, prior to the arrival of humans they lived all along the North Pacific coast.
-</font><p /><font name="Gulim" size="10"> The sea cow grew up to 7.9 meters (25.9 ft) long and weighed up to three tons, much larger than the manatee or dugong. Steller work contains two contradictory weights: 4 and 24.3 tons. The true value may lie between these figures. It looked somewhat like a large seal, but had two stout forelimbs and a whale like tail. According to Steller, The animal never comes out on shore, but always lives in the water. Its skin is black and thick, like the bark of an old oak, its head in proportion to the body is small, it has no teeth, but only two flat white bones one above, the other below. It was completely tame, according to Steller. They fed on a variety of kelp. Wherever sea cows had been feeding, heaps of stalks and roots of kelp were washed ashore.
-</font><p /><font name="Gulim" size="10"> The population of sea cows was small in number and limited in range when Steller first described them. Steller said they were numerous and found in herds, but in 1887, zoologist Leonhard Hess Stejneger estimated that there had been less than 1500 remaining and in danger of extinction from overhunting by humans. They were wiped out quickly by the sailors, seal hunters, and fur traders that followed Bering route past the islands to Alaska, who hunted them both for food and for their skins, which were used to make boats. They were also hunted for their valuable subcutaneous fat, which was not only used for food (usually as a butter substitute), but also for oil lamps because it did not give off any smoke or odor and could be kept for a long time in warm weather without spoiling. By 1768, less than 30 years after it had been discovered, Steller Sea Cow was extinct.
-</font><p /><font name="Gulim" size="10"> Fossils indicate that Steller Sea Cow was formerly widespread along the North Pacific coast, reaching south to Japan and California. Given the rapidity with which its last population was eliminated, it is likely that the arrival of humans in the area was the cause of its extinction elsewhere as well.
+   <p /><font name="Gulim" size="10"> 스텔러바다소(</font><i><font name="Gulim" size="10">Hydrodamalis gigas</font></i><font name="Gulim" size="10">)는 과거 베링해의 아시아 쪽 연안 부근에 서식했던 거대한 멸종 해우목 포유류입니다. 1741년 탐험가 비투스 베링과 동행하던 독일의 박물학자 게오르크 스텔러가 코만도르스키예 제도에서 처음 발견했습니다. 발견 당시 소수의 개체군이 베링섬과 인근 코퍼섬 주변의 북극해 수역에 살고 있었으나, 인간이 도래하기 전에는 북태평양 연안 전역에 널리 서식했습니다.
+</font><p /><font name="Gulim" size="10"> 스텔러바다소는 몸길이 최대 7.9m, 몸무게 최대 3톤에 달해 매너티나 듀공보다 훨씬 거대했습니다. 스텔러의 기록에는 서로 상반되는 두 가지 무게(4톤과 24.3톤)가 적혀 있어 실제 값은 그 사이였을 것으로 추정됩니다. 겉모습은 커다란 물범과 비슷했으나 튼튼한 앞다리 한 쌍과 고래 같은 꼬리를 지니고 있었습니다. 스텔러에 따르면 이 동물은 결코 뭍으로 올라오지 않고 평생 물속에서만 살았습니다. 피부는 오래된 참나무 껍질처럼 검고 두꺼웠으며, 머리는 몸집에 비해 작았고 이빨 대신 위아래에 납작한 흰색 각질판 두 개만 있었습니다. 스텔러의 기록에 의하면 성격은 매우 온순했으며 다양한 다시마류를 먹고 살았습니다. 바다소가 먹이를 먹은 자리에는 다시마 줄기와 뿌리 더미가 해안으로 떠밀려 오곤 했습니다.
+</font><p /><font name="Gulim" size="10"> 스텔러가 처음 기록했을 때 이미 바다소의 개체 수는 적고 서식 범위도 제한되어 있었습니다. 스텔러는 이들이 많고 무리를 지어 다닌다고 기록했으나, 1887년 동물학자 레온하르트 헤스 스테이네거는 당시 남은 개체 수가 1,500마리 미만이었으며 인간의 남획으로 멸종 위기에 놓여 있었을 것으로 추정했습니다. 이후 베링의 항로를 따라 알래스카로 향하던 선원, 물범 사냥꾼, 모피 상인들이 식량과 배를 만드는 데 쓸 가죽을 얻기 위해 무차별적으로 사냥하면서 빠르게 멸종에 이르렀습니다. 또한 연기나 냄새가 나지 않고 더운 날씨에도 오래 상하지 않아 식용(주로 버터 대용)과 등잔 기름으로 인기가 높았던 피하 지방 역시 집중적인 포획의 표적이 되었습니다. 결국 발견된 지 30년도 채 지나지 않은 1768년, 스텔러바다소는 완전히 멸종하고 말았습니다.
+</font><p /><font name="Gulim" size="10"> 화석 증거를 보면 스텔러바다소는 과거 남쪽으로는 일본과 캘리포니아에 이르기까지 북태평양 연안을 따라 널리 퍼져 살았습니다. 마지막 개체군이 순식간에 사라진 점으로 미루어 볼 때, 다른 지역에서 멸종한 원인 역시 인간의 유입이었을 가능성이 큽니다.
 
 
-</font><p /><font name="Gulim" size="10"> There are still sporadic reports of sea cow like animals from the Bering area and Greenland, so it has been suggested that small populations of the animal may have survived to the present day. This remains so far unproven.
+</font><p /><font name="Gulim" size="10"> 베링해 일대와 그린란드에서는 여전히 바다소를 닮은 동물에 대한 보고가 드물게 이어지고 있어 소수 개체가 현재까지 생존해 있을지도 모른다는 추측도 제기되지만, 아직까지 입증된 바는 없습니다.
 
 
 
@@ -141,7 +141,7 @@
   <p />
   <cell width="260" />
   <cell width="620">
-   <color r="255" g="231" b="135"><font name="Gulim" size="10">Made by Dennis1991</font></color><br />
+   <color r="255" g="231" b="135"><font name="Gulim" size="10">제작: Dennis1991</font></color><br />
   </cell>
  </text>
 </zoopedia_stellerzeekoedeni>

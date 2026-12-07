@@ -10,7 +10,7 @@
             <b>대서양 쥐가오리</b>
          </color>
          <br />
-         Click to select and then place the Atlantic Devil Ray
+         대서양 쥐가오리를 선택한 다음 배치합니다.
       </devilray_ltt>
       <!--gift names-->
       <devilray_Gift>대서양 쥐가오리 가방</devilray_Gift>
@@ -24,7 +24,7 @@
       </devilray_Gift_ltt>
 </entityname>
 <zoopedia_devilray>
- <entry>Ray, Devil</entry>
+ <entry>대서양 쥐가오리</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -49,34 +49,34 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation Status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="0"><font name="Gulim" size="10">
-                      Endangered
+                      위험
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Tropical Coastal areas</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">열대 연안 지역</font><br /></color>
      <img src="ui/icon_biomes/icon_tropicalrainforest.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Atlantic Ocean</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">대서양</font><br /></color> 
      <img src="ui/icon_maplocations/coastal_warm_oceans_worldwide.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: Cartilaginous Fishes </font><i><font name="Gulim" size="10">(Chondrichthyes)</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 연골어류 </font><i><font name="Gulim" size="10">(Chondrichthyes)</font></i>
                   <br /><font name="Gulim" size="10">
-                  Order: </font><i><font name="Gulim" size="10">Myliobatiformes</font></i>
+                  목: 매가오리목 </font><i><font name="Gulim" size="10">Myliobatiformes</font></i>
                   <br /><font name="Gulim" size="10">
-                  Family: </font><i><font name="Gulim" size="10">Mobulidae</font></i>
+                  과: 쥐가오리과 </font><i><font name="Gulim" size="10">Mobulidae</font></i>
                   <br /><font name="Gulim" size="10">
-                  Genus: </font><i><font name="Gulim" size="10">Manta</font></i>
+                  속: </font><i><font name="Gulim" size="10">Mobula</font></i>
                   <br /><font name="Gulim" size="10">
-                  Species: </font><i><font name="Gulim" size="10">Devil Ray</font></i>
+                  종: </font><i><font name="Gulim" size="10">M. hypostoma</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -91,9 +91,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Atlantic Devil Ray Facts</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">대서양 쥐가오리에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -103,19 +103,19 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The Atlantic Devil Ray occurs in coastal waters, reef areas, and also breakwaters. </font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">대서양 쥐가오리는 연안 해역과 암초 지대, 방파제 주변에서도 서식합니다. </font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The Devil Ray generally stays in waters with temperatures of 75-77 degrees </font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">대서양 쥐가오리는 대체로 수온 약 24~25°C(화씨 75~77도)의 바다에 머뭅니다. </font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The Atlantic Devil Ray occurs almost exclusively on the American coast, however, there are a couple of groups that have been recorded in Africa</font></color>     
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">대서양 쥐가오리는 거의 전적으로 아메리카 연안에서만 발견되지만, 아프리카 해역에서도 몇 차례 무리가 기록된 바 있습니다.</font></color>     
     </cell>
   </cell>
   </cell>
@@ -123,26 +123,26 @@
    <color r="255" g="248" b="178">
   
    </color>
-<p /><font name="Gulim" size="10"> The Atlantic Devil Ray is available as soon as your zoo gains a fame rating of: 1/2 stars.
+<p /><font name="Gulim" size="10">챌린지 또는 캠페인 게임에서 대서양 쥐가오리를 입양하려면 동물원 명성을 별 반 개까지 올려야 합니다.
 
-</font><p /><font name="Gulim" size="10">Description:
-</font><p /><font name="Gulim" size="10">Taxonomy 
-</font><p /><font name="Gulim" size="10">The Atlantic devil ray was described in 1831 by Bancroft as Cephalopterus hypostomus. The scientific name for this ray was later changed to Mobula hypostoma (Bancroft 1831). Synonyms include Mobula olfersii and Cephaloptera olfersii Müller 1834, Cephaloptera massenoidea, Hill 1862, and Ceratobatis robertsi, Ceratobatic robertsii, and Mobula reobertsi, Boulanger 1897. 
-
-
-</font><p /><font name="Gulim" size="10">Common Names 
-</font><p /><font name="Gulim" size="10">The name of the Atlantic devil ray comes from the ray's distinctive "horns" formed by the forward facing cephalic fins. It is also known as the lesser devil ray (English), devil ray (English), small devilfish (English), atlantische duivelsrog (Dutch), diable géant (French), mante diable (French), diablo (Portuguese), jamanta (Portuguese), manta chica (Spanish), manta enana (Spanish), raya (Spanish), and vestatlantisk djaevlerokke (Danish). The Atlantic devil ray is often confused with its larger family member, Manta birostris, and in many languages the common names appear interchangeable. 
+</font><p /><font name="Gulim" size="10">상세 설명:
+</font><p /><font name="Gulim" size="10">분류
+</font><p /><font name="Gulim" size="10">대서양 쥐가오리는 1831년 뱅크로프트가 Cephalopterus hypostomus라는 학명으로 처음 기재했으며, 이후 Mobula hypostoma(뱅크로프트, 1831)로 변경되었습니다. 동종이명으로는 1834년 뮐러의 Mobula olfersii와 Cephaloptera olfersii, 1862년 힐의 Cephaloptera massenoidea, 그리고 1897년 불랑제의 Ceratobatis robertsi, Ceratobatis robertsii 및 Mobula robertsi 등이 있습니다. 
 
 
-</font><p /><font name="Gulim" size="10">Geographical Distribution 
-</font><p /><font name="Gulim" size="10">The Atlantic devil ray can be found in the western Atlantic Ocean from North Carolina south to northern Argentina. Sightings are common along the Atlantic coast of Florida and the surrounding areas (particularly in the summer), as well as in the Gulf of Mexico and in the Antilles. This ray is known to inhabit tropical waters between 24-25° south and 34-35° north latitude. Unconfirmed reports suggest M. hypostoma may stray as far north as New Jersey, west to the eastern Atlantic coast, and south to the coast of Senegal, Africa, but these specimens may be misidentified M. mobular or Manta birostris. 
+</font><p /><font name="Gulim" size="10">통칭
+</font><p /><font name="Gulim" size="10">대서양 쥐가오리라는 영어 이름('데빌 레이')은 머리 앞쪽 지느러미가 앞으로 뻗어 뿔처럼 보이는 독특한 형태에서 유래했습니다. 영어권에서는 '작은 악마가오리', '악마가오리', '작은 악마물고기' 등으로 불리며, 네덜란드어·프랑스어·포르투갈어·스페인어·덴마크어 등 여러 언어에서도 '악마가오리'나 '작은 만타'를 뜻하는 다양한 이름으로 불립니다. 대서양 쥐가오리는 같은 과에 속하는 더 큰 종인 대왕쥐가오리(Manta birostris)와 혼동되는 경우가 많아 여러 언어에서 통칭이 서로 섞여 쓰이기도 합니다. 
+
+
+</font><p /><font name="Gulim" size="10">지리적 분포
+</font><p /><font name="Gulim" size="10">대서양 쥐가오리는 미국 노스캐롤라이나에서 남쪽 아르헨티나 북부에 이르는 서대서양에 서식합니다. 플로리다 대서양 연안과 그 주변 해역(특히 여름철), 멕시코만, 안틸레스 제도에서도 자주 목격됩니다. 주로 남위 24~25°에서 북위 34~35° 사이의 열대 해역에 사는 것으로 알려져 있습니다. 미확인 보고에 따르면 북쪽으로는 뉴저지, 건너편 동대서양 연안과 남쪽 세네갈 해안까지 이동할 수 있다고도 하지만, 이 개체들은 지중해쥐가오리(Mobula mobular)나 대왕쥐가오리(Manta birostris)를 잘못 식별한 것일 수 있습니다. 
 
 
   </font></cell>
   <p />
   <cell width="260" />
   <cell width="620"><font name="Gulim" size="10">
-   Content provided courtesy of </font><color r="255" g="231" b="135"><font name="Gulim" size="10">http://www.flmnh.ufl.edu/fish/Gallery/Descript/AtlanticDevilRay/AtlanticDevilRay.html</font></color><font name="Gulim" size="10">Coding by Dennis1991 and Skinning by Nique!
+   자료 제공: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">http://www.flmnh.ufl.edu/fish/Gallery/Descript/AtlanticDevilRay/AtlanticDevilRay.html</font></color><font name="Gulim" size="10"> 제작: Dennis1991, 스킨 제작: Nique
   </font></cell>
  </text>
 </zoopedia_devilray>

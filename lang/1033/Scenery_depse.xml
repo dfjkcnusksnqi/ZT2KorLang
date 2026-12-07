@@ -2,18 +2,18 @@
    <!--entity names-->
    <entityname>
       <!--scenery object names-->
-      <Scenery_depse>큰지느러미오징어</Scenery_depse>
-      <Scenery_depse_stt>큰지느러미오징어</Scenery_depse_stt>
-      <Scenery_depse_lower>큰지느러미오징어</Scenery_depse_lower>
+      <Scenery_depse>다나팔손오징어</Scenery_depse>
+      <Scenery_depse_stt>다나팔손오징어</Scenery_depse_stt>
+      <Scenery_depse_lower>다나팔손오징어</Scenery_depse_lower>
       <Scenery_depse_ltt>
          <color r="255" g="248" b="178">
-            <b>큰지느러미오징어</b>
+            <b>다나팔손오징어</b>
          </color>
          <br/>
-        Click to select and place the Dana Octopus Squid.
+         다나팔손오징어를 선택하여 배치합니다.
       </Scenery_depse_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_scenerydepse:entry">Squid, Dana Octopus</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_scenerydepse:entry">다나팔손오징어</LOC_STRING>
       <LOC_STRING _locID="zoopedia_scenerydepse:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,12 +22,8 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/scenery/SceneryFish/Scenery_depse_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/>The Dana Octopus Squid (Taningia danae) is a species of squid in the family Octopoteuthidae. It reaches a mantle length (ML) of 170 cm, and is probably the fifth largest squid after the Colossal Squid (Mesonychoteuthis hamiltoni), giant squid (Architeuthis sp.), Robust Clubhook Squid (Moroteuthis robusta), and Megalocranchia fisheri.
-
-
-
-
-<p/> Made by Dennis1991
+                  <p/>다나팔손오징어(Taningia danae, 다나문어오징어)는 팔손오징어과(Octopoteuthidae)에 속하는 오징어입니다. 외투막 길이가 최대 170cm에 달하며, 남극하트지느러미오징어(Mesonychoteuthis hamiltoni), 대왕오징어(Architeuthis 속), 큰갈고리오징어(Moroteuthis robusta), 메갈로크란키아 피셰리(Megalocranchia fisheri)에 이어 다섯 번째로 큰 오징어로 알려져 있습니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

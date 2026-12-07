@@ -10,7 +10,7 @@
             <b>남방고추돌고래</b>
          </color>
          <br />
-         Click to select and place the Southern Right Whale Dolphin.
+         남방고추돌고래를 선택한 다음 배치합니다.
       </southernrightdode_ltt>
 <!--egg names-->
       <southernrightdode_Egg>남방고추돌고래 알</southernrightdode_Egg>
@@ -21,7 +21,7 @@
             <b>남방고추돌고래 알</b>
          </color>
          <br />
-         Klik op de icoon om de Southern Right Whale Dolphin ei te selecteren. Beweeg met de muis en click daarna op de Southern Right Whale Dolphin ei te plaatsen.
+         남방고추돌고래 알을 선택하려면 아이콘을 클릭하세요. 마우스를 옮기고 클릭하면 남방고추돌고래 알을 원하는 곳에 놓을 수 있습니다.
        </southernrightdode_Egg_ltt>
       <!--gift names-->
       <southernrightdode_Gift>남방고추돌고래 인형</southernrightdode_Gift>
@@ -31,11 +31,11 @@
          <color r="255" g="248" b="178">
             <b>남방고추돌고래 인형</b>
          </color>
-         <br />Gasten die graag naar de Southern Right Whale Dolphin kijken zullen de souvenir maar al te graag kopen.
+         <br />남방고추돌고래를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </southernrightdode_Gift_ltt>
 </entityname>
 <zoopedia_southernrightdode>
- <entry>Dolphin, Southern Right Whale</entry>
+ <entry>남방고추돌고래</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -60,26 +60,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation Status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="0"><font name="Gulim" size="10">
-                      Vulnerable
+                      취약
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Tundra, Coastal and Pelagic</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">툰드라, 연안 및 원양</font><br /></color>
      <img src="ui/icon_biomes/icon_tundra.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Antarctic Oceans</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">남극해</font><br /></color> 
      <img src="ui/icon_maplocations/tundra_arctic_antarctic_oceans.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: Mammals </font><i><font name="Gulim" size="10">(Mammalia)</font></i><br /><font name="Gulim" size="10">Order: Whales and Dolphins. </font><i><font name="Gulim" size="10">(Cetacea)</font></i><br /><font name="Gulim" size="10">Family: Dolphins </font><i><font name="Gulim" size="10">(Delphinidae)</font></i><br /><font name="Gulim" size="10">Genus: </font><i><font name="Gulim" size="10">Lissodelphis</font></i><br /><font name="Gulim" size="10">Species: </font><i><font name="Gulim" size="10">Peronii</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 포유류 </font><i><font name="Gulim" size="10">(Mammalia)</font></i><br /><font name="Gulim" size="10">목: 고래목 </font><i><font name="Gulim" size="10">(Cetacea)</font></i><br /><font name="Gulim" size="10">과: 돌고래과 </font><i><font name="Gulim" size="10">(Delphinidae)</font></i><br /><font name="Gulim" size="10">속: </font><i><font name="Gulim" size="10">Lissodelphis</font></i><br /><font name="Gulim" size="10">종: </font><i><font name="Gulim" size="10">peronii</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -94,9 +94,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Southern Right Whale Dolphin Facts</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">남방고추돌고래에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -106,37 +106,37 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Southern rightwhale dolphins are the only dolphins without dorsal fins in the southern hemisphere.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">남방고추돌고래는 남반구에서 등지느러미가 없는 유일한 돌고래입니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Newborn calves are about 80cm (32in) to 1m (39in) in length. Adults are between 1.8 and 2.9 metres (6ft to 9ft 6in). Females tend to be slightly longer than males.
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">갓 태어난 새끼의 몸길이는 약 80cm~1m 정도이며, 다 자란 성체는 1.8~2.9m입니다. 암컷이 수컷보다 약간 더 긴 편입니다.
 </font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">We do not know how much southern rightwhale dolphins weigh at birth, but adults weigh between 60 and 100 kg (130 to 220lb).
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">출생 시 체중은 정확히 알려져 있지 않지만, 성체의 몸무게는 60~100kg입니다.
 </font></color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
-   <color r="255" g="248" b="178"><font name="Gulim" size="10"> To unlock the Southern Right Whale Dolphin in challenge or campaign games, you must earn a 3-star zoo fame rating for your zoo.
+   <color r="255" g="248" b="178"><font name="Gulim" size="10"> 챌린지 또는 캠페인 게임에서 남방고추돌고래를 입양하려면 동물원 명성을 별 3개까지 올려야 합니다.
    </font></color>
-   <p /><font name="Gulim" size="10"> The Southern Right Whale Dolphin (Lissodelphis peronii) is a Right Whale Dolphin.
+   <p /><font name="Gulim" size="10"> 남방고추돌고래(</font><i><font name="Gulim" size="10">Lissodelphis peronii</font></i><font name="Gulim" size="10">)는 고추돌고래속에 속하는 돌고래입니다.
 
    </font><p /><font name="Gulim" size="10">
-Southern rightwhale dolphins are the only dolphins without dorsal fins in the southern hemisphere. They are smaller than the northern rightwhale dolphins and have more white on their head and sides. They have slim, graceful bodies which are black on the upper side and white underneath. Their flippers are mainly white and are small and curved. Their flukes are small with a notch in the middle and concave trailing edges. Their beaks are small but distinct. They have between 43 and 49 teeth in each row of both jaws.
+남방고추돌고래는 남반구에서 유일하게 등지느러미가 없는 돌고래입니다. 북방고추돌고래보다 덩치가 작으며 머리와 옆구리에 흰색 부분이 더 많습니다. 날씬하고 우아한 체형을 지녔으며 윗면은 검은색, 아랫면은 흰색입니다. 가슴지느러미는 주로 흰색이며 작고 휘어져 있습니다. 꼬리지느러미는 작고 가운데가 패여 있으며 뒷가장자리가 오목합니다. 부리는 작지만 뚜렷하게 구분되며, 위아래 턱의 각 줄에는 43~49개의 이빨이 있습니다.
 
 
 
  
 
-   </font><p /><font name="Gulim" size="10"> Southern rightwhale dolphins are very graceful and often move by leaping out of the water continuously. When they swim slowly, they expose only a small area of the head and back when they surface to breathe. Breaching, belly flopping, side slapping and lob tailing (slapping the flukes on the water surface) have been witnessed. They typically live in groups of between 2 and 100. Some groups are more nervous than others and will swim away from boats, whereas others will approach and possibly bow ride. Southern rightwhale dolphins are often seen in the company of dusky dolphins, hourglass dolphins or pilot whales. They travel in groups, that range from 200 to 2000.
+   </font><p /><font name="Gulim" size="10"> 남방고추돌고래는 움직임이 매우 우아하며 물 밖으로 연속해서 뛰어오르며 헤엄치는 경우가 많습니다. 천천히 헤엄칠 때는 숨을 쉬기 위해 수면 위로 올라와 머리와 등의 작은 부위만 드러냅니다. 물 밖으로 솟구치기, 배로 수면 치기, 옆구리로 수면 치기, 꼬리지느러미로 수면 내리치기 등의 행동이 관찰되었습니다. 보통 2~100마리 규모의 무리를 이루어 생활합니다. 일부 무리는 경계심이 강해 배를 피해 달아나지만, 다른 무리는 배에 다가와 뱃머리 파도를 타기도 합니다. 남방고추돌고래는 종종 검은돌고래, 모래시계돌고래 또는 들쇠고래와 함께 무리를 지어 다니며, 200~2,000마리에 달하는 큰 무리로 이동하기도 합니다.
 
 
 
@@ -147,7 +147,7 @@ Southern rightwhale dolphins are the only dolphins without dorsal fins in the so
   <p />
   <cell width="260" />
   <cell width="620"><font name="Gulim" size="10">
-   Made by </font><color r="255" g="231" b="135"><font name="Gulim" size="10">Dennis1991</font></color> <br />
+   제작: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">Dennis1991</font></color> <br />
   </cell>
  </text>
 </zoopedia_southernrightdode>

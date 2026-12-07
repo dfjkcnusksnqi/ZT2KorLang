@@ -10,10 +10,10 @@
             <b>샛비늘치</b>
          </color>
          <br/>
-        Click to select and place the Lanternfish.
+         샛비늘치를 선택하여 배치합니다.
       </lantaarnvis_Koi_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_lantaarnvis_koi:entry">Fish, Lantern</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_lantaarnvis_koi:entry">샛비늘치</LOC_STRING>
       <LOC_STRING _locID="zoopedia_lantaarnvis_koi:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,15 +22,9 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/lantaarnvis/lantaarnvis_Koi_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> Symbolophorus barnardi is a lanternfish in the family Myctophidae, found circumglobally in the southern hemisphere between about 30 S and 11 S at depths of between 100 and 800 m. Its length is about 12 cm. It is nyctoepipelagic at the surface.
-
-
-
-
- 
-
-<p/>
-Made by Dennis1991!               </color>
+                  <p/>심볼로포루스 바르나르디(Symbolophorus barnardi)는 샛비늘치과(Myctophidae)에 속하는 어류로, 남반구의 남위 약 30도에서 11도 사이 해역에서 수심 100~800m 범위에 걸쳐 전 세계적으로 분포합니다. 몸길이는 약 12cm이며, 밤이 되면 해수면 부근으로 올라와 활동하는 야간 표층 이동성 어류입니다.
+                  <p/>제작: Dennis1991
+               </color>
             </cell>
          </cell>
       </LOC_STRING>

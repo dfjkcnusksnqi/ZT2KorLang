@@ -10,10 +10,10 @@
             <b>고전압 경고판</b>
          </color>
          <br/>
-        고전압 경고판을 설치합니다.
+         고전압 경고판을 설치합니다.
       </warningvol_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_warningvol:entry">High Voltage Warning</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_warningvol:entry">고전압 경고판</LOC_STRING>
       <LOC_STRING _locID="zoopedia_warningvol:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,9 +22,8 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/scenery/warningvol_df/warningvol_df_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> The High Voltage Warning prapare people for Electricity.
-<p/>
-Made by Dennis1991!
+                  <p/>고전압 경고판은 관람객들에게 전기로 인한 감전 위험을 알리는 표지판입니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

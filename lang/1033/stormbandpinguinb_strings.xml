@@ -9,7 +9,7 @@
             <b>턱끈펭귄</b>
          </color>
          <br/>
-         Click to select and place the Chinstrap Penguin.
+         턱끈펭귄을 선택한 다음 배치합니다.
       </stormbandpinguinb_ltt>
 <!--egg names-->
       <stormbandpinguinb_Egg>턱끈펭귄 알</stormbandpinguinb_Egg>
@@ -20,7 +20,7 @@
             <b>턱끈펭귄 알</b>
          </color>
          <br/>
-         Click on this icon to select the Chinstrap Penguin egg. Move you'r mouse and click to place the Chinstrap Penguin egg.
+         턱끈펭귄 알을 선택하려면 이 아이콘을 클릭하세요. 마우스를 옮기고 클릭하면 턱끈펭귄 알을 원하는 곳에 놓을 수 있습니다.
        </stormbandpinguinb_Egg_ltt>
       <!--gift names-->
       <stormbandpinguinb_Gift>턱끈펭귄 인형</stormbandpinguinb_Gift>
@@ -30,11 +30,11 @@
          <color r="255" g="248" b="178">
             <b>턱끈펭귄 인형</b>
          </color>
-         <br/>Gasten die graag naar de Chinstrap Penguin kijken zullen de souvernir graag kopen.
+         <br/>턱끈펭귄을 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </stormbandpinguinb_Gift_ltt>
 </entityname>
 <zoopedia_stormbandpinguinb>
- <entry>Penguin, Chinstrap</entry>
+ <entry>턱끈펭귄</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -59,26 +59,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Conservation Status:
+                     보존 상태:
                      <br/>
                         <color r="255" g="255" b="0">
-                      Vulnerable
+                      취약
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Tundra<br/></color>
+     <color r="255" g="255" b="255">툰드라<br/></color>
      <img src="ui/icon_biomes/icon_tundra.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">Antarctica<br/></color> 
+     <color r="255" g="255" b="255">남극<br/></color> 
      <img src="ui/icon_maplocations/Tundra_Antarctica.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: Mammals <i>(Mammalia)</i><br/>Order: Peguins <i>(Sphenisciformes )</i><br/>Family: Penguins <i>(Spheniscidae)</i><br/>Genus: <i>Pygoscelis</i><br/>Species: <i>antarctica</i>
+     <color r="255" g="255" b="255">강: 조류 <i>(Aves)</i><br/>목: 펭귄목 <i>(Sphenisciformes)</i><br/>과: 펭귄과 <i>(Spheniscidae)</i><br/>속: <i>Pygoscelis</i><br/>종: <i>antarcticus</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -93,9 +93,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Chinstrap Penguin Facts</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">턱끈펭귄에 대한<br/>재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -105,38 +105,38 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">In 2004, two male chinstrap penguins named Roy and Silo in Central Park Zoo, New York City formed a pair bond, and took turns trying to hatch a rock, this was substituted by a keeper for a fertile egg, and the pair subsequently hatched and raised the chick.</color>
+     <color r="255" g="255" b="255">2004년 뉴욕 센트럴파크 동물원에서는 로이와 사일로라는 수컷 턱끈펭귄 두 마리가 짝을 이루어 돌을 번갈아 품는 행동을 보였습니다. 사육사가 돌 대신 유정란을 넣어 주자 두 펭귄은 새끼를 무사히 부화시켜 길렀습니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"> Their diet consists of krill (a shrimp-like sea creature), shrimp and fish.</color>
+     <color r="255" g="255" b="255"> 먹이는 크릴(새우와 비슷한 해양 생물), 새우, 작은 물고기로 이루어집니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">The Chinstrap Penguin is one of three species in the genus Pygoscelis.</color>     
+     <color r="255" g="255" b="255">턱끈펭귄은 아델리펭귄속(<i>Pygoscelis</i>)에 속하는 세 종 중 하나입니다.</color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178">
-    To unlock the Chinstrap Penguin in challenge or campaign games, you must earn a 2-star zoo fame rating for your zoo.
+    챌린지 또는 캠페인 게임에서 턱끈펭귄을 입양하려면 동물원 명성을 별 2개까지 올려야 합니다.
    </color>
-   <p/>The Chinstrap Penguin (Pygoscelis antarcticus) is a species of penguin which is found in the South Sandwich Islands, Antarctica, the South Orkneys, South Shetland, South Georgia, Bouvet Island, Balleny and Peter I Island. Their name derives from the narrow black band under their heads which makes it appear as if they are wearing black helmets, making them one of the most easily identified types of penguin. Other names for them are Ringed Penguins, Bearded Penguins, and Stonecracker Penguins due to their harsh call. They grow to 68 cm (27 in) and there are approximately 7,500,000 breeding pairs. The average adult weight of a Chinstrap Penguin is 4.5 kg (10 lbs). Their diet consists of krill (a shrimp like sea creature), shrimp and fish.
-   <p/>The Chinstrap Penguin was first described by German naturalist Forster in 1781. Its specific epithet was often seen as antarctica, however a 2002 review determined the genus Pygoscelis was masculine, and hence the correct binomial name is Pygoscelis antarcticus.
+   <p/>턱끈펭귄(<i>Pygoscelis antarcticus</i>)은 남샌드위치 제도, 남극 대륙, 남오크니 제도, 남셰틀랜드 제도, 사우스조지아섬, 부베섬, 발레니 제도, 표트르 1세섬 등지에 서식하는 펭귄 종입니다. 머리 아래쪽을 가로지르는 가느다란 검은 띠가 마치 검은 헬멧의 턱끈을 맨 것처럼 보여 이런 이름이 붙었으며, 덕분에 가장 쉽게 구별할 수 있는 펭귄 중 하나입니다. 거친 울음소리 때문에 띠펭귄, 수염펭귄, 돌깨기펭귄이라는 이름으로도 불립니다. 몸길이는 약 68cm까지 자라며 번식 쌍은 약 750만 쌍에 달합니다. 성체의 평균 몸무게는 4.5kg입니다. 먹이는 크릴(새우와 비슷한 해양 갑각류), 새우, 작은 물고기입니다.
+   <p/>턱끈펭귄은 1781년 독일의 박물학자 포르스터에 의해 처음 기재되었습니다. 종소명은 오랫동안 '안타르크티카(<i>antarctica</i>)'로 쓰였으나, 2002년 재검토에서 속명 <i>Pygoscelis</i>가 남성 명사로 판명되면서 올바른 학명이 <i>Pygoscelis antarcticus</i>로 정정되었습니다.
    <p/>
 
-The Chinstrap Penguin is one of three species in the genus Pygoscelis. Mitochondrial and nuclear DNA evidence suggests the genus split from other penguins around 38 million years ago, about 2 million years after the ancestors of the genus Aptenodytes. In turn, the Adelie Penguins split off from the other members of the genus around 19 million years ago, and the Chinstrap and Gentoo finally diverging around 14 million years ago.
+턱끈펭귄은 아델리펭귄속(<i>Pygoscelis</i>)의 세 종 가운데 하나입니다. 미토콘드리아 및 핵 DNA 분석에 따르면 이 속은 약 3,800만 년 전, 황제펭귄속(<i>Aptenodytes</i>)의 조상이 갈라져 나온 지 약 200만 년 뒤에 다른 펭귄들과 분화했습니다. 이후 약 1,900만 년 전에 아델리펭귄이 먼저 갈라졌고, 약 1,400만 년 전에 턱끈펭귄과 젠투펭귄이 최종적으로 분화했습니다.
 
-   <p/>On land they build circular nests from stones, and lay around two eggs, which are incubated by both the male and the female for shifts of five to ten days. They can also breed on icebergs, though they prefer non icy conditions. The chicks hatch after about 35 days, and have fluffy gray backs and white fronts. The chicks stay in the nest for 20 to 30 days before they go to join a creche. At around 50 to 60 days old, they moult, gaining their adult plumage and go to sea.
+   <p/>육지에서는 자갈로 둥근 둥지를 짓고 보통 2개의 알을 낳으며, 암컷과 수컷이 5~10일 간격으로 교대하며 알을 품습니다. 얼음이 없는 지형을 선호하지만 빙산 위에서 번식하기도 합니다. 새끼는 약 35일 만에 부화하며 등에는 보송보송한 회색 털이, 앞쪽에는 흰 털이 나 있습니다. 새끼는 20~30일 동안 둥지에 머물다 새끼 무리(크레슈)에 합류합니다. 생후 50~60일 무렵 털갈이를 거쳐 성체 깃털을 갖추면 바다로 나갑니다.
    <p/>
-The Chinstrap are some of the boldest and most aggressive penguins.
+턱끈펭귄은 모든 펭귄 중에서 가장 대담하고 공격적인 종 중 하나로 꼽힙니다.
 
 
-   <p/>The diet of the Chinstrap consists of small shoaling animals, krill, small fish and other roaming marine crustaceans. They are considered near shore feeders foraging among the pack ice, although vagrants may occasionally be seen in the open sea. They feed by pursuit diving for prey close to their breeding colonies. Diving effort is usually concentrated near midnight and noon and dives typically last less than a minute and are seldom more than 200 feet deep. Like most penguins, Chinstraps using their flippers to swim at speeds of up to 20 miles per hour. On land, Chinstraps often toboggan on their stomachs, propelling themselves by their feet and flippers. They climb out of the water and up steep slopes using all four limbs and they are able to jump large distances to reach footholds.
+   <p/>턱끈펭귄의 먹이는 떼를 지어 다니는 작은 해양 생물, 크릴, 작은 물고기 및 기타 해양 갑각류입니다. 주로 유빙 주변에서 먹이를 찾는 연안 포식자로 분류되지만, 가끔 외해에서 길을 잃은 개체가 목격되기도 합니다. 번식지 근처에서 먹이를 쫓아 잠수하는 방식으로 사냥하며, 잠수 활동은 주로 한밤중과 정오 무렵에 집중됩니다. 한 번 잠수할 때 보통 1분 미만으로 머물며 깊이는 60m를 넘는 경우가 드뭅니다. 대부분의 펭귄처럼 지느러미 모양의 날개를 이용해 최대 시속 약 32km(시속 20마일)의 속도로 헤엄칩니다. 육지에서는 배를 대고 미끄러지며 발과 날개로 몸을 밀어 이동하며, 네 발과 날개를 모두 사용해 물 밖으로 나와 가파른 경사면을 오르고 발판을 잡기 위해 먼 거리도 뛰어넘을 수 있습니다.
 
 
 
@@ -149,7 +149,7 @@ The Chinstrap are some of the boldest and most aggressive penguins.
   <p/>
   <cell width="260"/>
   <cell width="620">
-   Made by <color r="255" g="231" b="135">Dennis1991</color><br/>
+   제작: <color r="255" g="231" b="135">Dennis1991</color><br/>
   </cell>
  </text>
 </zoopedia_stormbandpinguinb>

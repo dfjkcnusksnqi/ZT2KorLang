@@ -10,10 +10,10 @@
             <b>해양 생물 경고판</b>
          </color>
          <br/>
-        해양 생물 경고판을 설치합니다.
+         해양 생물 경고판을 설치합니다.
       </warningmbp_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_warningmbp:entry">Marine Life Warning</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_warningmbp:entry">해양 생물 경고판</LOC_STRING>
       <LOC_STRING _locID="zoopedia_warningmbp:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,9 +22,8 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/scenery/warningmbp_df/warningmbp_df_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> The Marine Life Warning prepare people for dangerous marine life.
-<p/>
-Made by Dennis1991!
+                  <p/>해양 생물 경고판은 관람객들에게 위험한 해양 생물에 대한 주의를 알리는 표지판입니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

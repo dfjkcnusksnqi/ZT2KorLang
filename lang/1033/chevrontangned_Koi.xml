@@ -10,10 +10,10 @@
             <b>쉐브론 탱</b>
          </color>
          <br/>
-        Click to select and place the Chevron tang.
+         쉐브론 탱을 선택하여 배치합니다.
       </chevrontangned_Koi_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_chevrontangned_koi:entry">Tang, Chevron</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_chevrontangned_koi:entry">쉐브론 탱</LOC_STRING>
       <LOC_STRING _locID="zoopedia_chevrontangned_koi:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,12 +22,11 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/chevrontangned/chevrontangned_Koi_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> This fish is not too rare, it is however not always around, it's never plentiful, it is very popular, so act fast when available!
-  <p/> Juveniles are orange with blue lines on the body, while the dorsal and anal fins are blue. Adults are dark olive brown with thin pinstripes on the body. Adults are not often available. It is not an overly aggressive fish and will usually not bother fish tankmates, with the possible exception of close relatives. It may be picked on by aggressive tangs. Provide this active fish with plenty of swimming room, as well one or two hiding places. Its teeth are adapted for browsing on diatoms (brown algae) off of hard substrates and its needs are easily met. Most specimens are around 2 to 3, large specimens are seldom collected.
-<p/>
-Information from: http://www.marinecenter.com/fish/tangs/chevrontang/!
-<p/>
-Made by Dennis1991!               </color>
+                  <p/>이 물고기는 아주 희귀한 종은 아니지만 늘 구할 수 있는 것은 아니며, 개체 수가 넉넉한 편도 아니면서 인기가 매우 높으므로 눈에 띄면 서둘러 입양하는 것이 좋습니다.
+                  <p/>어린 개체는 주황색 바탕에 몸을 가로지르는 파란색 줄무늬가 있고 등지느러미와 뒷지느러미도 파란색을 띱니다. 성어는 짙은 올리브 갈색 몸통에 가느다란 세로줄 무늬가 들어가지만, 성어가 시중에 나오는 일은 드뭅니다. 성격이 지나치게 사납지 않아 가까운 친척 어종만 제외하면 보통 다른 합사어들을 괴롭히지 않으나, 사나운 다른 양쥐돔류에게 공격을 받을 수는 있습니다. 활발하게 헤엄치는 어종이므로 넓은 유영 공간과 함께 한두 곳의 은신처를 마련해 주어야 합니다. 단단한 바닥에 붙은 규조류(갈조류)를 긁어먹기 알맞은 이빨 구조를 갖추고 있어 먹이 요구 조건은 쉽게 충족됩니다. 시중에 유통되는 개체는 대부분 약 5~8cm 크기이며 대형 개체는 거의 채집되지 않습니다.
+                  <p/>정보 출처: http://www.marinecenter.com/fish/tangs/chevrontang/
+                  <p/>제작: Dennis1991
+               </color>
             </cell>
          </cell>
       </LOC_STRING>

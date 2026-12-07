@@ -10,10 +10,10 @@
             <b>먹이주기 금지 경고판</b>
          </color>
          <br/>
-        먹이주기 금지 경고판을 설치합니다.
+         먹이주기 금지 경고판을 설치합니다.
       </warningnof_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_warningnof:entry">No Feeding Warning</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_warningnof:entry">먹이주기 금지 경고판</LOC_STRING>
       <LOC_STRING _locID="zoopedia_warningnof:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,9 +22,8 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/scenery/warningnof_df/warningnof_df_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> The No Feeding Warning beware people to not feed the animals.
-<p/>
-Made by Dennis1991!
+                  <p/>먹이주기 금지 경고판은 관람객들이 동물에게 먹이를 주지 않도록 주의를 알리는 표지판입니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

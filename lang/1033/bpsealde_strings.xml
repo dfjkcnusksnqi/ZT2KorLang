@@ -9,7 +9,7 @@
             <b>아남극물개</b>
          </color>
          <br/>
-         Click to select and then place the Subantarctic Fur Seal, a wonderful arctic seal.
+         아남극물개를 선택한 다음 배치합니다. 아남극물개는 멋진 한대 물개입니다.
       </bpsealde_ltt>
 <!--egg names-->
       <bpsealde_Egg>아남극물개 알</bpsealde_Egg>
@@ -20,7 +20,7 @@
             <b>아남극물개 알</b>
          </color>
          <br/>
-         Click this icon to select the Subantarctic Fur Seal egg. Move the cursor over the world and click to place the little Subantarctic Fur Seal egg.
+         아남극물개 알을 선택하려면 이 아이콘을 클릭하세요. 커서를 옮기고 클릭하면 작은 아남극물개 알을 원하는 곳에 놓을 수 있습니다.
        </bpsealde_Egg_ltt>
       <!--gift names-->
       <bpsealde_Gift>아남극물개 가방</bpsealde_Gift>
@@ -34,7 +34,7 @@
       </bpsealde_Gift_ltt>
 </entityname>
 <zoopedia_bpsealde>
- <entry>Fur Seal, Subantarctic</entry>
+ <entry>아남극물개</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -59,26 +59,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Conservation Status:
+                     보존 상태:
                      <br/>
                         <color r="0" g="255" b="0">
-                      Low Risk
+                      비교적 양호
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Tundra<br/></color>
+     <color r="255" g="255" b="255">툰드라<br/></color>
      <img src="ui/icon_biomes/icon_tundra.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">Antarctic<br/></color> 
+     <color r="255" g="255" b="255">남극<br/></color> 
      <img src="ui/icon_maplocations/tundra_arctic_antarctic_oceans.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: Mammals <i>(Mammalia)</i><br/>Order: Carnivores <i>(Carnivora)</i><br/>Family: Seals <i>(Phocidae)</i><br/>Genus: <i>Arctocephalus</i><br/>Species: <i>Tropicalis</i>
+     <color r="255" g="255" b="255">강: 포유류 <i>(Mammalia)</i><br/>목: 식육목 <i>(Carnivora)</i><br/>과: 물범과 <i>(Phocidae)</i><br/>속: <i>Arctocephalus</i><br/>종: <i>Tropicalis</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -93,9 +93,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Subantarctic Fur Seal Facts</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">아남극물개에 대한<br/>재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -105,40 +105,39 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">There are about 300,000 Subantarctic Fur Seals alive today.</color>
+     <color r="255" g="255" b="255">오늘날 약 30만 마리의 아남극물개가 살아가고 있습니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Subantarctic Fur Seals are widespread geographically.</color>
+     <color r="255" g="255" b="255">아남극물개는 지리적으로 매우 넓게 분포합니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Subantarctic Fur Seals live for about 20 to 25 years.
-</color>     
+     <color r="255" g="255" b="255">아남극물개의 수명은 약 20~25년입니다.</color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178">
-    To unlock the Subantarctic Fur Seal in challenge or campaign games, you must earn a 2-star zoo fame rating for your zoo.
+    챌린지 또는 캠페인 게임에서 아남극물개를 입양하려면 동물원 명성을 별 2개까지 올려야 합니다.
    </color>
-   <p/> The Subantarctic Fur Seal (Arctocephalus tropicalis) is a fur seal found in the southern parts of the Indian and Atlantic Oceans. It was first described by Gray in 1872 from a specimen recovered in northern Australia hence the inappropriate tropicalis specific name.
+   <p/> 아남극물개(학명: Arctocephalus tropicalis)는 인도양과 대서양 남부 해역에서 발견되는 물개류입니다. 1872년 그레이가 오스트레일리아 북부에서 수습한 표본을 바탕으로 처음 기재했기 때문에 실제 서식지와 어울리지 않게 '열대의'라는 뜻의 종소명 'tropicalis'가 붙었습니다.
 
 
 
-<p/> The Subantarctic Fur Seal is medium sized compared with other fur seals. Males grow to 2 m and 160 kg whereas females are substantially smaller 1.4 m and 50 kg. Both species have a distinctive creamy orange chest and face. The belly is more brownish. Males have a dark grey to brown back. The female is a lighter grey. Pups are black at birth but molt at the age of about three months. The snout is short and flat. The flippers are short and broad. Subantarctic Fur Seals live for about 20 to 25 years.
+<p/> 아남극물개는 다른 물개류와 비교해 중간 크기를 지닙니다. 수컷은 몸길이 2 m, 몸무게 160 kg까지 자라는 반면 암컷은 훨씬 작아서 약 1.4 m, 50 kg 정도입니다. 암수 모두 가슴과 얼굴에 특유의 크림빛 주황색 무늬가 있습니다. 배 쪽은 갈색빛이 더 강하며, 수컷의 등은 짙은 회색에서 갈색을 띠고 암컷은 이보다 옅은 회색입니다. 새끼는 태어날 때 검은색이지만 생후 약 3개월이 지나면 털갈이를 합니다. 주둥이는 짧고 납작하며 지느러미발은 짧고 넓습니다. 아남극물개의 수명은 약 20~25년입니다.
 
 
 
-<p/> Subantarctic Fur Seals are widespread geographically. As their name implies they generally breed in more northerly locations than the Antarctic Fur Seals. The largest breeding colonies on Gough in the south Atlantic and Amsterdam in the southern part of the Indian Ocean. Breeding grounds are also found at Marion Island (where there is an overlap with Antarctic Fur Seals), Prince Edward Island, Crozet Islands and the Macquarie Islands. Where grounds overlap, the Subantarctic species can be identified by the orange colour on the chest.
+<p/> 아남극물개는 넓은 해역에 분포합니다. 이름처럼 남극물개보다 대체로 더 북쪽 지역에서 번식합니다. 가장 큰 번식 집단은 남대서양의 고프섬과 남인도양의 암스테르담섬에 있습니다. 이외에도 남극물개와 번식지가 겹치는 매리언섬을 비롯해 프린스에드워드 제도, 크로제 제도, 매쿼리섬 등지에도 번식지가 있습니다. 서식지가 겹치는 지역에서는 가슴의 주황색 털로 아남극물개를 구별할 수 있습니다.
 
 
 
-<p/> There are about 300,000 Subantarctic Fur Seals alive today. This number is probably substantially down on when they were first discovered in 1810 as they were hunted for their pelt throughout the nineteenth century. However populations are recovering rapidly in most areas whilst under the protection of the Convention for the Conservation of Antarctic Seals. A small population on Heard Island is endangered. Unlike the Antarctic Fur Seal, whose genetic variation is low due to hunting making all but one breeding colony extinct by 1900, the diversity amongst Subantarctic specimens remains high.
+<p/> 현재 약 30만 마리의 아남극물개가 생존해 있는 것으로 추정됩니다. 이 수치는 19세기에 모피를 노린 남획이 이루어지면서 1810년 처음 발견되었을 당시보다 크게 줄어든 것입니다. 그러나 남극물개보존협약의 보호 아래 대부분 지역에서 개체 수가 빠르게 회복되고 있습니다. 다만 허드섬의 소규모 개체군은 멸종 위기에 놓여 있습니다. 남획으로 1900년 무렵 단 하나의 번식지 외에 모두 절멸해 유전적 다양성이 낮아진 남극물개와 달리, 아남극물개 개체군은 여전히 높은 유전적 다양성을 유지하고 있습니다.
 
 
 
@@ -150,7 +149,7 @@
   <p/>
   <cell width="260"/>
   <cell width="620">
-   <color r="255" g="231" b="135">Made by Dennis1991</color><br/>
+   <color r="255" g="231" b="135">제작: Dennis1991</color><br/>
   </cell>
  </text>
 </zoopedia_bpsealde>

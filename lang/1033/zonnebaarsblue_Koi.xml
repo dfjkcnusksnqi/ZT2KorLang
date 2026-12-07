@@ -2,18 +2,18 @@
    <!--entity names-->
    <entityname>
       <!--scenery object names-->
-      <zonnebaarsblue_Koi>Bluegill </zonnebaarsblue_Koi>
-<zonnebaarsblue_Koi_stt>Bluegill </zonnebaarsblue_Koi_stt>
-<zonnebaarsblue_Koi_lower>the Bluegill</zonnebaarsblue_Koi_lower>
+      <zonnebaarsblue_Koi>블루길</zonnebaarsblue_Koi>
+<zonnebaarsblue_Koi_stt>블루길</zonnebaarsblue_Koi_stt>
+<zonnebaarsblue_Koi_lower>블루길</zonnebaarsblue_Koi_lower>
       <zonnebaarsblue_Koi_ltt>
          <color r="255" g="248" b="178">
-            <b>Bluegill</b>
+            <b>블루길</b>
          </color>
          <br/>
-        Click to select and place the Bluegill.
+         블루길을 선택하여 배치합니다.
       </zonnebaarsblue_Koi_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_zonnebaarsblue_koi:entry">Gill, Blue</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_zonnebaarsblue_koi:entry">블루길</LOC_STRING>
       <LOC_STRING _locID="zoopedia_zonnebaarsblue_koi:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,27 +22,13 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/zonnebaarsblue/zonnebaarsblue_Koi_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> The Bluegill (Lepomis macrochirus) is a species of freshwater fish sometimes referred to as bream, brim, or copper nose. It is a member of the sunfish family (family Centrarchidae) of order Perciformes. It is native to a wide area of North America, from Quubec to northern Mexico, and has been widely transplanted to stock game fish for anglers. It is commonly fished in Minnesota and Wisconsin, but it is the state fish of the U.S. state of Illinois. It is renowned as an excellent tasting fish on par with Walleye.
-
-                  <p/> Of tropical sunfish body shape, the bluegills most notable feature is the blue or black ear, actually an extension of the gill cover called the opercular flap. Its name, however, comes from the bright blue edging visible on its gill rakers. It can be distinguished from similar species by the (not always pronounced) vertical bars along its flanks. The bluegill grows to a maximum overall length of approximately 40 cm (16 in).
-
-
-                  <p/> Bluegills are popular game fish, caught with live bait, flies, hot dogs, raw chicken or other lures, chiefly at dawn and dusk. One of the easiest baits to use for them is white bread or a corn kernel. Another efficient bait would be redworms or waxworms on ice jigs. They are noted for seeking out underwater vegetation for cover. their natural diet consists largely of small invertebrates and very small fish. The Bluegill itself is also occasionally used as bait for larger game fish species such as blue catfish and largemouth bass. The bluegill is a schooling fish with schools of 20 to 30 individuals. These fish spawn in June in nests in the shallows. During this period males assume a very bold coloration, as they are guarding their nests. An interesting piece of their biology is that some males assume the coloration of the female fish so that the nest guarding males won't show aggression towards them. Then these sneaker males enter nests and spawn. Because of their size and the method of cooking them, bluegills are often called panfish. Bluegill are also commonly referred to as bream. Bluegills are excellent fish to teach children angling. They are notorious for their nibbling or pecking style of feeding and commonly steal bait off a fisherman's hook. They hit hard for their size.(making it easy to tell when the angler has one on the line) Adult channel catfish, largemouth bass, and turtles prey upon bluegill.
-
-
-
-
-
-                  <p/> In some locations where it has been transplanted, it is considered a pest: trade in the species is prohibited in Germany and Japan. In the case of Japan, bluegill were presented to the crown prince, Akihito in 1960 as a gift by Richard J. Daley, mayor of Chicago. The prince, in turn, donated the fish to fishery research agencies in Japan from which they escaped, becoming an invasive species which has wreaked havoc with native species. The emperor has apologized.
-
-
-
-
-<p/>
-
-
-Information from: http://nl.wikipedia.org/wiki/Blauwkeel Zonnebaars!
-<p/>Made by Dennis1991!               </color>
+                  <p/>블루길(Lepomis macrochirus, 파랑볼우럭)은 농어목 검정우럭과(Centrarchidae)에 속하는 민물고기로, 영어권에서는 브림이나 코퍼노즈로 불리기도 합니다. 캐나다 퀘벡에서 멕시코 북부에 이르는 북아메리카 전역이 원산지이며, 낚시 어족 자원 조성을 위해 널리 이식되었습니다. 미네소타주와 위스콘신주에서 흔히 낚이는 어종이자 일리노이주의 주 어류이며, 월아이에 버금갈 만큼 맛이 뛰어난 물고기로 알려져 있습니다.
+                  <p/>전형적인 선피시류 체형을 지닌 블루길의 가장 두드러진 특징은 아가미뚜껑이 뒤로 길게 뻗어 나온 파란색 또는 검은색 귀 모양 돌기입니다. 이름 자체는 아가미갈퀴 가장자리에 보이는 선명한 푸른 테두리에서 유래하였습니다. 근연종과 달리 몸 옆면을 따라 세로 줄무늬가 나타나기도 하지만 항상 뚜렷한 것은 아닙니다. 블루길은 최대 전체 길이 약 40cm까지 자랍니다.
+                  <p/>블루길은 주로 새벽과 해질녘에 생미끼, 플라이, 소시지, 생닭고기, 각종 루어 등으로 낚는 인기 있는 낚시 대상 어종입니다. 가장 손쉽게 쓰는 미끼는 흰 식빵이나 옥수수 알이며, 얼음낚시용 지그에는 붉은 지렁이나 밀랍벌레도 효과적입니다. 블루길은 수중 식생 속을 은신처로 즐겨 찾으며, 자연 상태에서 주된 먹이는 작은 무척추동물과 아주 작은 물고기입니다. 블루길 자체도 블루메기나 큰입배스 같은 대형 어종 낚시용 미끼로 가끔 쓰입니다. 보통 20~30마리씩 무리를 지어 생활하며, 6월경 얕은 물가에 둥지를 틀고 산란합니다. 이 시기 수컷은 둥지를 지키기 위해 매우 선명한 혼인색을 띱니다. 흥미로운 점은 일부 수컷이 암컷과 비슷한 색을 띠어 둥지를 지키는 수컷의 공격을 피한 뒤, 슬쩍 둥지에 들어가 함께 수정에 참여하는 전략을 쓴다는 것입니다. 적당한 크기와 조리 방식 덕분에 팬피시나 브림이라고도 불리며, 아이들에게 낚시를 가르치기에 좋은 어종입니다. 미끼를 조금씩 쪼아 먹어 낚싯바늘의 미끼를 훔쳐 먹는 것으로 악명 높지만, 덩치에 비해 입질이 세서 물었을 때 낚시꾼이 쉽게 알아챌 수 있습니다. 성체가 된 채널메기, 큰입배스, 거북류 등이 블루길을 잡아먹습니다.
+                  <p/>이식된 일부 지역에서는 유해종으로 여겨지며, 독일과 일본에서는 거래가 금지되어 있습니다. 일본의 경우 1960년 시카고 시장 리처드 J. 데일리가 당시 왕세자였던 아키히토에게 블루길을 선물하였고, 왕세자가 이를 수산 연구 기관에 기증했으나 이곳에서 탈출해 토종 어종에 큰 피해를 주는 침입종이 되면서 훗날 일왕이 사과하기도 하였습니다.
+                  <p/>정보 출처: http://nl.wikipedia.org/wiki/Blauwkeel Zonnebaars
+                  <p/>제작: Dennis1991
+               </color>
             </cell>
          </cell>
       </LOC_STRING>

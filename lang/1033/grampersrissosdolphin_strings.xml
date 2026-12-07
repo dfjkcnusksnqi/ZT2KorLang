@@ -9,7 +9,7 @@
             <b>큰코돌고래</b>
          </color>
          <br/>
-         Click to select and place the Rissos Dolphin,.
+         큰코돌고래를 선택한 다음 배치합니다.
       </grampersrissosdolphin_ltt>
 <!--egg names-->
       <grampersrissosdolphin_Egg>큰코돌고래 알</grampersrissosdolphin_Egg>
@@ -20,7 +20,7 @@
             <b>큰코돌고래 알</b>
          </color>
          <br/>
-         Click on the icon to select the dolphin. Move your mouse to place the dolphin.
+         큰코돌고래 알을 선택하려면 아이콘을 클릭하세요. 마우스를 움직여 큰코돌고래 알을 원하는 곳에 놓을 수 있습니다.
        </grampersrissosdolphin_Egg_ltt>
       <!--gift names-->
       <grampersrissosdolphin_Gift>큰코돌고래 허리 가방</grampersrissosdolphin_Gift>
@@ -30,11 +30,11 @@
          <color r="255" g="248" b="178">
             <b>큰코돌고래 허리 가방</b>
          </color>
-         <br/>Guests who like the see the Rissos Dolphin want to buy this souvenir.
+         <br/>큰코돌고래를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </grampersrissosdolphin_Gift_ltt>
 </entityname>
 <zoopedia_grampersrissosdolphin>
- <entry>Dolphin, Rissos</entry>
+ <entry>큰코돌고래</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -59,26 +59,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                      Conservation Status:
+                      보존 상태:
                      <br/>
                         <color r="0" g="255" b="0">
-                      Low Risk
+                      비교적 양호
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Deep Sea<br/></color>
+     <color r="255" g="255" b="255">원양<br/></color>
      <img src="ui/icon_biomes/icon_pelagic.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">Atlantic Ocean<br/></color> 
+     <color r="255" g="255" b="255">대서양<br/></color> 
      <img src="ui/icon_maplocations/pelagic_atlantic_ocean.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: Mammals <i>(Mammalia)</i><br/>Order: Whales <i>(Cetacea)</i><br/>Family: Dolphins <i>(Delphinidae)</i><br/>Genus: <i>Grampus</i><br/>Species: <i>G. griseus</i>
+     <color r="255" g="255" b="255">강: 포유류 <i>(Mammalia)</i><br/>목: 고래목 <i>(Cetacea)</i><br/>과: 돌고래과 <i>(Delphinidae)</i><br/>속: <i>Grampus</i><br/>종: <i>G. griseus</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -93,9 +93,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Facts about the Rissos Dolphin.</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">큰코돌고래에 대한<br/>재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -105,36 +105,36 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">The Rissos dolphin lives in a shoal of 5 to 25 dolphins in the open sea. Sometimes even near 300 dolphins, but usually 50 to 100 dolphins.</color>
+     <color r="255" g="255" b="255">먼 바다에서 5~25마리씩 무리를 지어 살며 보통은 50~100마리, 때로는 300마리 가까운 무리를 이루기도 합니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">In the northern part of the Atlantic Ocean the baby dolphins are born from April till September, after a gestation period of 13 or 14 months.</color>
+     <color r="255" g="255" b="255">대서양 북부에서는 13~14개월의 임신 기간을 거쳐 4월에서 9월 사이에 새끼가 태어납니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">The Rissos dolphin can be found in temperate and tropical waters worldwide, even in the North sea.</color>     
+     <color r="255" g="255" b="255">전 세계의 온대 및 열대 해역에 널리 분포하며 북해에서도 발견됩니다.</color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178">
-    In Challenge and Campaign mode the Rissos Dolphin will be available when your zoo has reached 0.5 stars.
+    챌린지 또는 캠페인 게임에서 큰코돌고래를 입양하려면 동물원 명성을 별 반 개까지 올려야 합니다.
    </color>
-   <p/> The Rissos dolphin (Grampus griseus) or gray dolphin is a dark gray dolphin from the dolphin family (Delphinidae). This dark grey species has a large, pointy dorsal fin and a square shaped head, with no characterised nose, like other dolphins. Because of that nose, sometimes the Rissos dolphin categorised in Globicephalinae.
-<p/> The forehead has a deep chap. On the chest the dolphin has a white spot, shaped like an anchor. The dark fins are long, slim and pointy. The older dolphins often have a paler colour and many scars, caused by other dolphins during a fifth or game, but also octopuses, their main source food, can cause scars. Sometimes the dolphin has that many scars, it looks like its totally white. These scars are on each individual different, that way researchers can tell them apart. The Rissos dolphin does not have many teeth. The bottom jaw 14 teeth, the upper jaw has nothing. These dolphins can weigh up to 1100 lb. (500 kg.) and about 12.5 ft (3.8 m.) The male weight average is about 875 lb. (400 kg.) and length average is 8.5 ft. to 12.5 ft.(2.6 m. to 3.8 m.) The females are smaller, the weight average is about 7 lb. (350 kg.) and can grow up to 12 ft. (3.7 m.)
-<p/> The Rissos dolphin lives in a shoal of 5 to 25 dolphins in the open sea. Sometimes even near 300 dolphins, but usually 50 to 100 dolphins. Even sometimes several shoals come together and becomes one very large shoal of 4000 dolphins. The Bottlenose dolphin takes also part of that shoal. The Rissos dolphin can be found in temperate and tropical waters worldwide, even in the North sea. They do not live in arctic waters. They hunt mostly squid, but also octopus, fish and shellfish. 
-<p/> In the northern part of the Atlantic Ocean the baby dolphins are born from April till September, after a gestation period of 13 or 14 months. At birth the dolphins are 4 ft. to 5 ft. (1.2 m. to 1.5 m.) and are light grey colored. Later on they will get darker. After 13 years, when they are about 10 ft. (3 m.), they are sexually mature. In captivity there have been crossbreeding between the Rissos dolphin and Bottlenose dolphin. 
-<p/> One of the first international famous dolphin, was the Rissos dolphin Pelorus Jack. The Rissos dolphin seldom swim with ships, but Pelorus guided ships and ferryboats who sailed nearby the South Island of New Zealand. In April 1912 Pelorus Jack was killed by a Norwegian whaler. This dolphin is most hunted around Japan. Around Sri Lanka the dolphins are many times caught in fishnets. But probably this species is not at risk. 
+   <p/> 큰코돌고래(학명: Grampus griseus) 또는 회색돌고래는 돌고래과에 속하는 짙은 회색 빛깔의 돌고래입니다. 크고 뾰족한 등지느러미와 각진 둥근 머리를 지니고 있으며, 다른 돌고래들처럼 뚜렷하게 튀어나온 주둥이가 없습니다. 이러한 주둥이 모양 때문에 들쇠고래아과로 분류되기도 합니다.
+<p/> 이마에는 깊은 세로 홈이 패어 있습니다. 가슴에는 닻 모양의 흰 반점이 있습니다. 짙은 색의 지느러미는 길고 날씬하며 뾰족합니다. 나이가 많은 개체일수록 몸색이 옅어지고 흉터가 많은데, 이 흉터는 다른 돌고래와 싸우거나 장난을 치다가 생기기도 하지만 주식인 문어를 사냥할 때 생기기도 합니다. 때로는 흉터가 너무 많아 몸 전체가 하얗게 보일 정도입니다. 이러한 흉터는 개체마다 모양이 달라 연구자들이 개체를 구별하는 데 활용됩니다. 큰코돌고래는 이빨이 많지 않아 아래턱에만 최대 14개 정도가 나 있고 위턱에는 이빨이 없습니다. 몸무게는 최대 500 kg(1,100 lb), 몸길이는 약 3.8 m(12.5 ft)까지 자랍니다. 수컷의 평균 몸무게는 약 400 kg(875 lb), 평균 몸길이는 2.6~3.8 m(8.5~12.5 ft)이며, 암컷은 이보다 작아 평균 몸무게 약 350 kg, 몸길이 최대 3.7 m(12 ft)까지 자랍니다.
+<p/> 큰코돌고래는 먼 바다에서 5~25마리 단위로 무리를 이루며, 보통 50~100마리, 많게는 300마리 가까이 모여 살기도 합니다. 드물게 여러 무리가 합쳐져 4,000마리에 달하는 대규모 무리를 형성하기도 하며 병코돌고래가 함께 섞여 다니기도 합니다. 북극해를 제외한 전 세계의 온대 및 열대 바다에 분포하며 북해에서도 볼 수 있습니다. 주로 오징어를 사냥하지만 문어, 물고기, 갑각류도 먹습니다. 
+<p/> 북대서양에서는 13~14개월의 임신 기간을 거쳐 4~9월에 새끼를 낳습니다. 갓 태어난 새끼는 몸길이가 1.2~1.5 m(4~5 ft)이고 옅은 회색을 띠며 자라면서 점차 짙어집니다. 약 13년이 지나 몸길이가 약 3 m(10 ft)에 이르면 번식이 가능해집니다. 사육 환경에서는 큰코돌고래와 병코돌고래 사이의 교잡이 보고된 바 있습니다. 
+<p/> 국제적으로 유명해진 최초의 돌고래 가운데 하나가 바로 큰코돌고래 '펠로러스 잭'이었습니다. 큰코돌고래는 배를 따라 헤엄치는 일이 드물지만, 펠로러스 잭은 뉴질랜드 남섬 인근을 지나는 선박과 연락선을 안내해 주었습니다. 1912년 4월 노르웨이 포경선에 의해 죽임을 당했다고 전해집니다. 이 종은 일본 연안에서 가장 많이 포획되며, 스리랑카 일대에서는 어망에 혼획되는 일이 잦지만 현재 종 전체가 큰 위기에 처한 것으로는 여겨지지 않습니다. 
   </cell>
   <p/>
   <cell width="260"/>
   <cell width="620">
-   information from: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Gramper</color> Made by Dennis1991!<br/>
+   자료 출처: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Gramper</color> 제작: Dennis1991<br/>
   </cell>
  </text>
 </zoopedia_grampersrissosdolphin>

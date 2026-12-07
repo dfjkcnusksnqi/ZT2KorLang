@@ -10,10 +10,10 @@
             <b>꽁지가오리</b>
          </color>
          <br/>
-        Click to select and place the Bluespotted Ribbontail Ray.
+         꽁지가오리를 선택하여 배치합니다.
       </Scenery_stira_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_scenerystira:entry">Ray, Bluespotted Ribbontail</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_scenerystira:entry">꽁지가오리</LOC_STRING>
       <LOC_STRING _locID="zoopedia_scenerystira:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,26 +22,11 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/scenery/SceneryFish/Scenery_stira_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> The bluespotted ribbontail ray, Taeniura lymma, is a stingray of the family Dasyatidae, found around coral reefs in the tropical Indo West Pacific from the Red Sea and East Africa to the Solomon Islands north to southern Japan and south to northern Australia, between latitudes 32 N and 30 S.
-
-
-  <p/> The bluespotted ribbontail ray is a colourful stingray with large bright blue spots on an oval, elongated disc and with blue longitudinal stripes on the tail. The snout is rounded and angular, the disc with broadly rounded outer corners, and stout tail, tapering and less than twice the body length when intact, with a broad lower caudal finfold reaching the tail tip. The disc has no large thorns but has small, flat denticles along the midback in adults. There is usually one medium sized sting on the tail further back than in most stingrays.
-
-
-
-  <p/> It migrates in groups into shallow sandy areas during the rising tide to feed on molluscs, worms, shrimps, and crabs, dispersing on the falling tide to seek shelter in caves and under ledges. Rarely found buried under the sand. Small specimens are popular among marine aquarists, but it does not do well in aquaria.
-
-
-
-  <p/> Coloration is grey brown to yellow, olive green or reddish brown with large bright blue spots dorsally, white ventrally.
-
-
-
-
-
-
-
-<p/> Made by Dennis1991
+                  <p/>꽁지가오리(Taeniura lymma)는 색가오리과(Dasyatidae)에 속하는 가오리로, 홍해와 동아프리카에서 솔로몬 제도에 이르며 북쪽으로는 일본 남부, 남쪽으로는 오스트레일리아 북부까지 북위 32도에서 남위 30도 사이의 열대 인도-서태평양 산호초 주변에서 서식합니다.
+                  <p/>꽁지가오리는 길쭉한 타원형 체반 위에 크고 선명한 파란색 반점이 흩어져 있고, 꼬리를 따라 파란색 세로 줄무늬가 있는 화려한 가오리입니다. 주둥이는 둥글면서도 각이 져 있으며, 체반 바깥쪽 모서리는 넓게 둥글고 굵은 꼬리는 끝으로 갈수록 가늘어집니다. 온전한 꼬리는 몸길이보다 두 배 미만이며, 꼬리 끝까지 닿는 넓은 아랫꼬리지느러미 주름이 있습니다. 체반에 큰 가시는 없으나 성체의 경우 등 가운데를 따라 작은 납작한 비늘 돌기가 나 있습니다. 대개 꼬리 위, 다른 대부분의 색가오리류보다 뒤쪽에 중간 크기의 독가시 하나가 자리하고 있습니다.
+                  <p/>밀물 때는 무리를 지어 얕은 모래 지역으로 이동해 연체동물, 갯지렁이류, 새우, 게 등을 잡아먹고, 썰물 때는 흩어져 동굴이나 암초 틈 아래로 들어가 몸을 숨깁니다. 모래 속에 몸을 파묻고 있는 모습은 드뭅니다. 어린 개체는 해수어 사육가들에게 인기가 많지만, 수족관 환경에서는 잘 자라지 못합니다.
+                  <p/>몸빛깔은 회갈색에서 노란색, 올리브녹색 또는 적갈색을 띠며, 등쪽에는 크고 선명한 파란색 반점이 있고 배쪽은 흰색입니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

@@ -10,10 +10,10 @@
             <b>아킬레스 탱</b>
          </color>
          <br/>
-        Click to select and place the Achilles Tang.
+         아킬레스 탱을 선택하여 배치합니다.
       </sailfintangned_Koi_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_sailfintangned_koi:entry">Tang, Achilles</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_sailfintangned_koi:entry">아킬레스 탱</LOC_STRING>
       <LOC_STRING _locID="zoopedia_sailfintangned_koi:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,12 +22,9 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/sailfintangned/sailfintangned_Koi_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> Unlike other tangs, the place in the ocean where the the Achilles Tang is found has lots of water turbulence. This tang thrives in this type of environment rather than a placid aquarium.
-
-
-
-<p/>
-Made by Dennis1991!               </color>
+                  <p/>다른 양쥐돔류와 달리 아킬레스 탱이 서식하는 바다 환경은 물결의 소용돌이와 조류가 매우 거셉니다. 이 물고기는 잔잔한 수족관보다는 이처럼 물살이 활발히 움직이는 환경에서 훨씬 건강하게 살아갑니다.
+                  <p/>제작: Dennis1991
+               </color>
             </cell>
          </cell>
       </LOC_STRING>

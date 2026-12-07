@@ -9,7 +9,7 @@
             <b>매부리바다거북</b>
          </color>
          <br/>
-         Click to select and then place the Hawksbill Turtle
+         매부리바다거북을 선택한 다음 수조에 배치합니다.
       </karetschildpad_ltt>
 <!--egg names-->
       <karetschildpad_Egg>매부리바다거북 알</karetschildpad_Egg>
@@ -20,7 +20,7 @@
             <b>매부리바다거북 알</b>
          </color>
          <br/>
-         Click on this icon to place the Hawksbill Turtle Egg
+         매부리바다거북 알을 선택하려면 아이콘을 클릭하세요. 마우스를 옮긴 뒤 클릭하면 매부리바다거북 알을 원하는 곳에 놓을 수 있습니다.
        </karetschildpad_Egg_ltt>
       <!--gift names-->
       <karetschildpad_Gift>매부리바다거북 기념품</karetschildpad_Gift>
@@ -30,11 +30,11 @@
          <color r="255" g="248" b="178">
             <b>매부리바다거북 기념품</b>
          </color>
-         <br/>Guests who enjoy watching the Hawksbill Turtle will enjoy buying this souvenir.
+         <br/>매부리바다거북을 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </karetschildpad_Gift_ltt>
 </entityname>
 <zoopedia_karetschildpad>
- <entry>Turtle, Hawksbill</entry>
+ <entry>매부리바다거북</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -59,26 +59,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Conservation Status:
+                     보존 상태:
                      <br/>
                         <color r="255" g="255" b="0">
-                      Threatened
+                      위험
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Reef<br/></color>
+     <color r="255" g="255" b="255">암초<br/></color>
      <img src="ui/icon_biomes/icon_reef.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">Worldwide<br/></color> 
+     <color r="255" g="255" b="255">전 세계<br/></color> 
      <img src="ui/icon_maplocations/reef_warm_oceans_worldwide.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: Reptilia <i>(Reptilia)</i><br/>Order: Testudines <i>(Cheloniidae)</i><br/>Family: Cheloniidae <i>(Cheloniidae)</i><br/>Genus: <i>Eretmochelys</i><br/>Species: <i>E. imbricata</i>
+     <color r="255" g="255" b="255">강: 파충류 <i>(Reptilia)</i><br/>목: 거북목 <i>(Testudines)</i><br/>과: 바다거북과 <i>(Cheloniidae)</i><br/>속: <i>Eretmochelys</i><br/>종: <i>E. imbricata</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -93,9 +93,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Hawksbill Turtle Facts</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">매부리바다거북에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -105,36 +105,32 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Although the Hawksbill Turtles seem innocent whle swimming, you should avoid touching them as they typically only come to land when they are sick or dying.</color>
+     <color r="255" g="255" b="255">매부리바다거북은 헤엄칠 때 온순해 보이지만, 보통 병들거나 죽어갈 때만 육지로 올라오므로 함부로 만지지 않는 것이 좋습니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Because of human fishing practices, Eretmochelys imbricata populations around the world are threatened with extinction and the turtle has been classified as critically endangered by the World Conservation Union.</color>
+     <color r="255" g="255" b="255">인간의 어획 활동으로 인해 전 세계의 매부리바다거북(Eretmochelys imbricata) 개체군이 멸종 위협을 받고 있으며, 국제자연보전연맹(IUCN)에 의해 심각한 멸종 위기종으로 분류되어 있습니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Adult hawksbill turtles have been known to grow up to a meter in length, weighing around 80 kilograms on average. The heaviest hawksbill ever captured was measured to be 127 kilograms.</color>     
+     <color r="255" g="255" b="255">다 자란 매부리바다거북은 몸길이가 최대 1 m에 이르며 몸무게는 평균 약 80 kg입니다. 지금까지 포획된 가장 무거운 개체는 127 kg으로 기록되었습니다.</color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
-   <color r="255" g="248" b="178"> The Hawksbill Turtle is available in Campaign or Challenge mode once your zoo reaches a fame rating of 1/2 star.
+   <color r="255" g="248" b="178"> 챌린지 또는 캠페인 게임에서 매부리바다거북을 입양하려면 동물원 명성이 별 반 개에 도달해야 합니다.
    </color>
-   <p/>The hawksbill turtle (Eretmochelys imbricata) is a critically endangered sea turtle belonging to the family Cheloniidae. It is the only species in its genus. The species itself has a worldwide distribution, but the Atlantic and Pacific populations are divided into two subspecies. Eretmochelys imbricata imbricata is the subspecies that includes the Atlantic hawksbill turtle populations and the subspecies Eretmochelys imbricata bissa refers to the collective population of hawksbill turtles found in the Pacific Ocean.
-
-<p/>The hawksbill's appearance is similar to that of other marine turtles. It has a generally flattened body shape, a protective carapace, and its flipper-like arms are adapted for swimming in the open ocean. E. imbricata is easily distinguished from other sea turtles by its sharp, curving beak and the saw-like appearance of its shell margins. While the turtle lives a part of its life in the open ocean, it is most often encountered in shallow lagoons and coral reefs where it feeds on its chosen prey, sea sponges. Some of the sponges eaten by E. imbricata are known to be highly toxic and lethal when eaten by other organisms. In addition, the sponges that hawksbills eat are usually those with high silica content, making the turtles one of few animals capable of eating siliceous organisms. They also feed on other invertebrates, such as comb jellies and jellyfish.
-
-<p/>Because of human fishing practices, Eretmochelys imbricata populations around the world are threatened with extinction and the turtle has been classified as critically endangered by the World Conservation Union. Several countries, such as China and Japan, have valued hunting hawksbill turtles for their flesh, which is considered good eating. Hawksbill turtle shells, the primary source of tortoise shell, is used for decorative purposes. Due to the Convention on International Trade in Endangered Species, capture of and trade in hawksbill turtles and products derived from them is illegal in many nations
-
- </cell>
+   <p/>매부리바다거북(Eretmochelys imbricata)은 바다거북과에 속하는 심각한 멸종 위기의 바다거북으로, 매부리바다거북속에 속한 유일한 종입니다. 전 세계에 널리 분포하지만 대서양 개체군(Eretmochelys imbricata imbricata)과 태평양 개체군(Eretmochelys imbricata bissa)의 두 아종으로 나뉩니다.
+<p/>매부리바다거북의 생김새는 다른 바다거북과 비슷합니다. 전반적으로 납작한 몸통과 단단한 등딱지, 먼바다에서 헤엄치기 좋게 진화한 지느러미 모양의 앞다리를 지니고 있습니다. 날카롭게 구부러진 부리와 톱니 모양의 등딱지 가장자리 덕분에 다른 바다거북과 쉽게 구별됩니다. 일생의 일부를 먼바다에서 보내기도 하지만, 주로 얕은 석호와 산호초에서 가장 자주 발견되며 그곳에서 주 먹이인 해면동물을 잡아먹습니다. 매부리바다거북이 먹는 해면동물 중에는 다른 생물이 먹으면 치명적인 강한 독을 지닌 종도 있으며, 대개 규산질 함량이 높아 매부리바다거북은 규산질 생물을 먹을 수 있는 몇 안 되는 동물에 속합니다. 이 밖에도 빗해파리나 해파리 같은 다른 무척추동물도 먹습니다.
+<p/>인간의 어획 활동 때문에 전 세계의 매부리바다거북 개체군이 멸종 위기에 놓여 있으며, 국제자연보전연맹(IUCN)은 이 종을 심각한 멸종 위기 단계로 지정했습니다. 중국과 일본 등 여러 나라에서는 고기를 별미로 여겨 사냥해 왔으며, 대모갑의 주원료인 등딱지는 장식용 공예품 제작에 쓰입니다. 멸종위기에 처한 야생동식물종의 국제거래에 관한 협약(CITES)에 따라 많은 국가에서 매부리바다거북과 그 파생 제품의 포획 및 거래가 불법으로 금지되어 있습니다.</cell>
   <p/>
   <cell width="260"/>
   <cell width="620">
-   Informatie van: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Karetschildpad <p/> Coded and Skinned by Dennis1991!; English Zoopedia translation by Nique</color> 
+   정보 출처: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Karetschildpad <p/> 코딩 및 스킨: Dennis1991 / 영문 주피디아 번역: Nique</color> 
   </cell>
  </text>
 </zoopedia_karetschildpad>

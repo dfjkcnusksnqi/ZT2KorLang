@@ -10,7 +10,7 @@
             <b>백새치</b>
          </color>
          <br />
-         Click here to select and place the Atlantic White Marlin.
+         백새치를 선택한 다음 배치합니다.
       </atlanticwhitemar_ltt>
 <!--egg names-->
       <atlanticwhitemar_Egg>백새치 알</atlanticwhitemar_Egg>
@@ -21,7 +21,7 @@
             <b>백새치 알</b>
          </color>
          <br />
-         Click on this icon to select the atlantic white marlin egg. Move the cursor over the world and click to place the atlantic white marlin egg.
+         백새치 알을 선택하려면 아이콘을 클릭하세요. 커서를 옮기고 클릭하면 백새치 알을 원하는 곳에 놓을 수 있습니다.
        </atlanticwhitemar_Egg_ltt>
       <!--gift names-->
       <atlanticwhitemar_Gift>백새치 셔츠</atlanticwhitemar_Gift>
@@ -35,7 +35,7 @@
       </atlanticwhitemar_Gift_ltt>
 </entityname>
 <zoopedia_atlanticwhitemar>
- <entry>Marlin, Atlantic White</entry>
+ <entry>백새치</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -60,26 +60,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation Status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="0"><font name="Gulim" size="10">
-                      Vulnerable
+                      취약
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Pelagic</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">원양</font><br /></color>
      <img src="ui/icon_biomes/icon_pelagic.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Atlantic Ocean</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">대서양</font><br /></color> 
      <img src="ui/icon_maplocations/pelagic_atlantic_ocean.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: Ray-Finned Fishes </font><i><font name="Gulim" size="10">(Actinopterygii)</font></i><br /><font name="Gulim" size="10">Order: </font><i><font name="Gulim" size="10">Perciformes</font></i><br /><font name="Gulim" size="10">Family: Marlins </font><i><font name="Gulim" size="10">(Istiophoridae)</font></i><br /><font name="Gulim" size="10">Genus: </font><i><font name="Gulim" size="10">Tetrapturus</font></i><br /><font name="Gulim" size="10">Species: </font><i><font name="Gulim" size="10">Albidus</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 조기어류 </font><i><font name="Gulim" size="10">(Actinopterygii)</font></i><br /><font name="Gulim" size="10">목: 농어목 </font><i><font name="Gulim" size="10">Perciformes</font></i><br /><font name="Gulim" size="10">과: 돛새치과 </font><i><font name="Gulim" size="10">(Istiophoridae)</font></i><br /><font name="Gulim" size="10">속: </font><i><font name="Gulim" size="10">Tetrapturus</font></i><br /><font name="Gulim" size="10">종: </font><i><font name="Gulim" size="10">Albidus</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -94,9 +94,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Atlantic White Marlin Facts</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">백새치에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -106,29 +106,29 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The Atlantic White Marlin lives in the Mediterranean Sea and the Atlantic Ocean.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">백새치는 지중해와 대서양에 서식합니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The Atlantic White Marlin lives 0 to 150 meters under the water surface.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">백새치는 수면 아래 0~150 m 수심에서 생활합니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The Atlantic White Marlin is for the fishery very important. With fishing rods they don't hunt on this fish.</font></color>     
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">백새치는 어업에서 매우 중요한 어종이며, 주로 낚싯대가 아닌 방식으로 어획됩니다.</font></color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178"><font name="Gulim" size="10">
-    To unlock the Atlantic White Marlin in challenge or campaign mode, do you need a 2 star famous for your zoo.
+    챌린지 또는 캠페인 게임에서 백새치를 입양하려면 동물원 명성을 별 2개까지 올려야 합니다.
    </font></color>
-   <p /><font name="Gulim" size="10"> The white marlin, Tetrapturus albidus, is an oceanodromous fish in the marlin family Istiophoridae. It is a large game fish, with a maximum recorded weight of 82.5 kg (182 lb). It ranges across the central Atlantic ocean, where it feeds on fish and squid.
+   <p /><font name="Gulim" size="10"> 백새치(학명: Tetrapturus albidus)는 돛새치과에 속하는 원양 회유성 어류입니다. 대형 낚시 대상어로, 기록된 최대 무게는 82.5 kg(182 lb)에 달합니다. 대서양 중앙부 전역에 분포하며 물고기와 오징어를 잡아먹습니다.
 
-Ocean City, Maryland is considered the White Marlin Capital of the World.
+메릴랜드주 오션시티는 '세계 백새치의 수도'로 불립니다.
 
 
 
@@ -139,7 +139,7 @@ Ocean City, Maryland is considered the White Marlin Capital of the World.
   <p />
   <cell width="260" />
   <cell width="620"><font name="Gulim" size="10">
-   Content provided courtesy </font><color r="255" g="231" b="135"><font name="Gulim" size="10">Wikipedia, the free enceclopedia.</font></color><font name="Gulim" size="10">  Made by Dennis1991!
+   자료 제공: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">위키백과(자유 백과사전).</font></color><font name="Gulim" size="10"> 제작: Dennis1991
   </font></cell>
  </text>
 </zoopedia_atlanticwhitemar>

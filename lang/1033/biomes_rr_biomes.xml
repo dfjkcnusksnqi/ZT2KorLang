@@ -57,7 +57,7 @@
       </LOC_STRING>    
 	  
 	  
-      <LOC_STRING _locID="montane:icon_stt"  >산간지대</LOC_STRING>
+      <LOC_STRING _locID="montane:icon_stt"  >산악</LOC_STRING>
       <LOC_STRING _locID="montane:deepwater"  >깊은 물</LOC_STRING>
       <LOC_STRING _locID="montane:deepwater_stt"  >깊은 물</LOC_STRING>
       <LOC_STRING _locID="montane:deepwater_ltt"  >
@@ -169,415 +169,415 @@
          <br/>
          이끼와 흙으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 이끼와 흙으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="temperaterainforest:foliage-mix"  >Forest Clearing</LOC_STRING>
-      <LOC_STRING _locID="temperaterainforest:foliage-mix_stt"  >Forest Clearing</LOC_STRING>
+      <LOC_STRING _locID="temperaterainforest:foliage-mix"  >숲속 빈터</LOC_STRING>
+      <LOC_STRING _locID="temperaterainforest:foliage-mix_stt"  >숲속 빈터</LOC_STRING>
       <LOC_STRING _locID="temperaterainforest:foliage-mix_ltt"  >
          <color r="255" g="255" b="255">
-            Forest Clearing
+            숲속 빈터
          </color>
          <br/>
-         Click to select forest clearing. Place the cursor over the world, and then click to place rocks and plants associated with the Temperate Rainforest biome.
+         숲속 빈터로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 온대강우림 서식 환경에 어울리는 바위와 식물이 있는 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="temperaterainforest:foliage-mix-terrain"  >Temperate Raindorest</LOC_STRING>
-      <LOC_STRING _locID="temperaterainforest:foliage-mix-terrain_stt"  >Temperate rainforest</LOC_STRING>
+      <LOC_STRING _locID="temperaterainforest:foliage-mix-terrain"  >온대강우림</LOC_STRING>
+      <LOC_STRING _locID="temperaterainforest:foliage-mix-terrain_stt"  >온대강우림</LOC_STRING>
       <LOC_STRING _locID="temperaterainforest:foliage-mix-terrain_ltt"  >
          <color r="255" g="255" b="255">
-            Temperate rainforest
+            온대강우림
          </color>
          <br/>
-         Click to select temperate rainforest. Place the cursor over the world, and then click to create a temeprate rainforest area of rocks, plants, trees, and tall grass.
+         온대강우림으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 바위와 식물, 나무, 키가 큰 풀이 있는 온대강우림 환경을 만들 수 있습니다.
       </LOC_STRING>
 	  
 	  
-      <LOC_STRING _locID="desertred:icon_stt"  >Red Desert</LOC_STRING>
-      <LOC_STRING _locID="desertred:deepwater"  >Deep Water</LOC_STRING>
-      <LOC_STRING _locID="desertred:deepwater_stt"  >Deep Water</LOC_STRING>
+      <LOC_STRING _locID="desertred:icon_stt"  >붉은 사막</LOC_STRING>
+      <LOC_STRING _locID="desertred:deepwater"  >깊은 물</LOC_STRING>
+      <LOC_STRING _locID="desertred:deepwater_stt"  >깊은 물</LOC_STRING>
       <LOC_STRING _locID="desertred:deepwater_ltt"  >
          <color r="255" g="248" b="178">
-            Deep Water
+            깊은 물
          </color>
          <br/>
-         Click to select deep water. Place the cursor over the world, and then click to create deep water.
+         깊은 물로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 깊은 물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="desertred:shallowwater"  >Shallow Water</LOC_STRING>
-      <LOC_STRING _locID="desertred:shallowwater_stt"  >Shallow Water</LOC_STRING>
+      <LOC_STRING _locID="desertred:shallowwater"  >얕은 물</LOC_STRING>
+      <LOC_STRING _locID="desertred:shallowwater_stt"  >얕은 물</LOC_STRING>
       <LOC_STRING _locID="desertred:shallowwater_ltt"  >
          <color r="255" g="248" b="178">
-            Shallow Water
+            얕은 물
          </color>
          <br/>
-         Click to select shallow water. Place the cursor over the world, and then click to create shallow water.
+         얕은 물로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 얕은 물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="desertred:ground"  >Red Rock</LOC_STRING>
-      <LOC_STRING _locID="desertred:ground_stt"  >Red Rock</LOC_STRING>
+      <LOC_STRING _locID="desertred:ground"  >붉은 암석</LOC_STRING>
+      <LOC_STRING _locID="desertred:ground_stt"  >붉은 암석</LOC_STRING>
       <LOC_STRING _locID="desertred:ground_ltt"  >
          <color r="255" g="248" b="178">
-            Red Rock
+            붉은 암석
          </color>
          <br/>
-         Click to select red rock. Place the cursor over the world, and then click to create red rock.
+         붉은 암석으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 붉은 암석으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="desertred:ground-cover"  >Red Sand</LOC_STRING>
-      <LOC_STRING _locID="desertred:ground-cover_stt"  >Red Sand</LOC_STRING>
+      <LOC_STRING _locID="desertred:ground-cover"  >붉은 모래</LOC_STRING>
+      <LOC_STRING _locID="desertred:ground-cover_stt"  >붉은 모래</LOC_STRING>
       <LOC_STRING _locID="desertred:ground-cover_ltt"  >
          <color r="255" g="248" b="178">
-            Red Sand
+            붉은 모래
          </color>
          <br/>
-         Click to select red sand. Place the cursor over the world, and then click to create red sand.
+         붉은 모래로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 붉은 모래로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="desertred:mix"  >Red Sand and Rock</LOC_STRING>
-      <LOC_STRING _locID="desertred:mix_stt"  >Red Sand and Rock</LOC_STRING>
+      <LOC_STRING _locID="desertred:mix"  >붉은 모래와 암석</LOC_STRING>
+      <LOC_STRING _locID="desertred:mix_stt"  >붉은 모래와 암석</LOC_STRING>
       <LOC_STRING _locID="desertred:mix_ltt"  >
          <color r="255" g="248" b="178">
-            Red Sand and Rock
+            붉은 모래와 암석
          </color>
          <br/>
-         Click to select red sand and rock. Place the cursor over the world, and then click to create an area of red sand and rock.
+         붉은 모래와 암석으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 붉은 모래와 암석으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="desertred:foliage-mix"  >Red Desert</LOC_STRING>
-      <LOC_STRING _locID="desertred:foliage-mix_stt"  >Red Desert</LOC_STRING>
+      <LOC_STRING _locID="desertred:foliage-mix"  >붉은 사막</LOC_STRING>
+      <LOC_STRING _locID="desertred:foliage-mix_stt"  >붉은 사막</LOC_STRING>
       <LOC_STRING _locID="desertred:foliage-mix_ltt"  >
          <color r="255" g="248" b="178">
-             Red Desert
+            붉은 사막
          </color>
          <br/>
-         Click to select red desert. Place the cursor over the world, and then click to place rocks and plants associated with the Red Desert biome.
+         붉은 사막으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 붉은 사막 서식 환경에 어울리는 바위와 식물이 있는 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="desertred:foliage-mix-terrain"  >Outback Bush</LOC_STRING>
-      <LOC_STRING _locID="desertred:foliage-mix-terrain_stt"  >Outback Bush</LOC_STRING>
+      <LOC_STRING _locID="desertred:foliage-mix-terrain"  >아웃백 관목지</LOC_STRING>
+      <LOC_STRING _locID="desertred:foliage-mix-terrain_stt"  >아웃백 관목지</LOC_STRING>
       <LOC_STRING _locID="desertred:foliage-mix-terrain_ltt"  >
          <color r="255" g="248" b="178">
-            Outback Bush
+            아웃백 관목지
          </color>
          <br/>
-         Click to select outback bush. Place the cursor over the world, and then click to create a red red area of rocks, plants, trees, and tall soil.
+         아웃백 관목지로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 바위와 식물, 나무, 키가 큰 풀이 있는 붉은 사막 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="colddesert:icon_stt"  >Cold desert</LOC_STRING>
-      <LOC_STRING _locID="colddesert:deepwater"  >Deep Water</LOC_STRING>
-      <LOC_STRING _locID="colddesert:deepwater_stt"  >Deep Water</LOC_STRING>
+      <LOC_STRING _locID="colddesert:icon_stt"  >한대사막</LOC_STRING>
+      <LOC_STRING _locID="colddesert:deepwater"  >깊은 물</LOC_STRING>
+      <LOC_STRING _locID="colddesert:deepwater_stt"  >깊은 물</LOC_STRING>
       <LOC_STRING _locID="colddesert:deepwater_ltt"  >
          <color r="255" g="248" b="178">
-            Deep Water
+            깊은 물
          </color>
          <br/>
-         Click to select deep water. Place the cursor over the world, and then click to create deep water.
+         깊은 물로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 깊은 물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="colddesert:shallowwater"  >Shallow Water</LOC_STRING>
-      <LOC_STRING _locID="colddesert:shallowwater_stt"  >Shallow Water</LOC_STRING>
+      <LOC_STRING _locID="colddesert:shallowwater"  >얕은 물</LOC_STRING>
+      <LOC_STRING _locID="colddesert:shallowwater_stt"  >얕은 물</LOC_STRING>
       <LOC_STRING _locID="colddesert:shallowwater_ltt"  >
          <color r="255" g="248" b="178">
-            Shallow Water
+            얕은 물
          </color>
          <br/>
-         Click to select shallow water. Place the cursor over the world, and then click to create shallow water.
+         얕은 물로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 얕은 물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="colddesert:ground"  >Dry Dirt</LOC_STRING>
-      <LOC_STRING _locID="colddesert:ground_stt"  >Dry Dirt</LOC_STRING>
+      <LOC_STRING _locID="colddesert:ground"  >마른 흙</LOC_STRING>
+      <LOC_STRING _locID="colddesert:ground_stt"  >마른 흙</LOC_STRING>
       <LOC_STRING _locID="colddesert:ground_ltt"  >
          <color r="255" g="248" b="178">
-            Dry Dirt
+            마른 흙
          </color>
          <br/>
-         Click to select dry dirt. Place the cursor over the world, and then click to create dry dirt.
+         마른 흙으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 마른 흙으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="colddesert:ground-cover"  >Dry Grass</LOC_STRING>
-      <LOC_STRING _locID="colddesert:ground-cover_stt"  >Dry Grass</LOC_STRING>
+      <LOC_STRING _locID="colddesert:ground-cover"  >마른 풀</LOC_STRING>
+      <LOC_STRING _locID="colddesert:ground-cover_stt"  >마른 풀</LOC_STRING>
       <LOC_STRING _locID="colddesert:ground-cover_ltt"  >
          <color r="255" g="248" b="178">
-            Dry Grass
+            마른 풀
          </color>
          <br/>
-         Click to select dry grass. Place the cursor over the world, and then click to create dry grass.
+         마른 풀로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 마른 풀로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="colddesert:mix"  >Dry Grass and Dirt</LOC_STRING>
-      <LOC_STRING _locID="colddesert:mix_stt"  >Dry Grass and Dirt</LOC_STRING>
+      <LOC_STRING _locID="colddesert:mix"  >마른 풀과 흙</LOC_STRING>
+      <LOC_STRING _locID="colddesert:mix_stt"  >마른 풀과 흙</LOC_STRING>
       <LOC_STRING _locID="colddesert:mix_ltt"  >
          <color r="255" g="248" b="178">
-            Dry Grass and Dirt
+            마른 풀과 흙
          </color>
          <br/>
-         Click to select dry grass and dirt. Place the cursor over the world, and then click to create an area of dry grass and dirt.
+         마른 풀과 흙으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 마른 풀과 흙으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="colddesert:foliage-mix"  >Steppe</LOC_STRING>
-      <LOC_STRING _locID="colddesert:foliage-mix_stt"  >Steppe</LOC_STRING>
+      <LOC_STRING _locID="colddesert:foliage-mix"  >스텝</LOC_STRING>
+      <LOC_STRING _locID="colddesert:foliage-mix_stt"  >스텝</LOC_STRING>
       <LOC_STRING _locID="colddesert:foliage-mix_ltt"  >
          <color r="255" g="248" b="178">
-            Steppe
+            스텝
          </color>
          <br/>
-         Click to select steppe. Place the cursor over the world, and then click to place dirts and plants associated with the Cold Desert biome.
+         스텝으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 한대사막 서식 환경에 어울리는 흙과 식물이 있는 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="colddesert:foliage-mix-terrain"  >Steppe Shrubland</LOC_STRING>
-      <LOC_STRING _locID="colddesert:foliage-mix-terrain_stt"  >Steppe shrubland</LOC_STRING>
+      <LOC_STRING _locID="colddesert:foliage-mix-terrain"  >스텝 관목지</LOC_STRING>
+      <LOC_STRING _locID="colddesert:foliage-mix-terrain_stt"  >스텝 관목지</LOC_STRING>
       <LOC_STRING _locID="colddesert:foliage-mix-terrain_ltt"  >
          <color r="255" g="248" b="178">
-            Steppe Shrubland
+            스텝 관목지
          </color>
          <br/>
-         Click to select steppe shrubland. Place the cursor over the world, and then click to create a cold desert area of dirts, plants, trees, and tall soil.
+         스텝 관목지로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 흙과 식물, 나무, 키가 큰 풀이 있는 한대사막 환경을 만들 수 있습니다.
       </LOC_STRING>
 
-      <LOC_STRING _locID="mediterranean:icon_stt"  >Mediterranean Scrub</LOC_STRING>
-      <LOC_STRING _locID="mediterranean:deepwater"  >Deep Water</LOC_STRING>
-      <LOC_STRING _locID="mediterranean:deepwater_stt"  >Deep Water</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:icon_stt"  >지중해 관목림</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:deepwater"  >깊은 물</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:deepwater_stt"  >깊은 물</LOC_STRING>
       <LOC_STRING _locID="mediterranean:deepwater_ltt"  >
          <color r="255" g="255" b="255">
-            Deep Water
+            깊은 물
          </color>
          <br/>
-         Click to select deep water. Place the cursor over the world, and then click to create deep water.
+         깊은 물로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 깊은 물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="mediterranean:shallowwater"  >Shallow Water</LOC_STRING>
-      <LOC_STRING _locID="mediterranean:shallowwater_stt"  >Shallow Water</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:shallowwater"  >얕은 물</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:shallowwater_stt"  >얕은 물</LOC_STRING>
       <LOC_STRING _locID="mediterranean:shallowwater_ltt"  >
          <color r="255" g="255" b="255">
-            Shallow Water
+            얕은 물
          </color>
          <br/>
-         Click to select shallow water. Place the cursor over the world, and then click to create shallow water.
+         얕은 물로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 얕은 물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="mediterranean:ground"  >Dirt</LOC_STRING>
-      <LOC_STRING _locID="mediterranean:ground_stt"  >Dirt</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:ground"  >흙</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:ground_stt"  >흙</LOC_STRING>
       <LOC_STRING _locID="mediterranean:ground_ltt"  >
          <color r="255" g="255" b="255">
-            Dirt
+            흙
          </color>
          <br/>
-         Click to select dirt. Place the cursor over the world, and then click to create dirt.
+         흙으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 흙으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="mediterranean:ground-cover"  >Grass</LOC_STRING>
-      <LOC_STRING _locID="mediterranean:ground-cover_stt"  >Grass</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:ground-cover"  >풀</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:ground-cover_stt"  >풀</LOC_STRING>
       <LOC_STRING _locID="mediterranean:ground-cover_ltt"  >
          <color r="255" g="255" b="255">
-            Grass
+            풀
          </color>
          <br/>
-         Click to select grass. Place the cursor over the world, and then click to create grass.
+         풀로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 풀로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="mediterranean:mix"  >Grass and Dirt</LOC_STRING>
-      <LOC_STRING _locID="mediterranean:mix_stt"  >Grass and dirt</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:mix"  >풀과 흙</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:mix_stt"  >풀과 흙</LOC_STRING>
       <LOC_STRING _locID="mediterranean:mix_ltt"  >
          <color r="255" g="255" b="255">
-            Grass and Dirt
+            풀과 흙
          </color>
          <br/>
-         Click to select grass and dirt. Place the cursor over the world, and then click to create an area of grass and dirt.
+         풀과 흙으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 풀과 흙으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="mediterranean:foliage-mix"  >Broken Terrain</LOC_STRING>
-      <LOC_STRING _locID="mediterranean:foliage-mix_stt"  >Broken Terrain</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:foliage-mix"  >울퉁불퉁한 지형</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:foliage-mix_stt"  >울퉁불퉁한 지형</LOC_STRING>
       <LOC_STRING _locID="mediterranean:foliage-mix_ltt"  >
          <color r="255" g="255" b="255">
-            Broken Terrain
+            울퉁불퉁한 지형
          </color>
          <br/>
-         Click to select broken terrain. Place the cursor over the world, and then click to place low-lying plants and rocks.
+         울퉁불퉁한 지형으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 키가 작은 식물과 바위가 있는 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="mediterranean:foliage-mix-terrain"  >Sparse Brush</LOC_STRING>
-      <LOC_STRING _locID="mediterranean:foliage-mix-terrain_stt"  >Sparse Brush</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:foliage-mix-terrain"  >초목이 적은 수풀</LOC_STRING>
+      <LOC_STRING _locID="mediterranean:foliage-mix-terrain_stt"  >초목이 적은 수풀</LOC_STRING>
       <LOC_STRING _locID="mediterranean:foliage-mix-terrain_ltt"  >
          <color r="255" g="255" b="255">
-            Sparse Brush
+            초목이 적은 수풀
          </color>
          <br/>
-         Click to select sparse brush. Place the cursor over the world, and then click to place rocks, trees, and low-lying plants.
+         초목이 적은 수풀로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 바위, 나무와 키가 작은 식물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
 	  
 	  
-      <LOC_STRING _locID="tropicaldryforest:icon_stt"  >Tropical Dry Forest</LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:deepwater"  >Deep Water</LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:deepwater_stt"  >Deep Water</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:icon_stt"  >열대건조림</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:deepwater"  >깊은 물</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:deepwater_stt"  >깊은 물</LOC_STRING>
       <LOC_STRING _locID="tropicaldryforest:deepwater_ltt"  >
          <color r="255" g="255" b="255">
-            Deep Water
+            깊은 물
          </color>
          <br/>
-         Click to select deep water. Place the cursor over the world, and then click to create deep water.
+         깊은 물로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 깊은 물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:shallowwater"  >Shallow Water</LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:shallowwater_stt"  >Shallow Water</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:shallowwater"  >얕은 물</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:shallowwater_stt"  >얕은 물</LOC_STRING>
       <LOC_STRING _locID="tropicaldryforest:shallowwater_ltt"  >
          <color r="255" g="255" b="255">
-            Shallow Water
+            얕은 물
          </color>
          <br/>
-         Click to select shallow water. Place the cursor over the world, and then click to create shallow water.
+         얕은 물로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 얕은 물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:ground"  >Dirt</LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:ground_stt"  >Dirt</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:ground"  >흙</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:ground_stt"  >흙</LOC_STRING>
       <LOC_STRING _locID="tropicaldryforest:ground_ltt"  >
          <color r="255" g="255" b="255">
-            Dirt
+            흙
          </color>
          <br/>
-         Click to select dirt. Place the cursor over the world, and then click to create dirt.
+         흙으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 흙으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:ground-cover"  >Grass</LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:ground-cover_stt"  >Grass</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:ground-cover"  >풀</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:ground-cover_stt"  >풀</LOC_STRING>
       <LOC_STRING _locID="tropicaldryforest:ground-cover_ltt"  >
          <color r="255" g="255" b="255">
-            Grass
+            풀
          </color>
          <br/>
-         Click to select grass. Place the cursor over the world, and then click to create grass.
+         풀로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 풀로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:mix"  >Grass and Dirt</LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:mix_stt"  >Grass and Dirt</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:mix"  >풀과 흙</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:mix_stt"  >풀과 흙</LOC_STRING>
       <LOC_STRING _locID="tropicaldryforest:mix_ltt"  >
          <color r="255" g="255" b="255">
-            Grass and Dirt
+            풀과 흙
          </color>
          <br/>
-         Click to select grass and dirt. Place the cursor over the world, and then click to create an area of grass and dirt.
+         풀과 흙으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 풀과 흙으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:foliage-mix"  >Dry Forest</LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:foliage-mix_stt"  >Dry Forest</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:foliage-mix"  >건조림</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:foliage-mix_stt"  >건조림</LOC_STRING>
       <LOC_STRING _locID="tropicaldryforest:foliage-mix_ltt"  >
          <color r="255" g="255" b="255">
-            Dry Forest
+            건조림
          </color>
          <br/>
-         Click to select dry forest. Place the cursor over the world, and then click to place rocks and plants associated with the Alpine Tundra biome.
+         건조림으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 열대건조림 서식 환경에 어울리는 바위와 식물이 있는 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:foliage-mix-terrain"  >Monsoon Forest</LOC_STRING>
-      <LOC_STRING _locID="tropicaldryforest:foliage-mix-terrain_stt"  >Monsoon Forest</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:foliage-mix-terrain"  >몬순림</LOC_STRING>
+      <LOC_STRING _locID="tropicaldryforest:foliage-mix-terrain_stt"  >몬순림</LOC_STRING>
       <LOC_STRING _locID="tropicaldryforest:foliage-mix-terrain_ltt"  >
          <color r="255" g="255" b="255">
-            Monsoon Forest
+            몬순림
          </color>
          <br/>
-         Click to select monsoon forest. Place the cursor over the world, and then click to create a monsoon forest area of rocks, plants, trees, and tall grass.
+         몬순림으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 바위와 식물, 나무, 키가 큰 풀이 있는 몬순림 환경을 만들 수 있습니다.
       </LOC_STRING>  
 	  
 	  
-      <LOC_STRING _locID="freshwater:icon_stt"  >Wetlands Marsh</LOC_STRING>
-      <LOC_STRING _locID="freshwater:deepwater"  >Deep Water</LOC_STRING>
-      <LOC_STRING _locID="freshwater:deepwater_stt"  >Deep Water</LOC_STRING>
+      <LOC_STRING _locID="freshwater:icon_stt"  >담수</LOC_STRING>
+      <LOC_STRING _locID="freshwater:deepwater"  >깊은 물</LOC_STRING>
+      <LOC_STRING _locID="freshwater:deepwater_stt"  >깊은 물</LOC_STRING>
       <LOC_STRING _locID="freshwater:deepwater_ltt"  >
          <color r="255" g="255" b="255">
-            Deep Water
+            깊은 물
          </color>
          <br/>
-         Click to select deep water. Place the cursor over the world, and then click to create deep water.
+         깊은 물로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 깊은 물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="freshwater:shallowwater"  >Shallow Water</LOC_STRING>
-      <LOC_STRING _locID="freshwater:shallowwater_stt"  >Shallow Water</LOC_STRING>
+      <LOC_STRING _locID="freshwater:shallowwater"  >얕은 물</LOC_STRING>
+      <LOC_STRING _locID="freshwater:shallowwater_stt"  >얕은 물</LOC_STRING>
       <LOC_STRING _locID="freshwater:shallowwater_ltt"  >
          <color r="255" g="255" b="255">
-            Shallow Water
+            얕은 물
          </color>
          <br/>
-         Click to select shallow water. Place the cursor over the world, and then click to create shallow water.
+         얕은 물로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 얕은 물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="freshwater:ground"  >Sand</LOC_STRING>
-      <LOC_STRING _locID="freshwater:ground_stt"  >Sand</LOC_STRING>
+      <LOC_STRING _locID="freshwater:ground"  >모래</LOC_STRING>
+      <LOC_STRING _locID="freshwater:ground_stt"  >모래</LOC_STRING>
       <LOC_STRING _locID="freshwater:ground_ltt"  >
          <color r="255" g="255" b="255">
-            Sand
+            모래
          </color>
          <br/>
-         Click to select sand. Place the cursor over the world, and then click to create sand.
+         모래로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 모래로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="freshwater:ground-cover"  >Grass</LOC_STRING>
-      <LOC_STRING _locID="freshwater:ground-cover_stt"  >Grass</LOC_STRING>
+      <LOC_STRING _locID="freshwater:ground-cover"  >풀</LOC_STRING>
+      <LOC_STRING _locID="freshwater:ground-cover_stt"  >풀</LOC_STRING>
       <LOC_STRING _locID="freshwater:ground-cover_ltt"  >
          <color r="255" g="255" b="255">
-            Grass
+            풀
          </color>
          <br/>
-         Click to select grass. Place the cursor over the world, and then click to create grass.
+         풀로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 풀로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="freshwater:mix"  >Grass and Sand</LOC_STRING>
-      <LOC_STRING _locID="freshwater:mix_stt"  >Grass and Sand</LOC_STRING>
+      <LOC_STRING _locID="freshwater:mix"  >풀과 모래</LOC_STRING>
+      <LOC_STRING _locID="freshwater:mix_stt"  >풀과 모래</LOC_STRING>
       <LOC_STRING _locID="freshwater:mix_ltt"  >
          <color r="255" g="255" b="255">
-            Grass and Sand
+            풀과 모래
          </color>
          <br/>
-         Click to select grass and sand. Place the cursor over the world, and then click to create an area of grass and sand.
+         풀과 모래로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 풀과 모래로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="freshwater:foliage-mix"  >Flooded Prairie</LOC_STRING>
-      <LOC_STRING _locID="freshwater:foliage-mix_stt"  >Flooded Prairie</LOC_STRING>
+      <LOC_STRING _locID="freshwater:foliage-mix"  >범람 초원</LOC_STRING>
+      <LOC_STRING _locID="freshwater:foliage-mix_stt"  >범람 초원</LOC_STRING>
       <LOC_STRING _locID="freshwater:foliage-mix_ltt"  >
          <color r="255" g="255" b="255">
-            Flooded Prairie
+            범람 초원
          </color>
          <br/>
-         Click to select flooded prarie. Place the cursor over the world, and then click to place rocks and plants associated with the Wetlands Marsh biome.
+         범람 초원으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 담수 서식 환경에 어울리는 바위와 식물이 있는 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="freshwater:foliage-mix-terrain"  >Fen</LOC_STRING>
-      <LOC_STRING _locID="freshwater:foliage-mix-terrain_stt"  >Fen</LOC_STRING>
+      <LOC_STRING _locID="freshwater:foliage-mix-terrain"  >저층 습지</LOC_STRING>
+      <LOC_STRING _locID="freshwater:foliage-mix-terrain_stt"  >저층 습지</LOC_STRING>
       <LOC_STRING _locID="freshwater:foliage-mix-terrain_ltt"  >
          <color r="255" g="255" b="255">
-            Fen
+            저층 습지
          </color>
          <br/>
-         Click to select fen. Place the cursor over the world, and then click to create a fen area of rocks, plants, trees, and tall grass.
+         저층 습지로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 바위와 식물, 나무, 키가 큰 풀이 있는 저층 습지 환경을 만들 수 있습니다.
       </LOC_STRING>
 	  
 	  
-      <LOC_STRING _locID="polarice:icon_stt"  >Polar Ice</LOC_STRING>
-      <LOC_STRING _locID="polarice:deepwater"  >Deep Water</LOC_STRING>
-      <LOC_STRING _locID="polarice:deepwater_stt"  >Deep Water</LOC_STRING>
+      <LOC_STRING _locID="polarice:icon_stt"  >극지방</LOC_STRING>
+      <LOC_STRING _locID="polarice:deepwater"  >깊은 물</LOC_STRING>
+      <LOC_STRING _locID="polarice:deepwater_stt"  >깊은 물</LOC_STRING>
       <LOC_STRING _locID="polarice:deepwater_ltt"  >
          <color r="255" g="255" b="255">
-            Deep Water
+            깊은 물
          </color>
          <br/>
-         Click to select deep water. Place the cursor over the world, and then click to create deep water.
+         깊은 물로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 깊은 물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="polarice:shallowwater"  >Shallow Water</LOC_STRING>
-      <LOC_STRING _locID="polarice:shallowwater_stt"  >Shallow Water</LOC_STRING>
+      <LOC_STRING _locID="polarice:shallowwater"  >얕은 물</LOC_STRING>
+      <LOC_STRING _locID="polarice:shallowwater_stt"  >얕은 물</LOC_STRING>
       <LOC_STRING _locID="polarice:shallowwater_ltt"  >
          <color r="255" g="255" b="255">
-            Shallow Water
+            얕은 물
          </color>
          <br/>
-         Click to select shallow water. Place the cursor over the world, and then click to create shallow water.
+         얕은 물로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 얕은 물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="polarice:ground"  >Ice</LOC_STRING>
-      <LOC_STRING _locID="polarice:ground_stt"  >Ice</LOC_STRING>
+      <LOC_STRING _locID="polarice:ground"  >얼음</LOC_STRING>
+      <LOC_STRING _locID="polarice:ground_stt"  >얼음</LOC_STRING>
       <LOC_STRING _locID="polarice:ground_ltt"  >
          <color r="255" g="255" b="255">
-            Ice
+            얼음
          </color>
          <br/>
-         Click to select ice. Place the cursor over the world, and then click to create ice.
+         얼음으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 얼음으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="polarice:ground-cover"  >Snow</LOC_STRING>
-      <LOC_STRING _locID="polarice:ground-cover_stt"  >Snow</LOC_STRING>
+      <LOC_STRING _locID="polarice:ground-cover"  >눈</LOC_STRING>
+      <LOC_STRING _locID="polarice:ground-cover_stt"  >눈</LOC_STRING>
       <LOC_STRING _locID="polarice:ground-cover_ltt"  >
          <color r="255" g="255" b="255">
-            Snow
+            눈
          </color>
          <br/>
-         Click to select snow. Place the cursor over the world, and then click to create snow.
+         눈으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 눈으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="polarice:mix"  >Snow and Ice</LOC_STRING>
-      <LOC_STRING _locID="polarice:mix_stt"  >Snow and Ice</LOC_STRING>
+      <LOC_STRING _locID="polarice:mix"  >눈과 얼음</LOC_STRING>
+      <LOC_STRING _locID="polarice:mix_stt"  >눈과 얼음</LOC_STRING>
       <LOC_STRING _locID="polarice:mix_ltt"  >
          <color r="255" g="255" b="255">
-            Snow and Ice
+            눈과 얼음
          </color>
          <br/>
-         Click to select snow and ice. Place the cursor over the world, and then click to create an area of snow and ice.
+         눈과 얼음으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 눈과 얼음으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="polarice:foliage-mix"  >Ice Plain</LOC_STRING>
-      <LOC_STRING _locID="polarice:foliage-mix_stt"  >Ice plain</LOC_STRING>
+      <LOC_STRING _locID="polarice:foliage-mix"  >빙원</LOC_STRING>
+      <LOC_STRING _locID="polarice:foliage-mix_stt"  >빙원</LOC_STRING>
       <LOC_STRING _locID="polarice:foliage-mix_ltt"  >
          <color r="255" g="255" b="255">
-            Ice Plain
+            빙원
          </color>
          <br/>
-         Click to select ice plain. Place the cursor over the world, and then click to place rocks and plants associated with the ice cap biome.
+         빙원으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 극지방 서식 환경에 어울리는 바위와 식물이 있는 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="polarice:foliage-mix-terrain"  >Polar Ice</LOC_STRING>
-      <LOC_STRING _locID="polarice:foliage-mix-terrain_stt"  >Polar ice</LOC_STRING>
+      <LOC_STRING _locID="polarice:foliage-mix-terrain"  >극지방</LOC_STRING>
+      <LOC_STRING _locID="polarice:foliage-mix-terrain_stt"  >극지방</LOC_STRING>
       <LOC_STRING _locID="polarice:foliage-mix-terrain_ltt"  >
          <color r="255" g="255" b="255">
-            Polar Ice
+            극지방
          </color>
          <br/>
-         Click to select polar ice. Place the cursor over the world, and then click to create a polar ice area of rocks, plants, trees, and tall grass.
+         극지방으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 바위와 식물, 나무, 키가 큰 풀이 있는 극지방 환경을 만들 수 있습니다.
       </LOC_STRING>
 </ZT2Strings>

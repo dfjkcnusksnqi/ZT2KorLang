@@ -10,10 +10,10 @@
             <b>깃털말미잘</b>
          </color>
          <br/>
-        Click to select and place the Frilled Anemone.
+         깃털말미잘을 선택하여 배치합니다.
       </seapin_coastal_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_seapin_coastal:entry">Anemone, Frilled</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_seapin_coastal:entry">깃털말미잘</LOC_STRING>
       <LOC_STRING _locID="zoopedia_seapin_coastal:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,22 +22,10 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/foliage/seapin_coastal/seapin_coastal_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> Description: Reaches a height of 4 cm. column may be white, cream colored, tan, greenish brown, brownish orange or light orange in color. hundreds of small, thin tentacles. tentacles are usually greyish or white. animal discharges long, white strands of stinging cells when it is disturbed.
-
-
-
-<p/> Habitat: Found on floats, pilings, rocks and other solid objects.
-
-
-
-
-<p/> Natural History: Like most anemones, M. senile is carnivorous but feeds primarily on small organisms.
-
- 
-
-
-
-<p/>Made by Dennis1991
+                  <p/>특징: 최대 높이 약 4cm까지 자랍니다. 몸통은 흰색, 크림색, 황갈색, 녹갈색, 갈주황색 또는 연한 주황색을 띱니다. 수백 개의 작고 가는 촉수를 지니고 있으며, 촉수는 대개 회색빛이나 흰색입니다. 자극을 받으면 자포가 담긴 길고 흰 실을 방출합니다.
+                  <p/>서식지: 부표, 말뚝, 바위 등 단단한 물체 표면에 붙어 서식합니다.
+                  <p/>생태: 대부분의 말미잘과 마찬가지로 섬유세닐말미잘(깃털말미잘)은 육식성이며, 주로 작은 해양 생물을 잡아먹습니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

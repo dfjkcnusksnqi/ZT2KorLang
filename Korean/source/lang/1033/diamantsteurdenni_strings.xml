@@ -10,7 +10,7 @@
             <b>러시아 철갑상어</b>
          </color>
          <br />
-         Click to select and place the Russian sturgeon.
+         러시아 철갑상어를 선택한 다음 배치합니다.
       </diamantsteurdenni_ltt>
       <!--gift names-->
       <diamantsteurdenni_Gift>러시아 철갑상어 가방</diamantsteurdenni_Gift>
@@ -20,11 +20,11 @@
          <color r="255" g="248" b="178">
             <b>러시아 철갑상어 가방</b>
          </color>
-         <br />Guests who like to see the Russian sturgeon want to buy this souvenir.
+         <br />러시아 철갑상어를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </diamantsteurdenni_Gift_ltt>
 </entityname>
 <zoopedia_diamantsteurdenni>
- <entry>Sturgeon, Russian</entry>
+ <entry>러시아 철갑상어</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -49,26 +49,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation Status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                      Low Risk
+                      비교적 양호
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Swamp</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">습지대</font><br /></color>
      <img src="ui/icon_biomes/icon_Wetlands.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Black Sea and the surrounding rivers.</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">흑해 및 주변 강</font><br /></color> 
      <img src="ui/icon_maplocations/Wetlands_blacksea.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: Ray finned fishes </font><i><font name="Gulim" size="10">(Actinopterygii)</font></i><br /><font name="Gulim" size="10">Order: Sturgeon and Paddlefishes</font><i><font name="Gulim" size="10">(	Acipenseriformes)</font></i><br /><font name="Gulim" size="10">Family: Sturgeon </font><i><font name="Gulim" size="10">(Acipenseridae)</font></i><br /><font name="Gulim" size="10">Genus: </font><i><font name="Gulim" size="10">Acipenser</font></i><br /><font name="Gulim" size="10">Species: </font><i><font name="Gulim" size="10">A. gueldenstaedtii</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 조기어류 </font><i><font name="Gulim" size="10">(Actinopterygii)</font></i><br /><font name="Gulim" size="10">목: 철갑상어목 </font><i><font name="Gulim" size="10">(Acipenseriformes)</font></i><br /><font name="Gulim" size="10">과: 철갑상어과 </font><i><font name="Gulim" size="10">(Acipenseridae)</font></i><br /><font name="Gulim" size="10">속: </font><i><font name="Gulim" size="10">Acipenser</font></i><br /><font name="Gulim" size="10">종: </font><i><font name="Gulim" size="10">A. gueldenstaedtii</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -83,9 +83,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun facts about the Russian sturgeon.</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">러시아 철갑상어에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -95,32 +95,32 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10"> Due to overfishing, water pollution and the closure of breeding places, the Russian sturgeon has a hard time surviving.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">남획과 수질 오염, 번식지 감소로 인해 생존에 큰 어려움을 겪고 있습니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">When its breeding time, they go to the rivers to lay a proximally 800,000 eggs per fish. </font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">번식기가 되면 강으로 올라가 마리당 약 80만 개의 알을 낳습니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>        
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10"> The Russion sturgeon used to eat small herring like fish, but nowadays they eat snails, mussels and worms, who are introducted in the area by the humans.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10"> 예전에는 작은 청어류 물고기를 먹었으나 오늘날에는 인간에 의해 유입된 달팽이·홍합·지렁이류 등을 먹습니다.</font></color>
        
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178"><font name="Gulim" size="10">
-    In Challenge and Campaign mode the Russian sturgeon will be available when your zoo has reached 0.5 stars. 
+    챌린지 또는 캠페인 게임에서 러시아 철갑상어를 입양하려면 동물원 명성을 별 반 개까지 올려야 합니다. 
    </font></color>
-   <p /><font name="Gulim" size="10"> Habitat: The Russian sturgeon lives in the Black and Caspian seas and their rivers.
-</font><p /><font name="Gulim" size="10"> Natural food: The Russion sturgeon used to eat small herring like fish, but nowadays they eat snails, mussels and worms, which are introducted in the area by the humans. With their projecting wedgeshaped snout they stir up the soft bottom, and with their sensitive barbels they detect the fish and other foods.
-</font><p /><font name="Gulim" size="10"> Poaching: Just like other sturgeons, the Russian sturgeon is in endagered species. Due to overfishing, water pollution and the closure of breeding places, the Russian sturgeon has a hard time surviving. Because poaching in the Caspian sea is prohibited and the planting of artificially breeded young animals has called a first halt to the decrease of Russian sturgeon population.
-</font><p /><font name="Gulim" size="10"> Reproduction in the wild: When its breeding time, they go to the rivers to lay a proximally 800,000 eggs per fish. The young stay their first year in the river where they were born, after that they go to the sea to grow up.
-</font><p /><font name="Gulim" size="10"> Threat: Due to overfishing, water pollution and the closure of breeding places, the Russian sturgeon has a hard time surviving.
+   <p /><font name="Gulim" size="10"> 서식지: 러시아 철갑상어는 흑해와 카스피해 및 그 일대 강에 서식합니다.
+</font><p /><font name="Gulim" size="10"> 자연 먹이: 러시아 철갑상어는 원래 작은 청어류 물고기를 먹었지만 오늘날에는 인간에 의해 그 지역에 유입된 달팽이, 홍합, 지렁이류 등을 먹습니다. 쐐기 모양으로 돌출된 주둥이로 부드러운 강바닥을 헤집고 민감한 수염으로 물고기와 먹이를 감지합니다.
+</font><p /><font name="Gulim" size="10"> 밀렵: 다른 철갑상어류와 마찬가지로 러시아 철갑상어 역시 멸종 위기에 놓인 종입니다. 남획과 수질 오염, 번식지 단절로 인해 살아남기 어려운 상황에 처해 있습니다. 카스피해에서의 밀렵이 금지되고 인공 번식한 어린 개체를 방류하면서 개체 수 감소세에 첫 제동이 걸렸습니다.
+</font><p /><font name="Gulim" size="10"> 야생에서의 번식: 번식기가 되면 강으로 거슬러 올라가 마리당 약 80만 개의 알을 낳습니다. 부화한 치어는 첫해 동안 태어난 강에서 지낸 뒤 바다로 내려가 자랍니다.
+</font><p /><font name="Gulim" size="10"> 위협 요인: 남획, 수질 오염, 번식지 차단이 겹치면서 러시아 철갑상어는 여전히 생존의 위협을 받고 있습니다.
 
 
 
@@ -128,7 +128,7 @@
   <p />
   <cell width="260" />
   <cell width="620"><font name="Gulim" size="10">
-   Information from: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">http://www.zodiacanimals.nl</font></color><font name="Gulim" size="10"> Made by Dennis1991! </font><color r="0" g="0" b="0" />
+   자료 출처: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">http://www.zodiacanimals.nl</font></color><font name="Gulim" size="10"> 제작: Dennis1991 </font><color r="0" g="0" b="0" />
   </cell>
  </text>
 </zoopedia_diamantsteurdenni>

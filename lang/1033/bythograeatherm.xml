@@ -10,10 +10,10 @@
             <b>장님게</b>
          </color>
          <br/>
-        Click to select and place the hydrothermal vent crab.
+         장님게를 선택하여 배치합니다.
       </bythograeatherm_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_bythograeatherm:entry">Crab, hydrothermal vent</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_bythograeatherm:entry">장님게</LOC_STRING>
       <LOC_STRING _locID="zoopedia_bythograeatherm:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,16 +22,9 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/bythograeatherm/bythograeatherm_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> The vent crab is typically found among dense clusters of tubeworms at an average depth of 1.7 miles and can tolerate a temperature gradient that ranges from 77 fahrenheit in the tubeworm clumps, to 36 fahrenheit, which is the temperature of the water surrounding the vent sites.
-
-
-
-
-
-<p/>
-
-
-Made by Dennis1991 </color>
+                  <p/>열수구 게(장님게)는 보통 평균 수심 약 2.7km 깊이의 해저에서 빽빽하게 모인 관벌레 군집 사이에서 발견되며, 관벌레 군락 내부의 약 25°C에서 열수구 주변 해수의 약 2°C에 이르는 큰 온도 차를 견딜 수 있습니다.
+                  <p/>제작: Dennis1991
+               </color>
             </cell>
          </cell>
       </LOC_STRING>

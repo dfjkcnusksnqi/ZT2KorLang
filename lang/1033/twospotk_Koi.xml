@@ -2,18 +2,18 @@
    <!--entity names-->
    <entityname>
       <!--scenery object names-->
-      <twospotk_Koi>Twinspot Lionfish</twospotk_Koi>
-      <twospotk_Koi_stt>Twinspot Lionfish</twospotk_Koi_stt>
-      <twospotk_Koi_lower>the Twinspot Lionfish</twospotk_Koi_lower>
+      <twospotk_Koi>두점쏠배감펭</twospotk_Koi>
+      <twospotk_Koi_stt>두점쏠배감펭</twospotk_Koi_stt>
+      <twospotk_Koi_lower>두점쏠배감펭</twospotk_Koi_lower>
       <twospotk_Koi_ltt>
          <color r="255" g="248" b="178">
-            <b>Twinspot Lionfish</b>
+            <b>두점쏠배감펭</b>
          </color>
          <br/>
-        Click to select and place the Twinspot Lionfish.
+         두점쏠배감펭을 선택하여 배치합니다.
       </twospotk_Koi_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_twospotk_koi:entry">Lionfish, Twinspot</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_twospotk_koi:entry">두점쏠배감펭</LOC_STRING>
       <LOC_STRING _locID="zoopedia_twospotk_koi:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,23 +22,10 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/twospotk/twospotk_Koi_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> The Fu Manchu Lionfish, also known as the Twinspot Lionfish, or Ocellated Lionfish, has red, white, and black vertical stripes along the body. It has large, fan-like pectoral fins, and tall, quill-like dorsal fins. It is unique from other Lionfish because of the two, feeler-like appendages on the chin.
-
-
-
-<p/> A 30 gallon or larger aquarium with numerous hiding places is suitable. It will hide while acclimating to its new environment. The top spines are venomous, causing reactions similar to a bee sting, only stronger.
-
-
-
-
-<p/> The Fu Manchu Lionfish diet consists of meaty foods such as live shrimp (including ornamental shrimp), live fish, and sometimes, crustacean flesh.
-
-
-
-
-
-<p/>
-Made by Dennis1991!
+                  <p/>푸만추 라이언피시 또는 안상쏠배감펭으로도 불리는 두점쏠배감펭은 몸을 따라 붉은색, 흰색, 검은색 세로 줄무늬가 나 있습니다. 넓게 펼쳐지는 부채꼴 가슴지느러미와 깃털펜처럼 길쭉한 등지느러미 가시를 지니고 있습니다. 특히 턱 부위에 수염처럼 돋아난 두 개의 감각 돌기가 있어 다른 쏠배감펭류와 구별됩니다.
+                  <p/>숨을 곳이 많은 약 110리터 이상 크기의 수조가 적합합니다. 새로운 환경에 적응하는 동안에는 숨어 지내는 경향이 있습니다. 위쪽 등지느러미 가시에는 독이 있어, 쏘이면 벌에 쏘였을 때와 비슷하면서도 훨씬 강한 반응을 일으킵니다.
+                  <p/>두점쏠배감펭의 먹이는 살아 있는 새우(관상용 새우 포함)나 작은 활어, 때로는 갑각류 살 같은 육류성 먹이로 이루어집니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

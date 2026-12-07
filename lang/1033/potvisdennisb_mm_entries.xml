@@ -10,10 +10,10 @@
             <b>향고래 전시관</b>
          </color>
          <br/>
-        Click to select and plac the Sperm Whale Hall.
+         향고래 전시관을 선택하여 설치합니다.
       </potvisdennisb_mm_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_potvisdennisb_mm:entry">Sperm Whale Hall</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_potvisdennisb_mm:entry">향고래 전시관</LOC_STRING>
       <LOC_STRING _locID="zoopedia_potvisdennisb_mm:text">
    <cell pady="0" width="1000"/>
    <p/>
@@ -22,11 +22,10 @@
     <cell width="600" padx="20" pady="20">
      <color r="255" g="255" b="255">
       <img src="entities\objects\buildings\potvisdennisb_mm\potvisdennisb_mm_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-      <p/>
-The Sperm Whale Hall is a place where visitors can find more information about the Blue Planet Pack. 
-The visitors will enjoy the Sperm Whale Hall.
-<p/> Made by Dennis1991
-     </color>
+                  <p/>향고래 전시관은 관람객들이 Blue Planet 팩에 대해 더 많은 정보를 얻을 수 있는 곳입니다.
+관람객들은 향고래 전시관에서 즐거운 시간을 보낼 것입니다.
+                  <p/>제작: Dennis1991
+               </color>
     </cell>
    </cell>
   </LOC_STRING>

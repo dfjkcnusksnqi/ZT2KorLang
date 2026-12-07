@@ -9,7 +9,7 @@
             <b>모래시계돌고래</b>
          </color>
          <br/>
-         Click to slecet and place the Hourglass Dolphin, A dolphin whose colour looks like the colour of the Killer Whale (Orca).
+         모래시계돌고래를 선택한 다음 수조에 배치합니다. 몸의 무늬 색상이 범고래와 비슷한 돌고래입니다.
       </hourglassdolphin_ltt>
 <!--egg names-->
       <hourglassdolphin_Egg>모래시계돌고래 알</hourglassdolphin_Egg>
@@ -20,7 +20,7 @@
             <b>모래시계돌고래 알</b>
          </color>
          <br/>
-         Click on the icon to select the Houglass Dolphin. Move your mouse and click to place the Hourglass Dolphin.
+         모래시계돌고래 알을 선택하려면 아이콘을 클릭하세요. 마우스를 옮긴 뒤 클릭하면 모래시계돌고래 알을 원하는 곳에 놓을 수 있습니다.
         </hourglassdolphin_Egg_ltt>
       <!--gift names-->
       <hourglassdolphin_Gift>모래시계돌고래 허리가방</hourglassdolphin_Gift>
@@ -30,11 +30,11 @@
          <color r="255" g="248" b="178">
             <b>모래시계돌고래 허리가방</b>
          </color>
-         <br/>Guests who like to see the Hourglass Dolphin want to buy this souvenir.
+         <br/>모래시계돌고래를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </hourglassdolphin_Gift_ltt>
 </entityname>
 <zoopedia_hourglassdolphin>
- <entry>Hourglass Dolphin</entry>
+ <entry>모래시계돌고래</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -59,26 +59,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                      Conservation Status:
+                      보존 상태:
                      <br/>
                         <color r="0" g="255" b="0">
-                     Low Risk
+                     비교적 양호
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Tundra<br/></color>
+     <color r="255" g="255" b="255">툰드라<br/></color>
      <img src="ui/icon_biomes/icon_tundra.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">Southern of South-America <br/></color> 
+     <color r="255" g="255" b="255">남아메리카 남부 해역<br/></color> 
      <img src="ui/icon_maplocations/tundra_arctic_antarctic_oceans.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: Mammals <i>(Mammalia)</i><br/>Order: Whales <i>(Cetacea)</i><br/>Family: Dolphins <i>(Delphinidae)</i><br/>Genus: <i>Lagenorhynchus or Cephalorhynchus</i><br/>Species: <i>L. cruciger</i>
+     <color r="255" g="255" b="255">강: 포유류 <i>(Mammalia)</i><br/>목: 고래목 <i>(Cetacea)</i><br/>과: 돌고래과 <i>(Delphinidae)</i><br/>속: <i>Lagenorhynchus</i> 또는 <i>Cephalorhynchus</i><br/>종: <i>L. cruciger</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -93,9 +93,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Facts about the Hourglass Dolphin</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">모래시계돌고래에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -105,35 +105,33 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">This nicely coloured dolphin is a fast swimmer.</color>
+     <color r="255" g="255" b="255">선명한 무늬를 지닌 이 돌고래는 헤엄치는 속도가 매우 빠릅니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">This dolphin probably eats cephalopods and small fish.</color>
+     <color r="255" g="255" b="255">주로 두족류와 작은 물고기를 먹는 것으로 알려져 있습니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Their length varies from 5.3 ft. (1.63 m.) to 5.9 ft. (1.80 m.). Females are slightly larger than males.</color>     
+     <color r="255" g="255" b="255">몸길이는 1.63~1.80 m (5.3~5.9 ft)이며, 암컷이 수컷보다 약간 더 큽니다.</color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178">
-    In Challenge and Campaign mode the Hourglass Dolphin will be available when your zoo has reached 2 stars.
+    챌린지 또는 캠페인 게임에서 모래시계돌고래를 입양하려면 동물원 명성이 별 2개에 도달해야 합니다.
    </color>
-   <p/> The Hourglass Dolphin (Lagenorhynchus cruciger) is a rare dolphin which lives in the arctic seas, with water temperatures from 1 to 10 degree Celcius.
-This species is not well known, there are not many dolphins seen and pictures are extremely rare. This species of dolphins is the most adapted to the life in open sea.
-<p/> This dolphin is coloured black on its back and white on the belly. The flanks are black and on each flank there are two white patches. The first right above the eyes to the back fin. Behind the back fin begins the second one and ends near the tale. Between these patches is a thin white strip which looks like an hourglass shape and hence the common name of the dolphin. The tale and fins are black. The long tapered fins are curved shaped. The back fin is also curved. Their length varies from 5.3 ft. (1.63 m.) to 5.9 ft. (1.80 m.). Females are slightly larger than males. Every jaw has an average of 28 teeth.
-<p/> This dolphin probably eats cephalopods and small fish. The Hourglass Dolphin lives in relatively small groups of at most 6 dolphins. They are fast swimmers and they do not jump out of the water, when they are on the run.
-  </cell>
+   <p/>모래시계돌고래(Lagenorhynchus cruciger)는 수온이 섭씨 1~10도인 차가운 극지 바다에 서식하는 희귀한 돌고래입니다. 생태가 잘 알려져 있지 않고 목격 사례도 적으며 사진 자료는 극히 드뭅니다. 돌고래류 가운데 먼바다 생활에 가장 잘 적응한 종입니다.
+<p/>등은 검은색, 배는 흰색입니다. 옆구리는 검은색 바탕에 양쪽마다 두 개의 흰색 반점이 있습니다. 첫 번째 반점은 눈 바로 위에서 시작해 등지느러미까지 이어지고, 두 번째 반점은 등지느러미 뒤쪽에서 시작해 꼬리 부근에서 끝납니다. 이 두 반점 사이를 잇는 가는 흰 줄무늬가 모래시계 모양을 닮아 모래시계돌고래라는 이름이 붙었습니다. 꼬리와 지느러미는 검은색이며, 길고 끝이 가늘어지는 가슴지느러미와 등지느러미는 뒤로 휘어 있습니다. 몸길이는 1.63~1.80 m (5.3~5.9 ft)이고 암컷이 수컷보다 약간 큽니다. 위아래 턱에는 평균 28개의 이빨이 있습니다.
+<p/>주로 두족류와 작은 물고기를 먹습니다. 최대 6마리 정도의 비교적 작은 무리를 이루어 살아가며, 빠르게 헤엄칠 때는 물 밖으로 뛰어오르지 않고 수면 아래로 질주합니다.</cell>
   <p/>
   <cell width="260"/>
   <cell width="620">
-   Information from: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Zandloperdolfijn</color> Made by Dennis1991!<br/>
+   정보 출처: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Zandloperdolfijn</color> 제작: Dennis1991<br/>
   </cell>
  </text>
 </zoopedia_hourglassdolphin>

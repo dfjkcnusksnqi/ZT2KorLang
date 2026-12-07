@@ -10,7 +10,7 @@
             <b>줄무늬돌고래</b>
          </color>
          <br />
-         Click to select and place the Striped Dolphin.
+         줄무늬돌고래를 선택한 다음 배치합니다.
       </strdol_ltt>
 <!--egg names-->
       <strdol_Egg>줄무늬돌고래 알</strdol_Egg>
@@ -21,7 +21,7 @@
             <b>줄무늬돌고래 알</b>
          </color>
          <br />
-         Klik op de icoon om de Striped Dolphin ei te selecteren. Beweeg met de muis en klik daarna op de Striped Dolphin ei om hem te plaatsen.
+         줄무늬돌고래 알을 선택하려면 아이콘을 클릭하세요. 마우스를 옮기고 클릭하면 줄무늬돌고래 알을 원하는 곳에 놓을 수 있습니다.
        </strdol_Egg_ltt>
       <!--gift names-->
       <strdol_Gift>줄무늬돌고래 인형</strdol_Gift>
@@ -31,11 +31,11 @@
          <color r="255" g="248" b="178">
             <b>줄무늬돌고래 인형</b>
          </color>
-         <br />Gasten die graag naar de Striped Dolphin kijken zullen de souvenir maar al te graag kopen.
+         <br />줄무늬돌고래를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </strdol_Gift_ltt>
 </entityname>
 <zoopedia_strdol>
- <entry>Dolphin, Striped</entry>
+ <entry>줄무늬돌고래</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -60,26 +60,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation Status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="0"><font name="Gulim" size="10">
-                      Vulnerable
+                      취약
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Pelagic</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">원양</font><br /></color>
      <img src="ui/icon_biomes/icon_pelagic.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">WorldWide</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">전 세계</font><br /></color> 
      <img src="ui/icon_maplocations/pelagic_warm_oceans_worldwide.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: Mammals </font><i><font name="Gulim" size="10">(Mammalia)</font></i><br /><font name="Gulim" size="10">Order: Whale and dolphin. </font><i><font name="Gulim" size="10">(Cetacea)</font></i><br /><font name="Gulim" size="10">Family: Dolphins </font><i><font name="Gulim" size="10">(Delphinidae)</font></i><br /><font name="Gulim" size="10">Genus: </font><i><font name="Gulim" size="10">Stenella</font></i><br /><font name="Gulim" size="10">Species: </font><i><font name="Gulim" size="10">coeruleoalba</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 포유류 </font><i><font name="Gulim" size="10">(Mammalia)</font></i><br /><font name="Gulim" size="10">목: 고래목 </font><i><font name="Gulim" size="10">(Cetacea)</font></i><br /><font name="Gulim" size="10">과: 돌고래과 </font><i><font name="Gulim" size="10">(Delphinidae)</font></i><br /><font name="Gulim" size="10">속: </font><i><font name="Gulim" size="10">Stenella</font></i><br /><font name="Gulim" size="10">종: </font><i><font name="Gulim" size="10">coeruleoalba</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -94,9 +94,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Striped Dolphin Facts</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">줄무늬돌고래에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -106,37 +106,29 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">In common with other dolphins in its genus, the Striped Dolphin moves in large groups - usually in excess of 100 individuals in size. </font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">같은 속의 다른 돌고래들과 마찬가지로 줄무늬돌고래는 보통 100마리가 넘는 큰 무리를 이루어 이동합니다. </font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">It has been found in water temperatures ranging from 10 to 26 degrees Celsius, though the standard range is 18 to 22 degrees.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">수온 섭씨 10도에서 26도 사이의 바다에서 발견되지만, 주로 서식하는 수온 범위는 18도에서 22도입니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The total population is in excess of two million.</font></color>     
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">전체 개체 수는 200만 마리를 넘는 것으로 추산됩니다.</font></color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
-   <color r="255" g="248" b="178"><font name="Gulim" size="10"> To unlock the Striped Dolphin in challenge or campaign games, you must earn a 3-star zoo fame rating for your zoo.
+   <color r="255" g="248" b="178"><font name="Gulim" size="10"> 챌린지 또는 캠페인 게임에서 줄무늬돌고래를 입양하려면 동물원 명성을 별 3개까지 올려야 합니다.
    </font></color>
-   <p /><font name="Gulim" size="10"> The Striped Dolphin (Stenella coeruleoalba) is an extensively studied dolphin that is found in temperate and tropical waters of all the world oceans.
+   <p /><font name="Gulim" size="10"> 줄무늬돌고래(</font><i><font name="Gulim" size="10">Stenella coeruleoalba</font></i><font name="Gulim" size="10">)는 전 세계 모든 바다의 온대 및 열대 해역에 서식하며 매우 폭넓게 연구된 돌고래입니다.
 
 
-</font><p /><font name="Gulim" size="10"> The Striped Dolphin is one of five species traditionally included in the genus Stenella, however, recent genetic work by LeDuc et al. (1999) indicates that Stenella, as traditionally conceived, is not a natural group. According to that study, the closest relatives of the Striped Dolphin are the Clymene Dolphin, the Common Dolphins, the Atlantic Spotted Dolphin, and Tursiops aduncus, which was formerly considered a subspecies of the Bottlenose Dolphin. The Striped Dolphin was discovered by Meyen in 1833. The specific name coeruleoalba (from Latin caeruleus dark blue and albus white) refers to the characteristic blue and white stripes on the flanks.
-
-
-
-
-
-
-
-</font><p /><font name="Gulim" size="10"> The Striped Dolphin has a similar size and shape to several other dolphins that inhabit the waters that it does (see Pantropical Spotted Dolphin, Atlantic Spotted Dolphin, Clymene Dolphin). However its colouration is very conspicuous and makes them relatively easy to distinguish at sea. The underside is white or pink. There are one or two dark blue bands that run from the bottom of the eye to the flipper. These bands widen to the width of the flipper which are the same size. There are two further blue stripes running from behind the ear, one is short and ends just above the flipper. The other is longer and thickens along the flanks until it curves down under the belly just prior to the tail stock. Above these stripes the dolphin flanks are coloured light blue. The back, dorsal fin, melon and beak are dark blue. There is also a dark blue patch around the eyes. The lips are white. The tail stock is the same mid blue colour as the middle stripe of the flank. At birth individuals weigh about 10 kg (22 pounds) and are up to a metre (3 ft) long. By adulthood they have grown to 2.4 m (8 ft) (females) or 2.6 m (8.5 ft) (males) and weigh 150 kg (330 lb)) (female) or 160 kg (352 lb) (male). Research suggest that sexual maturity was reached at 12 years in Mediterranean females and in the Pacific at between 7 and 9 years. Longevity is about 55 to 60 years. Gestation lasts approximately 12 months and there is a three or four year gap between calving.
+</font><p /><font name="Gulim" size="10"> 줄무늬돌고래는 전통적으로 알락돌고래속(</font><i><font name="Gulim" size="10">Stenella</font></i><font name="Gulim" size="10">)에 포함된 다섯 종 가운데 하나지만, 르뒤크 등(1999)의 유전자 연구에 따르면 전통적인 의미의 </font><i><font name="Gulim" size="10">Stenella</font></i><font name="Gulim" size="10"> 속은 하나의 자연 분류군이 아닌 것으로 나타났습니다. 이 연구에 따르면 줄무늬돌고래와 가장 가까운 근연종은 클리메네돌고래, 참돌고래류, 대서양점박이돌고래, 그리고 과거 병코돌고래의 아종으로 여겨졌던 남방큰돌고래(</font><i><font name="Gulim" size="10">Tursiops aduncus</font></i><font name="Gulim" size="10">)입니다. 줄무늬돌고래는 1833년 마이엔에 의해 처음 학계에 보고되었습니다. 종소명 </font><i><font name="Gulim" size="10">coeruleoalba</font></i><font name="Gulim" size="10">는 라틴어로 짙은 파랑을 뜻하는 </font><i><font name="Gulim" size="10">caeruleus</font></i><font name="Gulim" size="10">와 흰색을 뜻하는 </font><i><font name="Gulim" size="10">albus</font></i><font name="Gulim" size="10">에서 유래했으며, 옆구리에 있는 특징적인 파란색과 흰색 줄무늬를 가리킵니다.
 
 
 
@@ -144,7 +136,7 @@
 
 
 
-</font><p /><font name="Gulim" size="10"> In common with other dolphins in its genus, the Striped Dolphin moves in large groups, usually in excess of 100 individuals in size. Groups may be smaller in the Mediterranean and Atlantic. They may also mix with Common Dolphins. The Striped Dolphin is as capable as any dolphin at performing acrobatics, frequently breaching and jumping far above the surface of the water. Sometimes, it approaches boats in the Atlantic and Mediterranean but this is dramatically less common in other areas, particularly in the Pacific where it has been heavily exploited in the past.
+</font><p /><font name="Gulim" size="10"> 줄무늬돌고래는 같은 해역에 사는 열대점박이돌고래, 대서양점박이돌고래, 클리메네돌고래 등 다른 돌고래들과 크기 및 체형이 비슷합니다. 하지만 몸의 색채 무늬가 매우 뚜렷해 바다에서도 비교적 쉽게 구별할 수 있습니다. 아랫면은 흰색 또는 분홍빛을 띱니다. 눈 아래에서 가슴지느러미까지 가슴지느러미 너비와 같은 굵기의 짙은 푸른색 띠가 한두 줄 이어집니다. 또한 귀 뒤쪽에서 뻗어 나오는 두 줄의 푸른 줄무늬가 있는데, 짧은 줄은 가슴지느러미 바로 위에서 끝나고 긴 줄은 옆구리를 따라 굵어지다가 꼬리자루 바로 앞에서 배 쪽으로 휘어져 내려갑니다. 이 줄무늬 위쪽의 옆구리는 연한 파란색이며, 등, 등지느러미, 멜론(이마 돌출부), 부리는 짙은 파란색입니다. 눈 주위에도 짙은 파란색 반점이 있으며 입술은 흰색입니다. 꼬리자루는 옆구리 가운데 줄무늬와 같은 중간 톤의 파란색입니다. 갓 태어난 새끼는 몸무게 약 10kg, 몸길이 최대 1m 정도입니다. 성체가 되면 암컷은 2.4m(몸무게 150kg), 수컷은 2.6m(몸무게 160kg)까지 자랍니다. 연구에 따르면 지중해의 암컷은 12세 무렵, 태평양의 암컷은 7~9세 사이에 성적으로 성숙합니다. 수명은 약 55~60년이며 임신 기간은 약 12개월, 출산 간격은 3~4년입니다.
 
 
 
@@ -152,7 +144,7 @@
 
 
 
-</font><p /><font name="Gulim" size="10"> The Striped Dolphin feeds on small pelagic fish and squid.
+</font><p /><font name="Gulim" size="10"> 같은 속의 다른 돌고래들처럼 줄무늬돌고래도 보통 100마리가 넘는 큰 무리를 이루어 다닙니다. 지중해와 대서양에서는 무리 규모가 다소 작을 수 있으며, 참돌고래와 섞여 다니기도 합니다. 줄무늬돌고래는 다른 어떤 돌고래 못지않게 곡예 실력이 뛰어나 수면 위로 높이 뛰어오르는 행동을 자주 보입니다. 대서양과 지중해에서는 배에 다가오기도 하지만, 과거 남획이 심했던 태평양 등 다른 해역에서는 배에 접근하는 일이 훨씬 드뭅니다.
 
 
 
@@ -160,7 +152,7 @@
 
 
 
-</font><p /><font name="Gulim" size="10"> The Striped Dolphin likes temperate or tropical, off shore waters. It is found in abundance in the North and South Atlantic Oceans, including the Mediterranean and Gulf of Mexico, the Indian Ocean and the Pacific Ocean. Roughly speaking it occupies a range running from 40 degrees celcius to degrees 30 celcius. It has been found in water temperatures ranging from 10 to 26 degrees Celsius, though the standard range is 18 to 22 degrees. In the western Pacific, where the species has been extensively studied, a distinctive migration pattern has been identified. This has not been the case in other areas. The dolphin appears to be common in all areas of its range, though that may not be continuous in areas of low population density do exist. The total population is in excess of two million.
+</font><p /><font name="Gulim" size="10"> 줄무늬돌고래는 원양에 사는 작은 물고기와 오징어를 먹습니다.
 
 
 
@@ -168,7 +160,7 @@
 
 
 
-</font><p /><font name="Gulim" size="10"> Japan has hunted Striped Dolphin in the western Pacific since at least the 1940s. During the Striped Dolphin drive heyday at least 8 thousand to 9 thousand individuals were killed each year and in one exceptional year 21,000 individuals were killed. Since the 1980s, following the introduction of quotas, this number has fallen to around 1,000 kills per year. Conservationists are concerned about the Mediterranean population which is threatened by pollution, disease, busy shipping lanes and heavy incidental catches in fishing nets.
+</font><p /><font name="Gulim" size="10"> 줄무늬돌고래는 온대나 열대의 외해를 좋아합니다. 지중해와 멕시코만을 포함한 북대서양과 남대서양, 인도양, 태평양에 풍부하게 서식합니다. 대략 남위 40도에서 북위 30도 부근의 해역대에 걸쳐 분포하며, 수온 10~26°C 범위에서 발견되지만 보통 18~22°C를 선호합니다. 집중적으로 연구가 이루어진 서태평양에서는 뚜렷한 회유 경로가 확인되었으나 다른 해역에서는 아직 파악되지 않았습니다. 서식 밀도가 낮은 구역이 있기는 하지만 분포 범위 전반에 걸쳐 흔히 보이며, 총 개체 수는 200만 마리가 넘습니다.
 
 
 
@@ -176,7 +168,15 @@
 
 
 
-</font><p /><font name="Gulim" size="10"> Attempts have been made to keep the Striped Dolphin in captivity. However these have all failed, with animals dying within two weeks due to failure to feed.
+</font><p /><font name="Gulim" size="10"> 일본에서는 적어도 1940년대부터 서태평양에서 줄무늬돌고래를 포획해 왔습니다. 몰이 포경이 절정이던 시기에는 매년 최소 8,000~9,000마리가 포획되었고 유난히 많았던 해에는 21,000마리가 잡히기도 했습니다. 1980년대 포획 쿼터제가 도입된 이후 이 수치는 연간 약 1,000마리 수준으로 감소했습니다. 한편 지중해 개체군은 해양 오염, 질병, 잦은 선박 통행, 어망 혼획 등의 위협에 놓여 있어 보전 전문가들의 우려가 큽니다.
+
+
+
+
+
+
+
+</font><p /><font name="Gulim" size="10"> 줄무늬돌고래를 수족관에서 사육하려는 시도가 여러 차례 있었지만, 먹이를 먹지 못해 2주 안에 모두 폐사하면서 번번이 실패로 돌아갔습니다.
 
 
 
@@ -191,7 +191,7 @@
   <p />
   <cell width="260" />
   <cell width="620">
-   <color r="255" g="231" b="135"><font name="Gulim" size="10">Made by Dennis1991</font></color> <br />
+   <color r="255" g="231" b="135"><font name="Gulim" size="10">제작: Dennis1991</font></color> <br />
   </cell>
  </text>
 </zoopedia_strdol>

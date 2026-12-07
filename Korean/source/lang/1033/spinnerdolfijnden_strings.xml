@@ -10,7 +10,7 @@
             <b>긴부리돌고래</b>
          </color>
          <br />
-         Click to select and place the Spinner Dolphin.
+         긴부리돌고래를 선택한 다음 배치합니다.
       </spinnerdolfijnden_ltt>
 <!--egg names-->
       <spinnerdolfijnden_Egg>긴부리돌고래 알</spinnerdolfijnden_Egg>
@@ -21,7 +21,7 @@
             <b>긴부리돌고래 알</b>
          </color>
          <br />
-         Click on the icon to select the Spinner Dolphin egg.
+         긴부리돌고래 알을 선택하려면 아이콘을 클릭하세요.
        </spinnerdolfijnden_Egg_ltt>
       <!--gift names-->
       <spinnerdolfijnden_Gift>긴부리돌고래 인형</spinnerdolfijnden_Gift>
@@ -31,11 +31,11 @@
          <color r="255" g="248" b="178">
             <b>긴부리돌고래 인형</b>
          </color>
-         <br />Guests who like to see the Spinner Dolphin want to buy this souvenir.
+         <br />긴부리돌고래를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </spinnerdolfijnden_Gift_ltt>
 </entityname>
 <zoopedia_spinnerdolfijnden>
- <entry>Dolphin, Spinner</entry>
+ <entry>긴부리돌고래</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -60,26 +60,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation Status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="0"><font name="Gulim" size="10">
-                      Vulnerable
+                      취약
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Reef</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">암초</font><br /></color>
      <img src="ui/icon_biomes/icon_reef.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Wolrdwide</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">전 세계</font><br /></color> 
      <img src="ui/icon_maplocations/reef_warm_oceans_worldwide.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: Mammals </font><i><font name="Gulim" size="10">(Mammalia)</font></i><br /><font name="Gulim" size="10">Order: Whales and Dolphins. </font><i><font name="Gulim" size="10">(Cetacea)</font></i><br /><font name="Gulim" size="10">Family: Dolphins </font><i><font name="Gulim" size="10">(Delphinidae)</font></i><br /><font name="Gulim" size="10">Genus: </font><i><font name="Gulim" size="10">Stenella</font></i><br /><font name="Gulim" size="10">Species: </font><i><font name="Gulim" size="10">S. longirostris</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 포유류 </font><i><font name="Gulim" size="10">(Mammalia)</font></i><br /><font name="Gulim" size="10">목: 고래목 </font><i><font name="Gulim" size="10">(Cetacea)</font></i><br /><font name="Gulim" size="10">과: 돌고래과 </font><i><font name="Gulim" size="10">(Delphinidae)</font></i><br /><font name="Gulim" size="10">속: </font><i><font name="Gulim" size="10">Stenella</font></i><br /><font name="Gulim" size="10">종: </font><i><font name="Gulim" size="10">S. longirostris</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -94,9 +94,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Fatcs about the Spinner Dolphin</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">긴부리돌고래에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -106,44 +106,44 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Spinner Dolphins live along the coast of Hawaii, during the day they rest in groups along shallow coasts and in sheltered bays.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">하와이 연안에 사는 긴부리돌고래는 낮 동안 얕은 해안가와 잔잔한 만에서 무리를 지어 휴식을 취합니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Some populations of Spinner Dolphins hunt during the night to avoid the rivals.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">긴부리돌고래의 일부 개체군은 경쟁 종을 피하기 위해 밤에 사냥을 합니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The Spinner Dolphin is sometimes kept in dolphinariums, but their survival chances are small.</font></color>     
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">긴부리돌고래는 때때로 돌고래 수족관에서 사육되기도 하지만 생존 확률은 낮은 편입니다.</font></color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
-   <color r="255" g="248" b="178"><font name="Gulim" size="10"> In Challenge and Campaign mode the Spinner Dolphin will be available when your zoo has reached 3 stars.
+   <color r="255" g="248" b="178"><font name="Gulim" size="10"> 챌린지 또는 캠페인 게임에서 긴부리돌고래를 입양하려면 동물원 명성을 별 3개까지 올려야 합니다.
    </font></color>
-   <p /><font name="Gulim" size="10"> The Spinner Dolphin (Stenella longirostris) is a dolphin species that lives in (sub)tropical waters all around the world. The dolphin gets his name, Spinner Dolphin, from the Spinner jumps it makes out of the water.
-</font><p /><font name="Gulim" size="10"> The Spinner Dolphin is a lean, muscular and torpedo shaped dolphin with a narrow medium sized to long snout. The dorsal fin is large, triangular or sickle shaped and is placed in the middle of the back. The tale fin is pointed. The large pointed flippers are black to light grey. The Spinner Dolphin has the larges amount of teeth of all whales like: 45 to 65 sharp teeth on every jaw.
-</font><p /><font name="Gulim" size="10"> Looking at their body size, colour and drawing the Spinner Dolphin is the most variable dolphin species. Most animals have a dark grey, brown or black back that goes in light grey or yellow side and usually a white belly. In some populations are yellow or purple ish belly more common. The lips are usually dark surrounded and there runs a darker to light grey stripe between eye and the flipper.
-</font><p /><font name="Gulim" size="10"> Adults have varied in size from 130 cm to 240 cm and weight from 45 kg to 75 kg. Males are usually 170 cm to 240 cm and females are about 170 cm to 220 cm.
-</font><p /><font name="Gulim" size="10"> The Spinner Dolphin lives in (sub)tropical waters of the Atlantic, Indian and Pacific Ocean. You can see the dolphin along the coast as in open sea. It is regularly seen at the coast of Hawaii, Mexico, Bali and Japan.
-</font><p /><font name="Gulim" size="10"> The Spinner Dolphin lives in large groups. In coastal waters the groups have about 10 to 100 animals, but in open sea their are groups with 100 to 10.000 animals. With these large groups the dolphin can cover more than 1000 km. in a few months. Sometimes the dolphin swims with other whale like, like the Pantropical Spotted Dolphin, the Atlantic spotted dolphin and also larger tunas, like the yellow fin tuna. Living with teh yellow fin tuna has for both animals an advantage.The Spinner Dolphin uses echolocation to catch prey, the yellow fin tuna can eat while the dolphins hunt. The yellow fin tuna swims under the Spinner Dolphin, for the Spinner Dolphin that is very good, because they can detect other movement faster, like charging sharks and to protect them from that charge.
-</font><p /><font name="Gulim" size="10"> Spinner Dolphins live along the coast of Hawaii, during the day they rest in groups along shallow coasts and in sheltered bays. It is more quiet and sharks from deeper waters are easy to detect. At night they hunt , during that hunt the large groups is divided into several smaller groups. Regularly they swim with other dolphin species. Becuase of that the grouparrangement changes regularly. Within those smaller groups there are a few (4 to 8) animals that are closely related and live together for several years. When the small groups meet up with each other, tehy celebrate that with jumps out of the water, tale slapping, spinning in the air and sounds. Typical sounds are clicking and whistling.
-</font><p /><font name="Gulim" size="10"> When there are boats, there are usually Spinner Dolphins, they swim for 30 minutes with that boat. Spinner Dolphins are recognisable by their high, vertical jumps out of the water, they can spin in the air to about 7 times around their body. It is the only dolphin that shows this kind of behaviour. Only from the related Clymene Dolphin is known that it also spins around their body while jumping out of the water, but does not show this as often as the Spinner Dolphin. The Spinner Dolphin can swim with 20 km/h.
-</font><p /><font name="Gulim" size="10"> The Spinner Dolphin hunts on small to medium sized fish and squid. This is the same diet as the Pantropical Spotted Dolphin and the Atlantic spotted dolphin, so there could be some competition between them. Some populations of Spinner Dolphins hunt during the night to avoid the rivals, like the Atlantic Spotted Dolphin, because they hunt during the day.
-</font><p /><font name="Gulim" size="10"> Young are born with interceptions of 3 years. After a gestation preiod of 10 to 11 months, one young is born, usually in the Spring or Fall. At birth the young is about 75 cm. The young nurses for about 11 to 19 months. After 4 to 6 years teh females are sexually mature, males after 6 to 9 years.
-</font><p /><font name="Gulim" size="10"> The Spinner Dolphin is a common widespread dolphin. In the 60s and 70s the numbers in the Pacifi Ocean is are stongly dropped, due to the use of nets for tunafishing. Besides tuna the dolphin is caught as well, usually the Spinner Dolphin and the Pantropical Spotted Dolphin, who swim with these tunafish. Fishers can see the dolphins when they come up for air, so the fishers know where to put out their nets.
-</font><p /><font name="Gulim" size="10"> In the last 25 years, dolphinfriendly nets are develloped, so the dophins can escape, most of the times there are divers, who try to help the not moving dolphins to get out of the net. Because of that teh numbers of dolphin getting caught in nets have strongly reduced (With American fishingboats the numbers for caugth Spinner Dolphins are reduced from 180.000 in 1973 to a little over a hundred in 1993), but soem are still getting caugth. In the 80s that numbers of living Spinner Dolphin in the Pacifi Ocean is estimated to 1.5 million animals.
+   <p /><font name="Gulim" size="10"> 긴부리돌고래(</font><i><font name="Gulim" size="10">Stenella longirostris</font></i><font name="Gulim" size="10">)는 전 세계의 열대 및 아열대 해역에 서식하는 돌고래입니다. 영문 이름인 '스피너 돌핀'(회전하는 돌고래라는 뜻)은 물 위로 뛰어올라 몸을 회전시키는 점프 동작에서 유래했습니다.
+</font><p /><font name="Gulim" size="10"> 긴부리돌고래는 날씬하고 근육질인 어뢰형 체형에 가늘고 중간 길이에서 긴 편에 속하는 주둥이를 가지고 있습니다. 등지느러미는 크고 삼각형이거나 낫 모양이며 등 한가운데에 위치합니다. 꼬리지느러미는 끝이 뾰족하며, 크고 뾰족한 가슴지느러미는 검은색에서 밝은 회색을 띱니다. 긴부리돌고래는 고래류 중에서 이빨 수가 가장 많은 편에 속해 턱마다 45~65개의 날카로운 이빨을 지니고 있습니다.
+</font><p /><font name="Gulim" size="10"> 몸집과 체색, 무늬를 보면 긴부리돌고래는 가장 변이가 다양한 돌고래 종입니다. 대부분 짙은 회색, 갈색 또는 검은색 등에서 옆구리의 밝은 회색이나 노란색으로 이어지고 배는 대개 흰색입니다. 일부 개체군에서는 노란빛이나 보랏빛을 띤 배가 더 흔하게 나타납니다. 입술 주변은 대체로 어두운 색이며 눈과 가슴지느러미 사이에는 짙거나 옅은 회색 줄무늬가 이어집니다.
+</font><p /><font name="Gulim" size="10"> 성체의 몸길이는 130cm에서 240cm, 몸무게는 45kg에서 75kg까지 다양합니다. 수컷은 보통 170~240cm, 암컷은 약 170~220cm 정도입니다.
+</font><p /><font name="Gulim" size="10"> 긴부리돌고래는 대서양, 인도양, 태평양의 열대 및 아열대 바다에 서식합니다. 연안과 외해 모두에서 볼 수 있으며, 특히 하와이, 멕시코, 발리, 일본 해안에서 자주 관찰됩니다.
+</font><p /><font name="Gulim" size="10"> 긴부리돌고래는 큰 무리를 지어 생활합니다. 연안 해역에서는 약 10~100마리씩 무리를 이루지만, 외해에서는 100~10,000마리 규모의 대집단을 형성합니다. 이러한 큰 무리로 이동하면서 몇 달 만에 1,000km 이상을 이동하기도 합니다. 때로는 열대점박이돌고래, 대서양점박이돌고래 등 다른 고래류나 황다랑어 같은 대형 다랑어와 함께 헤엄칩니다. 황다랑어와의 공생은 양쪽 모두에게 이점이 있습니다. 긴부리돌고래가 반향정위로 먹이를 찾는 동안 황다랑어도 함께 먹이를 먹을 수 있고, 황다랑어가 아래쪽에서 헤엄쳐 주기 때문에 긴부리돌고래는 상어가 돌진해 오는 등의 다른 움직임을 더 빨리 감지해 몸을 피할 수 있습니다.
+</font><p /><font name="Gulim" size="10"> 하와이 해안의 긴부리돌고래는 낮 동안 얕은 해안가와 보호된 만에 모여 휴식을 취합니다. 그곳은 바다가 더 잔잔하고 깊은 바다에서 오는 상어를 쉽게 알아챌 수 있기 때문입니다. 밤이 되면 사냥에 나서며, 이때 큰 무리는 여러 개의 작은 무리로 나뉩니다. 다른 돌고래 종과도 자주 어울려 헤엄치기 때문에 무리 구성은 수시로 바뀝니다. 이러한 작은 무리 안에는 서로 가까운 혈연관계로 수년간 함께 지내는 4~8마리의 개체가 포함됩니다. 작은 무리들이 서로 만나면 물 위로 점프하고 꼬리로 수면을 치며 공중 회전을 하고 소리를 내며 반가움을 표현합니다. 대표적인 울음소리는 딸깍거리는 소리와 휘파람 소리입니다.
+</font><p /><font name="Gulim" size="10"> 배가 지나가는 곳에는 흔히 긴부리돌고래가 나타나 약 30분 동안 배와 함께 헤엄치곤 합니다. 긴부리돌고래는 물 위로 높고 수직으로 뛰어오르는 모습으로 잘 알아볼 수 있으며, 공중에서 몸을 축으로 삼아 최대 7바퀴까지 회전할 수 있습니다. 이런 행동을 보이는 돌고래는 긴부리돌고래가 유일합니다. 근연종인 클리메네돌고래도 물 위로 점프하며 회전하는 것으로 알려져 있지만, 긴부리돌고래만큼 자주 하지는 않습니다. 긴부리돌고래는 시속 20km로 헤엄칠 수 있습니다.
+</font><p /><font name="Gulim" size="10"> 긴부리돌고래는 중소형 어류와 오징어를 사냥합니다. 이는 열대점박이돌고래, 대서양점박이돌고래의 먹이와 같아서 먹이 경쟁이 벌어질 수 있습니다. 일부 긴부리돌고래 개체군은 낮에 사냥하는 대서양점박이돌고래 같은 경쟁 종을 피하기 위해 밤에 사냥을 합니다.
+</font><p /><font name="Gulim" size="10"> 새끼는 3년 간격으로 태어납니다. 약 10~11개월의 임신 기간을 거쳐 주로 봄이나 가을에 한 마리의 새끼를 낳습니다. 갓 태어난 새끼의 몸길이는 약 75cm이며, 약 11~19개월 동안 젖을 먹습니다. 암컷은 생후 4~6년, 수컷은 6~9년이 지나면 성적으로 성숙합니다.
+</font><p /><font name="Gulim" size="10"> 긴부리돌고래는 널리 분포하는 흔한 돌고래입니다. 그러나 1960년대와 1970년대에 태평양에서 참치 어업에 그물이 사용되면서 개체 수가 급감했습니다. 어부들이 수면 위로 숨을 쉬러 올라오는 돌고래를 보고 참치 어군의 위치를 파악해 그물을 치는 바람에 참치와 함께 어울려 헤엄치던 긴부리돌고래와 열대점박이돌고래가 대량으로 혼획되었기 때문입니다.
+</font><p /><font name="Gulim" size="10"> 지난 25년 동안 돌고래가 빠져나갈 수 있도록 개량된 그물이 개발되었고, 대부분 잠수부가 투입되어 그물에서 움직이지 못하는 돌고래를 구출하려 노력합니다. 그 결과 그물에 걸리는 돌고래 수가 크게 줄어 미국 어선 기준 긴부리돌고래 포획 수는 1973년 180,000마리에서 1993년 백여 마리 수준으로 감소했지만 여전히 일부가 혼획되고 있습니다. 1980년대 태평양에 서식하는 긴부리돌고래 개체 수는 약 150만 마리로 추정되었습니다.
 
  
   </font></cell>
   <p />
   <cell width="260" />
   <cell width="620"><font name="Gulim" size="10">
-   Information from: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">http://nl.wikipedia.org/wiki/Langsnuitdolfijn</font></color><font name="Gulim" size="10"> Made by Dennis1991! </font><br />
+   정보 출처: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">http://nl.wikipedia.org/wiki/Langsnuitdolfijn</font></color><font name="Gulim" size="10"> 제작: Dennis1991! </font><br />
   </cell>
  </text>
 </zoopedia_spinnerdolfijnden>

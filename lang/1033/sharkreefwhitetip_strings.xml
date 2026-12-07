@@ -9,7 +9,7 @@
             <b>백기흉상어</b>
          </color>
          <br/>
-         Click to select and place the Whitetip reef shark.
+         백기흉상어를 선택한 다음 배치합니다.
       </sharkreefwhitetip_ltt>
       <!--gift names-->
       <sharkreefwhitetip_Gift>백기흉상어 가방</sharkreefwhitetip_Gift>
@@ -19,11 +19,11 @@
          <color r="255" g="248" b="178">
             <b>백기흉상어 가방</b>
          </color>
-         <br/>Guests who like to see the Whitetip reef shark want to buy this souvenir.
+         <br/>백기흉상어를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </sharkreefwhitetip_Gift_ltt>
 </entityname>
 <zoopedia_sharkreefwhitetip>
- <entry>Shark, Whitetip reef</entry>
+ <entry>백기흉상어</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -48,26 +48,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Conservation Status:
+                     보존 상태:
                      <br/>
                         <color r="255" g="255" b="255">
-                      Low Risk
+                      비교적 양호
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Reef<br/></color>
+     <color r="255" g="255" b="255">암초<br/></color>
      <img src="ui/icon_biomes/icon_reef.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">Pacific and Indian Ocean<br/></color> 
+     <color r="255" g="255" b="255">태평양과 인도양<br/></color> 
      <img src="ui/icon_maplocations/reef_indian_pacific_oceans.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: Cartilaginous fishes <i>(Chondricthyes)</i><br/>Order: Ground sharks<i>(Carcharhiniformes)</i><br/>Family: Predator Sharks<i>(Carcharhinidae)</i><br/>Genus: <i>Triaenodon</i><br/>Species: <i>T. obesus</i>
+     <color r="255" g="255" b="255">강: 연골어류 <i>(Chondrichthyes)</i><br/>목: 흉상어목 <i>(Carcharhiniformes)</i><br/>과: 흉상어과 <i>(Carcharhinidae)</i><br/>속: <i>Triaenodon</i><br/>종: <i>T. obesus</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -82,9 +82,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun facts about the Whitetip reef shark</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">백기흉상어에 대한<br/>재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -94,39 +94,39 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">The Whitetip reef shark is not that important for commercial fishing, but it is for fun fishers.</color>
+     <color r="255" g="255" b="255">백기흉상어는 상업 어업에서는 크게 중요하지 않지만 스포츠 낚시 대상어로는 인기가 있습니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">The Whitetip reef shark is dangerous to humans: it can hurt humans.</color>
+     <color r="255" g="255" b="255">백기흉상어는 사람에게 위협이 될 수 있어 주의가 필요합니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>        
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">During the day it rests on sandy grounds of the reefs or in caves, where they gather. </color>
+     <color r="255" g="255" b="255">낮에는 산호초의 모래 바닥이나 동굴 안에 모여 휴식을 취합니다. </color>
        
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178">
-    In Challenge and Campaign mode the Whitetip reef shark will be available when your zoo has reached 0.5 stars. 
+    챌린지 또는 캠페인 게임에서 백기흉상어를 입양하려면 동물원 명성을 별 반 개까지 올려야 합니다. 
    </color>
-   <p/> The Whitetip reef shark (Triaenodon obesus) is a fish from the family of predator fish (Carcharhinidae), order ground sharks (Carcharhiniformes), that lives in the Pacific and Indian Ocean.
-<p/> The Whitetip reef shark can reach a length of 213 cm. and live for about 25 years. It has a streched form. The mouth is at the bottom of its head. It has no sideline, but it has 2 dorsal fins and no bottom fin. The point of the first dorsal fin and the caudal fin are white. The shark swims woth snake movements trough the water.
-<p/> The Whitetip reef shark is a salt water fish that lives in a tropical climate. This species can be found in seas, caves, waters with hard ground and coral reefs. The depth is about 1 to 330 m. under the surface. The shark hunts during the night. With its lean and snake like body, it can go into narrow spaces to find its prey. During the day it rests on sandy grounds of the reefs or in caves, where they gather.
-<p/> It feeds on fish, by hunting small fish (it is a predator fish)
-<p/>The Whitetip reef shark is not that important for commercial fishing, but it is for fun fishers. It can be seen in some aquaria. Ususally its a shy shark and is not interested in humans. But the Whitetip reef shark is dangerous to humans: it can hurt humans.
+   <p/> 백기흉상어(<i>Triaenodon obesus</i>)는 흉상어목(<i>Carcharhiniformes</i>) 흉상어과(<i>Carcharhinidae</i>)에 속하는 어류로 태평양과 인도양에 서식합니다.
+<p/> 백기흉상어는 몸길이가 최대 213cm까지 자라며 수명은 약 25년입니다. 가늘고 긴 체형을 지녔으며 입은 머리 아래쪽에 있습니다. 체측선이 없으며 등지느러미가 2개 있고 아래쪽 지느러미는 없습니다. 첫 번째 등지느러미와 꼬리지느러미 끝이 흰색을 띠며, 뱀처럼 몸을 구불거리며 물속을 헤엄칩니다.
+<p/> 백기흉상어는 열대 기후의 바다에 사는 해수어입니다. 해역, 해저 동굴, 단단한 암반 바닥, 산호초 등에서 서식하며 수심 약 1~330m 깊이에서 발견됩니다. 밤에 사냥을 하며 날씬하고 유연한 몸 덕분에 좁은 틈새로 들어가 먹이를 찾을 수 있습니다. 낮에는 산호초의 모래 바닥이나 동굴 속에 무리를 지어 쉬는 모습을 볼 수 있습니다.
+<p/> 포식성 어류로서 주로 작은 물고기를 사냥해 먹고 삽니다.
+<p/>백기흉상어는 상업적 어획 가치는 크지 않으나 스포츠 낚시에서는 대상으로 여겨지며 일부 수족관에서도 사육됩니다. 대개는 겁이 많아 사람에게 큰 관심을 보이지 않지만, 사람에게 상처를 입힐 수 있으므로 주의해야 합니다.
 
 
 </cell>
   <p/>
   <cell width="260"/>
   <cell width="620">
-   Information from: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Witpuntrifhaai</color>  Made by Dennis1991! <color r="0" g="0" b="0"></color>
+   정보 출처: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Witpuntrifhaai</color>  제작: Dennis1991! <color r="0" g="0" b="0"></color>
   </cell>
  </text>
 </zoopedia_sharkreefwhitetip>

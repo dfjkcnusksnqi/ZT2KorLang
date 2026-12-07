@@ -1,40 +1,40 @@
 <ZT2Strings>
 <entityname>
    <!--animal names-->
-      <humpba>인도태평양혹등고래</humpba>
-      <humpba_stt>인도태평양혹등고래</humpba_stt>
-      <humpba_lower>인도태평양혹등고래</humpba_lower>
+      <humpba>인도태평양혹등돌고래</humpba>
+      <humpba_stt>인도태평양혹등돌고래</humpba_stt>
+      <humpba_lower>인도태평양혹등돌고래</humpba_lower>
       <humpba_ltt>
          <color r="255" g="248" b="178">
-            <b>인도태평양혹등고래</b>
+            <b>인도태평양혹등돌고래</b>
          </color>
          <br/>
-         Click to select and place the Chinese white dolphin, The Chinese white dolphin lives in Southeast Asia.
+         인도태평양혹등돌고래를 선택한 다음 수조에 배치합니다. 인도태평양혹등돌고래는 동남아시아 연안에 서식합니다.
       </humpba_ltt>
 <!--egg names-->
-      <humpba_Egg>인도태평양혹등고래 알</humpba_Egg>
-      <humpba_Egg_stt>인도태평양혹등고래 알</humpba_Egg_stt>
-      <humpba_Egg_lower>인도태평양혹등고래 알</humpba_Egg_lower>
+      <humpba_Egg>인도태평양혹등돌고래 알</humpba_Egg>
+      <humpba_Egg_stt>인도태평양혹등돌고래 알</humpba_Egg_stt>
+      <humpba_Egg_lower>인도태평양혹등돌고래 알</humpba_Egg_lower>
       <humpba_Egg_ltt>
          <color r="255" g="248" b="178">
-            <b>인도태평양혹등고래 알</b>
+            <b>인도태평양혹등돌고래 알</b>
          </color>
          <br/>
-         Click on the icon to select the Chinese white dolphin egg. Move your mouse to place the Chinese white dolphin egg.
+         인도태평양혹등돌고래 알을 선택하려면 아이콘을 클릭하세요. 마우스를 옮긴 뒤 클릭하면 인도태평양혹등돌고래 알을 원하는 곳에 놓을 수 있습니다.
        </humpba_Egg_ltt>
       <!--gift names-->
-      <humpba_Gift>인도태평양혹등고래 인형</humpba_Gift>
-      <humpba_Gift_stt>인도태평양혹등고래 인형</humpba_Gift_stt>
-      <humpba_Gift_lower>인도태평양혹등고래 인형</humpba_Gift_lower>
+      <humpba_Gift>인도태평양혹등돌고래 인형</humpba_Gift>
+      <humpba_Gift_stt>인도태평양혹등돌고래 인형</humpba_Gift_stt>
+      <humpba_Gift_lower>인도태평양혹등돌고래 인형</humpba_Gift_lower>
       <humpba_Gift_ltt>
          <color r="255" g="248" b="178">
-            <b>인도태평양혹등고래 인형</b>
+            <b>인도태평양혹등돌고래 인형</b>
          </color>
-         <br/>Guests who like to see the Chinese white dolphin want to buy this souvenir.
+         <br/>인도태평양혹등돌고래를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </humpba_Gift_ltt>
 </entityname>
 <zoopedia_humpba>
- <entry>Dolphin, Chinese white</entry>
+ <entry>인도태평양혹등돌고래</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -59,26 +59,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Conservation Status:
+                     보존 상태:
                      <br/>
                         <color r="255" g="255" b="0">
-                      Vulnerable
+                      취약
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Coast<br/></color>
+     <color r="255" g="255" b="255">연안<br/></color>
      <img src="ui/icon_biomes/icon_coastal.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">Asia<br/></color> 
+     <color r="255" g="255" b="255">아시아<br/></color> 
      <img src="ui/icon_maplocations/Rainforest_Asia_SouthEast.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: Mammals <i>(Mammalia)</i><br/>Order: Whales and Dolphins. <i>(Cetacea)</i><br/>Family: Dolphins <i>(Delphinidae)</i><br/>Genus: <i>Sousa</i><br/>Species: <i>S. chinensis</i>
+     <color r="255" g="255" b="255">강: 포유류 <i>(Mammalia)</i><br/>목: 고래목 <i>(Cetacea)</i><br/>과: 돌고래과 <i>(Delphinidae)</i><br/>속: <i>Sousa</i><br/>종: <i>S. chinensis</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -93,9 +93,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun facts about the Chinese white dolphin</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">인도태평양혹등돌고래에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -105,41 +105,34 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">The Chinese white dolphin is an important attraction for tourists in Hongkong, there are excursions to see the pink dolphin.</color>
+     <color r="255" g="255" b="255">중국흰돌고래라고도 불리는 인도태평양혹등돌고래는 홍콩에서 중요한 관광 자원으로, 분홍색 돌고래를 관찰하는 생태 투어가 운영됩니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">This species can live in brackish water and is seen regularly around estuary and other river mouths and is mangroveswamps.</color>
+     <color r="255" g="255" b="255">기수역에서도 살 수 있어 하구와 강 어귀, 맹그로브 늪지 주변에서 자주 관찰됩니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Males can grow up about 3.20 m and females about 2 to 2.40 m. The bodyweight is about 85 kg.</color>     
+     <color r="255" g="255" b="255">수컷은 약 3.2 m, 암컷은 약 2~2.4 m까지 자라며 몸무게는 약 85 kg입니다.</color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
-   <color r="255" g="248" b="178"> In Challenge and Campaign mode the Chinese white dolphin will be available when your zoo has reached 3 stars.
+   <color r="255" g="248" b="178"> 챌린지 또는 캠페인 게임에서 인도태평양혹등돌고래를 입양하려면 동물원 명성이 별 3개에 도달해야 합니다.
    </color>
-   <p/> The Chinese white dolphin or Indo-Pacific Humpback dolphin (Sousa chinensis)is a dolphin species that lives in the Indian and western Pacific Ocean. It is related to the Sousa teuszii, a dolphin that lives in the Atlantic Ocean of West Afirca. Probably the population from the western Indian Ocean is a seperate species, Sousa plumbea. The island Sumatra is the seperation of S. chinensis and S. plumbea.
-
-<p/> The Chinese white dolphin is a big, torpedoshaped dolphin. It has a light grey to white coloured back, and is lighter on the belly. Many dolphins are totally white of pinkish coloured. Adults can have yellow, pink, grey or brwon spots. The dorsal fin is small and triangular and is placed in the middle of the back. Young animals have a sickle shaped dorsal fin and adults have a more rounded shaped dorsal fin. The flippers are also rounded shaped. The mouth is long and lean and has about 120 teeth. On the forehead is a light melon. Animals who live west from Sumatra have a fatty bump behind their dorsal fin, animals who live east and southern from Sumatra do not have a fatty bump, but their dorsal fin is much higher. Males can grow up about 3.20 m and females about 2 to 2.40 m. The bodyweight is about 85 kg. 
-
-<p/> The Chinese white dolphin lives in temperate and tropic waters of the Indian Ocean and western Pacific Ocean and the red Sea and Southern Chinese sea. It lives in shallow coastal waters of southern and eastern Africa, to Arabia and India to the Pacific coast of China, Indonesia, the Philippines and Northern Australia. This species can live in brackish water and is seen regularly around estuary and other river mouths and is mangroveswamps. Sometimes it swims to a river like the Yangtze River.
-
-<p/> The Chinese white dolphin eats shoalfish like, Mullet fish and ray-finned fish, but also shellfish and mollusks. While hunting it uses echoloaction. This dolphin lives in small tight groups of maximum 20 animals. Bottlenose dolphins, Spinner dolphins and Indian Harbour Porpoises area seen with the Chinese white dolphin. Sometimes it hunts with these other dolphins. While they are swimming they put there nose of there head out the water, then it comes partially out the water and after that they disappear. A calf is about 1.10 m.
-
-<p/> The Chinese white dolphin is an important attraction for tourists in Hongkong, there are excursions to see the pink dolphin. The habitat of this dolphin was in the mid 90s in danger, due to the building of an airport.
-
- 
-  </cell>
+   <p/>중국흰돌고래라고도 불리는 인도태평양혹등돌고래(Sousa chinensis)는 인도양과 서태평양에 서식하는 돌고래입니다. 서아프리카 대서양 연안에 사는 대서양혹등돌고래(Sousa teuszii)와 가까운 친척이며, 서인도양 개체군은 별도의 종인 인도양혹등돌고래(Sousa plumbea)로 분류되기도 합니다. 수마트라섬이 두 종의 분포 경계 역할을 합니다.
+<p/>몸집이 크고 어뢰 모양의 체형을 지녔습니다. 등은 연한 회색에서 흰색을 띠며 배쪽은 더 밝습니다. 온몸이 흰색이거나 분홍빛을 띠는 개체가 많고, 성체에는 노란색, 분홍색, 회색 또는 갈색 반점이 나타날 수 있습니다. 작고 삼각형 모양인 등지느러미는 등 한가운데에 자리하며, 어린 개체는 낫 모양이지만 성체가 되면 끝이 둥글어집니다. 가슴지느러미 끝도 둥근 편입니다. 주둥이는 길고 가늘며 약 120개의 이빨이 있고, 이마에는 둥근 멜론 기관이 살짝 솟아 있습니다. 수마트라섬 서쪽 개체군은 등지느러미 뒤에 지방 혹이 있는 반면, 동쪽과 남쪽 개체군은 혹이 없는 대신 등지느러미가 훨씬 높습니다. 수컷은 약 3.2 m, 암컷은 2~2.4 m까지 자라며 체중은 약 85 kg입니다.
+<p/>인도양과 서태평양의 온대 및 열대 해역은 물론 홍해와 남중국해에도 서식합니다. 아프리카 남부와 동부 연안에서 아라비아와 인도를 거쳐 중국 태평양 연안, 인도네시아, 필리핀, 오스트레일리아 북부의 얕은 연안 해역에 분포합니다. 기수역에서도 살 수 있어 하구와 맹그로브 늪지 주변에서 자주 보이며, 때로는 양쯔강 같은 큰 강을 거슬러 올라가기도 합니다.
+<p/>숭어나 조기어류처럼 무리를 짓는 물고기와 갑각류, 연체동물을 먹으며 사냥할 때는 반향정위를 사용합니다. 최대 20마리 정도의 조밀한 작은 무리를 이루어 생활하고, 병코돌고래나 긴부리돌고래, 상괭이와 함께 지내거나 때때로 함께 사냥하기도 합니다. 헤엄칠 때 주둥이와 머리를 수면 위로 내민 뒤 몸의 일부를 드러내고 다시 물속으로 사라집니다. 새끼의 몸길이는 약 1.1 m입니다.
+<p/>인도태평양혹등돌고래는 홍콩에서 중요한 관광 명물로 사랑받으며 분홍색 돌고래를 관찰하는 투어가 운영되고 있습니다. 1990년대 중반에는 공항 건설로 서식지가 위협받기도 했습니다.</cell>
   <p/>
   <cell width="260"/>
   <cell width="620">
-   Information from: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Chinese_witte_dolfijn</color> Made by Dennis1991! <br/>
+   정보 출처: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Chinese_witte_dolfijn</color> 제작: Dennis1991 <br/>
   </cell>
  </text>
 </zoopedia_humpba>

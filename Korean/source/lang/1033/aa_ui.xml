@@ -64,14 +64,18 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="buyinfo:brush_size_format">
-         <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="255" b="255">%text%%
-            </color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+          <b>%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="buyinfo:biome_format">
-         <font name="Gulim" size="10" shadowa="192">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowa="192">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="buyinfo:biome_label">
          <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="164">
             <color r="255" g="248" b="178">
@@ -99,15 +103,19 @@
       <LOC_STRING _locID="buyinfo:gender_male_people_stt">남성</LOC_STRING>
       <LOC_STRING _locID="buyinfo:gender_female_people_stt">여성</LOC_STRING>
       <LOC_STRING _locID="buyinfo:posformat">
-         <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="0" g="255" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="0" g="255" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="buyinfo:buypanelposformat">
-         <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="0" g="255" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="0" g="255" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="buyinfo:items_sold_label">
          <font name="Gulim" size="10">
             판매 물품
@@ -132,7 +140,7 @@
          <color r="255" g="248" b="178">
             사육사 조언
          </color>
-         <br>동물, 식물, 먹이, 장난감에 대한 사육사의 조언 등을 얻을 수 있습니다.</br>
+         <br>이 동물에게 알맞은 식물, 먹이, 장난감에 대한 사육사의 조언을 얻을 수 있습니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="buyinfo:upkeep_label">
          <font name="Gulim" size="10">
@@ -150,7 +158,7 @@
          <color r="255" g="248" b="178">
             서식 환경 분류
          </color>
-         <br>각각의 서식 환경에 해당하는 서식 환경 브러시를 적용합니다.</br>
+         <br>각각의 서식 환경에 해당하는 서식 환경 브러시 옵션을 분류하여 표시합니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="buyareafilter:terrain_objects_filter_button_stt">개체 분류</LOC_STRING>
       <LOC_STRING _locID="buyareafilter:terrain_objects_filter_button_ltt">
@@ -193,7 +201,7 @@
          </color>
          <br>전체 지도로 전환합니다. 전체 지도를 이용하면 원하는 지점으로 즉시 이동할 수 있습니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Tab)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 탭)</color>
       </LOC_STRING>
       <LOC_STRING _locID="cameraset:buildingcameramode_stt">평면도 보기 전환</LOC_STRING>
       <LOC_STRING _locID="cameraset:buildingcameramode_ltt">
@@ -250,7 +258,7 @@
          <color r="255" g="248" b="178">
             게임 끝내기
          </color>
-         <br>게임을 끝내고 Windows로 돌아갑니다.</br>
+         <br>게임을 끝내고 윈도우로 돌아갑니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="confirm:delete_pic">
          <font name="Gulim" size="20" image="ui\font\color_mainmenu.tga">
@@ -305,8 +313,10 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="confirm:prompt">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="64">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="14" shadowx="-1" shadowy="1" shadowa="64">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="confirm:new_profile_cancel_button_ltt">
          <color r="255" g="248" b="178">
             새 프로필 만들기 취소
@@ -434,11 +444,13 @@
       </LOC_STRING>
       <LOC_STRING _locID="confirm:sell_selected_item">%s을(를) 판매하시겠습니까?</LOC_STRING>
       <LOC_STRING _locID="confirm:sell_selected_item_format">
-         <font name="Gulim" size="20" image="ui\font\color_mainmenu.tga">
-            <color r="255" g="197" b="78">
-               <br />%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="20" image="ui\font\color_mainmenu.tga">
+        <color r="255" g="197" b="78">
+          <br />
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="confirm:refundformat">
          <font name="Gulim" size="20" image="ui\font\color_mainmenu.tga">
             <color r="255" g="255" b="255">
@@ -624,13 +636,15 @@
          <br>이 대화 상자를 닫습니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="confirm:graphic_settings_confirmation_format">
-         <font name="Gulim" size="18" image="ui\font\color_mainmenu.tga">
-            <color r="255" g="197" b="78">
-               <text>%text%</text>
-            </color>
-         </font>
-      </LOC_STRING>
-      <LOC_STRING _locID="confirm:graphic_settings_confirmation_label">새 그래픽 설정을 적용하시겠습니까? %s초 안에 원래대로 돌아갑니다.</LOC_STRING>
+      <font name="Gulim" size="18" image="ui\font\color_mainmenu.tga">
+        <color r="255" g="197" b="78">
+          <text>
+            <b>%text%</b>
+          </text>
+        </color>
+      </font>
+    </LOC_STRING>
+      <LOC_STRING _locID="confirm:graphic_settings_confirmation_label">새 그래픽 설정을 적용하시겠습니까? %s초 뒤에 원래 설정으로 돌아갑니다.</LOC_STRING>
       <LOC_STRING _locID="confirm:graphic_settings_confirmation_ok_button_stt">설정 적용</LOC_STRING>
       <LOC_STRING _locID="confirm:graphic_settings_confirmation_ok_button_ltt">
          <color r="255" g="248" b="178">
@@ -765,22 +779,22 @@
          <font name="Gulim" size="18" image="ui\font\color_mainmenu.tga">
             <color r="255" g="197" b="78">
                <text>
-                  공연의 변경 사항을 적용하지 않고 진행하시겠습니까?
+                  이 공연의 변경 사항을 버리시겠습니까?
                </text>
             </color>
          </font>
       </LOC_STRING>
-      <LOC_STRING _locID="confirm:cancel_edit_show_confirmation_ok_button_stt">변경 사항 적용하지 않고 계속하기</LOC_STRING>
+      <LOC_STRING _locID="confirm:cancel_edit_show_confirmation_ok_button_stt">변경 사항 버리고 계속하기</LOC_STRING>
       <LOC_STRING _locID="confirm:cancel_edit_show_confirmation_ok_button_ltt">
          <color r="255" g="248" b="178">
-            변경 사항 적용하지 않고 계속하기
+            변경 사항 버리고 계속하기
          </color>
-         <br>공연 편집 창을 닫고 모든 변경 사항을 적용하지 않습니다.</br>
+         <br>공연 편집 창을 닫고 모든 변경 사항을 버립니다.</br>
       </LOC_STRING>
-      <LOC_STRING _locID="confirm:cancel_edit_show_confirmation_close_button_stt">취소하고 변경 사항 적용하기</LOC_STRING>
+      <LOC_STRING _locID="confirm:cancel_edit_show_confirmation_close_button_stt">취소하고 변경 사항 유지하기</LOC_STRING>
       <LOC_STRING _locID="confirm:cancel_edit_show_confirmation_close_button_ltt">
          <color r="255" g="248" b="178">
-            변경 사항 적용하고 계속하기
+            변경 사항 유지하고 계속하기
          </color>
          <br>공연 편집을 계속하려면 클릭하세요.</br>
       </LOC_STRING>
@@ -1065,7 +1079,7 @@
          <color r="255" g="248" b="178">
             활동과 욕구
          </color>
-         <br>현재 관람객의 활동을 통해 관람객이 무엇을 원하는지 확인합니다.</br>
+         <br>현재 관람객의 활동과 기본 욕구를 확인합니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:guest_needs_label">
          <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
@@ -1227,7 +1241,7 @@
          <color r="255" g="248" b="178">
             건물 색 변경
          </color>
-         <br>건물의 색을 변경합니다.</br>
+         <br>건물 장식 부분의 색을 변경합니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:building_income_last_stt">지난달 수입</LOC_STRING>
       <LOC_STRING _locID="entityinfo:building_income_last_ltt">
@@ -1356,25 +1370,33 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:altposformat">
-         <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="0" g="255" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="0" g="255" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:altnegformat">
-         <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="0" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="0" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:posformat">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="0" g="255" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="0" g="255" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:negformat">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="0" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="0" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:staff_salary_label">
          <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
             <color r="255" g="248" b="178">
@@ -1397,10 +1419,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:staff_month_salary">
-         <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:staff_thoughts_label">
          <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
             <color r="255" g="255" b="255">
@@ -1455,7 +1479,7 @@
          <color r="255" g="248" b="178">
             새 담당 구역 추가
          </color>
-         <br>우리를 지정하고 동물을 담당할 사육사를 배정합니다. 이 기능을 사용하면 관람객들에게 인기가 높은 동물을 잘 돌볼 수 있습니다.</br>
+         <br>이 사육사가 담당할 우리를 지정합니다. 이 기능을 사용하면 관람객들에게 인기가 높은 동물을 잘 돌볼 수 있습니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:remove_assignment_stt">담당 구역 제거</LOC_STRING>
       <LOC_STRING _locID="entityinfo:remove_assignment_ltt">
@@ -1522,10 +1546,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:staff_assignment">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="128">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="128">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:quantity_label">
          <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="128">
             <color r="255" g="248" b="178">
@@ -1543,7 +1569,7 @@
       <LOC_STRING _locID="entityinfo:donation_education_quantity_label">
          <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
             <color r="255" g="248" b="178">
-               교육 관련 기부 횟수
+               교육 관련 기부자 수
             </color>
          </font>
       </LOC_STRING>
@@ -1555,22 +1581,26 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:donation_education_income">
-         <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
-            <color r="0" g="255" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
+        <color r="0" g="255" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:donation_label">
          <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
             <color r="255" g="248" b="178">
-               전체 기부 횟수
+               전체 기부자 수
             </color>
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:donation_quantity">
-         <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:donation_income_label">
          <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
             <color r="255" g="248" b="178">
@@ -1579,10 +1609,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:donation_income">
-         <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
-            <color r="0" g="255" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
+        <color r="0" g="255" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:donation_species_label">
          <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
             <color r="255" g="248" b="178">
@@ -1626,24 +1658,34 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:thought_format">
-         <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:month_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="64">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="64">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:poscursorformat">
-         <font name="Gulim" size="16" shadowx="0" shadowy="0" shadowa="255">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="16" shadowx="0" shadowy="0" shadowa="255">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:negcursorformat">
-         <font name="Gulim" size="16" shadowx="0" shadowy="0" shadowa="255">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="16" shadowx="0" shadowy="0" shadowa="255">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:species_label">
-         <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:male_stt">수컷</LOC_STRING>
       <LOC_STRING _locID="entityinfo:male_ltt">
          <color r="255" g="248" b="178">
@@ -1730,10 +1772,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:text_format">
-         <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:station_upkeep_label">
          <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="64">
             <color r="255" g="248" b="178">
@@ -1798,15 +1842,19 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:transportation_capacity_number_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="64">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="64">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:transportation_format">
-         <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="64">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="64">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:total_capacity_label">
          <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="64">
             <color r="255" g="248" b="178">
@@ -1856,12 +1904,12 @@
          </color>
          <br>차량 운행 현황을 봅니다.</br>
       </LOC_STRING>
-      <LOC_STRING _locID="entityinfo:vehicle_track_button_stt">지프 찾기</LOC_STRING>
+      <LOC_STRING _locID="entityinfo:vehicle_track_button_stt">차량 찾기</LOC_STRING>
       <LOC_STRING _locID="entityinfo:vehicle_track_button_ltt">
          <color r="255" g="248" b="178">
-            지프 찾기
+            차량 찾기
          </color>
-         <br>선택한 지프가 어디에 있는지 찾습니다.</br>
+         <br>선택한 차량이 어디에 있는지 찾습니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:vehicle_ride_in_button_stt">차량 탑승</LOC_STRING>
       <LOC_STRING _locID="entityinfo:vehicle_ride_in_button_ltt">
@@ -2080,8 +2128,10 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:filter_show_format">
-         <font name="Gulim" size="9" shadowx="-1" shadowy="1">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="9" shadowx="-1" shadowy="1">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="entityinfo:show_upkeep_label">
          <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="64">
             <color r="255" g="248" b="178">
@@ -2120,7 +2170,7 @@
       <LOC_STRING _locID="entityinfo:current_show_score_label">
          <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="64">
             <color r="255" g="248" b="178">
-               공연 명성
+               공연 점수
             </color>
          </font>
       </LOC_STRING>
@@ -2530,8 +2580,10 @@
          <font name="Gulim" size="12">커서를 사용하려면 마우스 오른쪽 단추를 클릭하세요.</font>
       </LOC_STRING>
       <LOC_STRING _locID="guestthoughtformat:thought_format">
-         <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="32">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="32">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="loadgame:sttformat">
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
@@ -2572,11 +2624,15 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="loadgame:filename">
-         <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="loadgame:prompt">
-         <font name="Gulim" size="10">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="loadgame:cancel">
          <font name="Gulim" size="14">
             취소
@@ -2594,10 +2650,12 @@
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
       <LOC_STRING _locID="mainmenu:nameformat">
-         <font name="Gulim" size="15" image="ui\font\color_mainmenu.tga">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="15" image="ui\font\color_mainmenu.tga">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="mainmenu:playchallenge_name">챌린지 게임하기</LOC_STRING>
       <LOC_STRING _locID="mainmenu:playchallenge_ltt">
          <color r="255" g="248" b="178">
@@ -2676,8 +2734,10 @@
          <br>새 프로필을 만듭니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="mainmenu:profile_name">
-         <font name="Gulim" size="12">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="12">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="mainmenu:profile_label">
          <font name="Gulim" size="15" image="ui\font\color_mainmenu.tga">
             <color r="255" g="248" b="178">
@@ -2726,18 +2786,18 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="mainmenu:legalcopy1">
-         <font name="Gulim" size="10" shadowx="0" shadowy="0">
-            (c) &amp; (p) 2006 Microsoft Corporation. All rights reserved.
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="0" shadowy="0">
+        <b>© &amp; (p) 2006 마이크로소프트 코퍼레이션. 모든 권리를 보유합니다.</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="mainmenu:legalcopy2">
          <font name="Gulim" size="10" shadowx="0" shadowy="0">
-            본 제품은 Microsoft Corporation을 위하여 Blue Fang Games®가 개발하였습니다.
+            본 제품은 마이크로소프트 코퍼레이션을 위하여 블루 팽 게임즈®가 개발하였습니다.
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="mainmenu:legalcopy3">
          <font name="Gulim" size="10" shadowx="0" shadowy="0">
-            이 프로그램은 대한민국 및 국제 저작권법의 보호를 받습니다.
+            이 프로그램은 미국 및 국제 저작권법의 보호를 받습니다.
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="mainmenu:legalcopy4">
@@ -2813,14 +2873,20 @@
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
       <LOC_STRING _locID="messages:normal_format">
-         <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="32">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="32">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="messages:good_format">
-         <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="32">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="32">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="messages:bad_format">
-         <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="32">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="32">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="messages:open_queue_button_stt">메시지 대기열</LOC_STRING>
       <LOC_STRING _locID="messages:open_queue_button_ltt">
          <color r="255" g="248" b="178">
@@ -2837,12 +2903,12 @@
       <LOC_STRING _locID="messages:unresearched">%s을(를) 연구해야 합니다.</LOC_STRING>
       <LOC_STRING _locID="messages:invalid_for_crossinggate">%s을(를) 도로의 직선 부분에 설치하세요.</LOC_STRING>
       <LOC_STRING _locID="messages:no_elevated_tile">%s은(는) 다리 위에 설치할 수 없습니다.</LOC_STRING>
-      <LOC_STRING _locID="messages:no_empty_elevated_tile">위쪽이 걸려서 %s을(를) 설치할 수 없습니다.</LOC_STRING>
+      <LOC_STRING _locID="messages:no_empty_elevated_tile">%s이(가) 밖으로 돌출되도록 설치할 수 없습니다.</LOC_STRING>
       <LOC_STRING _locID="messages:no_ramp">%s은(는) 비탈길에 설치할 수 없습니다.</LOC_STRING>
       <LOC_STRING _locID="messages:no_headroom">위쪽 공간이 부족하여 %s을(를) 설치할 수 없습니다.</LOC_STRING>
       <LOC_STRING _locID="messages:no_placement_in_protected_area">%s을(를) 보호 구역에 놓을 수 없습니다.</LOC_STRING>
       <LOC_STRING _locID="messages:no_headroom_path">위쪽 공간이 부족하여 다리를 놓을 수 없습니다.</LOC_STRING>
-      <LOC_STRING _locID="messages:placement_on_shore_only">%s은(는) 해변에만 놓을 수 있습니다.</LOC_STRING>
+      <LOC_STRING _locID="messages:placement_on_shore_only">%s은(는) 물가에만 놓을 수 있습니다.</LOC_STRING>
       <LOC_STRING _locID="messages:placement_adjacent_to_tank_wall">%s은(는) 완성된 수조의 벽 옆에만 놓을 수 있습니다.</LOC_STRING>
       <LOC_STRING _locID="messages:no_placement_in_tank">%s은(는) 수조에 놓을 수 없습니다.</LOC_STRING>
       <LOC_STRING _locID="messages:no_placement_in_show_tank">%s은(는) 공연 수조에 놓을 수 없습니다.</LOC_STRING>
@@ -2869,10 +2935,12 @@
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
       <LOC_STRING _locID="multilist:num_format">
-         <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="multilist:animal_number_label">
          <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
             <color r="255" g="248" b="178">
@@ -2895,10 +2963,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="multilist:sort_label_format">
-         <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="multilist:animal_name_label">
          <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
             <color r="255" g="248" b="178">
@@ -3364,8 +3434,10 @@
       </LOC_STRING>
       <LOC_STRING _locID="options:windowed_screen_button_stt">창 모드</LOC_STRING>
       <LOC_STRING _locID="options:audio_rez_display_font">
-         <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="options:on">
          <font name="Gulim" size="10">
             켜기
@@ -3464,7 +3536,7 @@
       </LOC_STRING>
       <LOC_STRING _locID="options:viewdistance">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
-            거리 보기
+            시야 거리
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="options:overheadcameradistance">
@@ -3504,7 +3576,7 @@
       </LOC_STRING>
       <LOC_STRING _locID="options:speculareffects">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
-            렌즈 효과 세부 표현
+            반사광 효과 세부 표현
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="options:fontshadows">
@@ -3520,12 +3592,12 @@
       <LOC_STRING _locID="options:back">
          <font name="Gulim" size="14">끝내기</font>
       </LOC_STRING>
-      <LOC_STRING _locID="options:exit_dowload_button_stt">다운로드 끝내기</LOC_STRING>
+      <LOC_STRING _locID="options:exit_dowload_button_stt">다운로드 화면 끝내기</LOC_STRING>
       <LOC_STRING _locID="options:exit_dowload_button_ltt">
          <color r="255" g="248" b="178">
-            다운로드 끝내기
+            다운로드 화면 끝내기
          </color>
-         <br>다운로드를 끝내고 게임으로 돌아갑니다.</br>
+         <br>다운로드 화면을 닫고 게임으로 돌아갑니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="options:apply">
          <font name="Gulim" size="14">적용</font>
@@ -3542,7 +3614,7 @@
          <color r="255" g="248" b="178">
             옵션 끝내기
          </color>
-         <br>변경 사항을 적용하지 않고 주 메뉴로 돌아갑니다.</br>
+         <br>변경 사항을 적용하지 않고 게임 옵션 화면을 닫습니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="options:videoresolution">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
@@ -3550,20 +3622,20 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="options:highres">
-         <font name="Gulim" size="10">
-            1280X1024
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10">
+        <b>1280X1024</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="options:mediumres">
-         <font name="Gulim" size="10">
-            1024x768
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10">
+        <b>1024x768</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="options:lowres">
-         <font name="Gulim" size="10">
-            800x600
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10">
+        <b>800x600</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="options:soundoptions">
          <font name="Gulim" size="16" image="ui\font\color_mainmenu.tga">
             <color r="255" g="248" b="178">
@@ -3614,8 +3686,10 @@
       </LOC_STRING>
       <LOC_STRING _locID="options:music_audio_thumb_button_stt">음악 볼륨 조절</LOC_STRING>
       <LOC_STRING _locID="options:number">
-         <font name="Gulim" size="10">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="options:audioboardsettingtext">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
             사운드 카드
@@ -3732,62 +3806,62 @@
       <LOC_STRING _locID="options:soundmode_8bit_stt">8비트 모드</LOC_STRING>
       <LOC_STRING _locID="options:twodvolume">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
-            2D SFX 볼륨
+            2차원 효과음 볼륨
          </font>
       </LOC_STRING>
-      <LOC_STRING _locID="options:twod_audio_lower_button_stt">2D SFX 볼륨 감소</LOC_STRING>
+      <LOC_STRING _locID="options:twod_audio_lower_button_stt">2차원 효과음 볼륨 감소</LOC_STRING>
       <LOC_STRING _locID="options:twod_audio_lower_button_ltt">
          <color r="255" g="248" b="178">
-            2D SFX 볼륨 감소
+            2차원 효과음 볼륨 감소
          </color>
-         <br>환경 사운드 효과 및 음악을 포함한 2D SFX 볼륨을 줄입니다.</br>
+         <br>환경 효과음과 음악을 포함한 2차원 효과음 볼륨을 줄입니다.</br>
       </LOC_STRING>
-      <LOC_STRING _locID="options:twod_audio_higher_button_stt">2D SFX 볼륨 증가</LOC_STRING>
+      <LOC_STRING _locID="options:twod_audio_higher_button_stt">2차원 효과음 볼륨 증가</LOC_STRING>
       <LOC_STRING _locID="options:twod_audio_higher_button_ltt">
          <color r="255" g="248" b="178">
-            2D SFX 볼륨 증가
+            2차원 효과음 볼륨 증가
          </color>
-         <br>환경 사운드 효과 및 음악을 포함한 2D SFX 전체 볼륨을 높입니다.</br>
+         <br>환경 효과음과 음악을 포함한 2차원 효과음 전체 볼륨을 높입니다.</br>
       </LOC_STRING>
-      <LOC_STRING _locID="options:twod_audio_thumb_button_stt">2D SFX 볼륨 조절</LOC_STRING>
+      <LOC_STRING _locID="options:twod_audio_thumb_button_stt">2차원 효과음 볼륨 조절</LOC_STRING>
       <LOC_STRING _locID="options:twod_audio_thumb_button_ltt">
          <color r="255" g="248" b="178">
-            2D SFX 볼륨 조절
+            2차원 효과음 볼륨 조절
          </color>
-         <br>환경 사운드 효과 및 음악을 포함한 2D SFX 볼륨을 조절하려면 이 막대를 움직이세요.</br>
+         <br>환경 효과음과 음악을 포함한 2차원 효과음 볼륨을 조절하려면 이 막대를 움직이세요.</br>
       </LOC_STRING>
       <LOC_STRING _locID="options:threedvolume">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
-            3D SFX 볼륨
+            3차원 효과음 볼륨
          </font>
       </LOC_STRING>
-      <LOC_STRING _locID="options:threed_audio_higher_button_stt">3D SFX 볼륨 증가</LOC_STRING>
+      <LOC_STRING _locID="options:threed_audio_higher_button_stt">3차원 효과음 볼륨 증가</LOC_STRING>
       <LOC_STRING _locID="options:threed_audio_higher_button_ltt">
          <color r="255" g="248" b="178">
-            3D SFX 볼륨 증가
+            3차원 효과음 볼륨 증가
          </color>
-         <br>환경 사운드 효과를 포함한 3D SFX 전체 볼륨을 높입니다.</br>
+         <br>환경 효과음을 포함한 3차원 효과음 전체 볼륨을 높입니다.</br>
       </LOC_STRING>
-      <LOC_STRING _locID="options:threed_audio_lower_button_stt">3D SFX 볼륨 감소</LOC_STRING>
+      <LOC_STRING _locID="options:threed_audio_lower_button_stt">3차원 효과음 볼륨 감소</LOC_STRING>
       <LOC_STRING _locID="options:threed_audio_lower_button_ltt">
          <color r="255" g="248" b="178">
-            3D SFX 볼륨 감소
+            3차원 효과음 볼륨 감소
          </color>
-         <br>환경 사운드 효과 등 3D SFX 볼륨을 줄입니다.</br>
+         <br>환경 효과음 등 3차원 효과음 볼륨을 줄입니다.</br>
       </LOC_STRING>
-      <LOC_STRING _locID="options:threed_audio_thumb_button_stt">3D SFX 볼륨 조절</LOC_STRING>
+      <LOC_STRING _locID="options:threed_audio_thumb_button_stt">3차원 효과음 볼륨 조절</LOC_STRING>
       <LOC_STRING _locID="options:threed_audio_thumb_button_ltt">
          <color r="255" g="248" b="178">
-            3D SFX 볼륨 조절
+            3차원 효과음 볼륨 조절
          </color>
-         <br>환경 사운드 효과를 포함한 3D SFX 볼륨을 조절하려면 이 막대를 움직이세요.</br>
+         <br>환경 효과음을 포함한 3차원 효과음 볼륨을 조절하려면 이 막대를 움직이세요.</br>
       </LOC_STRING>
       <LOC_STRING _locID="options:shaderdetail">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
-            그림자 표현 화질
+            셰이더 표현 화질
          </font>
       </LOC_STRING>
-      <LOC_STRING _locID="options:download_cancel_button_stt">다운로드</LOC_STRING>
+      <LOC_STRING _locID="options:download_cancel_button_stt">다운로드/취소</LOC_STRING>
       <LOC_STRING _locID="options:download_cancel_button_ltt">
          <color r="255" g="248" b="178">
             다운로드
@@ -3912,7 +3986,7 @@
          <color r="255" g="248" b="178">
             고객 의견 옵션 설정
          </color>
-         <br>Microsoft 사용자 환경 개선 프로그램의 참여 여부를 정합니다.</br>
+         <br>마이크로소프트 사용자 환경 개선 프로그램의 참여 여부를 정합니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="photoalbum:filmcount">
          <font name="Gulim" size="12">%text%</font>
@@ -3929,10 +4003,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="photoalbum:album_name_label">
-         <font name="Gulim" size="12">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="12">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="photoalbum:film_label">
          <font name="Gulim" size="12">
             <color r="255" g="248" b="178">
@@ -3941,8 +4017,10 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="photoalbum:pagenumber">
-         <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="photoalbum:album_selecter_button_stt">앨범 선택</LOC_STRING>
       <LOC_STRING _locID="photoalbum:album_selecter_button_ltt">
          <color r="255" g="248" b="178">
@@ -3990,7 +4068,7 @@
          <color r="255" g="248" b="178">
             선택한 사진 이동
          </color>
-         <br>선택한 사진을 이동시킵니다.</br>
+         <br>선택한 사진을 현재 앨범으로 옮깁니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="photoalbum:save_html_button_stt">앨범을 HTML 파일로 내보내기</LOC_STRING>
       <LOC_STRING _locID="photoalbum:save_html_button_ltt">
@@ -4029,8 +4107,10 @@
       </LOC_STRING>
       <LOC_STRING _locID="photoalbum:myphotoalbum">내 앨범</LOC_STRING>
       <LOC_STRING _locID="photoalbum:prompt">
-         <font name="Gulim" size="16" shadowx="1" shadowy="1" shadowa="64">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="16" shadowx="1" shadowy="1" shadowa="64">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="photoalbum:photo_safari_label">
          <font name="Gulim" size="16" image="ui\font\color_mainmenu.tga">
             <color r="255" g="248" b="178">
@@ -4101,13 +4181,17 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="photochal:intro_text_format">
-         <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="128">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="128">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="photochal:choice_text_format">
-         <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="128">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="128">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="photochal:accept_button_stt">챌린지 수락</LOC_STRING>
       <LOC_STRING _locID="photochal:accept_button_ltt">
          <color r="255" g="248" b="178">
@@ -4235,10 +4319,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="photochal:tutorial_heading_label">
-         <font name="Gulim" size="18">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="18">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="photochal:tutorial_menu_label">
          <font name="Gulim" size="18" image="ui\font\color_mainmenu.tga">
             <color r="255" g="248" b="178">
@@ -4254,11 +4340,15 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="photom:number">
-         <font name="Gulim" size="12">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="12">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="photom:counter">
-         <font name="Gulim" size="12">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="12">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="photom:spacebarmessage">
          <font name="Gulim" size="12">
             사진을 찍으려면 스페이스바를 누르세요.
@@ -4271,10 +4361,10 @@
          </color>
          <br>주피디아를 열고 사진 찍기에 대한 정보를 봅니다.</br>
       </LOC_STRING>
-      <LOC_STRING _locID="photom:help_button_stt">닫으려면 클릭합니다.</LOC_STRING>
+      <LOC_STRING _locID="photom:help_button_stt">닫으려면 클릭하세요.</LOC_STRING>
       <LOC_STRING _locID="photom:help_button_ltt">
          <color r="255" g="248" b="178">
-            닫으려면 클릭합니다.
+            닫으려면 클릭하세요.
          </color>
          <br>도움말 화면을 닫습니다.</br>
       </LOC_STRING>
@@ -4302,14 +4392,14 @@
       <LOC_STRING _locID="photom:photo_left_click_message">
          <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="64">
             <color r="255" g="255" b="178">
-               패널을 닫으려면 X 단추를 클릭합니다.
+               패널을 닫으려면 X 단추를 클릭하세요.
             </color>
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="photom:toggle_camera">
          <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="64">
             <color r="255" g="248" b="178">
-               카메라를 켜고 끄려면 &lt;C&gt;를 누릅니다.
+               카메라를 켜고 끄려면 &lt;C&gt;를 누르세요.
             </color>
          </font>
       </LOC_STRING>
@@ -4362,8 +4452,10 @@
       </LOC_STRING>
       <LOC_STRING _locID="photom:photomode_help">zoopedia:zoopedia_photosafari:entry</LOC_STRING>
       <LOC_STRING _locID="provider:providers">
-         <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="savegame:sttformat">
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
@@ -4404,11 +4496,15 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="savegame:filename">
-         <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="savegame:prompt">
-         <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="savegame:cancel">
          <font name="Gulim" size="14">
             취소
@@ -4431,36 +4527,50 @@
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
       <LOC_STRING _locID="shell:currentdatedisplay">
-         <font name="Gulim" size="12">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="12">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="shell:profilenameformat">
-         <font name="Gulim" size="11">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="11">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="shell:posformat">
-         <font name="Gulim" size="12">
-            <color r="0" g="255" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="12">
+        <color r="0" g="255" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="shell:negformat">
-         <font name="Gulim" size="12">
-            <color r="255" g="0" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="12">
+        <color r="255" g="0" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="shell:posmovingformat">
-         <font name="Gulim" size="14">
-            <color r="0" g="255" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="14">
+        <color r="0" g="255" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="shell:negmovingformat">
-         <font name="Gulim" size="14">
-            <color r="255" g="0" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="14">
+        <color r="255" g="0" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="shell:adoption_number">
-         <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
-            <color r="25" g="25" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="64">
+        <color r="25" g="25" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="shell:pgb_construction_stt">건설 </LOC_STRING>
       <LOC_STRING _locID="shell:pgb_pointer_construction">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="32">
@@ -4475,7 +4585,7 @@
          </color>
          <br>울타리, 길, 건물, 벤치, 분수대, 쓰레기통 등을 설치할 수 있는 건설 패널을 봅니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Ctrl+C)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 컨트롤+C)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:construction_fence_tab_stt">울타리</LOC_STRING>
       <LOC_STRING _locID="shell:construction_fence_tab_ltt">
@@ -4503,14 +4613,14 @@
          <color r="255" g="248" b="178">
             8각형 울타리 모드
          </color>
-         <br>울타리 배치를 시작하려면 클릭하고 마우스를 끌어 8각형 울타리의 크기를 조정하세요. 다시 클릭하면 울타리가 완성됩니다.</br>
+         <br>울타리 배치를 시작하려면 클릭하고 마우스를 움직여 8각형 울타리의 크기를 조정하세요. 다시 클릭하면 울타리가 완성됩니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:construction_fenceplacement_rectangle_mode_stt">직사각형 울타리 모드</LOC_STRING>
       <LOC_STRING _locID="shell:construction_fenceplacement_rectangle_mode_ltt">
          <color r="255" g="248" b="178">
             직사각형 울타리 모드
          </color>
-         <br>울타리 배치를 시작하려면 클릭하고 마우스를 끌어 직사각형 울타리의 크기를 조정하세요. 다시 클릭하면 울타리가 완성됩니다.</br>
+         <br>울타리 배치를 시작하려면 클릭하고 마우스를 움직여 직사각형 울타리의 크기를 조정하세요. 다시 클릭하면 울타리가 완성됩니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:construction_fenceplacement_rectangle_mode_display_label">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="32">
@@ -4525,14 +4635,14 @@
             주타이쿤 1 울타리 모드
          </color>
          <br>클릭하면 울타리가 한 구역만 배치됩니다.</br>
-         <br>클릭하고 마우스를 끌어 여러 울타리 영역을 건설하세요. 다시 클릭하면 울타리가 완성됩니다.</br>
+         <br>클릭하고 마우스를 움직여 여러 울타리 영역을 건설하세요. 다시 클릭하면 울타리가 완성됩니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:construction_fenceplacement_rubberband_mode_stt">자유 울타리 모드</LOC_STRING>
       <LOC_STRING _locID="shell:construction_fenceplacement_rubberband_mode_ltt">
          <color r="255" g="248" b="178">
             자유 울타리 모드
          </color>
-         <br>자유롭게 울타리를 설치합니다. 마우스 왼쪽 단추를 클릭해 설치를 시작하고 다시 클릭해 설치를 마칩니다.</br>
+         <br>마우스 왼쪽 단추를 클릭해 울타리 설치를 시작합니다. 다시 클릭하면 울타리 구간을 추가합니다. 마우스 오른쪽 단추를 클릭하면 설치를 마칩니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:construction_fenceplacement_rubberband_mode_display_label">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="32">
@@ -4562,7 +4672,7 @@
          </color>
          <br>동물 패널을 엽니다. 동물 패널에는 입양할 수 있는 동물과 사용 가능한 장난감, 은신처, 먹이가 표시됩니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Ctrl+M)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 컨트롤+M)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:pgb_pointer_animal">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="32">
@@ -4687,7 +4797,7 @@
          <color r="255" g="248" b="178">
             편의 시설
          </color>
-         <br>동물원에 설치할 수 있는 편의 시설을 봅니다. 편의 시설에는 벤치, 쓰레기통, 출입문, 분수대, 동상 등이 포함됩니다.</br>
+         <br>동물원에 설치할 수 있는 편의 시설을 봅니다. 편의 시설에는 벤치, 쓰레기통, 장식용 아치, 분수대, 동상 등이 포함됩니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:structures_building_tab_stt">건물</LOC_STRING>
       <LOC_STRING _locID="shell:structures_building_tab_ltt">
@@ -4710,7 +4820,7 @@
          </color>
          <br>조경 도구를 봅니다. 조경 도구를 이용하면 나무를 비롯한 식물을 심거나 언덕, 계곡, 절벽, 호수 등을 만들 수 있습니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Ctrl+T)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 컨트롤+T)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:pgb_pointer_terrain">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="32">
@@ -4788,21 +4898,21 @@
          <color r="255" g="248" b="178">
             나무 필터
          </color>
-         <br>나무 심기 브러시를 추가하려면 클릭하세요.</br>
+         <br>지형을 칠할 때 브러시에 나무를 포함하려면 클릭하세요.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:terrain_plants_filter_button_stt">식물 필터</LOC_STRING>
       <LOC_STRING _locID="shell:terrain_plants_filter_button_ltt">
          <color r="255" g="248" b="178">
             식물 필터
          </color>
-         <br>식물 심기 브러시를 추가하려면 클릭하세요.</br>
+         <br>지형을 칠할 때 브러시에 식물을 포함하려면 클릭하세요.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:terrain_rocks_filter_button_stt">바위 필터</LOC_STRING>
       <LOC_STRING _locID="shell:terrain_rocks_filter_button_ltt">
          <color r="255" g="248" b="178">
             바위 필터
          </color>
-         <br>바위 놓기 브러시를 추가하려면 클릭하세요.</br>
+         <br>지형을 칠할 때 브러시에 바위를 포함하려면 클릭하세요.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:previousbiome_stt">이전 서식 환경</LOC_STRING>
       <LOC_STRING _locID="shell:previousbiome_ltt">
@@ -4823,7 +4933,7 @@
          <color r="255" g="248" b="178">
             브러시 크기 늘리기
          </color>
-         <br>마우스 단추를 클릭할 때마다 서식 환경 브러시 또는 지형 편집 도구가 커집니다.</br>
+         <br>서식 환경 브러시 또는 지형 편집 도구를 사용할 때 한 번에 칠하는 면적을 늘립니다.</br>
          <br />
          <color r="255" g="248" b="178">(바로 가기 키: ])</color>
       </LOC_STRING>
@@ -4832,7 +4942,7 @@
          <color r="255" g="248" b="178">
             브러시 크기 줄이기
          </color>
-         <br>마우스 단추를 클릭할 때마다 서식 환경 브러시 또는 지형 편집 도구가 작아집니다.</br>
+         <br>서식 환경 브러시 또는 지형 편집 도구를 사용할 때 한 번에 칠하는 면적을 줄입니다.</br>
          <br />
          <color r="255" g="248" b="178">(바로 가기 키: [)</color>
       </LOC_STRING>
@@ -4892,7 +5002,7 @@
          </color>
          <br>사육사, 관리원, 안내원을 포함한 직원을 고용할 수 있는 직원 패널을 봅니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Ctrl+H)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 컨트롤+H)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:staff_buy_area_label">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="32">
@@ -4976,7 +5086,7 @@
          </color>
          <br>동물원을 시계 반대 방향으로 회전시켜서 봅니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Ctrl+왼쪽 화살표 키)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 컨트롤+왼쪽 화살표 키)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:rotate_clockwise_button_stt">시계 방향 회전</LOC_STRING>
       <LOC_STRING _locID="shell:rotate_clockwise_button_ltt">
@@ -4985,7 +5095,7 @@
          </color>
          <br>동물원을 시계 방향으로 회전시켜서 봅니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Ctrl+오른쪽 화살표 키)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 컨트롤+오른쪽 화살표 키)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:multiinfo_button_stt">동물원 요약 통계</LOC_STRING>
       <LOC_STRING _locID="shell:multiinfo_button_ltt">
@@ -4994,7 +5104,7 @@
          </color>
          <br>동물, 관람객, 직원에 대한 정보를 봅니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Ctrl+Q)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 컨트롤+Q)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:undo_button_stt">동작 취소</LOC_STRING>
       <LOC_STRING _locID="shell:undo_button_ltt">
@@ -5003,7 +5113,7 @@
          </color>
          <br>마지막 동작을 취소합니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Ctrl+Z)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 컨트롤+Z)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:zoo_fame_button_stt">동물원 명성</LOC_STRING>
       <LOC_STRING _locID="shell:zoo_fame_button_ltt">
@@ -5019,7 +5129,7 @@
          </color>
          <br>필요 없는 건물이나 시설물을 철거합니다. 철거물은 대부분 재활용되고, 이 과정에서 약간의 돈을 돌려받을 수 있습니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Delete)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 삭제)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:scenario_goals_button_stt">시나리오 목표와 챌린지</LOC_STRING>
       <LOC_STRING _locID="shell:scenario_goals_button_ltt">
@@ -5028,7 +5138,7 @@
          </color>
          <br>현재 목표와 챌린지에 대한 정보를 보여 줍니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Ctrl+G)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 컨트롤+G)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:options_button_stt">게임 옵션</LOC_STRING>
       <LOC_STRING _locID="shell:options_button_ltt">
@@ -5037,7 +5147,7 @@
          </color>
          <br>게임 옵션 메뉴를 표시합니다. 게임을 저장하거나 불러오고 주 메뉴로 돌아가거나 게임을 끝낼 수 있습니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Esc)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 이스케이프)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:zoo_finance_button_stt">동물원 운영 현황</LOC_STRING>
       <LOC_STRING _locID="shell:photo_album_button_stt">앨범</LOC_STRING>
@@ -5047,7 +5157,7 @@
          </color>
          <br>사진 찍기 모드에서 찍은 사진을 보고 정리합니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Ctrl+P)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 컨트롤+P)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:ingameoptions_label">
          <font name="Gulim" size="14" image="ui\font\color_mainmenu.tga">
@@ -5106,7 +5216,7 @@
       </LOC_STRING>
       <LOC_STRING _locID="shell:devmodedisplay">
          <font name="Gulim" size="24" shadowx="2" shadowy="2" shadowa="32">
-            Dev 모드
+            개발 모드
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="shell:maximize_ui_button_stt">최대화</LOC_STRING>
@@ -5135,9 +5245,9 @@
          <color r="255" g="248" b="178">
             게임 진행/일시 중지 전환
          </color>
-         <br>게임을 일시 중지합니다.</br>
+         <br>게임 진행과 일시 중지를 전환합니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: P 또는 Pause)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: P 또는 일시 정지)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:pause_game_label">
          <font name="Gulim" size="24" image="ui\font\color_mainmenu.tga" shadowx="-1" shadowy="1">
@@ -5219,8 +5329,10 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="shell:downloadformatlabel">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="shell:construction_tankplacement_rubberband_mode_stt">자유 수조 모드</LOC_STRING>
       <LOC_STRING _locID="shell:construction_tankplacement_rectangle_mode_display_label">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="32">
@@ -5233,14 +5345,14 @@
          <color r="255" g="248" b="178">
             직사각형 수조 모드
          </color>
-         <br>수조 설치를 시작하려면 클릭하고 마우스를 끌어 직사각형 수조의 크기를 조정하세요. 다시 클릭하면 수조가 완성됩니다.</br>
+         <br>수조 설치를 시작하려면 클릭하고 마우스를 움직여 직사각형 수조의 크기를 조정하세요. 다시 클릭하면 수조가 완성됩니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:construction_tankplacement_rectangle_mode_stt">직사각형 수조 모드</LOC_STRING>
       <LOC_STRING _locID="shell:construction_tankplacement_octagon_mode_ltt">
          <color r="255" g="248" b="178">
             8각형 수조 모드
          </color>
-         <br>수조 설치를 시작하려면 클릭하고 마우스를 끌어 8각형 수조의 크기를 조정하세요. 다시 클릭하면 수조가 완성됩니다.</br>
+         <br>수조 설치를 시작하려면 클릭하고 마우스를 움직여 8각형 수조의 크기를 조정하세요. 다시 클릭하면 수조가 완성됩니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:structures_transportation_tab_stt">이동 시설</LOC_STRING>
       <LOC_STRING _locID="shell:structures_transportation_tab_ltt">
@@ -5282,7 +5394,7 @@
          <color r="255" g="248" b="178">
             오르막 설치 모드
          </color>
-         <br>다리의 오르막 부분을 설치합니다. 마우스 왼쪽 단추를 클릭해 설치를 시작하고 다시 클릭해 설치를 마칩니다.</br>
+         <br>마우스 왼쪽 단추를 클릭해 오르막 설치 모드를 시작합니다. 지면이나 설치된 다리에서 시작할 수 있습니다. 마우스 오른쪽 단추를 클릭하면 설치를 마칩니다.</br>
          <br />
          <color r="255" g="248" b="178">(바로 가기 키: R)</color>
       </LOC_STRING>
@@ -5298,7 +5410,7 @@
          <color r="255" g="248" b="178">
             수평 부분 설치 모드
          </color>
-         <br>다리의 수평 부분을 설치합니다. 마우스 왼쪽 단추를 클릭해 설치를 시작하고 다시 클릭해 설치를 마칩니다.</br>
+         <br>마우스 왼쪽 단추를 클릭해 다리 설치를 시작합니다. 다시 클릭하면 다리 구간을 추가합니다. 마우스 오른쪽 단추를 클릭하면 설치를 마칩니다.</br>
          <br />
          <color r="255" g="248" b="178">(바로 가기 키: F)</color>
       </LOC_STRING>
@@ -5314,7 +5426,7 @@
          <color r="255" g="248" b="178">
             내리막 설치 모드
          </color>
-         <br>다리의 내리막 부분을 설치합니다. 마우스 왼쪽 단추를 클릭해 설치를 시작하고 다시 클릭해 설치를 마칩니다.</br>
+         <br>마우스 왼쪽 단추를 클릭해 내리막 설치 모드를 시작합니다. 지면이나 설치된 다리에서 시작할 수 있습니다. 마우스 오른쪽 단추를 클릭하면 설치를 마칩니다.</br>
          <br />
          <color r="255" g="248" b="178">(바로 가기 키: V)</color>
       </LOC_STRING>
@@ -5399,7 +5511,7 @@
          <color r="255" g="248" b="178">
             자유 수조 모드
          </color>
-         <br>자유롭게 수조를 설치합니다. 마우스 왼쪽 단추를 클릭해 설치를 시작하고 다시 클릭해 설치를 마칩니다.</br>
+         <br>마우스 왼쪽 단추를 클릭해 수조 설치를 시작합니다. 다시 클릭하면 수조 벽 구간을 추가합니다. 마우스 오른쪽 단추를 클릭하면 설치를 마칩니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:construction_tankplacement_octagon_mode_display_label">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="32">
@@ -5415,7 +5527,7 @@
          </color>
          <br>수입과 지출, 건물, 수상 내역, 기부금, 그래프 등 동물원 관련 정보를 표시합니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Ctrl+F)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 컨트롤+F)</color>
       </LOC_STRING>
       <LOC_STRING _locID="shell:terrain_buy_area_label">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="32">
@@ -5443,28 +5555,28 @@
          <color r="255" g="248" b="178">
             수조 벽 높이기
          </color>
-         <br>수조 벽 높이기 도구를 선택하고 파란색 원형 커서를 이용해 수조 벽을 클릭하거나 클릭한 채로 유지하세요.</br>
+         <br>수조 벽 높이기 도구를 선택하고 파란색 원형 커서를 이용해 수조 벽을 클릭한 다음 위쪽으로 끌어 벽을 높이세요.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:lower_tanks_wall_button_stt">수조 벽 낮추기</LOC_STRING>
       <LOC_STRING _locID="shell:lower_tanks_wall_button_ltt">
          <color r="255" g="248" b="178">
             수조 벽 낮추기
          </color>
-         <br>수조 벽 낮추기 도구를 선택하고 파란색 원형 커서를 이용해 수조 벽을 클릭하거나 클릭한 채로 유지하세요.</br>
+         <br>수조 벽 낮추기 도구를 선택하고 파란색 원형 커서를 이용해 수조 벽을 클릭한 다음 아래쪽으로 끌어 벽을 낮추세요.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:lower_tanks_base_button_stt">수조 바닥 낮추기</LOC_STRING>
       <LOC_STRING _locID="shell:lower_tanks_base_button_ltt">
          <color r="255" g="248" b="178">
             수조 바닥 낮추기
          </color>
-         <br>수조 바닥 낮추기 도구를 선택하고 파란색 원형 커서를 이용해 수조 바닥을 클릭하거나 클릭한 채로 유지하세요.</br>
+         <br>수조 바닥 낮추기 도구를 선택하고 파란색 원형 커서를 이용해 수조 바닥을 클릭한 다음 아래쪽으로 끌어 바닥을 낮추세요.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:raise_tanks_base_button_stt">수조 바닥 높이기</LOC_STRING>
       <LOC_STRING _locID="shell:raise_tanks_base_button_ltt">
          <color r="255" g="248" b="178">
             수조 바닥 높이기
          </color>
-         <br>수조 바닥 높이기 도구를 선택하고 파란색 원형 커서를 이용해 수조 바닥을 클릭하거나 클릭한 채로 유지하세요.</br>
+         <br>수조 바닥 높이기 도구를 선택하고 파란색 원형 커서를 이용해 수조 바닥을 클릭한 다음 위쪽으로 끌어 바닥을 높이세요.</br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:fill_tank_button_stt">수조 채우기</LOC_STRING>
       <LOC_STRING _locID="shell:fill_tank_button_ltt">
@@ -5559,10 +5671,12 @@
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
       <LOC_STRING _locID="sort:entity_name_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="32">
-            <color r="59" g="84" b="65">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="32">
+        <color r="59" g="84" b="65">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="scenario:sttformat">
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
@@ -5642,7 +5756,7 @@
       <LOC_STRING _locID="scenario:goals_state_label">
          <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
             <color r="255" g="248" b="178">
-               보존상태
+               상태
             </color>
          </font>
       </LOC_STRING>
@@ -5654,30 +5768,40 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="scenario:neutral_label">
-         <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="scenario:success_label">
-         <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="0">
-            <color r="173" g="248" b="173">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="0">
+        <color r="173" g="248" b="173">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="scenario:failure_label">
-         <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="0">
-            <color r="177" g="40" b="40">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="0">
+        <color r="177" g="40" b="40">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="scenario:intro_text_format">
-         <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="128">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="128">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="scenario:instant_format">
-         <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="128">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="128">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="tutorial:sttformat">
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
@@ -5702,25 +5826,29 @@
          <color r="255" g="248" b="178">
             공사 중인 도로 노선
          </color>
-         <br>도로 노선이 완성되지 않았습니다. 계속해서 도로를 설치하려면 도로 설치 아이콘을 클릭합니다.</br>
+         <br>도로 노선이 완성되지 않았습니다. 계속해서 도로를 설치하려면 도로 설치 아이콘을 클릭하세요.</br>
       </LOC_STRING>
       <LOC_STRING _locID="transportation:skycircuit_incomplete_stt">케이블 설치</LOC_STRING>
       <LOC_STRING _locID="transportation:skycircuit_incomplete_ltt">
          <color r="255" g="248" b="178">
             공사 중인 리프트 노선
          </color>
-         <br>리프트 노선이 완성되지 않았습니다. 계속해서 케이블을 설치하려면 케이블 설치 아이콘을 클릭합니다.</br>
+         <br>리프트 노선이 완성되지 않았습니다. 계속해서 케이블을 설치하려면 케이블 설치 아이콘을 클릭하세요.</br>
       </LOC_STRING>
       <LOC_STRING _locID="uigraph:posformat">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="0" g="255" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="0" g="255" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="uigraph:negformat">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="0" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="0" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoopedia:sttformat">
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
@@ -5779,7 +5907,7 @@
          </color>
          <br>동물원 전체 지도를 닫고 게임으로 돌아갑니다.</br>
          <br />
-         <color r="255" g="248" b="178">(바로 가기 키: Tab)</color>
+         <color r="255" g="248" b="178">(바로 가기 키: 탭)</color>
       </LOC_STRING>
       <LOC_STRING _locID="zoomap:legend_item_stt">지도 항목 표시/숨기기</LOC_STRING>
       <LOC_STRING _locID="zoomap:legend_item_ltt">
@@ -5796,10 +5924,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="zoomap:zoo_name_label">
-         <font name="Gulim" size="16" image="ui\font\color_mainmenu.tga">
-            <color r="255" g="197" b="78">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="16" image="ui\font\color_mainmenu.tga">
+        <color r="255" g="197" b="78">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoomap:over_view_map_label">
          <font name="Gulim" size="16" image="ui\font\color_mainmenu.tga">
             <color r="255" g="248" b="178">
@@ -5889,10 +6019,12 @@
          <br>동물원의 수상 내역을 봅니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:award_text_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:building_list_tab_label">
          <font name="Gulim" size="14" shadowx="-1" shadowy="1" shadowa="255">
             <color r="255" g="248" b="178">
@@ -5901,15 +6033,19 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:building_list_buildings_name">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:building_list_num_color">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:building_list_tab_stt">건물</LOC_STRING>
       <LOC_STRING _locID="zoostatus:building_list_tab_ltt">
          <color r="255" g="248" b="178">
@@ -5918,15 +6054,19 @@
          <br>동물원에 있는 건물의 목록과 해당 건물의 수익 내역을 봅니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:donations_box_names">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:donations_list_num_color">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:donations_summary_tab_label">
          <font name="Gulim" size="14" shadowx="-1" shadowy="1" shadowa="255">
             <color r="255" g="248" b="178">
@@ -5968,10 +6108,12 @@
          <br>동물원의 명성도를 요약해서 봅니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:zoo_fame_bar_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:zoo_fame_animal_label">
          <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
             <color r="255" g="248" b="178">
@@ -5998,7 +6140,7 @@
          <color r="255" g="248" b="178">
             동물 만족도
          </color>
-         <br>다양한 종류의 동물을 입양하더라도 동물들이 만족하지 않으면 동물원은 유명해지지 못합니다. 동물들의 서식 환경을 최상의 상태로 유지하세요.</br>
+         <br>다양한 종류의 동물을 입양하더라도 동물들이 만족하지 않으면 동물원은 유명해지지 못합니다. 동물들의 생활 조건을 만족시켜 행복하게 해주세요.</br>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:zoo_fame_guest_label">
          <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
@@ -6012,14 +6154,14 @@
          <color r="255" g="248" b="178">
             교육적인 동물원
          </color>
-         <br>교육 효과가 큰 동물원은 명성도 높아집니다. 천연 서식지에 살고 있는 동물들은 관람객들에게 교육 효과가 큽니다. 잘 어울리는 서식 환경을 함께 배치하면 교육적인 효과도 높일 수 있습니다.</br>
+         <br>교육 효과가 큰 동물원은 명성도 높아집니다. 천연 서식지에 살고 있는 동물들은 관람객들에게 교육 효과가 큽니다. 안내원을 고용하거나 잘 어울리는 서식 환경을 함께 배치하면 교육적인 효과를 높일 수 있습니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:zoo_fame_guest_entertained_by_animals">활기찬 동물들</LOC_STRING>
       <LOC_STRING _locID="zoostatus:zoo_fame_guest_entertained_by_animals_ltt">
          <color r="255" g="248" b="178">
             활기찬 동물들
          </color>
-         <br>관람객들은 활기차고 건강한 동물을 좋아하며 이국적이고 진귀한 동물도 좋아합니다. 관람객들을 즐겁게 하려면 동물들이 만족하고 활기차게 생활하도록 해줘야 합니다.</br>
+         <br>관람객들은 활기차고 건강한 동물을 좋아하며 이국적이고 진귀한 동물도 좋아합니다. 관람객들을 즐겁게 하려면 동물들이 만족하고 활기차게 생활하도록 해주고, 관람객이 동물을 가까이에서 볼 수 있도록 해야 합니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:zoo_fame_guest_average_happiness_label">관람객 만족도</LOC_STRING>
       <LOC_STRING _locID="zoostatus:zoo_fame_guest_average_happiness_ltt">
@@ -6040,14 +6182,14 @@
          <color r="255" g="248" b="178">
             목표
          </color>
-         <br>많은 챌린지에 성공하고 상을 수상할수록 동물원의 명성이 올라갑니다.</br>
+         <br>많은 챌린지에 성공하고 상을 수상할수록 동물원의 명성이 올라갑니다. 이렇게 얻은 명성은 잃지 않습니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:zoo_fame_animal_release_wild_label">야생으로 돌려보내기</LOC_STRING>
       <LOC_STRING _locID="zoostatus:zoo_fame_animal_release_wild_ltt">
          <color r="255" g="248" b="178">
             야생으로 돌려보내기
          </color>
-         <br>동물을 야생으로 돌려보내면 동물원의 명성이 올라갑니다.</br>
+         <br>동물을 야생으로 돌려보내면 동물원의 명성이 올라갑니다. 이렇게 얻은 명성은 잃지 않습니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:graph_value_tab_stt">동물원 가치</LOC_STRING>
       <LOC_STRING _locID="zoostatus:graph_value_tab_ltt">동물원의 월별 가치를 봅니다. </LOC_STRING>
@@ -6079,12 +6221,12 @@
          </color>
          <br>동물원의 월별 명성이나 인지도에 대한 그래프를 봅니다.</br>
       </LOC_STRING>
-      <LOC_STRING _locID="zoostatus:graph_members_tab_stt">직원 현황 </LOC_STRING>
+      <LOC_STRING _locID="zoostatus:graph_members_tab_stt">동물원 회원 </LOC_STRING>
       <LOC_STRING _locID="zoostatus:graph_members_tab_ltt">
          <color r="255" g="248" b="178">
-            직원 현황
+            동물원 회원
          </color>
-         <br>월별 직원 수에 대한 그래프를 봅니다.</br>
+         <br>시간에 따른 동물원 가입 회원 수의 그래프를 봅니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:graph_toggle_button_stt">막대 그래프 보기</LOC_STRING>
       <LOC_STRING _locID="zoostatus:graph_toggle_button_ltt">
@@ -6274,10 +6416,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:donation_education_number_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:donation_allspecies_label">
          <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
             <color r="255" g="248" b="178">
@@ -6293,10 +6437,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:donation_allspecies_number_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:donation_combined_label">
          <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
             <color r="255" g="248" b="178">
@@ -6312,10 +6458,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:donation_combined_number_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:zoo_name_label">
          <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="255">
             <color r="254" g="219" b="89">
@@ -6324,40 +6472,56 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="zoostatus:zoo_name">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="12" shadowx="-1" shadowy="1" shadowa="255">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:months_label_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:misc_label_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:misc_label_green_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:misc_label_red_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:bar_item_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <b />
-            <color r="0" g="255" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <b />
+        <color r="0" g="255" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:posformat">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="0" g="255" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="0" g="255" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:negformat">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
-            <color r="255" g="0" b="0">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
+        <color r="255" g="0" b="0">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="zoostatus:num_guest_label">
          <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="255">
             <color r="255" g="248" b="178">
@@ -6554,12 +6718,16 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="timer:show_name">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="128">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="128">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="timer:stage_number">%1s막</LOC_STRING>
       <LOC_STRING _locID="timer:stage_number_format">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="128">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="128">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="scheduler:sttformat">
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
@@ -6567,8 +6735,10 @@
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
       <LOC_STRING _locID="scheduler:show_name">
-         <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="128">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="128">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="scheduler:show_enabler_stt">공연 실행/취소</LOC_STRING>
       <LOC_STRING _locID="scheduler:show_enabler_ltt">
          <color r="255" g="248" b="178">
@@ -6625,7 +6795,7 @@
       <LOC_STRING _locID="sequencer:show_score_label">
          <font name="Gulim" size="10" image="ui\font\color_mainmenu.tga">
             <color r="255" g="248" b="178">
-               공연 명성
+               공연 점수
             </color>
          </font>
       </LOC_STRING>
@@ -6759,8 +6929,10 @@
       <LOC_STRING _locID="sequencer:no_animal">동물 추가</LOC_STRING>
       <LOC_STRING _locID="sequencer:remove_animal">빼기</LOC_STRING>
       <LOC_STRING _locID="sequencer:PropCountFormat">
-         <font name="Gulim" size="11" image="" shadowx="-1" shadowy="1" shadowa="128">%text%</font>
-      </LOC_STRING>
+      <font name="Gulim" size="11" image="" shadowx="-1" shadowy="1" shadowa="128">
+        <b>%text%</b>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="sequencer:no_available_animals">
          <font name="Gulim" size="20" image="ui\font\color_mainmenu.tga">
             <color r="255" g="248" b="178">
@@ -6771,7 +6943,7 @@
       <LOC_STRING _locID="sequencer:no_animals_selected">
          <font name="Gulim" size="20" image="ui\font\color_mainmenu.tga">
             <color r="255" g="248" b="178">
-               관람 모드에 동물 추가하기/추가하지 않기
+               동물을 추가하려면 보기 모드로 전환하세요.
             </color>
          </font>
       </LOC_STRING>
@@ -6830,17 +7002,19 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="training:percent_format">
-         <font name="Gulim" size="20" shadowx="-1" shadowy="1" shadowa="64">
-            <color r="255" g="255" b="255">
-               % 
-            </color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="20" shadowx="-1" shadowy="1" shadowa="64">
+        <color r="255" g="255" b="255">
+          <b>% </b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="training:score_number_format">
-         <font name="Gulim" size="20" shadowx="-1" shadowy="1" shadowa="64">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="20" shadowx="-1" shadowy="1" shadowa="64">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="training:trainingcompleted">
          <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
             <color r="255" g="248" b="178">
@@ -6856,10 +7030,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="training:new_trick_format">
-         <font name="Gulim" size="12">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="12">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="training:new_trick_label">%s이(가) 다음 묘기를 펼칠 수 있게 되었습니다.</LOC_STRING>
       <LOC_STRING _locID="training:new_trick_layout_label">
          <font name="Gulim" size="14">
@@ -6869,10 +7045,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="training:unable_to_train_format">
-         <font name="Gulim" size="16">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="16">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="training:unable_to_train_label">%s의 기본 생활 조건이 전혀 충족되지 않고 있기 때문에 훈련을 멈추고 휴식을 취해야 합니다. 나중에 다시 훈련시키세요.</LOC_STRING>
       <LOC_STRING _locID="training:training_label">
          <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
@@ -6882,10 +7060,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="training:animalname_format">
-         <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="training:training_complete_label">
          <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="128">
             <color r="255" g="255" b="255">
@@ -6900,26 +7080,26 @@
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
       <LOC_STRING _locID="gesture:gesture_counter_format_1">
-         <font name="Gulim" size="50">
-            <color r="255" g="255" b="255">
-               1
-            </color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="50">
+        <color r="255" g="255" b="255">
+          <b>1</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="gesture:gesture_counter_format_2">
-         <font name="Gulim" size="50">
-            <color r="255" g="248" b="178">
-               2
-            </color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="50">
+        <color r="255" g="248" b="178">
+          <b>2</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="gesture:gesture_counter_format_3">
-         <font name="Gulim" size="50">
-            <color r="255" g="255" b="255">
-               3
-            </color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="50">
+        <color r="255" g="255" b="255">
+          <b>3</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="gesture:gesture_counter_format_go">
          <font name="Gulim" size="35">
             <color r="0" g="255" b="0">
@@ -6930,10 +7110,12 @@
       <LOC_STRING _locID="gesture:wait_tracer_label">%s이(가) 위치로 이동할 때까지 기다려 주세요.</LOC_STRING>
       <LOC_STRING _locID="gesture:click_tracer_label">%s의 훈련을 시작하려면 트레이서를 클릭하세요.</LOC_STRING>
       <LOC_STRING _locID="gesture:click_tracer_label_format">
-         <font name="Gulim" size="25" image="ui\font\color_mainmenu.tga">
-            <color r="255" g="255" b="255">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="25" image="ui\font\color_mainmenu.tga">
+        <color r="255" g="255" b="255">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="gesture:failed_label">
          <font name="Gulim" size="30">
             <color r="255" g="255" b="255">
@@ -6962,10 +7144,12 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="upgrade:item_name_format">
-         <font name="Gulim" size="11">
-            <color r="255" g="248" b="178">%text%</color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="11">
+        <color r="255" g="248" b="178">
+          <b>%text%</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="upgrade:cost_name_label">
          <font name="Gulim" size="11">
             <color r="255" g="248" b="178">
@@ -7015,18 +7199,21 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="customer:welcome_text">
-         <font name="Gulim" size="11" image="ui\font\color_mainmenu.tga">
-            <color r="255" g="248" b="178">
-               여러분을 사용자 환경 개선 프로그램에 초청합니다. 이 프로그램을 통해서 Microsoft 게임의 품질, 신뢰도 및 성능을 개선할 수 있습니다.
-               <br />
-               <br />
-               프로그램에 참여하시면 하드웨어 구성과 이 게임 소프트웨어의 사용 방법에 관한 익명의 정보가 제공됩니다. 이를 통해 게임 동향 및 사용 패턴을 파악하게 됩니다.
-               <br />
-               <br />
-               이 프로그램에 참여하지 않으려면 주 메뉴에서 게임 옵션을 선택하고 고객 의견 옵션에서 이 화면으로 돌아오면 됩니다.
-            </color>
-         </font>
-      </LOC_STRING>
+      <font name="Gulim" size="10" image="ui\font\color_mainmenu.tga">
+        <color r="255" g="248" b="178">
+          <b>여러분을 사용자 환경 개선 프로그램에 초청합니다. 이 프로그램을 통해서 마이크로소프트 게임의 품질, 신뢰도 및 성능을 개선할 수 있습니다.</b>
+          <br />
+          <br />
+          <b>프로그램에 참여하시면 하드웨어 구성과 이 게임 소프트웨어의 사용 방법에 관한 익명의 정보가 제공됩니다. 이를 통해 게임 동향 및 사용 패턴을 파악하게 됩니다.</b>
+          <br />
+          <br />
+          <b>이 프로그램에 참여하지 않으려면 주 메뉴에서 게임 옵션을 선택하고 고객 의견 옵션에서 이 화면으로 돌아오면 됩니다.</b>
+          <br />
+          <br />
+          <b>사용자 환경 개선 프로그램에 대한 자세한 내용은 <a href="http://www.microsoft.com/products/ceip/en-us/default.mspx"><u><color r="255" g="231" b="135">여기</color></u></a>를 클릭해 확인할 수 있습니다.</b>
+        </color>
+      </font>
+    </LOC_STRING>
       <LOC_STRING _locID="customer:yes_text">
          <font name="Gulim" size="10" image="ui\font\color_mainmenu.tga">
             <color r="255" g="248" b="178">
@@ -7084,7 +7271,7 @@
       <LOC_STRING _locID="entityinfo:bone_separator">
       <font name="Gulim" size="10" shadowx="-1" shadowy="1" shadowa="64">
         <color r="255" g="248" b="178">
-          /
+          <b>/</b>
         </color>
       </font>
     </LOC_STRING>

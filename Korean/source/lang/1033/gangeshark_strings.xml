@@ -10,7 +10,7 @@
             <b>갠지스강 상어</b>
          </color>
          <br />
-         Click to select and place the Ganges Shark.
+         갠지스강 상어를 선택한 다음 배치합니다.
       </gangeshark_ltt>
       <!--gift names-->
       <gangeshark_Gift>갠지스강 상어 가방</gangeshark_Gift>
@@ -20,11 +20,11 @@
          <color r="255" g="248" b="178">
             <b>갠지스강 상어 가방</b>
          </color>
-         <br />Gasten die graag naar de Ganges Shark kijken willen maar al te graag dit souvenir kopen.
+         <br />갠지스강 상어를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </gangeshark_Gift_ltt>
 </entityname>
 <zoopedia_gangeshark>
- <entry>Shark, Ganges</entry>
+ <entry>갠지스강 상어</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -49,26 +49,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation Status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                      Critical
+                      멸종 위기
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Wetlands</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">습지대</font><br /></color>
      <img src="ui/icon_biomes/icon_wetlands.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Ganges Rivir</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">갠지스강</font><br /></color> 
      <img src="ui/icon_maplocations/coastal_ganges_river.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: Cartilaginous Fishes  </font><i><font name="Gulim" size="10">(Chondricthyes)</font></i><br /><font name="Gulim" size="10">Order: Groundsharks </font><i><font name="Gulim" size="10">(Carcharhiniformes)</font></i><br /><font name="Gulim" size="10">Family: Requiem shark </font><i><font name="Gulim" size="10">(Carcharhinidae)</font></i><br /><font name="Gulim" size="10">Genus: </font><i><font name="Gulim" size="10">Glyphis</font></i><br /><font name="Gulim" size="10">Species: </font><i><font name="Gulim" size="10">Gangeticus</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 연골어류 </font><i><font name="Gulim" size="10">(Chondrichthyes)</font></i><br /><font name="Gulim" size="10">목: 흉상어목 </font><i><font name="Gulim" size="10">(Carcharhiniformes)</font></i><br /><font name="Gulim" size="10">과: 흉상어과 </font><i><font name="Gulim" size="10">(Carcharhinidae)</font></i><br /><font name="Gulim" size="10">속: </font><i><font name="Gulim" size="10">Glyphis</font></i><br /><font name="Gulim" size="10">종: </font><i><font name="Gulim" size="10">Gangeticus</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -83,9 +83,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Ganges Shark Facts</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">갠지스강 상어에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -95,40 +95,40 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The Ganges shark is believed to be seriously endangered.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">갠지스강 상어는 심각한 멸종 위기에 처한 것으로 여겨집니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The shark tends to have a uniform gray to brownish coloration, with no discernible pattern or markings. </font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">몸빛깔은 뚜렷한 무늬나 반점 없이 고르게 회색에서 갈색을 띱니다. </font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>        
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The shark, though poorly documented, is known to inhabit only freshwater, inshore marine and estuarine systems.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">기록이 부족하지만 담수와 연안 해역, 하구 환경에서만 서식하는 것으로 알려져 있습니다.</font></color>
        
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178"><font name="Gulim" size="10">
-    To unlock the Ganges Shark in challenge or campaign games, you must earn a 3-star zoo fame rating for your zoo. 
+    챌린지 또는 캠페인 게임에서 갠지스강 상어를 입양하려면 동물원 명성을 별 3개까지 올려야 합니다. 
    </font></color>
-   <p /><font name="Gulim" size="10"> The Ganges shark, Glyphis gangeticus, is a rare species of fresh water shark that dwells in the Ganges River. It should not be confused with the Bull shark, which also inhabits the Ganges River and is sometimes referred to as the Ganges shark.
-   </font><p /><font name="Gulim" size="10"> In its external appearance, G. gangeticus is a typical requiem shark. It is stocky, with a broadly rounded snout and small eyes. The first dorsal fin is over the last third of the pectoral fins, with a free rear tip that is well in front of the pelvic fins. The second dorsal fin is much smaller than the first, but is still relatively large. The anal fin is slightly smaller than the second dorsal fin. The pectoral fins are broad and falcate. A longitudinal upper precaudal pit is present, but the interdorsal ridge is absent.
+   <p /><font name="Gulim" size="10"> 갠지스강 상어(학명: Glyphis gangeticus)는 갠지스강에 서식하는 희귀한 민물 상어입니다. 역시 갠지스강에 서식하며 때때로 갠지스강 상어로 불리기도 하는 황소상어와는 혼동하지 말아야 합니다.
+   </font><p /><font name="Gulim" size="10"> 외형은 전형적인 흉상어과 상어의 모습을 띱니다. 몸통이 다부지고 주둥이가 넓고 둥글며 눈이 작습니다. 첫 번째 등지느러미는 가슴지느러미 뒤쪽 3분의 1 지점 위에 위치하며, 지느러미 뒤쪽 끝부분이 배지느러미보다 훨씬 앞쪽에 자리합니다. 두 번째 등지느러미는 첫 번째보다 훨씬 작지만 여전히 비교적 큰 편이고, 뒷지느러미는 두 번째 등지느러미보다 약간 작습니다. 가슴지느러미는 넓고 낫 모양으로 휘어 있습니다. 꼬리자루 위쪽에는 세로 홈이 있으나 등지느러미 사이의 융기선은 없습니다.
 
 
-   </font><p /><font name="Gulim" size="10"> The Ganges shark, as its name suggests, is largely restricted to the rivers of Eastern and North Eastern India, particularly the Hooghly River of West Bengal.The Ganges, Brahmaputra, Mahanadi in Assam, Bihar and Orissa respectively. Bengalis call it Baagh Maach which means tiger fish. It is typically found in the mid to lower reaches of a river.
+   </font><p /><font name="Gulim" size="10"> 갠지스강 상어는 이름에서 알 수 있듯 주로 인도 동부와 북동부의 강, 특히 서벵골주의 후글리강에 제한적으로 분포하며 아삼, 비하르, 오디샤의 갠지스강·브라마푸트라강·마하나디강 일대에도 서식합니다. 벵골 지역에서는 '호랑이 물고기'라는 뜻의 '바그 마흐'라고 부릅니다. 주로 강의 중류에서 하류 구간에서 발견됩니다.
 
 
-   </font><p /><font name="Gulim" size="10"> The shark, though poorly documented, is known to inhabit only freshwater, inshore marine and estuarine systems. Its feeding habits are unknown. Its maximum size is probably in the area of 2 m. It is probably viviparous, measuring 55 to 60 cm at birth.
+   </font><p /><font name="Gulim" size="10"> 생태 자료는 빈약하지만 오직 담수와 연안, 하구 수계에서만 살아가는 것으로 알려져 있습니다. 먹이 습성은 아직 밝혀지지 않았으며 최대 몸길이는 약 2 m 정도일 것으로 추정됩니다. 태생으로 번식하며 갓 태어난 새끼의 크기는 55~60 cm입니다.
 
-A related species is the speartooth shark, Glyphis glyphis, although its distribution is different.
+분포 지역은 다르지만 창이빨상어(Glyphis glyphis)가 가까운 근연종입니다.
 
 
-   </font><p /><font name="Gulim" size="10"> The Ganges shark is believed to be seriously endangered. 
+   </font><p /><font name="Gulim" size="10"> 갠지스강 상어는 심각한 멸종 위기에 놓여 있는 것으로 여겨집니다. 
 
 
 
@@ -136,7 +136,7 @@ A related species is the speartooth shark, Glyphis glyphis, although its distrib
   <p />
   <cell width="260" />
   <cell width="620"><font name="Gulim" size="10">
-   Made by </font><color r="255" g="231" b="135"><font name="Gulim" size="10">Dennis1991</font></color><color r="0" g="0" b="0" />
+   제작: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">Dennis1991</font></color><color r="0" g="0" b="0" />
   </cell>
  </text>
 </zoopedia_gangeshark>

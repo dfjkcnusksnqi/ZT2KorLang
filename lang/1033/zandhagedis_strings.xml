@@ -1,19 +1,19 @@
 <ZT2Strings>
    <entityname>
       <!--animal names-->
-      <zandhagedis>Sand Lizard</zandhagedis>
-      <zandhagedis_stt>Sand Lizard</zandhagedis_stt>
-      <zandhagedis_lower>The Sand Lizard</zandhagedis_lower>
+      <zandhagedis>모래도마뱀</zandhagedis>
+      <zandhagedis_stt>모래도마뱀</zandhagedis_stt>
+      <zandhagedis_lower>모래도마뱀</zandhagedis_lower>
       <zandhagedis_ltt>
          <color r="255" g="248" b="178">
-            <b>Sand Lizard</b>
+            <b>모래도마뱀</b>
          </color>
          <br/>
-         Click to select and place the Sand Lizard.
+         모래도마뱀을 선택한 다음 배치합니다.
       </zandhagedis_ltt>
    </entityname>
    <zoopedia_zandhagedis>
-      <entry>Lizard, Sand</entry>
+      <entry>모래도마뱀</entry>
       <text>
          <cell pady="0" width="1000"/>
          <p/>
@@ -37,36 +37,25 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Conservation Status:
+                     보존 상태:
                      <br/>
                         <color r="0" g="155" b="0">
-Low Risk.
+비교적 양호
                         </color>
                      </color>                  
                   </cell>
                 </cell>
                <cell width="128">
-                  <color r="255" g="255" b="255">Coastal<br/></color>
+                  <color r="255" g="255" b="255">연안<br/></color>
                   <img src="ui/icon_biomes/icon_coastal.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
                </cell>
                <cell width="128">
-                  <color r="255" g="255" b="255">European Coasts<br/></color>
+                  <color r="255" g="255" b="255">유럽 연안<br/></color>
                   <img src="ui/icon_maplocations/Temperateforest_Europe.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
                </cell>
                <br/>
                <cell width="284">
-                  <color r="255" g="255" b="255">Class: Reptiles 
-                  <i>( Reptilia )</i>
-                  <br/>
-                  Order: Lizards. 
-                  <i>( Sauria )</i>
-                  <br/>
-                  Family: Wall lizards 
-                  <i>( Lacertidae )</i>
-                  <br/>
-                  Genus: <i>Lacerta</i>
-                  <br/>
-                  Species:<i>L. agilis</i>
+                  <color r="255" g="255" b="255">강: 파충류 <i>(Reptilia)</i><br/>목: 도마뱀아목 <i>(Sauria)</i><br/>과: 장지뱀과 <i>(Lacertidae)</i><br/>속: <i>Lacerta</i><br/>종: <i>L. agilis</i>
                   </color>
                </cell>
                <cell width="256" pady="10">
@@ -81,9 +70,9 @@ Low Risk.
             <cell width="64">
                <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
             </cell>
-            <cell width="176">
+            <cell width="236">
                <color r="255" g="255" b="255">
-                  <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun facts about the Sand Lizard.</font>
+                  <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">모래도마뱀에 대한<br/>재밌는 사실</font>
                </color>
             </cell>
             <p/>
@@ -93,60 +82,60 @@ Low Risk.
                   <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
                </cell>
                <cell width="202" pady="10">
-                  <color r="255" g="255" b="255">In The Netherlands the Sand Lizard is found on the Veluwe, but due to forrestmanagement they are in danger.</color>
+                  <color r="255" g="255" b="255">네덜란드에서는 벨뤼버 지역에서 모래도마뱀이 발견되지만, 산림 관리 방식 변화로 인해 개체 수가 위협받고 있습니다.</color>
                </cell>
                <br/>
                <cell width="32" pady="10">
                   <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
                </cell>
                <cell width="202" pady="10">
-                  <color r="255" g="255" b="255">In Utrecht (Province in the Netherlands) this species is really in danger, butthey are trying to get this species back in the Gooi (a place in Utrecht).</color>
+                  <color r="255" g="255" b="255">네덜란드 위트레흐트주에서는 이 종이 심각한 멸종 위기에 처해 있으며, 위트레흐트 일대의 호이 지역으로 되돌려 놓으려는 복원 노력이 이어지고 있습니다.</color>
                </cell>
                <br/>
                <cell width="32" pady="10">
                   <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
                </cell>
                <cell width="202" pady="10">
-                  <color r="255" g="255" b="255">Enemies of the Sand Lizard are snakes, predator mammals like cats, foxes and birds like Pheasants, crows and goose.</color>
+                  <color r="255" g="255" b="255">모래도마뱀의 천적으로는 뱀을 비롯해 고양이, 여우 같은 육식 포유류, 그리고 꿩, 까마귀, 기러기 같은 조류가 있습니다.</color>
                </cell>
                <br/>
                <cell width="32" pady="10">
                   <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
                </cell>
                <cell width="202" pady="10">
-                  <color r="255" g="255" b="255"> The lenght including the tale is 16 to 20 cm., some can be a little longer.</color>
+                  <color r="255" g="255" b="255"> 꼬리를 포함한 몸길이는 보통 16~20cm이며, 간혹 조금 더 큰 개체도 있습니다.</color>
                </cell>
                <br/>
                <cell width="32" pady="10">
                   <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
                </cell>
                <cell width="202" pady="10">
-                  <color r="255" g="255" b="255">Did you know that the Sand Lizard is made by Dennis1991?</color>
+                  <color r="255" g="255" b="255">모래도마뱀 모드는 Dennis1991이 제작했다는 사실을 알고 계셨나요?</color>
                </cell>
                <br/>
                </cell>
             </cell>
          
          <cell width="340">
-           <p/> The Sand Lizard, also known as dune lizard, (Lacerta agilis) is a lizrad from the family of wall lizards (Lacertidae).
-<p/> The lenght including the tale is 16 to 20 cm., some can be a little longer. The lizard has a small head and a blunt snout. The female has a dark brown side with a row of light, dark circled spots and a light brown back. Males have a green to dark green side and belly. When it is breeding season, the side and belly of the male will turn yellow green to bright green and on the sides of the back are mostly a row of yellow spots to the end of the tale. When it is not breeding season, males and females are more difficult to sepeate from each other. Males have a finer drawing and a bigger head.
-<p/> There are many subspecies that look slightly different, the variety erythronota has bright red on the upperside of the back when it is breeding season. The subspecies usually are distinguished by a different structure of scales or a different drawing or living area.
-<p/> This species that is not easy to distinguish from the finer build Viviparous lizard. Youngsters of the Viviparous lizard have a black tale and have no drawing on the side/ The head of the Viviparous lizard is more flattened. Often the Sand Lizard is identified for the Viviparous lizard.
-<p/> The Sand Lizard is a lizard that lives on the ground, but is also a climber. This in 1758 by Linnaeus discovered species is one of the first discribed lizards. The Sand Lizard lives in Europe, but not in northern Scandinavia, Ireland, Spain and Portugal and Italy. In Italy some small populations are found, but they are placed there.
-<p/> Their habitat is open areas with low vegetation, mostly sandy and sunny places like open areas in forrests and meadows. Also human made dykes are good places for the Sand lizard, because of their vegetation and height. The ideal biome is a rough old meadow with height difference. This is a good protection from predators and wind. Protection from the wind is very important for their thermoregulation.
-<p/> In the Netherlands the Sand lizard can be found in the Veluwe, but due to forrestmanagement they are in danger. In Utrecht (Province in the Netherlands) this species is really in danger, butthey are trying to get this species back in the Gooi (a place in Utrecht). In the dune area the lizards have a good life, posssibly due to the high temperatures lately. There are other main points of the distributed places (see map) To make protect the Sand lizard and other reptiles there is a specific wildlifemanagement.
-<p/> If we go further south, the Sand lizard can be found much higher. As well as in lowlands as in mountain areas up to 3500 m. this species can be found there. At night and with cold or moisty wheter, the Sand Lizard stays in its shelter, like a hole, under rocks, between rocks etc. The Sand lizard is only active when it is sunny wheter, then it is very hungry and hunts every thing that moves and can fit in its mouth. It feeds on insects and other small invertebrates. When the temperature rises to much the lizard goes back into its shelter.
-<p/> The Sand Lizard sometimes is found in huge groups, but it is a solitary species and lives in its own territory, where it protects its shelter.
-Enemies of the Sand Lizard are snakes, predator mammals like cats, foxes and birds like Pheasants, crows and goose. But also bigger lizards like the Pearllizard, eats smaller lizards, but does not live in the Netherlands or Belgium. The lizard is not commen in teh Benelux and is protected by CITES.
-<p/> In the Netherlands lives also the Viviparous lizard. It prefers moist wheter and a low temperature. In areas where both species live, they are rarely seen together, probably because the Sand Lizard eats the youngsters of the Viviparous lizard. Due to dehydration and the lost of their habitat the Viviparous lizard is in serious danger, but the Sand lizard is stable.
-<p/> At the end of the winter the Sand lizard wakes up from their hibernation the males have after two moults their base colours. They defent their territory against other male lizards. They are lustful when it comes to the females. When a female is not ready to reproduce, she must fight the male off of her. Even if they are mating, the female is ready to fight and sometimes it looks that way. The male bites the female on her side and turns his body so that both cloacas come in contact with each other. Because the lizard has a dubble penis, it can contact both sides, Their tales are always in the way. The mating lasts for a couple of minutes and several attempts are done.
-<p/> During the breeding season, from April till May, many males are seen looking for females. The females is likely to be seen from the end of May till June, when she is looking for the right place to lay her 5 to 15 eggs. The eggs are buries in a shallow hole in sandy and sunny places. The development of teh eggs depends on the temperature, when it is 21 to 24 degrees Celsius, the eggs will come out after two months, when the temperature is lower, it can take up to three months. The youngsters are 5 to 6 cm. including tale and are directly independent.
+           <p/> 사구도마뱀으로도 알려진 모래도마뱀(<i>Lacerta agilis</i>)은 장지뱀과(<i>Lacertidae</i>)에 속하는 도마뱀입니다.
+<p/> 꼬리를 포함한 몸길이는 16~20cm 정도이며, 일부는 조금 더 크게 자랍니다. 머리가 작고 주둥이가 뭉툭합니다. 암컷은 옆구리가 짙은 갈색이며 그 위에 어두운 테두리가 둘러진 밝은 반점이 줄지어 있고 등은 연한 갈색입니다. 수컷은 옆구리와 배가 녹색에서 짙은 녹색을 띱니다. 번식기가 되면 수컷의 옆구리와 배가 노란빛이 감도는 녹색에서 선명한 초록빛으로 변하고, 등 양옆으로 꼬리 끝까지 노란 반점 줄이 나타나는 경우가 많습니다. 번식기가 아닐 때는 암수를 구별하기가 더 어렵지만, 수컷이 무늬가 더 선명하고 머리도 더 큽니다.
+<p/> 조금씩 다른 모습을 지닌 여러 아종이 있으며, 에리트로노타 변종(<i>erythronota</i>)은 번식기에 등 윗면이 선명한 붉은색을 띱니다. 아종은 보통 비늘 구조나 무늬, 서식 지역의 차이로 구분합니다.
+<p/> 이 종은 체형이 더 가느다란 태생도마뱀과 구별하기 쉽지 않습니다. 태생도마뱀의 어린 개체는 꼬리가 검은색이고 옆구리에 무늬가 없으며, 머리도 더 납작합니다. 그럼에도 모래도마뱀은 태생도마뱀으로 오인되는 경우가 흔합니다.
+<p/> 모래도마뱀은 주로 땅 위에서 살지만 나무나 덤불을 오르기도 합니다. 1758년 린네가 학계에 발표한 이 종은 가장 먼저 기재된 도마뱀 중 하나입니다. 북부 스칸디나비아, 아일랜드, 스페인, 포르투갈, 이탈리아를 제외한 유럽 전역에 서식합니다. 이탈리아에서도 작은 개체군이 발견되지만 이는 인위적으로 방사된 것입니다.
+<p/> 서식지는 키 작은 식생이 자라는 트인 공간으로, 주로 숲속 공터나 초원처럼 모래가 많고 햇볕이 잘 드는 곳입니다. 사람이 만든 제방 역시 식생과 고저차 덕분에 모래도마뱀에게 좋은 서식처가 됩니다. 이상적인 환경은 높낮이 굴곡이 있는 거친 오래된 초지로, 포식자와 바람을 막아 주는 훌륭한 은신처 역할을 합니다. 바람을 피하는 것은 체온 조절에 매우 중요합니다.
+<p/> 네덜란드에서는 벨뤼버 지역에서 모래도마뱀을 볼 수 있으나 산림 관리로 인해 위협을 받고 있습니다. 위트레흐트주에서는 멸종 위기에 몰려 있으나 호이 지역에 다시 정착시키려는 시도가 진행 중입니다. 해안 사구 지대에서는 최근 높아진 기온 덕분에 비교적 잘 살아가고 있습니다. 그 밖에도 분포 지도에 나타난 여러 거점 지역이 있습니다. 모래도마뱀과 다른 파충류를 보호하기 위해 특별한 야생동물 보호 관리가 이루어지고 있습니다.
+<p/> 남쪽 지방으로 갈수록 모래도마뱀은 훨씬 높은 지대에서도 발견됩니다. 저지대뿐만 아니라 해발 3,500m에 이르는 산악 지대에서도 서식합니다. 밤이나 춥고 습한 날씨에는 굴이나 바위 밑, 바위틈 같은 은신처에 머뭅니다. 햇볕이 쨍쨍한 날에만 활발히 활동하며, 이때는 식욕이 왕성해져 움직이면서 입에 들어갈 만한 모든 작은 먹이를 사냥합니다. 주로 곤충과 그 밖의 작은 무척추동물을 먹습니다. 기온이 너무 올라가면 다시 은신처로 들어갑니다.
+<p/> 모래도마뱀은 때로 많은 수가 한곳에 모이기도 하지만 기본적으로 단독 생활을 하는 종으로, 자기 영역 안에서 은신처를 지킵니다.
+천적으로는 뱀, 고양이·여우 같은 포식성 포유류, 꿩·까마귀·기러기 같은 새가 있습니다. 네덜란드나 벨기에에는 살지 않지만, 진주도마뱀 같은 더 큰 도마뱀도 작은 도마뱀을 잡아먹습니다. 베네룩스 지역에서는 흔하지 않으며 멸종위기야생동식물 국제거래협약의 보호를 받습니다.
+<p/> 네덜란드에는 태생도마뱀도 함께 서식하는데, 태생도마뱀은 습하고 서늘한 날씨를 선호합니다. 두 종이 함께 사는 지역에서는 서로 마주치는 일이 드문데, 아마도 모래도마뱀이 태생도마뱀의 새끼를 잡아먹기 때문일 것입니다. 건조화와 서식지 상실로 인해 태생도마뱀은 심각한 위협을 받고 있지만 모래도마뱀의 개체 수는 안정적입니다.
+<p/> 겨울이 끝날 무렵 동면에서 깨어난 수컷 모래도마뱀은 두 번의 탈피를 거친 뒤 본래의 화려한 몸 색깔을 되찾습니다. 수컷들은 다른 수컷으로부터 영역을 방어하며 암컷을 두고 적극적인 구애 행동을 보입니다. 암컷이 짝짓기할 준비가 되지 않았다면 수컷을 물리쳐야 하며, 심지어 짝짓기를 할 때도 암컷이 저항하는 것처럼 보일 때가 있습니다. 수컷은 암컷의 옆구리를 물고 몸을 비틀어 양쪽 총배설강이 맞닿게 합니다. 도마뱀은 한 쌍의 반음경을 지니고 있어 좌우 어느 쪽으로도 교미할 수 있지만 긴 꼬리가 늘 걸리적거리곤 합니다. 짝짓기는 몇 분간 이어지며 여러 차례 시도가 이루어집니다.
+<p/> 4월부터 5월까지 이어지는 번식기에는 암컷을 찾아다니는 수컷이 자주 눈에 띕니다. 암컷은 5월 말부터 6월 사이에 5~15개의 알을 낳을 적합한 장소를 물색하며 자주 모습을 드러냅니다. 알은 모래가 많고 햇볕이 잘 드는 곳에 얕은 구덩이를 파고 묻습니다. 알의 부화 기간은 온도에 따라 달라서 섭씨 21~24도에서는 약 두 달 만에 부화하지만 기온이 낮으면 최대 석 달까지 걸릴 수 있습니다. 갓 부화한 새끼는 꼬리를 포함해 5~6cm 크기이며 태어나자마자 곧바로 독립생활을 합니다.
 
 
          </cell>
          <p/>
          <cell width="260"/>
-         <cell width="620">Information from: http://nl.wikipedia.org/wiki/zandhagedis.  <color r="255" g="231" b="135"><b>Made by Dennis1991!</b></color>
+         <cell width="620">정보 출처: http://nl.wikipedia.org/wiki/zandhagedis.  <color r="255" g="231" b="135"><b>제작: Dennis1991!</b></color>
          </cell>
       </text>
    </zoopedia_zandhagedis>

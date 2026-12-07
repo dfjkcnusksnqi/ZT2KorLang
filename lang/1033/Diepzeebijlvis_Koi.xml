@@ -10,10 +10,10 @@
             <b>자귀어</b>
          </color>
          <br/>
-        Click to select and place the Hatchetfish.
+         자귀어를 선택하여 배치합니다.
       </Diepzeebijlvis_Koi_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_Diepzeebijlvis_koi:entry">Fish, Hatchet</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_Diepzeebijlvis_koi:entry">자귀어</LOC_STRING>
       <LOC_STRING _locID="zoopedia_Diepzeebijlvis_koi:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,23 +22,11 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/Diepzeebijlvis/Diepzeebijlvis_Koi_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> The common name of the hatchetfishes (family Sternoptychidae) comes from their distinctive body form. They are mostly deep bodied, compressed fishes which have a sharp blade along the lower margin of the body and a handle formed by the posterior half of the body. One of the distinguishing characters of the genus Argyropelecus is the presence of a bony blade in front of the dorsal fin. 
-
-
-<p/> Hatchetfishes are deepsea fishes which have upward directed eyes and light producing photophores. Some of the photophores of the Large Hatchetfish are visible as yellowish dots in a row above the anal fin and running along the abdominal margin. In life, this species is brown dorsally and on the sides. The head and ventral areas around the photophores are black, and the photophores are white to grey with a black margin. 
-
-
-
-
-
-
-<p/> The Large Hatchetfish has a widespread marine distribution. In Australia the species is recorded in temperate waters from Newcastle, New South Wales to south western Western Australia, including Tasmania. It is most common in depths between 400 m to 600 m.
-
-
-
-
-<p/>
-Made by Dennis1991!               </color>
+                  <p/>자귀어류(앨퉁이과, Sternoptychidae)라는 이름은 이 물고기의 독특한 체형에서 유래하였습니다. 대부분 체고가 높고 옆으로 납작한 몸을 지녔으며, 몸통 아래쪽 가장자리가 날카로운 도끼날 같은 형태를 이루고 몸의 뒤쪽 절반이 손잡이 모양을 하고 있습니다. 은색도끼고기속(Argyropelecus)을 구별하는 주요 특징 중 하나는 등지느러미 앞쪽에 뼈로 이루어진 칼날 모양의 돌기가 있다는 점입니다.
+                  <p/>자귀어류는 위쪽을 향한 눈과 빛을 내는 발광기를 가진 심해어입니다. 큰자귀어의 발광기 중 일부는 뒷지느러미 위쪽과 배 가장자리를 따라 줄지어 늘어선 노란빛 점으로 보입니다. 살아 있을 때 이 종은 등쪽과 옆면이 갈색을 띠며, 머리와 발광기 주변의 배 쪽 부위는 검은색이고 발광기는 검은 테두리가 있는 흰색이나 회색을 띱니다.
+                  <p/>큰자귀어는 전 세계 바다에 널리 분포합니다. 오스트레일리아에서는 태즈메이니아를 포함해 뉴사우스웨일스주 뉴캐슬부터 웨스턴오스트레일리아주 남서부까지의 온대 해역에서 기록되었으며, 수심 400m에서 600m 사이에서 가장 흔하게 발견됩니다.
+                  <p/>제작: Dennis1991
+               </color>
             </cell>
          </cell>
       </LOC_STRING>

@@ -1,40 +1,40 @@
 <ZT2Strings>
 <entityname>
    <!--animal names-->
-      <whitebeakeddolph>White-beaked Dolphin</whitebeakeddolph>
-      <whitebeakeddolph_stt>White-beaked Dolphin</whitebeakeddolph_stt>
-      <whitebeakeddolph_lower>The White-beaked Dolphin</whitebeakeddolph_lower>
+      <whitebeakeddolph>흰부리돌고래</whitebeakeddolph>
+      <whitebeakeddolph_stt>흰부리돌고래</whitebeakeddolph_stt>
+      <whitebeakeddolph_lower>흰부리돌고래</whitebeakeddolph_lower>
       <whitebeakeddolph_ltt>
          <color r="255" g="248" b="178">
-            <b>White-beaked Dolphin</b>
+            <b>흰부리돌고래</b>
          </color>
          <br/>
-         Click to select and place the White-beaked Dolphin.
+         흰부리돌고래를 선택한 다음 배치합니다.
       </whitebeakeddolph_ltt>
 <!--egg names-->
-      <whitebeakeddolph_Egg>White-beaked Dolphin egg</whitebeakeddolph_Egg>
-      <whitebeakeddolph_Egg_stt>White-beaked Dolphin egg</whitebeakeddolph_Egg_stt>
-      <whitebeakeddolph_Egg_lower>The White-beaked Dolphin egg</whitebeakeddolph_Egg_lower>
+      <whitebeakeddolph_Egg>흰부리돌고래 알</whitebeakeddolph_Egg>
+      <whitebeakeddolph_Egg_stt>흰부리돌고래 알</whitebeakeddolph_Egg_stt>
+      <whitebeakeddolph_Egg_lower>흰부리돌고래 알</whitebeakeddolph_Egg_lower>
       <whitebeakeddolph_Egg_ltt>
          <color r="255" g="248" b="178">
-            <b>White-beaked Dolphin egg</b>
+            <b>흰부리돌고래 알</b>
          </color>
          <br/>
-         Click on this icon to select the White-beaked Dolphin. Move your mouse and click to place the White-beaked Dolphin.
+         흰부리돌고래 알을 선택하려면 이 아이콘을 클릭하세요. 마우스를 옮기고 클릭하면 흰부리돌고래 알을 원하는 곳에 놓을 수 있습니다.
        </whitebeakeddolph_Egg_ltt>
       <!--gift names-->
-      <whitebeakeddolph_Gift>White-beaked Dolphin pouch</whitebeakeddolph_Gift>
-      <whitebeakeddolph_Gift_stt>White-beaked Dolphin pouch</whitebeakeddolph_Gift_stt>
-      <whitebeakeddolph_Gift_lower>The White-beaked Dolphin pouch</whitebeakeddolph_Gift_lower>
+      <whitebeakeddolph_Gift>흰부리돌고래 허리 가방</whitebeakeddolph_Gift>
+      <whitebeakeddolph_Gift_stt>흰부리돌고래 허리 가방</whitebeakeddolph_Gift_stt>
+      <whitebeakeddolph_Gift_lower>흰부리돌고래 허리 가방</whitebeakeddolph_Gift_lower>
       <whitebeakeddolph_Gift_ltt>
          <color r="255" g="248" b="178">
-            <b>White-beaked Dolphin pouch</b>
+            <b>흰부리돌고래 허리 가방</b>
          </color>
-         <br/>Guests who like to see the White-beaked Dolphin want to buy this souvenir.
+         <br/>흰부리돌고래를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </whitebeakeddolph_Gift_ltt>
 </entityname>
 <zoopedia_whitebeakeddolph>
- <entry>White-beaked Dolphin</entry>
+ <entry>흰부리돌고래</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -59,26 +59,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                      Conservation Status:
+                      보존 상태:
                      <br/>
                         <color r="0" g="255" b="0">
-                      Low Risk
+                      비교적 양호
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Deep sea<br/></color>
+     <color r="255" g="255" b="255">심해<br/></color>
      <img src="ui/icon_biomes/icon_tundra.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">Arctic North<br/></color> 
+     <color r="255" g="255" b="255">북극해<br/></color> 
      <img src="ui/icon_maplocations/tundra_arctic_antarctic_oceans.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: Mammals <i>(Mammalia)</i><br/>Order: Whales <i>(Cetacea)</i><br/>Family: Dolphins <i>(Delphinidae)</i><br/>Genus: <i>Lagenorhynchus</i><br/>Species: <i>L. albirostris</i>
+     <color r="255" g="255" b="255">강: 포유류 <i>(Mammalia)</i><br/>목: 고래목 <i>(Cetacea)</i><br/>과: 돌고래과 <i>(Delphinidae)</i><br/>속: <i>Lagenorhynchus</i><br/>종: <i>L. albirostris</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -93,9 +93,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Facts about the White-beaked Dolphin</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">흰부리돌고래에 대한<br/>재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -105,37 +105,37 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Adult males can weigh about 300 kg. en can grow to be about 3 m. long.</color>
+     <color r="255" g="255" b="255">다 자란 수컷은 몸무게가 약 300kg, 몸길이는 약 3m까지 자랍니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">They can dive for a maximum of 5 minutes, but usually they take a breath every 20 seconds.</color>
+     <color r="255" g="255" b="255">최대 5분까지 잠수할 수 있지만, 보통은 20초마다 숨을 쉽니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">White-beaked Dolphin lives in a group of 2 to 6 dolphins.</color>     
+     <color r="255" g="255" b="255">흰부리돌고래는 주로 2마리에서 6마리씩 무리를 지어 생활합니다.</color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178">
-    In Challenge and Campaign mode the White-beaked Dolphin will be available when your zoo has reached 2 stars.
+    챌린지 또는 캠페인 게임에서 흰부리돌고래를 입양하려면 동물원 명성을 별 2개까지 올려야 합니다.
    </color>
-   <p/> The White-beaked Dolphin (Lagenorhynchus albirostris) is a dolphin species.<p/> The White-beaked Dolphin Lagenorhynchus albirostris is a mid sized, heavy build dolphin. The curved dorsal fin is large and is striking. Characteristic is the light grey back and the light grey stripe under the dorsal fin that goes to the blow hole. White-beaked Dolphins have a short, white (sometimes grey) snout, their fins are black and their tale is also black. Adults have an average lenght of 2.40 m. (minimum 1.2 m. and maximum 3 m.) When they are born they are already 1 m.
-<p/> White-beaked Dolphins usually live in a group of 2 to 6 dolphins. On a rear occasion larger groups have been seen and it is very unusual that there are over a 100 dolphins. Those groups often have some other dolphins like the related Atlantic White-sided Dolphin, but they are not together very long. The behaviour is very different. The fast swimming White-beaked Dolphin swim very fast through the water, so the water turns into foam, while their curved dorsal fin is shown. Fast swimming varies with slow swimming, where they move to every where they can. There dorsal fin is turned to the  surface and their white back and stripe under the dorsal fin are more noticeable. White-beaked Dolphins like to swim with boats, but just for a couple of minutes. Fishers and yachts sooner or later find a group of White-beaked Dolphins. White-beaked Dolphins like to breach (vertical jumps out of the water). Some land on their back, belly or side of their body, but they al want to make the biggest splash. Usually they make 3 or 4 jumps, then to go back to swimming. Regularly, horizontal jumps, like fast swimming Bottlenose dolphins or Common dolphins, are not seen with the White-beaked Dolphin.
- <p/> Because of their white drawing on their side they are mis-identified as the Atlantic White-sided Dolphin. They only have a somewhat same name, but a confusion between the Common dolphin and the Atlantic White-sided Dolphin is more likely.
-<p/> The White-beaked Dolphin is a very social dolphin and hunt in groups for shoalfish like the herring or mackerel. The size of the groups varies from 10 to 1000s.
-<p/> They live in the Northern Hemisphere in waters with temperatures between 6 and 20 degrees Celsius. Mainly the water depth is about 60 to 100s metres. In the North Sea the White-beaked Dolphin is the most common dolphin, the most numbers are found in the Scotish waters. Also in the Dutch North Sea the White-beaked Dolphin is after the Harbour Porpoise the most common whalelike. Unfortunately these dolphins rarely or never show themselves on shores, but fishers or sailingyachts are more likely to see a group of dolphins when they are 10 km. off shore. Lately there are 10s of sightings collected.
+   <p/> 흰부리돌고래(<i>Lagenorhynchus albirostris</i>)는 돌고래과에 속하는 해양 포유류입니다.<p/> 흰부리돌고래(<i>Lagenorhynchus albirostris</i>)는 몸집이 다부진 중형 돌고래입니다. 크게 휘어진 등지느러미가 눈에 띄며, 연한 회색 등과 등지느러미 아래에서 분기공까지 이어지는 밝은 회색 줄무늬가 특징입니다. 흰부리돌고래는 짧은 흰색(때로는 회색) 부리를 가지고 있으며 지느러미와 꼬리는 검은색입니다. 성체의 평균 몸길이는 2.40m(최소 1.2m, 최대 3m)이며, 태어날 때부터 이미 1m에 달합니다.
+<p/> 흰부리돌고래는 대개 2~6마리씩 무리를 이루어 생활합니다. 드물게 더 큰 무리가 목격되기도 하지만 100마리가 넘는 경우는 매우 이례적입니다. 이런 무리에는 근연종인 대서양낫돌고래가 섞여 있기도 하지만 오래 함께 머물지는 않습니다. 두 종의 행동은 크게 다릅니다. 빠르게 헤엄치는 흰부리돌고래는 휘어진 등지느러미를 드러낸 채 물살이 거품으로 변할 정도로 빠르게 질주합니다. 빠른 유영과 천천히 헤엄치는 동작을 번갈아 하며 사방으로 움직입니다. 이때 등지느러미는 수면을 향하고 흰색 등과 등지느러미 아래의 줄무늬가 더욱 도드라집니다. 흰부리돌고래는 배와 함께 헤엄치는 것을 좋아하지만 몇 분 정도만 따라옵니다. 어선이나 요트는 연안에서 종종 흰부리돌고래 무리를 만납니다. 또한 물 위로 수직으로 뛰어오르는 점프(브리칭)를 즐겨 하며, 등이나 배, 옆구리로 떨어지며 가능한 한 큰 물보라를 일으키려 합니다. 보통 3~4차례 점프한 뒤 다시 헤엄치러 돌아갑니다. 병코돌고래나 참돌고래처럼 빠르게 헤엄치며 수평으로 뛰어오르는 행동은 흰부리돌고래에게서 거의 볼 수 없습니다.
+ <p/> 옆구리의 흰색 무늬 때문에 대서양낫돌고래로 잘못 식별되기도 하지만, 이름만 비슷할 뿐 실제로는 참돌고래와 대서양낫돌고래가 혼동되는 경우가 더 많습니다.
+<p/> 흰부리돌고래는 사회성이 매우 높은 돌고래로, 10마리에서 수천 마리에 이르는 무리를 지어 청어나 고등어 같은 떼지어 다니는 물고기를 사냥합니다.
+<p/> 이 돌고래는 북반구의 수온 6~20°C 해역에 서식하며 주 서식 수심은 약 60~100m 이상입니다. 북해에서 가장 흔한 돌고래이며 스코틀랜드 해역에서 개체 수가 가장 많습니다. 네덜란드령 북해에서도 쇠돌고래 다음으로 가장 흔한 고래류입니다. 아쉽게도 해안가 바로 앞에서는 모습을 거의 드러내지 않지만, 해안에서 10km쯤 떨어진 바다에서는 어부나 요트 항해자들이 무리를 만날 가능성이 높습니다. 최근에는 수십 건의 목격 사례가 수집되고 있습니다.
 
   </cell>
   <p/>
   <cell width="260"/>
   <cell width="620">
-   Information from: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Witsnuitdolfijn</color> Made by Dennis1991!<br/>
+   정보 출처: <color r="255" g="231" b="135">http://nl.wikipedia.org/wiki/Witsnuitdolfijn</color> 제작: Dennis1991!<br/>
   </cell>
  </text>
 </zoopedia_whitebeakeddolph>

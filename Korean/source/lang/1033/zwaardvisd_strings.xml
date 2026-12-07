@@ -2,40 +2,40 @@
 <ZT2Strings>
 <entityname>
    <!--animal names-->
-      <zwaardvisd>Swordfish</zwaardvisd>
-      <zwaardvisd_stt>Swordfish</zwaardvisd_stt>
-      <zwaardvisd_lower>the Swordfish</zwaardvisd_lower>
+      <zwaardvisd>황새치</zwaardvisd>
+      <zwaardvisd_stt>황새치</zwaardvisd_stt>
+      <zwaardvisd_lower>황새치</zwaardvisd_lower>
       <zwaardvisd_ltt>
          <color r="255" g="248" b="178">
-            <b>Swordfish</b>
+            <b>황새치</b>
          </color>
          <br />
-         Click to select and place the Swordfish.
+         황새치를 선택한 다음 배치합니다.
       </zwaardvisd_ltt>
 <!--egg names-->
-      <zwaardvisd_Egg>Swordfish Egg</zwaardvisd_Egg>
-      <zwaardvisd_Egg_stt>Swordfish Egg</zwaardvisd_Egg_stt>
-      <zwaardvisd_Egg_lower>the Swordfish Egg</zwaardvisd_Egg_lower>
+      <zwaardvisd_Egg>황새치 알</zwaardvisd_Egg>
+      <zwaardvisd_Egg_stt>황새치 알</zwaardvisd_Egg_stt>
+      <zwaardvisd_Egg_lower>황새치 알</zwaardvisd_Egg_lower>
       <zwaardvisd_Egg_ltt>
          <color r="255" g="248" b="178">
-            <b>Swordfish Egg</b>
+            <b>황새치 알</b>
          </color>
          <br />
-         Click on this icon to select the Swordfish Egg. Move you're mouse and click to place the Swordfish Egg.
+         황새치 알을 선택하려면 이 아이콘을 클릭하세요. 마우스를 옮기고 클릭하면 황새치 알을 원하는 곳에 놓을 수 있습니다.
        </zwaardvisd_Egg_ltt>
       <!--gift names-->
-      <zwaardvisd_Gift>Swordfish Shirt</zwaardvisd_Gift>
-      <zwaardvisd_Gift_stt>Swordfish shirt</zwaardvisd_Gift_stt>
-      <zwaardvisd_Gift_lower>the Swordfish shirt</zwaardvisd_Gift_lower>
+      <zwaardvisd_Gift>황새치 셔츠</zwaardvisd_Gift>
+      <zwaardvisd_Gift_stt>황새치 셔츠</zwaardvisd_Gift_stt>
+      <zwaardvisd_Gift_lower>황새치 셔츠</zwaardvisd_Gift_lower>
       <zwaardvisd_Gift_ltt>
          <color r="255" g="248" b="178">
-            <b>Swordfish Shirt</b>
+            <b>황새치 셔츠</b>
          </color>
-         <br />Guest how love the see the Swordfish will buy this souvenir.
+         <br />황새치를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </zwaardvisd_Gift_ltt>
 </entityname>
 <zoopedia_zwaardvisd>
- <entry>Swordfish</entry>
+ <entry>황새치</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -60,26 +60,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation Status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="0"><font name="Gulim" size="10">
-                      Vulnerable
+                      취약
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Pelagic</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">원양</font><br /></color>
      <img src="ui/icon_biomes/icon_pelagic.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Atlantic Ocean</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">대서양</font><br /></color> 
      <img src="ui/icon_maplocations/pelagic_atlantic_ocean.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: </font><i><font name="Gulim" size="10">(Actinopterygii)</font></i><br /><font name="Gulim" size="10">Order: </font><i><font name="Gulim" size="10">(Perciformes)</font></i><br /><font name="Gulim" size="10">Family: Marlins, Sailfish etc </font><i><font name="Gulim" size="10">(Istiophoridae)</font></i><br /><font name="Gulim" size="10">Genus: </font><i><font name="Gulim" size="10">Xiphias</font></i><br /><font name="Gulim" size="10">Species: </font><i><font name="Gulim" size="10">Gladius</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 조기어류 </font><i><font name="Gulim" size="10">(Actinopterygii)</font></i><br /><font name="Gulim" size="10">목: 농어목 </font><i><font name="Gulim" size="10">(Perciformes)</font></i><br /><font name="Gulim" size="10">과: 황새치과 </font><i><font name="Gulim" size="10">(Xiphiidae)</font></i><br /><font name="Gulim" size="10">속: </font><i><font name="Gulim" size="10">Xiphias</font></i><br /><font name="Gulim" size="10">종: </font><i><font name="Gulim" size="10">gladius</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -94,9 +94,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Swordfish Facts</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">황새치에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -106,34 +106,34 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Swordfish have also been observed spawning in the Atlantic Ocean, in water less than 250 ft. (75 m) deep.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">황새치는 대서양에서 수심 75m(250피트) 미만의 얕은 바다에서 산란하는 모습도 관찰되었습니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">In 1998, the Natural Resources Defense Council and SeaWeb hired Fenton Communications to conduct an advertising campaign to promote their assertion that the swordfish population was in danger due to its popularity as a restaurant entree.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">1998년 미국 천연자원보호위원회와 해양 보호 단체 시웹은 고급 식당의 주요 요리로 소비되는 황새치가 남획으로 위험에 처했다는 캠페인을 펼치기 위해 홍보 대행사 펜턴 커뮤니케이션즈를 기용했습니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10"> Swordfish feed daily, most often at night when they rise to surface and near surface waters in search of smaller fish.</font></color>     
+     <color r="255" g="255" b="255"><font name="Gulim" size="10"> 황새치는 매일 먹이 활동을 하며, 주로 밤에 해수면과 표층 부근으로 올라와 작은 물고기를 사냥합니다.</font></color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178"><font name="Gulim" size="10">
-    The Swordfish is available as soon as your zoo gains a fame rating of 2 stars.
+    황새치는 동물원 명성이 별 2개에 도달하는 즉시 입양할 수 있습니다.
    </font></color>
-   <p /><font name="Gulim" size="10"> Swordfish (Xiphias gladius) are large, highly migratory, predatory fish characterized by a long, flat bill. They are a popular sport fish, though elusive. Swordfish are elongated, round bodied, and lose all teeth and scales by adulthood. They reach a maximum size of 14.75 ft (4.3 m) and 3,190 lb (1,446kg). The International Game Fish Associations all tackle angling record for a swordfish was a 3,183 lb (1,443 kg) specimen taken off Chile in 1953.
-They are the sole member of their family Xiphiidae.
-</font><p /><font name="Gulim" size="10"> The swordfish is named after its sharp bill, resembling a sword (Latin gladius), which together with its streamlined physique allows it to cut through the water with great ease and agility. Contrary to belief the sword is not used to spear, but instead may be used to slash at its prey in order to injure the prey animal, to make for an easier catch. Mainly the swordfish relies on its great speed and agility in the water to catch its prey. One possible defensive use for the sword like bill is for protection from its few natural predators. The shortfin mako shark is one of the rare sea creatures big enough and fast enough to chase down and kill an adult swordfish, but they don't always win. Sometimes in the struggle with a shark a swordfish can kill it by ramming it in the gills or belly.
+   <p /><font name="Gulim" size="10"> 황새치(</font><i><font name="Gulim" size="10">Xiphias gladius</font></i><font name="Gulim" size="10">)는 길고 납작한 부리가 특징인 대형 회유성 포식 어류입니다. 잡기 까다로우면서도 스포츠 낚시 대상어로 인기가 높습니다. 몸은 길쭉하고 둥근 형태이며, 성체가 되면 이빨과 비늘이 모두 사라집니다. 최대 몸길이는 4.3m, 무게는 1,446kg까지 자랍니다. 국제게임낚시협회의 전 태클 부문 공식 낚시 기록은 1953년 칠레 연안에서 잡힌 1,443kg 개체입니다.
+황새치는 황새치과(</font><i><font name="Gulim" size="10">Xiphiidae</font></i><font name="Gulim" size="10">)에 속하는 유일한 종입니다.
+</font><p /><font name="Gulim" size="10"> 황새치의 영문명 '소드피시'(검 물고기라는 뜻)는 검을 닮은 날카로운 부리(라틴어 </font><i><font name="Gulim" size="10">gladius</font></i><font name="Gulim" size="10">)에서 유래했으며, 이 부리와 유선형 체형 덕분에 물속을 매우 부드럽고 민첩하게 가를 수 있습니다. 흔한 통념과 달리 이 부리는 먹이를 찌르는 데 쓰기보다는 먹이를 베어 상처를 입혀 손쉽게 잡기 위해 사용합니다. 황새치는 주로 물속에서의 빠른 속도와 민첩성에 의존해 사냥합니다. 또한 검 모양의 부리는 드문 천적으로부터 몸을 지키는 방어용 무기로도 쓰일 수 있습니다. 청상아리는 다 자란 황새치를 쫓아가 죽일 수 있을 만큼 크고 빠른 몇 안 되는 해양 생물 중 하나지만 항상 이기는 것은 아니며, 상어와 싸우다가 황새치가 아가미나 배를 들이받아 상어를 죽이는 경우도 있습니다.
 
 
 
 
-</font><p /><font name="Gulim" size="10"> Females grow larger than males, with males over 300 lb (135 kg) being rare. Females mature at 4 and 5 years of age in northwest Pacific while males mature first at about 3 to 4 years. In the North Pacific, batch spawning occurs in water warmer than 24 Celcius from March to July and year round in the equatorial Pacific. Adult swordfish forage includes pelagic fish including small tuna, dorado, barracuda, flying fish, mackerel, as well as benthic species of hake and rockfish. Squid are important when available. Swordfish are thought to have few predators as adults although juveniles are vulnerable to predation by large pelagic fish.
+</font><p /><font name="Gulim" size="10"> 암컷이 수컷보다 크게 자라며, 135kg(300파운드)이 넘는 수컷은 드뭅니다. 북서태평양에서는 암컷이 4~5세에 성숙하는 반면 수컷은 3~4세 무렵에 먼저 성숙합니다. 북태평양에서는 수온이 섭씨 24도를 넘는 3월부터 7월 사이에, 적도 태평양에서는 연중 내내 여러 차례에 걸쳐 산란합니다. 성체 황새치의 먹이에는 작은 참치, 만새기, 꼬치고기, 날치, 고등어 같은 원양 어류뿐만 아니라 대구류와 볼락류 같은 저서성 어류도 포함됩니다. 구할 수 있을 때는 오징어도 중요한 먹이가 됩니다. 어린 개체는 대형 원양어에게 잡아먹히기 쉽지만, 성체는 천적이 거의 없는 것으로 여겨집니다.
 
 
 
@@ -147,7 +147,7 @@ They are the sole member of their family Xiphiidae.
   <p />
   <cell width="260" />
   <cell width="620"><font name="Gulim" size="10">
-   Information of: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">Wikipedia</font></color><font name="Gulim" size="10">  Made by Dennis1991!
+   정보 출처: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">위키백과</font></color><font name="Gulim" size="10">  제작: Dennis1991!
   </font></cell>
  </text>
 </zoopedia_zwaardvisd>

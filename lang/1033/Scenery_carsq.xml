@@ -10,10 +10,10 @@
             <b>카리브암초꼴뚜기</b>
          </color>
          <br/>
-        Click to select and place the Caribbean Reef Squid.
+         카리브암초꼴뚜기를 선택하여 배치합니다.
       </Scenery_carsq_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_scenerycarsq:entry">Squid, Caribbean Reef</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_scenerycarsq:entry">카리브암초꼴뚜기</LOC_STRING>
       <LOC_STRING _locID="zoopedia_scenerycarsq:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,16 +22,8 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/scenery/SceneryFish/Scenery_carsq_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> The Caribbean Reef Squid (Sepioteuthis sepioidea), also known as just the Reef Squid, is a small (20 cm) torpedo shaped squid with fins that extend nearly the entire length of the body and undulate rapidly as it swims.
-
-
-
-
-
-
-
-
-<p/> Made by Dennis1991
+                  <p/>암초꼴뚜기라고도 불리는 카리브암초꼴뚜기(Sepioteuthis sepioidea)는 몸길이가 약 20cm에 달하는 작은 어뢰 모양의 두족류로, 지느러미가 몸통 길이의 거의 전체에 걸쳐 뻗어 있으며 헤엄칠 때 물결치듯 빠르게 움직입니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

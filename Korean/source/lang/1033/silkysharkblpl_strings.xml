@@ -10,7 +10,7 @@
             <b>미흑점상어</b>
          </color>
          <br />
-         Click to select and place the Silky Shark.
+         미흑점상어를 선택한 다음 배치합니다.
       </silkysharkblpl_ltt>
       <!--gift names-->
       <silkysharkblpl_Gift>미흑점상어 가방</silkysharkblpl_Gift>
@@ -20,11 +20,11 @@
          <color r="255" g="248" b="178">
             <b>미흑점상어 가방</b>
          </color>
-         <br />Gasten die graag naar de Silky Shark kijken willen maar al te graag dit souvenir kopen.
+         <br />미흑점상어를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </silkysharkblpl_Gift_ltt>
 </entityname>
 <zoopedia_silkysharkblpl>
- <entry>Shark, Silky</entry>
+ <entry>미흑점상어</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -49,26 +49,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation Status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                      Low Risk
+                      비교적 양호
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Pelagic and Reef</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">원양 및 암초</font><br /></color>
      <img src="ui/icon_biomes/icon_pelagic.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Worldwide</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">전 세계</font><br /></color> 
      <img src="ui/icon_maplocations/pelagic_warm_oceans_worldwide.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: </font><i><font name="Gulim" size="10">(Chondricthyes)</font></i><br /><font name="Gulim" size="10">Order: Ground Sharks</font><i><font name="Gulim" size="10">(Carcharhiniformes)</font></i><br /><font name="Gulim" size="10">Family: Requiem sharks  </font><i><font name="Gulim" size="10">(Carcharhinidae)</font></i><br /><font name="Gulim" size="10">Genus: </font><i><font name="Gulim" size="10">Carcharhinus</font></i><br /><font name="Gulim" size="10">Species: </font><i><font name="Gulim" size="10">Falciformis</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 연골어류 </font><i><font name="Gulim" size="10">(Chondrichthyes)</font></i><br /><font name="Gulim" size="10">목: 흉상어목 </font><i><font name="Gulim" size="10">(Carcharhiniformes)</font></i><br /><font name="Gulim" size="10">과: 흉상어과 </font><i><font name="Gulim" size="10">(Carcharhinidae)</font></i><br /><font name="Gulim" size="10">속: </font><i><font name="Gulim" size="10">Carcharhinus</font></i><br /><font name="Gulim" size="10">종: </font><i><font name="Gulim" size="10">falciformis</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -83,9 +83,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Silky Shark Facts</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">미흑점상어에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -95,7 +95,7 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Silky sharks are not generally dangerous to divers, but in the presence of speared fish or if approached directly they can become aggressive, and therefore should be considered a potentially dangerous shark.
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">미흑점상어는 보통 다이버에게 위험하지 않지만, 작살로 잡은 물고기가 있거나 직접 가까이 다가가면 공격적으로 변할 수 있으므로 잠재적으로 위험한 상어로 간주해야 합니다.
 
 </font></color>
     </cell>
@@ -103,35 +103,35 @@
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">It feeds mainly on inshore and pelagic bony fishes, but also eats squid and pelagic crab.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">주로 연안과 원양의 경골어류를 먹지만 오징어와 원양성 게도 먹습니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>        
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The maximum size is 3.3 m, but the length is usually not more than 2.4 m. </font></color>    
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">최대 몸길이는 3.3m에 이르지만 보통 2.4m를 넘지 않습니다. </font></color>    
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178"><font name="Gulim" size="10">
-    To unlock the Silky Shark in challenge or campaign games, you must earn a 4 1/2 star zoo fame rating for your zoo. 
+    챌린지 또는 캠페인 게임에서 미흑점상어를 입양하려면 동물원 명성을 별 4개 반까지 올려야 합니다. 
    </font></color>
-   <p /><font name="Gulim" size="10">   The silky shark, Carcharhinus falciformis, is a large pelagic shark of tropical and warm temperate seas.
+   <p /><font name="Gulim" size="10">   미흑점상어(</font><i><font name="Gulim" size="10">Carcharhinus falciformis</font></i><font name="Gulim" size="10">)는 열대 및 온난한 온대 해역에 서식하는 대형 원양성 상어입니다.
 
 
-   </font><p /><font name="Gulim" size="10">  This species is found worldwide in tropical and warm temperate seas. It is usually pelagic, but sometimes approaches the coast, especially at remote offshore islands. It is found to depths of at least 500 m.
-   </font><p /><font name="Gulim" size="10">  This shark has a large typical shark body, slender with silky smooth skin. It is brown grey dorsally and white below with no special markings. It can be distinguished from other sharks by the second dorsal fin, which has a very long free tip at the rear, about two and a half times the fin height. The first dorsal fin is also farther back than on any other carcharhiniform, beginning behind the pectoral fins.
-The maximum size is 3.3 m, but the length is usually not more than 2.4 m.
+   </font><p /><font name="Gulim" size="10">  이 종은 전 세계의 열대 및 온난한 온대 바다에 분포합니다. 대개 외해에서 생활하지만 특히 외딴 섬 주변에서는 연안에 가까이 접근하기도 하며 최소 수심 500m 깊이까지 발견됩니다.
+   </font><p /><font name="Gulim" size="10">  이 상어는 비단처럼 매끄러운 피부를 가진 전형적인 대형 상어 체형을 갖추고 있습니다. 등 쪽은 갈회색이고 배 쪽은 흰색이며 특별한 무늬는 없습니다. 지느러미 높이의 약 2.5배에 달하는 매우 긴 뒤쪽 유리연을 지닌 두 번째 등지느러미로 다른 상어와 구별할 수 있습니다. 또한 첫 번째 등지느러미가 다른 어떤 흉상어목 상어보다도 뒤쪽에 자리하여 가슴지느러미 뒤에서 시작합니다.
+최대 몸길이는 3.3m이나, 보통 2.4m를 넘지 않습니다.
 
 
-   </font><p /><font name="Gulim" size="10">  The silky shark is a predator. It feeds mainly on inshore and pelagic bony fishes, but also eats squid and pelagic crab.
+   </font><p /><font name="Gulim" size="10">  미흑점상어는 포식자로서 주로 연안 및 원양의 경골어류를 먹으며, 오징어와 원양성 게도 섭취합니다.
 
 
-   </font><p /><font name="Gulim" size="10">  The silky shark is more active, yet less aggressive than the other two big pelagic sharks, the blue shark and oceanic whitetip. It may be more common close to shore than the blue and oceanic whitetip sharks, but it is still a pelagic shark, and quite rarely seen close to shore. The silky shark will most likely be found on reefs which have deep dropoffs.
+   </font><p /><font name="Gulim" size="10">  미흑점상어는 다른 두 대형 원양 상어인 청새리상어와 장완흉상어보다 활동적이면서도 공격성은 덜합니다. 두 상어보다 연안 가까이에서 더 자주 발견되기도 하지만 여전히 원양성 상어이므로 해안가 바로 근처에서는 드물게 보입니다. 주로 수심이 급격히 깊어지는 암초 지대에서 가장 흔히 볼 수 있습니다.
 
 
-   </font><p /><font name="Gulim" size="10">  Silky sharks are not generally dangerous to divers, but in the presence of speared fish or if approached directly they can become aggressive, and therefore should be considered a potentially dangerous shark.
+   </font><p /><font name="Gulim" size="10">  미흑점상어는 일반적으로 다이버에게 위험하지 않으나, 작살로 잡은 물고기가 주변에 있거나 직접 접근할 경우 공격성을 띨 수 있으므로 잠재적으로 위험한 상어로 주의해야 합니다.
 
 
  
@@ -144,7 +144,7 @@ The maximum size is 3.3 m, but the length is usually not more than 2.4 m.
   <p />
   <cell width="260" />
   <cell width="620"><font name="Gulim" size="10">
-   Made by </font><color r="255" g="231" b="135"><font name="Gulim" size="10">Dennis1991</font></color>
+   제작: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">Dennis1991</font></color>
   </cell>
  </text>
 </zoopedia_silkysharkblpl>

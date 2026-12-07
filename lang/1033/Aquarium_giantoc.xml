@@ -10,10 +10,10 @@
             <b>대왕문어</b>
          </color>
          <br/>
-         Click to select and place the Pacific Giant Octopus .
+         대왕문어를 선택하여 배치합니다.
       </Aquarium_giantoc_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_Aquarium_giantoc:entry">Octopus, Pacific Giant</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_Aquarium_giantoc:entry">대왕문어</LOC_STRING>
       <LOC_STRING _locID="zoopedia_Aquarium_giantoc:text">
          <cell pady="0" width="1000"/>
          <p/>

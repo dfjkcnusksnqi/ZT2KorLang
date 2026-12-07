@@ -10,10 +10,10 @@
             <b>컨빅트 탱</b>
          </color>
          <br/>
-        Click to select and place the Convict Tang.
+         컨빅트 탱을 선택하여 배치합니다.
       </ruisvoorndenni_Koi_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_ruisvoorndenni_koi:entry">Tang, Convict</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_ruisvoorndenni_koi:entry">컨빅트 탱</LOC_STRING>
       <LOC_STRING _locID="zoopedia_ruisvoorndenni_koi:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,16 +22,10 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/ruisvoorndenni/ruisvoorndenni_Koi_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> The manini (Acanthurus triostegus) is a small surgeonfish about 5 inches long. It is yellow with black stripes on its side like a zebra. Its resemblance to a prisoner uniform gave it the nicknames of convict surgeonfish and convict tang. Manini is one of the favorite food fishes found everywhere in shallow waters around the islands of Samoa and the Hawaiian islands. Like alogo (Acanthurus lineatus), the manini belong to the family of surgeonfishes, because of their sharp blades by their tail fin. Even though they have this weapon, they do not use it much.
-
-
-
-<p/> Manini often swim in huge schools of thousands. There are two reasons why they have such huge schools. First, It helps them escape predators. When a large fish attacks a school of manini, they scatter like an explosion. This move confuses the predator and the manini get away. Each manini then has another chance at life if they stay with the group. Second, the manini also use their schooling behavior for food. They like to feed on thin algae which is fiercely guarded by alogo and damselfishes. Just the sight of manini get the alogo fired up. A single manini would not even stand a chance against these predators but a group can succeed. When the alogo chases one manini, the rest of them eat the alogo garden of algae.
-
-
-
-<p/>
-Made by Dennis1991!               </color>
+                  <p/>마니니(Acanthurus triostegus)는 몸길이가 약 13cm인 작은 양쥐돔류 물고기입니다. 노란빛 몸통 옆면에 얼룩말처럼 검은색 세로줄이 나 있습니다. 죄수복을 닮은 무늬 때문에 컨빅트 양쥐돔(컨빅트 탱)이라는 별명이 붙었습니다. 마니니는 사모아 제도와 하와이 제도 주변의 얕은 바다 어디서나 볼 수 있는 인기 있는 식용어입니다. 알로고(Acanthurus lineatus)와 마찬가지로 꼬리지느러미 옆에 날카로운 칼날 모양의 가시가 있어 양쥐돔과에 속하지만, 이 무기를 자주 사용하지는 않습니다.
+                  <p/>마니니는 종종 수천 마리씩 거대한 무리를 지어 헤엄칩니다. 이렇게 큰 무리를 이루는 데에는 두 가지 이유가 있습니다. 첫째, 포식자를 피하는 데 도움이 됩니다. 큰 물고기가 마니니 무리를 공격하면 폭발하듯 사방으로 흩어지는데, 이 움직임이 포식자를 혼란스럽게 만들어 마니니가 도망칠 수 있게 합니다. 무리에 함께 머무른 각 개체는 덕분에 살아남을 기회를 한 번 더 얻습니다. 둘째, 마니니는 무리 짓는 행동을 먹이 활동에도 활용합니다. 이들은 알로고나 자리돔류가 사납게 지키는 가는 해조류를 뜯어 먹기를 좋아합니다. 마니니가 눈에 띄기만 해도 알로고는 곧장 공격 태세를 보입니다. 마니니 한 마리로는 이 포식자들을 상대할 수 없지만 무리가 함께라면 성공할 수 있습니다. 알로고가 마니니 한 마리를 쫓아가는 사이에 나머지 무리가 알로고의 해조류 밭을 먹어 치우는 것입니다.
+                  <p/>제작: Dennis1991
+               </color>
             </cell>
          </cell>
       </LOC_STRING>

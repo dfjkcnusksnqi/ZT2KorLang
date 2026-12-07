@@ -10,7 +10,7 @@
             <b>무태상어</b>
          </color>
          <br />
-         Click to select and place the Bronze whaler.
+         무태상어를 선택한 다음 수조에 배치합니다.
       </koperhaaibluep_ltt>
       <!--gift names-->
       <koperhaaibluep_Gift>무태상어 가방</koperhaaibluep_Gift>
@@ -20,11 +20,11 @@
          <color r="255" g="248" b="178">
             <b>무태상어 가방</b>
          </color>
-         <br />Gasten die graag naar de Bronze Whaler kijken willen maar al te graag dit souvenir kopen.
+         <br />무태상어를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </koperhaaibluep_Gift_ltt>
 </entityname>
 <zoopedia_koperhaaibluep>
- <entry>Bronze whaler</entry>
+ <entry>무태상어</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -49,26 +49,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                      Low Risk
+                      비교적 양호
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Kust</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">연안</font><br /></color>
      <img src="ui/icon_biomes/icon_coastal.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Atlantische Oceaan</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">대서양</font><br /></color> 
      <img src="ui/icon_maplocations/pelagic_atlantic_ocean.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: </font><i><font name="Gulim" size="10">Chondricthyes</font></i><br /><font name="Gulim" size="10">Order: </font><i><font name="Gulim" size="10">Carcharhiniformes</font></i><br /><font name="Gulim" size="10">Family: </font><i><font name="Gulim" size="10">Carcharhinidae</font></i><br /><font name="Gulim" size="10">Genus: </font><i><font name="Gulim" size="10">Carcharhinus</font></i><br /><font name="Gulim" size="10">Species: </font><i><font name="Gulim" size="10">brachyurus</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 연골어류 </font><i><font name="Gulim" size="10">(Chondrichthyes)</font></i><br /><font name="Gulim" size="10">목: 흉상어목 </font><i><font name="Gulim" size="10">(Carcharhiniformes)</font></i><br /><font name="Gulim" size="10">과: 흉상어과 </font><i><font name="Gulim" size="10">(Carcharhinidae)</font></i><br /><font name="Gulim" size="10">속: </font><i><font name="Gulim" size="10">Carcharhinus</font></i><br /><font name="Gulim" size="10">종: </font><i><font name="Gulim" size="10">C. brachyurus</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -83,9 +83,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Bronze Whaler Facts</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">무태상어에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -95,50 +95,35 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">It is often confused with the dusky shark.
-
-</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">더스키상어와 혼동되는 경우가 많습니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Reproduction is viviparous and the female will deliver between seven and twenty live pups. </font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">태생으로 번식하며 암컷은 한 번에 7~20마리의 새끼를 낳습니다. </font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>        
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Males live for up to thirty years, and females for up to twenty five. 
-</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">수컷은 최대 30년, 암컷은 최대 25년까지 삽니다.</font></color>
        
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178"><font name="Gulim" size="10">
-    In Challenge and Campaign mode the Bronze Whaler will be available when your zoo has reached 4.5 stars. 
+    챌린지 또는 캠페인 게임에서 무태상어를 입양하려면 동물원 명성이 별 4개 반에 도달해야 합니다. 
    </font></color>
-   <p /><font name="Gulim" size="10"> The copper shark, bronze whaler, or narrowtooth shark, Carcharhinus brachyurus, is a large shark of the Carcharhinidae family, found in subtropical seas and oceans worldwide, except the eastern coast of North America and the northern Indian Ocean. Their length is up to about 3.5 metres and they can weigh up to 300 kilogrammes.
-
-
-</font><p /><font name="Gulim" size="10"> The bronze whaler (its most common name) has a blunt broad snout, narrow bent cusps on the upper teeth, and no interdorsal ridge. They are gray to bronze in color on the back, and white below. The fins are similarly coloured except the pelvic fins, which have dusky tips, and the pectoral fins, which have dusky to black tips.
-
-
-</font><p /><font name="Gulim" size="10"> Bronze whalers are often seen close inshore feeding on schooling fish, such as salmon, frequently within the surf zone but they are also found around offshore islands near deep water where they prey on squid as well as pelagic and bottom dwelling fish.
-
-
-</font><p /><font name="Gulim" size="10"> Reproduction is viviparous and the female will deliver between seven and twenty live pups. Males live for up to thirty years, and females for up to twenty five. It can be dangerous to spearfishers with recently speared fish, and also towards surfers as its prey is often found in the surf. The bronze whaler is a large and aggressive shark that should be considered very dangerous - it has attacked people, notably along the eastern coast of Australia, but it has not been confirmed in any fatal attacks on humans. It is often confused with the dusky shark.
-
-
-
-
-
-</font></cell>
+   <p /><font name="Gulim" size="10">무태상어(Carcharhinus brachyurus)는 영어권에서 구리상어, 브론즈 웨일러 또는 좁은이빨상어로도 불리며, 흉상어과에 속하는 대형 상어입니다. 북아메리카 동부 해안과 인도양 북부를 제외한 전 세계 아열대 해역에 분포합니다. 몸길이는 최대 약 3.5 m, 몸무게는 최대 300 kg까지 나갑니다.
+</font><p /><font name="Gulim" size="10">무태상어는 뭉툭하고 넓은 주둥이를 가지고 있으며 위턱 이빨의 끝이 가늘고 구부러져 있고 두 등지느러미 사이 융기가 없습니다. 등쪽은 회색에서 청동색을 띠고 배쪽은 흰색입니다. 지느러미도 비슷한 색이지만 배지느러미 끝은 거무스름하고 가슴지느러미 끝은 어두운 색에서 검은색을 띱니다.
+</font><p /><font name="Gulim" size="10">주로 연안 가까이에서 연어처럼 무리 지어 다니는 물고기를 잡아먹으며 파도가 부서지는 해안가에서도 자주 목격되지만, 오징어나 표층·저서 어류를 사냥하기 위해 깊은 바다가 인접한 외해 섬 주변에서도 발견됩니다.
+</font><p /><font name="Gulim" size="10">태생으로 번식하며 암컷은 7~20마리의 새끼를 낳습니다. 수컷은 최대 30년, 암컷은 최대 25년 동안 삽니다. 막 작살에 찔린 물고기를 든 작살낚시꾼이나 파도를 타는 서퍼에게 위험할 수 있는데, 주 먹잇감이 파도가 부서지는 해안 구역에서 자주 발견되기 때문입니다. 무태상어는 크고 공격적인 상어로 매우 위험한 종으로 여겨야 하며, 특히 오스트레일리아 동부 해안에서 사람을 공격한 사례가 보고되었으나 사망에 이르게 한 공격으로 확인된 기록은 없습니다. 더스키상어와 종종 혼동되기도 합니다.</font></cell>
   <p />
   <cell width="260" />
   <cell width="620"><font name="Gulim" size="10">
-   Made by </font><color r="255" g="231" b="135"><font name="Gulim" size="10">Dennis1991</font></color><color r="0" g="0" b="0" />
+   제작: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">Dennis1991</font></color><color r="0" g="0" b="0" />
   </cell>
  </text>
 </zoopedia_koperhaaibluep>

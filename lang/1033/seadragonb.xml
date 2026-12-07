@@ -2,18 +2,18 @@
    <!--entity names-->
    <entityname>
       <!--scenery object names-->
-      <seadragonb>나뭇잎해룡 전시관</seadragonb>
-      <seadragonb_stt>나뭇잎해룡 전시관</seadragonb_stt>
-      <seadragonb_lower>나뭇잎해룡 전시관</seadragonb_lower>
+      <seadragonb>나뭇잎해룡 무리</seadragonb>
+      <seadragonb_stt>나뭇잎해룡 무리</seadragonb_stt>
+      <seadragonb_lower>나뭇잎해룡 무리</seadragonb_lower>
       <seadragonb_ltt>
          <color r="255" g="248" b="178">
-            <b>나뭇잎해룡 전시관</b>
+            <b>나뭇잎해룡 무리</b>
          </color>
          <br/>
-        Click to select and place the Leafy Sea Dragon School.
+         나뭇잎해룡 무리를 선택하여 배치합니다.
       </seadragonb_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_seadragonb:entry">Leafy Sea Dragon School</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_seadragonb:entry">나뭇잎해룡 무리</LOC_STRING>
       <LOC_STRING _locID="zoopedia_seadragonb:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,16 +22,10 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/foliage/seadragonb/seadragonb_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                    <p/> The Leafy Seadragon can be recognised by the leafy appendages on its body. It has a long tubular snout, a pectoral fin on its neck and a dorsal fin on its back.
-
-<p/> It occurs on kelp covered rocky reefs in depths from about 3 m to 50 m. 
-
-
-<p/> This superbly camouflaged fish is endemic to Australian temperate waters. It is known from the southern coastline of Australia, from Kangaroo Island, South Australia to south western Western-Australia. 
-
-
-<p/> Made by Dennis1991! 
- 
+                  <p/>나뭇잎해룡은 몸에 달린 나뭇잎 모양의 부속기관으로 쉽게 알아볼 수 있습니다. 길고 관처럼 생긴 주둥이가 있으며, 목 부위에 가슴지느러미가, 등쪽에 등지느러미가 달려 있습니다.
+                  <p/>해조류로 덮인 수심 약 3m에서 50m 사이의 암반 산호초 지대에 서식합니다.
+                  <p/>위장 능력이 뛰어난 이 어류는 오스트레일리아 온대 해역의 고유종입니다. 사우스오스트레일리아주 캥거루섬에서 웨스턴오스트레일리아주 남서부에 이르는 오스트레일리아 남부 해안선에서 발견됩니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

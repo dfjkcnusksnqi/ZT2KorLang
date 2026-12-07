@@ -9,7 +9,7 @@
             <b>지중해몽크물범</b>
          </color>
          <br/>
-         Click to select and place the Mediterranean Monk Seal.
+         지중해몽크물범을 선택한 다음 배치합니다.
       </SealMonk_ltt>
 <!--egg names-->
       <SealMonk_Egg>지중해몽크물범 알</SealMonk_Egg>
@@ -20,7 +20,7 @@
             <b>지중해몽크물범 알</b>
          </color>
          <br/>
-         Klik op dit icoon om de Mediterranean Monk Seal Ei te selecteren. Beweeg je muis en klik om de Mediterranean Monk Seal Ei te plaatsen.
+         지중해몽크물범 알을 선택하려면 아이콘을 클릭하세요. 마우스를 움직여 클릭하면 지중해몽크물범 알을 원하는 곳에 놓을 수 있습니다.
        </SealMonk_Egg_ltt>
       <!--gift names-->
       <SealMonk_Gift>지중해몽크물범 가방</SealMonk_Gift>
@@ -30,11 +30,11 @@
          <color r="255" g="248" b="178">
             <b>지중해몽크물범 가방</b>
          </color>
-         <br/>Gasten die graag naar de Mediterranean Monk Seal kijken willen maar al te graag dit souvenir kopen.
+         <br/>지중해몽크물범을 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </SealMonk_Gift_ltt>
 </entityname>
 <zoopedia_sealmonk>
- <entry>Mediterranean Monk Seal</entry>
+ <entry>지중해몽크물범</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -59,26 +59,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Conservation Status:
+                     보존 상태:
                      <br/>
                         <color r="0" g="255" b="0">
-                      Critical
+                      멸종 위기
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Coastal<br/></color>
+     <color r="255" g="255" b="255">연안<br/></color>
      <img src="ui/icon_biomes/icon_coastal.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">Mediterranean Sea<br/></color> 
+     <color r="255" g="255" b="255">지중해<br/></color> 
      <img src="ui/icon_maplocations/coastal_coasts_mediterrane.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: Mammals <i>(Mammalia)</i><br/>Order: Carnivors <i>(Carnivora)</i><br/>Family: Seal <i>(Phocidae)</i><br/>Genus: <i>Monachus</i><br/>Species: <i>Monachus</i>
+     <color r="255" g="255" b="255">강: 포유류 <i>(Mammalia)</i><br/>목: 식육목 <i>(Carnivora)</i><br/>과: 물범과 <i>(Phocidae)</i><br/>속: <i>Monachus</i><br/>종: <i>Monachus</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -93,9 +93,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Mediterranean Monk Seal Facts</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">지중해몽크물범에 대한<br/>재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -105,52 +105,52 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Is believed to be the world rarest pinniped and one of the most endangered mammals of the world.
+     <color r="255" g="255" b="255">세계에서 가장 희귀한 기각류이자 지구상에서 가장 심각한 멸종 위기에 처한 포유류 중 하나로 여겨집니다.
 </color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Damage inflicted upon fishermen nets and rare attacks on off shore fish farms in Turkey and Greece are known to have pushed local people towards hunting the Mediterranean monk seal, but mostly out of revenge rather than population control.</color>
+     <color r="255" g="255" b="255">튀르키예와 그리스에서는 어망을 훼손하거나 연안 양식장을 드물게 습격한다는 이유로 지역 주민들이 지중해몽크물범을 사냥해 왔는데, 이는 개체 수 조절보다는 보복 차원에서 이루어진 경우가 많았습니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Nowadays its entire population is estimated to be less than 600 individuals scattered throughout a wide distribution range, which qualifies this species as Critically Endangered.</color>     
+     <color r="255" g="255" b="255">현재 전체 개체 수는 넓은 분포 지역에 흩어져 사는 600마리 미만으로 추정되며, 이로 인해 멸종 위기종으로 분류됩니다.</color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178">
-    To unlock the Mediterranean Monk Seal in challenge or campaign games, you must earn a 2 star zoo fame rating for your zoo.
+    챌린지 또는 캠페인 게임에서 지중해몽크물범을 입양하려면 동물원 명성을 별 2개까지 올려야 합니다.
    </color>
-   <p/> The Mediterranean Monk Seal (Monachus monachus) is believed to be the world rarest pinniped and one of the most endangered mammals of the world.
+   <p/> 지중해몽크물범(학명: Monachus monachus)은 세계에서 가장 희귀한 기각류이자 가장 심각한 멸종 위기에 놓인 포유류 중 하나로 여겨집니다.
  
  
-   <p/> This species of monk seal grows from approximately 80 cm long at birth to an average of 2.40 m in adults. The latter weigh up to 320 kg, the females being slightly smaller than the males. Their fur is black (males) or brown to dark grey (females) with a paler belly which is close to white in males. Pups are mostly born in autumn, entering the water two weeks afterwards, and are weaned at around 18 weeks of age. They are born with black natal fur, often with a white patch beneath. The shape of these patches can be used to identify individuals. Reproductive maturity is reached at around age four, and maximum age is over twenty years. Pregnant Mediterranean Monk Seals typically use inaccessible undersea caves while giving birth, though historical descriptions show that they used open beaches until the eighteenth century.
+   <p/> 이 종은 태어날 때 몸길이가 약 80 cm이며 다 자라면 평균 2.40 m까지 자랍니다. 성체의 몸무게는 최대 320 kg에 달하며, 암컷이 수컷보다 약간 작습니다. 털 색깔은 수컷이 검은색, 암컷이 갈색에서 짙은 회색을 띠며, 배 쪽은 이보다 옅어서 수컷의 경우 거의 흰색에 가깝습니다. 새끼는 주로 가을에 태어나 생후 2주 뒤에 물에 들어가며 약 18주령에 젖을 뗍니다. 갓 태어난 새끼는 검은색 배냇털에 배 쪽으로 흰 반점이 있는 경우가 많으며, 이 반점의 모양으로 개체를 구별할 수 있습니다. 생후 4년 무렵 번식 성숙기에 이르고 수명은 20년이 넘습니다. 임신한 지중해몽크물범은 주로 접근하기 어려운 해저 동굴에서 출산하지만, 역사적 기록을 보면 18세기까지는 트인 해변도 이용했던 것으로 보입니다.
 
 
-   <p/> The Mediterranean Monk Seals are diurnal and feed on fish and mollusks, primarily octopus, up to 3 kg per day.
+   <p/> 지중해몽크물범은 주행성으로 물고기와 문어를 비롯한 연체동물을 먹으며, 하루에 최대 3 kg까지 먹습니다.
 
 
-   <p/> This earless seal former range extended throughout the Mediterranean Sea and Black Sea coasts line and into the Atlantic, as far South as Cape Verde (where it is now extinct) and as far West as the Madeira.
+   <p/> 이 참물범의 과거 서식지는 지중해와 흑해 연안 전역은 물론 대서양에까지 걸쳐 있었으며, 남쪽으로는 현재 절멸한 카보베르데, 서쪽으로는 마데이라 제도까지 뻗어 있었습니다.
 
 
-   <p/> Several causes have provoked a dramatic population decrease over the time, mostly commercial hunting (especially during the Roman Empire and Middle Age) and, during the 20th century, eradication by fishermen, who used to consider it a pest due to the damages the seal causes to fishing nets when it preys on fishes caught in those, and coastal urbanisation.
+   <p/> 시간이 흐르면서 여러 요인이 겹쳐 개체 수가 급격히 줄어들었습니다. 특히 로마 제국과 중세 시대의 상업적 포획이 컸으며, 20세기 들어서는 그물에 걸린 물고기를 잡아먹으며 어망을 망가뜨린다는 이유로 어부들이 유해 동물로 여겨 구제에 나선 점과 연안 도시화가 큰 타격을 주었습니다.
 
 
-   <p/> The species has gone extinct in the Sea of Marmara, due to pollution and heavy ship traffic from the Dardanelles and the Bosphorus. In addition, the last report of a seal in Black Sea dates to the late 1990s.
-   <p/> Nowadays its entire population is estimated to be less than 600 individuals scattered throughout a wide distribution range, which qualifies this species as Critically Endangered. Its current very sparse population is one more serious threat to the species, as it only has two key sites which can be deemed viable: the Aegean Sea and, specially, the one in the Western Sahara portion of Cabo Blanco (which may support the small but growing nucleus in the Desertas Islands). These two key sites for the species are virtually in the extreme opposites of its distribution range, which makes natural population interchange impossible.
+   <p/> 마르마라해에서는 해양 오염과 다르다넬스 해협·보스포루스 해협의 잦은 선박 통행으로 인해 이 종이 절멸했습니다. 또한 흑해에서 마지막으로 목격 보고가 이루어진 시기도 1990년대 후반입니다.
+   <p/> 오늘날 전체 개체 수는 넓은 분포 범위에 흩어진 600마리 미만으로 추정되어 멸종 위기종으로 분류됩니다. 개체군이 매우 드물게 흩어져 있다는 점 자체가 이 종에 또 다른 심각한 위협입니다. 존속 가능한 핵심 서식지는 에게해와 서사하라의 카보블랑코(데제르타스 제도에서 조금씩 늘어나고 있는 소규모 개체군을 뒷받침하는 것으로 보임) 두 곳뿐인데, 이 두 핵심 서식지가 분포 범위의 양 끝에 자리하고 있어 자연적인 개체군 교류가 불가능하기 때문입니다.
 
 
-   <p/> In the summer of 1997, two thirds of the largest surviving single population of Mediterranean monk seals (the one in Cabo Blanco) were wiped out within the space of two months, extremely compromising the species, viable population. While opinions on the precise causes of this epidemic remain sharply divided (the most likely cause being either a morbilivirus or a toxic algae bloom) the mass die off emphasised the precarious status of a species already regarded as critically endangered throughout its range. While still far below the beginning of 1997, numbers in this all important location have started a slow paced recovery ever since. Currently the population in this location is estimated at 150 individuals, down from approximately 300 in 1997 but still the largest colony by far. The threat of a similar incident that could wipe out this entire population remains.
+   <p/> 1997년 여름에는 현존하는 단일 개체군 가운데 가장 큰 규모였던 카보블랑코 개체군의 3분의 2가 두 달 만에 사라져 종의 존속 기반이 크게 흔들렸습니다. 이 집단 폐사의 정확한 원인에 대해서는 모빌리바이러스 감염 또는 유독 조류 대번성 등 의견이 팽팽히 갈리지만, 이 사건은 이미 전 서식지에서 멸종 위기종으로 꼽히던 지중해몽크물범의 위태로운 현실을 여실히 드러냈습니다. 이후 이 핵심 서식지의 개체 수는 1997년 초 수준에는 아직 크게 못 미치지만 서서히 회복세를 보이고 있습니다. 현재 이곳의 개체 수는 1997년의 약 300마리에서 줄어든 150마리 수준으로 추정되지만 여전히 압도적으로 가장 큰 번식 집단이며, 개체군 전체를 앗아갈 수 있는 유사한 재난의 위협은 여전히 남아 있습니다.
   </cell>
   <p/>
   <cell width="260"/>
   <cell width="620">
-   Made by <color r="255" g="231" b="135">Dennis1991</color><br/>
+   제작: <color r="255" g="231" b="135">Dennis1991</color><br/>
   </cell>
  </text>
 </zoopedia_sealmonk>

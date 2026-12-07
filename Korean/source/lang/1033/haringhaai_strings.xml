@@ -10,7 +10,7 @@
             <b>비악상어</b>
          </color>
          <br />
-         Click to select and place the Porbeagle.
+         비악상어를 선택한 다음 수조에 배치합니다.
       </haringhaai_ltt>
       <!--gift names-->
       <haringhaai_Gift>비악상어 가방</haringhaai_Gift>
@@ -20,11 +20,11 @@
          <color r="255" g="248" b="178">
             <b>비악상어 가방</b>
          </color>
-         <br />Guests who like to see the Porbeagle want to buy this souvenir.
+         <br />비악상어를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </haringhaai_Gift_ltt>
 </entityname>
 <zoopedia_haringhaai>
- <entry>Porbeagle</entry>
+ <entry>비악상어</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -49,26 +49,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation Status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Vulnerable
+                     취약
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Deep sea</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">원양</font><br /></color>
      <img src="ui/icon_biomes/icon_pelagic.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">World wide</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">전 세계</font><br /></color> 
      <img src="ui/icon_maplocations/pelagic_warm_oceans_worldwide.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: cartilaginous fishes </font><i><font name="Gulim" size="10">(Chondrichthyes)</font></i><br /><font name="Gulim" size="10">Order: Mackerel sharks (Lamniformes)</font><br /><font name="Gulim" size="10">Family: Mackerel sharks</font><i><font name="Gulim" size="10">(Lamnidae)</font></i><br /><font name="Gulim" size="10">Genus: </font><i><font name="Gulim" size="10">Lamna</font></i><br /><font name="Gulim" size="10">Species: </font><i><font name="Gulim" size="10">L. nasus</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 연골어류 </font><i><font name="Gulim" size="10">(Chondrichthyes)</font></i><br /><font name="Gulim" size="10">목: 악상어목 (Lamniformes)</font><br /><font name="Gulim" size="10">과: 악상어과 </font><i><font name="Gulim" size="10">(Lamnidae)</font></i><br /><font name="Gulim" size="10">속: </font><i><font name="Gulim" size="10">Lamna</font></i><br /><font name="Gulim" size="10">종: </font><i><font name="Gulim" size="10">L. nasus</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -83,9 +83,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun facts about the Porbeagle</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">비악상어에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -95,47 +95,45 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The maximum length of the Porbeagle is 11 ft.(3.50 m.)</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">비악상어의 최대 몸길이는 3.5 m (11 ft)에 이릅니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The heaviest Porbeagle ever found was weight at about 550 lb. (250 kg.)</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">지금까지 발견된 비악상어 중 가장 무거운 개체는 약 250 kg (550 lb)이었습니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>        
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The Probeagle is seen as a potential danger to divers, because of their size and activities. But there are rarely attacks on humans or boats. This animal can be of harm to humans, but is not deadly.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">비악상어는 큰 몸집과 활발한 움직임 때문에 다이버에게 잠재적으로 위험할 수 있는 상어로 여겨집니다. 하지만 사람이나 배를 공격하는 일은 매우 드물며, 상처를 입힐 수는 있어도 치명적이지는 않습니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Did you know that this Porbeagle is made by Dennis1991!</font></color>     
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">이 비악상어는 Dennis1991이 제작했습니다.</font></color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178"><font name="Gulim" size="10">
-    In Challenge and Campaign mode the Porbeagle will be available when your zoo has reached 5 stars. 
+    챌린지 또는 캠페인 게임에서 비악상어를 입양하려면 동물원 명성이 별 5개에 도달해야 합니다. 
    </font></color>
-<p /><font name="Gulim" size="10"> The Porbeagle (Lamna nasus) is a shark form the mackerel sharks (Lamnidae).
-</font><p /><font name="Gulim" size="10"> The maximum length is 11 ft. (3.50 m.) The heaviest Probeagle weight about 550 lb. (250 kg.) His big black eyes, the pionted snout and the little sharp teeth are real eyecatchers.  The upperside of the Porbeagle is dark grey, the bottom is white.
-</font><p /><font name="Gulim" size="10"> This sharkspecies lives seperately or in shoals and hunts on small shoals of deep sea fish, other sharks and squid. The resistance is very low, it takes about 14 years to dubble the population.
-</font><p /><font name="Gulim" size="10"> The Porbeagle lives in the Atlantic Ocean, the Mediteranean sea, from the southwest to southeast of the Pacific Ocean ans the Indian Ocean.
-</font><p /><font name="Gulim" size="10"> The Porbeagle is wanted by commercial fishermen and is caught for fun. The meat is used for human consumption: oil and cattlefood. The fins are used for sharkfinsoup. The meat can be roasted or grilled
-</font><p /><font name="Gulim" size="10"> The Probeagle is seen as a potential danger to divers, because of their size and activities. But there are rarely attacks on humans or boats. This animal can be of harm to humans, but is not deadly.
-
- 
+<p /><font name="Gulim" size="10">비악상어(Lamna nasus)는 악상어과(Lamnidae)에 속하는 상어입니다.
+</font><p /><font name="Gulim" size="10">최대 몸길이는 3.5 m (11 ft)이며, 가장 무거웠던 개체는 약 250 kg (550 lb)에 달했습니다. 크고 검은 눈과 뾰족한 주둥이, 작고 날카로운 이빨이 눈에 띕니다. 등쪽은 짙은 회색이고 배쪽은 흰색입니다.
+</font><p /><font name="Gulim" size="10">비악상어는 단독으로 생활하거나 무리를 지어 다니며, 심해어 작은 무리와 다른 상어, 오징어를 사냥합니다. 개체 수 회복력이 매우 낮아 개체 수가 두 배로 늘어나는 데 약 14년이 걸립니다.
+</font><p /><font name="Gulim" size="10">비악상어는 대서양과 지중해, 태평양 남서부에서 남동부 해역, 그리고 인도양에 서식합니다.
+</font><p /><font name="Gulim" size="10">상업 어선의 주요 어획 대상이자 낚시 대상으로도 잡힙니다. 고기는 식용이나 기름, 가축 사료로 쓰이고 지느러미는 상어지느러미 수프 재료로 사용됩니다. 고기는 오븐 구이나 직화 구이 등으로 조리해 먹을 수 있습니다.
+</font><p /><font name="Gulim" size="10">비악상어는 큰 몸집과 활발한 움직임 때문에 다이버에게 잠재적으로 위험한 종으로 여겨지지만, 사람이나 배를 공격하는 사례는 극히 드뭅니다. 부상을 입힐 수는 있으나 치명적인 종은 아닙니다.
 </font></cell>
   <p /> 
   <cell width="260" /><font name="Gulim" size="10"> 
   </font><cell width="620"><font name="Gulim" size="10">
-  Information from:  
+  정보 출처:  
   </font><color r="255" g="231" b="135"><font name="Gulim" size="10">http://nl.wikipedia.org/wiki/haringhaai</font></color><font name="Gulim" size="10"> 
-  Made by Dennis1991! 
+  제작: Dennis1991 
   </font><color r="0" g="0" b="0" /> 
   </cell>
   </text>

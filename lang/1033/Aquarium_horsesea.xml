@@ -10,10 +10,10 @@
             <b>얼룩말해마</b>
          </color>
          <br/>
-        Click to select and place the Zebra Seahorse.
+         얼룩말해마를 선택하여 배치합니다.
       </Aquarium_horsesea_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_Aquarium_horsesea:entry">Seahorse, Zebra</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_Aquarium_horsesea:entry">얼룩말해마</LOC_STRING>
       <LOC_STRING _locID="zoopedia_Aquarium_horsesea:text">
          <cell pady="0" width="1000"/>
          <p/>

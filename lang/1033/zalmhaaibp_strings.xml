@@ -1,29 +1,29 @@
 <ZT2Strings>
 <entityname>
    <!--animal names-->
-      <zalmhaaibp>Salmon shark</zalmhaaibp>
-      <zalmhaaibp_stt>Salmon shark</zalmhaaibp_stt>
-      <zalmhaaibp_lower>the Salmon shark</zalmhaaibp_lower>
+      <zalmhaaibp>악상어</zalmhaaibp>
+      <zalmhaaibp_stt>악상어</zalmhaaibp_stt>
+      <zalmhaaibp_lower>악상어</zalmhaaibp_lower>
       <zalmhaaibp_ltt>
          <color r="255" g="248" b="178">
-            <b>Salmon shark</b>
+            <b>악상어</b>
          </color>
          <br/>
-         Click to select and place the Salmon shark.
+         악상어를 선택한 다음 배치합니다.
       </zalmhaaibp_ltt>
       <!--gift names-->
-      <zalmhaaibp_Gift>zalmhaai Rugtas</zalmhaaibp_Gift>
-      <zalmhaaibp_Gift_stt>zalmhaai Rugtas</zalmhaaibp_Gift_stt>
-      <zalmhaaibp_Gift_lower>De zalmhaai Rugtas</zalmhaaibp_Gift_lower>
+      <zalmhaaibp_Gift>악상어 배낭</zalmhaaibp_Gift>
+      <zalmhaaibp_Gift_stt>악상어 배낭</zalmhaaibp_Gift_stt>
+      <zalmhaaibp_Gift_lower>악상어 배낭</zalmhaaibp_Gift_lower>
       <zalmhaaibp_Gift_ltt>
          <color r="255" g="248" b="178">
-            <b>zalmhaai Rugtas</b>
+            <b>악상어 배낭</b>
          </color>
-         <br/>Gasten die graag naar de zalmhaai kijken zullen dit souvenir maar al te graag kopen.
+         <br/>악상어를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </zalmhaaibp_Gift_ltt>
 </entityname>
 <zoopedia_zalmhaaibp>
- <entry>Shark, Salmon</entry>
+ <entry>악상어</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -48,27 +48,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Conservation Status:
+                     보존 상태:
                      <br/>
                         <color r="255" g="255" b="255">
-                     Vulnerable
+                     취약
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Pelagic<br/></color>
+     <color r="255" g="255" b="255">원양<br/></color>
      <img src="ui/icon_biomes/icon_pelagic.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">North Pacific Ocean<br/></color> 
+     <color r="255" g="255" b="255">북태평양<br/></color> 
      <img src="ui/icon_maplocations/pelagic_warm_oceans_worldwide.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: cartilaginous fishes  <i>(Chondrichthyes)</i><br/>Order: mackerel sharks <br/>Familie: mackerel sharks <i>(Lamnidae
-)</i><br/>Genus: <i>Lamna</i><br/>Species: <i>Ditropis</i>
+     <color r="255" g="255" b="255">강: 연골어류 <i>(Chondrichthyes)</i><br/>목: 악상어목 <i>(Lamniformes)</i><br/>과: 악상어과 <i>(Lamnidae)</i><br/>속: <i>Lamna</i><br/>종: <i>ditropis</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -83,9 +82,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Salmon Shark Facts</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">악상어에 대한<br/>재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -95,19 +94,19 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Age and sex composition differences have been observed between populations in the eastern and western North Pacific.</color>
+     <color r="255" g="255" b="255">동북태평양과 서북태평양 개체군 사이에서는 연령과 성비 구성에 뚜렷한 차이가 관찰되었습니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Although salmon sharks are thought to be capable of injuring humans, there are few if any attacks on humans.</color>
+     <color r="255" g="255" b="255">악상어는 사람에게 부상을 입힐 수 있는 것으로 여겨지지만, 실제 인명 공격 사례는 거의 없습니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>        
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Individuals have been observing diving as deeply as 668 m, however they are believed to spend most of their time in epipelagic waters.
+     <color r="255" g="255" b="255">최대 수심 668m까지 잠수하는 모습이 관찰된 바 있으나, 대부분의 시간은 표층 원양 해역에서 보내는 것으로 여겨집니다.
 
 </color>
     </cell>
@@ -115,48 +114,48 @@
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Salmon shark generally grow to between 200 and 260 cm in length and weigh up to 220 kg.</color>     
+     <color r="255" g="255" b="255">악상어는 일반적으로 몸길이 200~260cm까지 자라며 몸무게는 최대 220kg에 이릅니다.</color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178">
-    In Challenge and Campaign mode the Salmon Shark will be available when your zoo has reached 5 stars.  
+    챌린지 또는 캠페인 게임에서 악상어를 입양하려면 동물원 명성을 별 5개까지 올려야 합니다.  
    </color>
-<p/> The salmon shark, Lamna ditropis, is a shark species occurring in the north Pacific ocean. As an apex predator, the salmon shark feeds on salmon, and also on squid, sablefish, and herring. Salmon shark are remarkable for their ability to maintain body temperature, known as homeothermy, and an as yet unexplained variability in the sex ratio between the eastern north pacific and western north pacific.
+<p/> 악상어(<i>Lamna ditropis</i>)는 북태평양에 서식하는 상어 종입니다. 최상위 포식자인 악상어는 연어를 비롯해 오징어, 은대구, 청어 등을 잡아먹습니다. 악상어는 체온을 일정하게 유지하는 정온성 능력과, 동북태평양과 서북태평양 사이에서 아직 원인이 밝혀지지 않은 성비 불균형 현상으로 잘 알려져 있습니다.
 
 
-<p/> Adult salmon sharks are medium grey to black over most of the body, with a white underside with darker blotches. Juveniles are similar in appearance but generally lack blotches. The snout is short and cone shaped, and the overall appearance is similar to a small great white shark.
+<p/> 다 자란 악상어는 몸 대부분이 중간 회색에서 검은색을 띠며, 배 쪽은 흰색 바탕에 어두운 얼룩무늬가 있습니다. 어린 개체도 생김새는 비슷하지만 대체로 얼룩무늬가 없습니다. 주둥이는 짧고 원뿔 모양이며 전체적인 외형은 작은 백상아리와 흡사합니다.
 
 
-<p/> Salmon shark generally grow to between 200 and 260 cm in length and weigh up to 220 kg. Males appear to reach a maximum size which is slightly smaller than females. Unconfirmed reports exist of salmon shark reaching as much as 4.3 m however the largest confirmed reports indicate a maximum total length of approximately 3 m.
+<p/> 악상어는 보통 몸길이 200~260cm, 몸무게 최대 220kg까지 자랍니다. 수컷의 최대 크기가 암컷보다 약간 작은 편입니다. 공식 확인은 되지 않았으나 4.3m에 달하는 개체에 대한 보고도 있으며, 확인된 기록 중 가장 큰 전체 몸길이는 약 3m입니다.
 
-<p/> Salmon shark are ovoviviparous, with a litter size of 2 to 6 pups. As with other Lamniformes shark species, salmon sharks are oophagous, with embryos feeding on the ova produced by the mother.
-
-
-<p/> Females reach sexual maturity at 8 to 10 years, while males generally mature by age 5. Reproduction timing is not well understood, however it is believed to be on a two year cycle with mating occurring in the late summer or early fall. Gestation is approximately 9 months. Some reports indicate that the sex ratio at birth may be 2.2 males per female, however the prevalence of this is not known.
+<p/> 악상어는 난태생 어류로 한 번에 2~6마리의 새끼를 낳습니다. 다른 악상어목(<i>Lamniformes</i>) 상어들처럼 어미 배 속의 배아가 미수정란을 먹고 자라는 난식성을 보입니다.
 
 
-<p/> As with only a few other species of fish, salmon shark have the ability to regulate their body temperature. This is accomplished by vascular counter current heat exchangers, known as rete mirabilia, Latin for wonderful nets. Blood moving toward extremities flows near colder returning blood, resulting in heat transfer. The returning blood is warmed, keeping the core of the animal heated. This ability is believed to help the salmon shark exploit prey in a wider range of water temperatures.
+<p/> 암컷은 8~10세에 성적으로 성숙하는 반면, 수컷은 보통 5세 무렵에 성숙합니다. 번식 시기는 정확히 밝혀지지 않았으나 2년 주기로 늦여름에서 초가을 사이에 짝짓기를 하는 것으로 추정됩니다. 임신 기간은 약 9개월입니다. 일부 보고에 따르면 출생 시 성비가 암컷 1마리당 수컷 2.2마리 비율이라지만, 이 현상이 얼마나 보편적인지는 알려져 있지 않습니다.
 
 
-<p/> The salmon shark is a coastal littoral and epipelagic shark that prefers boreal to cool temperate waters. It is common in continental offshore waters but range inshore to just off beaches. They occur singly or in schools or feeding aggregations of several individuals.
+<p/> 악상어는 극히 일부 어류만이 지닌 체온 조절 능력을 갖추고 있습니다. 이는 '기적의 그물'이라는 뜻의 라틴어 '레테 미라빌리아(<i>rete mirabilia</i>)'라 불리는 혈관 역류 열교환 구조 덕분입니다. 말단 부위로 향하는 혈액이 차가워져 돌아오는 혈액 근처를 흐르면서 열이 전달되고, 되돌아가는 혈액이 따뜻해져 몸 중심부의 온도를 높게 유지합니다. 이러한 능력 덕분에 악상어는 더 넓은 수온 범위에서 먹이를 사냥할 수 있습니다.
 
 
-<p/> Salmon shark occur in the northern Pacific Ocean, in both coastal waters and in the open ocean. Animals are believed to range as far south as the Sea of Japan and southern California, and as far north as 65 degrees north in Alaska. Individuals have been observing diving as deeply as 668 m, however they are believed to spend most of their time in epipelagic waters.
+<p/> 악상어는 연안성과 표층 원양성 상어로, 아한대부터 서늘한 온대 수역을 선호합니다. 대륙붕 외해에서 흔히 볼 수 있으나 해변 바로 앞의 얕은 연안까지 들어오기도 합니다. 단독으로 생활하거나 여러 마리가 무리 또는 먹이 활동 집단을 이루어 다닙니다.
 
 
-<p/> Age and sex composition differences have been observed between populations in the eastern and western North Pacific. Eastern populations are dominated by females, while the western populations are predominately male. It is not known if these distinctions stem from genetically distinct stocks, or if the segregation occurs as part of salmon shark growth and development.
+<p/> 악상어는 북태평양의 연안 해역과 외해 모두에 서식합니다. 분포 범위는 남쪽으로 동해와 남부 캘리포니아에서 북쪽으로 알래스카 북위 65도까지 이르는 것으로 여겨집니다. 수심 668m까지 잠수한 사례도 기록되었지만, 주로 해수면 가까운 표층 원양 수역에서 지내는 것으로 알려져 있습니다.
 
 
-<p/> There is no current commercial fishery for salmon shark, however, they are occasionally caught as bycatch in commercial salmon gillnet fisheries where they are usually discarded. Commercial fisheries regard salmon sharks as nuisances, since they can damage fishing gear, and consume portions of the commercial catch. There are some reports of fishermen deliberately injuring salmon sharks.
+<p/> 북태평양의 동쪽과 서쪽 개체군 사이에는 연령과 성비 구성의 차이가 나타납니다. 동부 개체군은 암컷이 우세한 반면 서부 개체군은 수컷이 압도적으로 많습니다. 이러한 차이가 유전적으로 구별되는 계군 때문인지, 아니면 성장과 발달 과정에서 일어나는 분리 현상인지는 밝혀지지 않았습니다.
 
-<p/> Sport fishermen fish for salmon sharks in Alaska. Alaskan fishing regulations limit the catch of salmon shark to two sharks per person per year.
+
+<p/> 현재 악상어를 직접 겨냥한 상업 어업은 없으나, 연어 유자망 어업 과정에서 종종 혼획되어 버려지곤 합니다. 상업 어업에서는 악상어가 어구를 파손하고 어획물을 먹어 치우는 골칫거리로 여겨지며, 일부 어부가 고의로 악상어를 해치는 사례도 보고되어 있습니다.
+
+<p/> 알래스카에서는 스포츠 낚시꾼들이 악상어를 낚기도 합니다. 알래스카 주 어업 규정은 1인당 연간 악상어 포획량을 2마리로 제한하고 있습니다.
 
  
-<p/> The flesh of the fish is utilized for human consumption, and in the Japanese city of Kesennuma, Miyagi, the heart is considered a delicacy for use in sashimi.
+<p/> 악상어 고기는 식용으로 이용되며, 일본 미야기현 게센누마시에서는 심장이 사시미 별미로 여겨집니다.
 
-<p/> Although salmon sharks are thought to be capable of injuring humans, there are few if any attacks on humans. There are, however, reports of divers encountering salmon sharks as well as salmon sharks bumping fishing vessels. These reports, however, may need positive identification of the shark species involved.
+<p/> 악상어는 사람에게 상해를 입힐 능력이 있는 것으로 평가되지만 실제 인간 공격 사례는 거의 없습니다. 다만 다이버가 악상어와 마주치거나 악상어가 어선에 부딪혔다는 보고는 존재하며, 이 역시 정확한 종 동정이 필요한 경우가 있습니다.
 
 
 
@@ -168,7 +167,7 @@
   <p /> 
   <cell width="260" /> 
   <cell width="620">
-  Made by  
+  제작: 
   <color r="255" g="231" b="135">Dennis1991</color>  
   <color r="0" g="0" b="0" /> 
   </cell>

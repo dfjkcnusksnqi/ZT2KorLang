@@ -1,425 +1,423 @@
 <ZT2Strings>
-  <LOC_STRING _locID="entityname:AfricanViolets_Rainforest">African Violets</LOC_STRING>
-  <LOC_STRING _locID="entityname:AfricanViolets_Rainforest_stt">African violets</LOC_STRING>
-  <LOC_STRING _locID="entityname:AfricanViolets_Rainforest_lower">the African violets</LOC_STRING>
+  <LOC_STRING _locID="entityname:AfricanViolets_Rainforest">아프리카 제비꽃</LOC_STRING>
+  <LOC_STRING _locID="entityname:AfricanViolets_Rainforest_stt">아프리카 제비꽃</LOC_STRING>
+  <LOC_STRING _locID="entityname:AfricanViolets_Rainforest_lower">아프리카 제비꽃</LOC_STRING>
   <LOC_STRING _locID="entityname:AfricanViolets_Rainforest_ltt">
-    <color r="255" g="248" b="178"> <b>African Violets</b> </color>
+    <color r="255" g="248" b="178"> <b>아프리카 제비꽃</b> </color>
     <br/>
-    Click to select and then place African violets, a perennial plant native to the mountains of East Africa. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Baobob_Savannah">Baobab Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Baobob_Savannah_stt">Baobab tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Baobob_Savannah_lower">the baobab tree</LOC_STRING>
+    아프리카 제비꽃을 적당한 위치에 심으세요. 아프리카 제비꽃은 아프리카 동부 산악 지역이 원산지인 여러해살이 식물입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Baobob_Savannah">바오밥나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Baobob_Savannah_stt">바오밥나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Baobob_Savannah_lower">바오밥나무</LOC_STRING>
   <LOC_STRING _locID="entityname:Baobob_Savannah_ltt">
-    <color r="255" g="248" b="178"> <b>Baobab Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>바오밥나무</b> </color>
     <br/>
-    Click to select and then place the baobab tree, a large African tree found primarily in semi-arid regions. </LOC_STRING>
-  <LOC_STRING _locID="entityname:BananaTree_Rainforest">Banana Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:BananaTree_Rainforest_stt">Banana tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:BananaTree_Rainforest_lower">the banana tree</LOC_STRING>
+    바오밥나무를 적당한 위치에 심으세요. 바오밥나무는 주로 반건조 지역에 자생하는 대형 아프리카 수목입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:BananaTree_Rainforest">바나나 나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:BananaTree_Rainforest_stt">바나나 나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:BananaTree_Rainforest_lower">바나나 나무</LOC_STRING>
   <LOC_STRING _locID="entityname:BananaTree_Rainforest_ltt">
-    <color r="255" g="248" b="178"> <b>Banana Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>바나나 나무</b> </color>
     <br/>
-    Click to select and then place the banana tree, a native of Southeast Asia. </LOC_STRING>
-  <LOC_STRING _locID="entityname:WaterBamboo_Temperate">Water Bamboo</LOC_STRING>
-  <LOC_STRING _locID="entityname:WaterBamboo_Temperate_stt">Water bamboo</LOC_STRING>
-  <LOC_STRING _locID="entityname:WaterBamboo_Temperate_lower">the water bamboo</LOC_STRING>
+    바나나 나무를 적당한 위치에 심으세요. 바나나 나무는 동남아시아가 원산지입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:WaterBamboo_Temperate">물대나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:WaterBamboo_Temperate_stt">물대나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:WaterBamboo_Temperate_lower">물대나무</LOC_STRING>
   <LOC_STRING _locID="entityname:WaterBamboo_Temperate_ltt">
-    <color r="255" g="248" b="178"> <b>Water Bamboo</b> </color>
+    <color r="255" g="248" b="178"> <b>물대나무</b> </color>
     <br/>
-    Click to select and then place a water bamboo plant, a decorative plant that grows in water. </LOC_STRING>
-  <LOC_STRING _locID="entityname:BananaLeaf_Rainforest">Banana Leaf Plant</LOC_STRING>
-  <LOC_STRING _locID="entityname:BananaLeaf_Rainforest_stt">Banana leaf plant</LOC_STRING>
-  <LOC_STRING _locID="entityname:BananaLeaf_Rainforest_lower">the banana leaf plant</LOC_STRING>
+    물대나무를 적당한 위치에 심으세요. 물대나무는 물에서 자라는 장식용 식물입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:BananaLeaf_Rainforest">바나나잎 덤불</LOC_STRING>
+  <LOC_STRING _locID="entityname:BananaLeaf_Rainforest_stt">바나나잎 덤불</LOC_STRING>
+  <LOC_STRING _locID="entityname:BananaLeaf_Rainforest_lower">바나나잎 덤불</LOC_STRING>
   <LOC_STRING _locID="entityname:BananaLeaf_Rainforest_ltt">
-    <color r="255" g="248" b="178"> <b>Banana Leaf Plant</b> </color>
+    <color r="255" g="248" b="178"> <b>바나나잎 덤불</b> </color>
     <br/>
-    Click to select and then place a banana leaf plant. Its large leaves offer shade to hot animals. </LOC_STRING>
-  <LOC_STRING _locID="entityname:ElephantEar_Rainforest">Elephant Ear Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:ElephantEar_Rainforest_stt">Elephant ear tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:ElephantEar_Rainforest_lower">the elephant ear tree</LOC_STRING>
+    바나나잎 덤불을 적당한 위치에 심으세요. 바나나잎 덤불의 큰 잎이 만드는 그늘은 동물들의 쉼터가 됩니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:ElephantEar_Rainforest">코끼리귀나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:ElephantEar_Rainforest_stt">코끼리귀나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:ElephantEar_Rainforest_lower">코끼리귀나무</LOC_STRING>
   <LOC_STRING _locID="entityname:ElephantEar_Rainforest_ltt">
-    <color r="255" g="248" b="178"> <b>Elephant Ear Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>코끼리귀나무</b> </color>
     <br/>
-    Click to select and then place an elephant ear tree, a large plant that is native to South America. </LOC_STRING>
-  <LOC_STRING _locID="entityname:TreeFern_Rainforest">Tasmanian Tree Fern</LOC_STRING>
-  <LOC_STRING _locID="entityname:TreeFern_Rainforest_stt">Tasmanian tree fern</LOC_STRING>
-  <LOC_STRING _locID="entityname:TreeFern_Rainforest_lower">the Tasmanian tree fern</LOC_STRING>
+    코끼리귀나무를 적당한 위치에 심으세요. 코끼리귀나무는 남아메리카가 원산지인 대형 수목입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:TreeFern_Rainforest">나무고사리</LOC_STRING>
+  <LOC_STRING _locID="entityname:TreeFern_Rainforest_stt">나무고사리</LOC_STRING>
+  <LOC_STRING _locID="entityname:TreeFern_Rainforest_lower">나무고사리</LOC_STRING>
   <LOC_STRING _locID="entityname:TreeFern_Rainforest_ltt">
-    <color r="255" g="248" b="178"> <b>Tasmanian Tree Fern</b> </color>
+    <color r="255" g="248" b="178"> <b>나무고사리</b> </color>
     <br/>
-    Click to select and then place a Tasmanian tree fern, a tall fern that resembles a tree. </LOC_STRING>
-  <LOC_STRING _locID="entityname:FoxtailPalm_Rainforest">Foxtail Palm Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:FoxtailPalm_Rainforest_stt">Foxtail palm tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:FoxtailPalm_Rainforest_lower">the foxtail palm tree</LOC_STRING>
+    나무고사리를 적당한 위치에 심으세요. 나무고사리는 나무를 닮은 커다란 고사리입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:FoxtailPalm_Rainforest">여우꼬리야자</LOC_STRING>
+  <LOC_STRING _locID="entityname:FoxtailPalm_Rainforest_stt">여우꼬리야자</LOC_STRING>
+  <LOC_STRING _locID="entityname:FoxtailPalm_Rainforest_lower">여우꼬리야자</LOC_STRING>
   <LOC_STRING _locID="entityname:FoxtailPalm_Rainforest_ltt">
-    <color r="255" g="248" b="178"> <b>Foxtail Palm Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>여우꼬리야자</b> </color>
     <br/>
-    Click to select and then place a foxtail palm tree, a native of the tropics of southeast Asia. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Kapok_Rainforest">Kapok Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Kapok_Rainforest_stt">Kapok tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Kapok_Rainforest_lower">the kapok tree</LOC_STRING>
+    여우꼬리야자를 적당한 위치에 심으세요. 여우꼬리야자는 동남아시아의 열대 지방이 원산지입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Kapok_Rainforest">케이폭나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Kapok_Rainforest_stt">케이폭나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Kapok_Rainforest_lower">케이폭나무</LOC_STRING>
   <LOC_STRING _locID="entityname:Kapok_Rainforest_ltt">
-    <color r="255" g="248" b="178"> <b>Kapok Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>케이폭나무</b> </color>
     <br/>
-    Click to select and then place the kapok tree, a native of Java. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Kily_Rainforest">Tamarind Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Kily_Rainforest_stt">Tamarind tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Kily_Rainforest_lower">the tamarind tree</LOC_STRING>
+    케이폭나무를 적당한 위치에 심으세요. 케이폭나무는 자바 섬이 원산지입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Kily_Rainforest">킬리나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Kily_Rainforest_stt">킬리나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Kily_Rainforest_lower">킬리나무</LOC_STRING>
   <LOC_STRING _locID="entityname:Kily_Rainforest_ltt">
-    <color r="255" g="248" b="178"> <b>Tamarind Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>킬리나무</b> </color>
     <br/>
-    Click to select and then place a tamarind tree, which produces fruit that ring-tailed lemurs love to eat. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Orchid_Rainforest">Orchid Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Orchid_Rainforest_stt">Orchid tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Orchid_Rainforest_lower">the orchid tree</LOC_STRING>
+    킬리나무를 적당한 위치에 심으세요. 킬리나무 열매는 호랑이꼬리여우원숭이가 좋아합니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Orchid_Rainforest">자줏빛소심화나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Orchid_Rainforest_stt">자줏빛소심화나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Orchid_Rainforest_lower">자줏빛소심화나무</LOC_STRING>
   <LOC_STRING _locID="entityname:Orchid_Rainforest_ltt">
-    <color r="255" g="248" b="178"> <b>Orchid Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>자줏빛소심화나무</b> </color>
     <br/>
-    Click to select and then place an orchid tree, which generally thrives in warm weather. </LOC_STRING>
-  <LOC_STRING _locID="entityname:JuneGrass_Grassland">June Grass</LOC_STRING>
-  <LOC_STRING _locID="entityname:JuneGrass_Grassland_stt">June grass</LOC_STRING>
-  <LOC_STRING _locID="entityname:JuneGrass_Grassland_lower">the june grass</LOC_STRING>
+    자줏빛소심화나무를 적당한 위치에 심으세요. 자줏빛소심화나무는 따뜻한 기후에서 잘 자랍니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:JuneGrass_Grassland">토아풀</LOC_STRING>
+  <LOC_STRING _locID="entityname:JuneGrass_Grassland_stt">토아풀</LOC_STRING>
+  <LOC_STRING _locID="entityname:JuneGrass_Grassland_lower">토아풀</LOC_STRING>
   <LOC_STRING _locID="entityname:JuneGrass_Grassland_ltt">
-    <color r="255" g="248" b="178"> <b>June Grass</b> </color>
+    <color r="255" g="248" b="178"> <b>토아풀</b> </color>
     <br/>
-    Click to select and then place june grass, a favorite foraging food of deer, elk, and livestock. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Maple_Temperate">Sugar Maple Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Maple_Temperate_stt">Sugar maple tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Maple_Temperate_lower">the sugar maple tree</LOC_STRING>
+    토아풀을 적당한 위치에 심으세요. 토아풀은 사슴, 큰 뿔 사슴 등 초식 동물이 좋아하는 먹이입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Maple_Temperate">단풍나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Maple_Temperate_stt">단풍나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Maple_Temperate_lower">단풍나무</LOC_STRING>
   <LOC_STRING _locID="entityname:Maple_Temperate_ltt">
-    <color r="255" g="248" b="178"> <b>Sugar Maple Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>단풍나무</b> </color>
     <br/>
-    Click to select and then place a sugar maple tree, which is widespread in the temperate areas of the northern hemisphere. </LOC_STRING>
-  <LOC_STRING _locID="entityname:BlackThornBush_Savannah">Blackthorn Bush</LOC_STRING>
-  <LOC_STRING _locID="entityname:BlackThornBush_Savannah_stt">Blackthorn bush</LOC_STRING>
-  <LOC_STRING _locID="entityname:BlackThornBush_Savannah_lower">the blackthorn bush</LOC_STRING>
+    단풍나무를 적당한 위치에 심으세요. 단풍나무는 북반구 온대 지방에 폭넓게 자생합니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:BlackThornBush_Savannah">블랙손 덤불</LOC_STRING>
+  <LOC_STRING _locID="entityname:BlackThornBush_Savannah_stt">블랙손 덤불</LOC_STRING>
+  <LOC_STRING _locID="entityname:BlackThornBush_Savannah_lower">블랙손 덤불</LOC_STRING>
   <LOC_STRING _locID="entityname:BlackThornBush_Savannah_ltt">
-    <color r="255" g="248" b="178"> <b>Blackthorn Bush</b> </color>
+    <color r="255" g="248" b="178"> <b>블랙손 덤불</b> </color>
     <br/>
-    Click to select and then place a blackthorn bush, a species of plum with tough, thorny branches. </LOC_STRING>
-  <LOC_STRING _locID="entityname:ElephantGrass_Savannah">Uganda Grass </LOC_STRING>
-  <LOC_STRING _locID="entityname:ElephantGrass_Savannah_stt">Uganda grass </LOC_STRING>
-  <LOC_STRING _locID="entityname:ElephantGrass_Savannah_lower">the Uganda grass </LOC_STRING>
+    블랙손 덤불을 적당한 위치에 심으세요. 블랙손 덤불은 가지에 가시가 돋친 서양자두나무종 수목입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:ElephantGrass_Savannah">코끼리풀</LOC_STRING>
+  <LOC_STRING _locID="entityname:ElephantGrass_Savannah_stt">코끼리풀</LOC_STRING>
+  <LOC_STRING _locID="entityname:ElephantGrass_Savannah_lower">코끼리풀</LOC_STRING>
   <LOC_STRING _locID="entityname:ElephantGrass_Savannah_ltt">
-    <color r="255" g="248" b="178"> <b>Uganda Grass</b> </color>
+    <color r="255" g="248" b="178"> <b>코끼리풀</b> </color>
     <br/>
-    Click this to select and then place Uganda grass, a tall grass that grows along soil-rich lake beds and rivers in Africa. </LOC_STRING>
-  <LOC_STRING _locID="entityname:UmbrellaAcacia_Savannah">Umbrella Acacia Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:UmbrellaAcacia_Savannah_stt">Umbrella acacia tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:UmbrellaAcacia_Savannah_lower">the umbrella acacia tree</LOC_STRING>
+    코끼리풀을 적당한 위치에 심으세요. 코끼리풀은 아프리카의 강바닥이나 호수 등 비옥한 토양에서 자라는 키가 큰 풀입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:UmbrellaAcacia_Savannah">우산아카시아</LOC_STRING>
+  <LOC_STRING _locID="entityname:UmbrellaAcacia_Savannah_stt">우산아카시아</LOC_STRING>
+  <LOC_STRING _locID="entityname:UmbrellaAcacia_Savannah_lower">우산아카시아</LOC_STRING>
   <LOC_STRING _locID="entityname:UmbrellaAcacia_Savannah_ltt">
-    <color r="255" g="248" b="178"> <b>Umbrella Acacia Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>우산아카시아</b> </color>
     <br/>
-    Click to select and then place an umbrella acacia tree, a native of tropical Africa and Australia. </LOC_STRING>
-  <LOC_STRING _locID="entityname:AfricanDaisy_Savannah">African Daisies</LOC_STRING>
-  <LOC_STRING _locID="entityname:AfricanDaisy_Savannah_stt">African daisies</LOC_STRING>
-  <LOC_STRING _locID="entityname:AfricanDaisy_Savannah_lower">the African daisies</LOC_STRING>
+    우산아카시아를 적당한 위치에 심으세요. 우산아카시아는 오스트레일리아와 아프리카의 열대 지방이 원산지입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:AfricanDaisy_Savannah">아프리카 데이지</LOC_STRING>
+  <LOC_STRING _locID="entityname:AfricanDaisy_Savannah_stt">아프리카 데이지</LOC_STRING>
+  <LOC_STRING _locID="entityname:AfricanDaisy_Savannah_lower">아프리카 데이지</LOC_STRING>
   <LOC_STRING _locID="entityname:AfricanDaisy_Savannah_ltt">
-    <color r="255" g="248" b="178"> <b>African Daisies</b> </color>
+    <color r="255" g="248" b="178"> <b>아프리카 데이지</b> </color>
     <br/>
-    Click to select and then place African daisies, an annual plant native to southern Africa. </LOC_STRING>
-  <LOC_STRING _locID="entityname:YellowFeverAcacia_Scrub">Yellow Fever Acacia Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:YellowFeverAcacia_Scrub_stt">Yellow fever acacia tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:YellowFeverAcacia_Scrub_lower">the yellow fever acacia tree</LOC_STRING>
+    아프리카 데이지를 적당한 위치에 심으세요. 아프리카 데이지는 아프리카 남부가 원산지인 한해살이 식물입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:YellowFeverAcacia_Scrub">피버아카시아</LOC_STRING>
+  <LOC_STRING _locID="entityname:YellowFeverAcacia_Scrub_stt">피버아카시아</LOC_STRING>
+  <LOC_STRING _locID="entityname:YellowFeverAcacia_Scrub_lower">피버아카시아</LOC_STRING>
   <LOC_STRING _locID="entityname:YellowFeverAcacia_Scrub_ltt">
-    <color r="255" g="248" b="178"> <b>Yellow Fever Acacia Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>피버아카시아</b> </color>
     <br/>
-    Click to select and then place a yellow fever acacia tree, a native of tropical Africa and Australia. </LOC_STRING>
-  <LOC_STRING _locID="entityname:AcaciaCaffra_Savannah">Acacia Caffra Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:AcaciaCaffra_Savannah_stt">Acacia caffra tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:AcaciaCaffra_Savannah_lower">the acacia caffra tree</LOC_STRING>
+    피버아카시아를 적당한 위치에 심으세요. 피버아카시아는 오스트레일리아와 아프리카 열대 지방이 원산지입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:AcaciaCaffra_Savannah">아카시아 카프라</LOC_STRING>
+  <LOC_STRING _locID="entityname:AcaciaCaffra_Savannah_stt">아카시아 카프라</LOC_STRING>
+  <LOC_STRING _locID="entityname:AcaciaCaffra_Savannah_lower">아카시아 카프라</LOC_STRING>
   <LOC_STRING _locID="entityname:AcaciaCaffra_Savannah_ltt">
-    <color r="255" g="248" b="178"> <b>Acacia Caffra Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>아카시아 카프라</b> </color>
     <br/>
-    Click to select and then place an acacia caffra tree, which, according to African tradition, is considered to be a lucky tree. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Toadstools_Rainforest">Toadstools</LOC_STRING>
-  <LOC_STRING _locID="entityname:Toadstools_Rainforest_stt">Toadstools</LOC_STRING>
-  <LOC_STRING _locID="entityname:Toadstools_Rainforest_lower">the toadstools</LOC_STRING>
+    아카시아 카프라를 적당한 위치에 심으세요. 아프리카 전설에 따르면 아카시아 카프라는 행운의 나무라고 합니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Toadstools_Rainforest">독버섯</LOC_STRING>
+  <LOC_STRING _locID="entityname:Toadstools_Rainforest_stt">독버섯</LOC_STRING>
+  <LOC_STRING _locID="entityname:Toadstools_Rainforest_lower">독버섯</LOC_STRING>
   <LOC_STRING _locID="entityname:Toadstools_Rainforest_ltt">
-    <color r="255" g="248" b="178"> <b>Toadstools</b> </color>
+    <color r="255" g="248" b="178"> <b>독버섯</b> </color>
     <br/>
-    Click to select and then place toadstools, a fleshy member of the mushroom family. </LOC_STRING>
-  <LOC_STRING _locID="entityname:YellowCedar_Alpine">Yellow Cedar Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:YellowCedar_Alpine_stt">Yellow cedar tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:YellowCedar_Alpine_lower">the yellow cedar tree</LOC_STRING>
+    독버섯을 적당한 위치에 심으세요. 독버섯은 버섯 중에서 큰 편에 속합니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:YellowCedar_Alpine">알래스카 삼나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:YellowCedar_Alpine_stt">알래스카 삼나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:YellowCedar_Alpine_lower">알래스카 삼나무</LOC_STRING>
   <LOC_STRING _locID="entityname:YellowCedar_Alpine_ltt">
-    <color r="255" g="248" b="178"> <b>Yellow Cedar Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>알래스카 삼나무</b> </color>
     <br/>
-    Click to select and then place a yellow cedar tree, which is common to the western coastal mountain regions of Canada. </LOC_STRING>
-  <LOC_STRING _locID="entityname:RedCedar_Rainforest">Western Red Cedar Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:RedCedar_Rainforest_stt">Western red cedar tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:RedCedar_Rainforest_lower">the Western red cedar tree</LOC_STRING>
+    알래스카 삼나무를 적당한 위치에 심으세요. 알래스카 삼나무는 캐나다 서부 해안 산맥에 많이 자생합니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:RedCedar_Rainforest">레드시더</LOC_STRING>
+  <LOC_STRING _locID="entityname:RedCedar_Rainforest_stt">레드시더</LOC_STRING>
+  <LOC_STRING _locID="entityname:RedCedar_Rainforest_lower">레드시더</LOC_STRING>
   <LOC_STRING _locID="entityname:RedCedar_Rainforest_ltt">
-    <color r="255" g="248" b="178"> <b>Western Red Cedar Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>레드시더</b> </color>
     <br/>
-    Click to select and then place a red cedar tree, also known as a canoe cedar. </LOC_STRING>
-  <LOC_STRING _locID="entityname:BalsamFir_Boreal">Balsam Fir Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:BalsamFir_Boreal_stt">Balsam fir tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:BalsamFir_Boreal_lower">the balsam fir tree</LOC_STRING>
+    레드시더를 적당한 위치에 심으세요. 레드시더는 카누 삼나무로 불리기도 합니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:BalsamFir_Boreal">발삼전나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:BalsamFir_Boreal_stt">발삼전나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:BalsamFir_Boreal_lower">발삼전나무</LOC_STRING>
   <LOC_STRING _locID="entityname:BalsamFir_Boreal_ltt">
-    <color r="255" g="248" b="178"> <b>Balsam Fir Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>발삼전나무</b> </color>
     <br/>
-    Click to select and then place a balsam fir tree, a native of the western part of North America. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Birch_Temperate">Gray Birch Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Birch_Temperate_stt">Gray birch tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Birch_Temperate_lower">the gray birch tree</LOC_STRING>
+    발삼전나무를 적당한 위치에 심으세요. 발삼전나무는 북아메리카 서부가 원산지입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Birch_Temperate">자작나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Birch_Temperate_stt">자작나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Birch_Temperate_lower">자작나무</LOC_STRING>
   <LOC_STRING _locID="entityname:Birch_Temperate_ltt">
-    <color r="255" g="248" b="178"> <b>Gray Birch Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>자작나무</b> </color>
     <br/>
-    Click to select and then place a gray birch tree, which grows widely in temperate and arctic regions of the northern hemisphere. </LOC_STRING>
-  <LOC_STRING _locID="entityname:BlackSpruce_Boreal">Black Spruce Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:BlackSpruce_Boreal_stt">Black spruce tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:BlackSpruce_Boreal_lower">the black spruce tree</LOC_STRING>
+    자작나무를 적당한 위치에 심으세요. 자작나무는 북반구 온대 지방과 북극 지대에 폭넓게 자생합니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:BlackSpruce_Boreal">검은가문비나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:BlackSpruce_Boreal_stt">검은가문비나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:BlackSpruce_Boreal_lower">검은가문비나무</LOC_STRING>
   <LOC_STRING _locID="entityname:BlackSpruce_Boreal_ltt">
-    <color r="255" g="248" b="178"> <b>Black Spruce Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>검은가문비나무</b> </color>
     <br/>
-    Click to select and then place a black spruce tree, which forms immense forests in Maine, New York, and Canada. </LOC_STRING>
-  <LOC_STRING _locID="entityname:FringedPolygala_Boreal">Fringed Polygala Flower</LOC_STRING>
-  <LOC_STRING _locID="entityname:FringedPolygala_Boreal_stt">Fringed polygala flower</LOC_STRING>
-  <LOC_STRING _locID="entityname:FringedPolygala_Boreal_lower">the fringed polygala flower</LOC_STRING>
+    검은가문비나무를 적당한 위치에 심으세요. 검은가문비나무는 미국의 메인주, 뉴욕주, 캐나다 등지에서 숲을 이루고 있습니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:FringedPolygala_Boreal">톱니 애기풀</LOC_STRING>
+  <LOC_STRING _locID="entityname:FringedPolygala_Boreal_stt">톱니 애기풀</LOC_STRING>
+  <LOC_STRING _locID="entityname:FringedPolygala_Boreal_lower">톱니 애기풀</LOC_STRING>
   <LOC_STRING _locID="entityname:FringedPolygala_Boreal_ltt">
-    <color r="255" g="248" b="178"> <b>Fringed Polygala Flower</b> </color>
+    <color r="255" g="248" b="178"> <b>톱니 애기풀</b> </color>
     <br/>
-    Click to select and then place a fringed polygala, a low-growing flower that flourishes in damp forest settings. </LOC_STRING>
-  <LOC_STRING _locID="entityname:HimalayanPine_Alpine">Himalayan Pine Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:HimalayanPine_Alpine_stt">Himalayan pine tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:HimalayanPine_Alpine_lower">the Himalayan pine tree</LOC_STRING>
+    톱니 애기풀을 적당한 위치에 심으세요. 톱니 애기풀은 숲의 습기가 많은 지역에서 자라는 키가 작은 꽃 식물입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:HimalayanPine_Alpine">히말라야 소나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:HimalayanPine_Alpine_stt">히말라야 소나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:HimalayanPine_Alpine_lower">히말라야 소나무</LOC_STRING>
   <LOC_STRING _locID="entityname:HimalayanPine_Alpine_ltt">
-    <color r="255" g="248" b="178"> <b>Himalayan Pine Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>히말라야 소나무</b> </color>
     <br/>
-    Click to select and then place a Himalayan pine tree, a graceful, elegant, narrow-leaved evergreen tree. </LOC_STRING>
-  <LOC_STRING _locID="entityname:JungleLillies_Rainforest">Oriental Lilies</LOC_STRING>
-  <LOC_STRING _locID="entityname:JungleLillies_Rainforest_stt">Oriental lilies</LOC_STRING>
-  <LOC_STRING _locID="entityname:JungleLillies_Rainforest_lower">the oriental lilies</LOC_STRING>
+    히말라야 소나무를 적당한 위치에 심으세요. 히말라야 소나무는 잎이 좁은 상록수로 겉모습이 우아한 것이 특징입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:JungleLillies_Rainforest">정글 백합</LOC_STRING>
+  <LOC_STRING _locID="entityname:JungleLillies_Rainforest_stt">정글 백합</LOC_STRING>
+  <LOC_STRING _locID="entityname:JungleLillies_Rainforest_lower">정글 백합</LOC_STRING>
   <LOC_STRING _locID="entityname:JungleLillies_Rainforest_ltt">
-    <color r="255" g="248" b="178"> <b>Oriental lilies</b> </color>
+    <color r="255" g="248" b="178"> <b>정글 백합</b> </color>
     <br/>
-    Click to select and then place a oriental lilies, one of the most popular (and most fragrant) flowers among florists. </LOC_STRING>
-  <LOC_STRING _locID="entityname:TremblingAspen_Grassland">Trembling Aspen Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:TremblingAspen_Grassland_stt">Trembling aspen tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:TremblingAspen_Grassland_lower">the trembling aspen tree</LOC_STRING>
+    정글 백합을 적당한 위치에 심으세요. 정글 백합은 향기가 좋아서 화초를 재배하는 사람들에게 인기가 높은 식물입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:TremblingAspen_Grassland">북미사시나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:TremblingAspen_Grassland_stt">북미사시나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:TremblingAspen_Grassland_lower">북미사시나무</LOC_STRING>
   <LOC_STRING _locID="entityname:TremblingAspen_Grassland_ltt">
-    <color r="255" g="248" b="178"> <b>Trembling Aspen Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>북미사시나무</b> </color>
     <br/>
-    Click to select and then place a trembling aspen tree, which grows in the southern areas of sub-arctic regions. </LOC_STRING>
-  <LOC_STRING _locID="entityname:ReindeerLichen_Boreal">Reindeer Lichen</LOC_STRING>
-  <LOC_STRING _locID="entityname:ReindeerLichen_Boreal_stt">Reindeer lichen</LOC_STRING>
-  <LOC_STRING _locID="entityname:ReindeerLichen_Boreal_lower">the reindeer lichen</LOC_STRING>
+    북미사시나무를 적당한 위치에 심으세요. 북미사시나무는 아북극 지대 남쪽에 서식합니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:ReindeerLichen_Boreal">순록이끼</LOC_STRING>
+  <LOC_STRING _locID="entityname:ReindeerLichen_Boreal_stt">순록이끼</LOC_STRING>
+  <LOC_STRING _locID="entityname:ReindeerLichen_Boreal_lower">순록이끼</LOC_STRING>
   <LOC_STRING _locID="entityname:ReindeerLichen_Boreal_ltt">
-    <color r="255" g="248" b="178"> <b>Reindeer Lichen</b> </color>
+    <color r="255" g="248" b="178"> <b>순록이끼</b> </color>
     <br/>
-    Click to select and then place reindeer lichen, which serves as a primary food source for reindeer and caribou. </LOC_STRING>
-  <LOC_STRING _locID="entityname:LilyOfTheValley_Temperate">Lily Of The Valley Flower</LOC_STRING>
-  <LOC_STRING _locID="entityname:LilyOfTheValley_Temperate_stt">Lily of the valley flower</LOC_STRING>
-  <LOC_STRING _locID="entityname:LilyOfTheValley_Temperate_lower">the lily of the valley flower</LOC_STRING>
+    순록이끼를 적당한 위치에 심으세요. 순록이끼는 순록의 주식입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:LilyOfTheValley_Temperate">은방울꽃</LOC_STRING>
+  <LOC_STRING _locID="entityname:LilyOfTheValley_Temperate_stt">은방울꽃</LOC_STRING>
+  <LOC_STRING _locID="entityname:LilyOfTheValley_Temperate_lower">은방울꽃</LOC_STRING>
   <LOC_STRING _locID="entityname:LilyOfTheValley_Temperate_ltt">
-    <color r="255" g="248" b="178"> <b>Lily Of The Valley Flower</b> </color>
+    <color r="255" g="248" b="178"> <b>은방울꽃</b> </color>
     <br/>
-    Click to select and then place a lily of the valley flower, a perennial herb native to temperate Eurasia. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Sedge_Grassland">Sedge Grass</LOC_STRING>
-  <LOC_STRING _locID="entityname:Sedge_Grassland_stt">Sedge grass</LOC_STRING>
-  <LOC_STRING _locID="entityname:Sedge_Grassland_lower">the sedge grass</LOC_STRING>
+    은방울꽃을 적당한 위치에 심으세요. 은방울꽃은 유라시아 온대 지방이 원산지인 여러해살이풀입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Sedge_Grassland">사초</LOC_STRING>
+  <LOC_STRING _locID="entityname:Sedge_Grassland_stt">사초</LOC_STRING>
+  <LOC_STRING _locID="entityname:Sedge_Grassland_lower">사초</LOC_STRING>
   <LOC_STRING _locID="entityname:Sedge_Grassland_ltt">
-    <color r="255" g="248" b="178"> <b>Sedge Grass</b> </color>
+    <color r="255" g="248" b="178"> <b>사초</b> </color>
     <br/>
-    Click to select and then place sedge, a grass-like flowering plant that grows abundantly in wet, marshy areas. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Mangrove_Wetland">Black Mangrove Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Mangrove_Wetland_stt">Black mangrove tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Mangrove_Wetland_lower">the black mangrove tree</LOC_STRING>
+    사초를 적당한 위치에 심으세요. 사초는 풀처럼 생긴 꽃식물로 습지에서 많이 자랍니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Mangrove_Wetland">맹그로브나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Mangrove_Wetland_stt">맹그로브나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Mangrove_Wetland_lower">맹그로브나무</LOC_STRING>
   <LOC_STRING _locID="entityname:Mangrove_Wetland_ltt">
-    <color r="255" g="248" b="178"> <b>Black Mangrove Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>맹그로브나무</b> </color>
     <br/>
-    Click to select and then place a black mangrove tree, which usually grows in shallow and muddy salt water or brackish waters. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Bluebush_Scrub">Bluebush</LOC_STRING>
-  <LOC_STRING _locID="entityname:Bluebush_Scrub_stt">Bluebush</LOC_STRING>
-  <LOC_STRING _locID="entityname:Bluebush_Scrub_lower">the bluebush</LOC_STRING>
+    맹그로브나무를 적당한 위치에 심으세요. 맹그로브나무는 소금기가 있는 얕은 물에서 잘 자랍니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Bluebush_Scrub">블루부시</LOC_STRING>
+  <LOC_STRING _locID="entityname:Bluebush_Scrub_stt">블루부시</LOC_STRING>
+  <LOC_STRING _locID="entityname:Bluebush_Scrub_lower">블루부시</LOC_STRING>
   <LOC_STRING _locID="entityname:Bluebush_Scrub_ltt">
-    <color r="255" g="248" b="178"> <b>Bluebush</b> </color>
+    <color r="255" g="248" b="178"> <b>블루부시</b> </color>
     <br/>
-    Click to select and then place bluebush, a shrub native to the western Australian wheatbelt. </LOC_STRING>
-  <LOC_STRING _locID="entityname:DatePalm_Desert">Date Palm Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:DatePalm_Desert_stt">Date palm tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:DatePalm_Desert_lower">the date palm tree</LOC_STRING>
+    블루부시를 적당한 위치에 심으세요. 블루부시는 오스트레일리아 서부의 밀 경작 지대가 원산지인 관목입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:DatePalm_Desert">대추야자</LOC_STRING>
+  <LOC_STRING _locID="entityname:DatePalm_Desert_stt">대추야자</LOC_STRING>
+  <LOC_STRING _locID="entityname:DatePalm_Desert_lower">대추야자</LOC_STRING>
   <LOC_STRING _locID="entityname:DatePalm_Desert_ltt">
-    <color r="255" g="248" b="178"> <b>Date Palm Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>대추야자</b> </color>
     <br/>
-    Click to select and then place a date palm tree, one of the most valued trees that grows in Africa. </LOC_STRING>
-  <LOC_STRING _locID="entityname:FountainBamboo_Temperate">Fountain bamboo</LOC_STRING>
-  <LOC_STRING _locID="entityname:FountainBamboo_Temperate_stt">Fountain bamboo</LOC_STRING>
-  <LOC_STRING _locID="entityname:FountainBamboo_Temperate_lower">the fountain bamboo</LOC_STRING>
+    대추야자를 적당한 위치에 심으세요. 대추야자는 아프리카인들의 생활에 없어서는 안 될 나무입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:FountainBamboo_Temperate">분수 대나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:FountainBamboo_Temperate_stt">분수 대나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:FountainBamboo_Temperate_lower">분수 대나무</LOC_STRING>
   <LOC_STRING _locID="entityname:FountainBamboo_Temperate_ltt">
-    <color r="255" g="248" b="178"> <b>Fountain Bamboo</b> </color>
+    <color r="255" g="248" b="178"> <b>분수 대나무</b> </color>
     <br/>
-    Click to select and then place fountain bamboo, which is native to west and southwest China. </LOC_STRING>
-  <LOC_STRING _locID="entityname:LogMedium_Wetlands">Wetland Log</LOC_STRING>
-  <LOC_STRING _locID="entityname:LogMedium_Wetlands_stt">Wetland log</LOC_STRING>
-  <LOC_STRING _locID="entityname:LogMedium_Wetlands_lower">the wetland log</LOC_STRING>
+    분수 대나무를 적당한 위치에 심으세요. 분수 대나무는 중국 서부 및 남서부가 원산지입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:LogMedium_Wetlands">습지용 통나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:LogMedium_Wetlands_stt">습지용 통나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:LogMedium_Wetlands_lower">습지용 통나무</LOC_STRING>
   <LOC_STRING _locID="entityname:LogMedium_Wetlands_ltt">
-    <color r="255" g="248" b="178"> <b>Wetland Log</b> </color>
+    <color r="255" g="248" b="178"> <b>습지용 통나무</b> </color>
     <br/>
-    Click to select and then place a wetland log, which can serve as both a shelter and a perch for some wetland animals. </LOC_STRING>
-  <LOC_STRING _locID="entityname:SpinosaBush_Scrub">Spinosa Bush</LOC_STRING>
-  <LOC_STRING _locID="entityname:SpinosaBush_Scrub_stt">Spinosa bush</LOC_STRING>
-  <LOC_STRING _locID="entityname:SpinosaBush_Scrub_lower">the spinosa bush</LOC_STRING>
+    습지용 통나무를 적당한 위치에 놓으세요. 습지에 서식하는 일부 동물들은 습지용 통나무를 보금자리나 쉼터로 삼습니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:SpinosaBush_Scrub">풍접초 덤불</LOC_STRING>
+  <LOC_STRING _locID="entityname:SpinosaBush_Scrub_stt">풍접초 덤불</LOC_STRING>
+  <LOC_STRING _locID="entityname:SpinosaBush_Scrub_lower">풍접초 덤불</LOC_STRING>
   <LOC_STRING _locID="entityname:SpinosaBush_Scrub_ltt">
-    <color r="255" g="248" b="178"> <b>Spinosa Bush</b> </color>
+    <color r="255" g="248" b="178"> <b>풍접초 덤불</b> </color>
     <br/>
-    Click to select and then place a spinosa bush, a very important food source for grazing animals, especially the camel. </LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedRedSmall_Zoo">Small Bed of Tulips</LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedRedSmall_Zoo_stt">Small bed of tulips</LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedRedSmall_Zoo_lower">the small bed of tulips</LOC_STRING>
+    풍접초 덤불을 적당한 위치에 심으세요. 풍접초 덤불은 낙타를 비롯한 초식 동물들에게 중요한 먹이입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedRedSmall_Zoo">소형 튤립 화단</LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedRedSmall_Zoo_stt">소형 튤립 화단</LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedRedSmall_Zoo_lower">소형 튤립 화단</LOC_STRING>
   <LOC_STRING _locID="entityname:FlowerbedRedSmall_Zoo_ltt">
-    <color r="255" g="248" b="178"> <b>Small Bed of Tulips</b> </color>
+    <color r="255" g="248" b="178"> <b>소형 튤립 화단</b> </color>
     <br/>
-    Click to select and then place a small bed of tulips, which can add color and beauty to the public areas in your zoo. </LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedOrangeLarge_Zoo">Large Orange Flowers</LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedOrangeLarge_Zoo_stt">Large orange flowers</LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedOrangeLarge_Zoo_lower">the large orange flowers</LOC_STRING>
+    소형 튤립 화단을 적당한 위치에 설치하세요. 관람객이 많이 다니는 곳에 설치하면 동물원이 한결 아름답고 화려해집니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedOrangeLarge_Zoo">주황색 대형 화단</LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedOrangeLarge_Zoo_stt">주황색 대형 화단</LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedOrangeLarge_Zoo_lower">주황색 대형 화단</LOC_STRING>
   <LOC_STRING _locID="entityname:FlowerbedOrangeLarge_Zoo_ltt">
-    <color r="255" g="248" b="178"> <b>Large Orange Flowers</b> </color>
+    <color r="255" g="248" b="178"> <b>주황색 대형 화단</b> </color>
     <br/>
-    Click to select and then place a large orange flowers, which can add color and beauty to the public areas in your zoo. </LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedBlueLarge_Zoo">Large Blue Flowers</LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedBlueLarge_Zoo_stt">Large blue flowers</LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedBlueLarge_Zoo_lower">the large blue flowers</LOC_STRING>
+    주황색 대형 화단을 적당한 위치에 설치하세요. 관람객이 많이 다니는 곳에 설치하면 동물원이 한결 아름답고 화려해집니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedBlueLarge_Zoo">파란색 대형 화단</LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedBlueLarge_Zoo_stt">파란색 대형 화단</LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedBlueLarge_Zoo_lower">파란색 대형 화단</LOC_STRING>
   <LOC_STRING _locID="entityname:FlowerbedBlueLarge_Zoo_ltt">
-    <color r="255" g="248" b="178"> <b>Large Blue Flowers</b> </color>
+    <color r="255" g="248" b="178"> <b>파란색 대형 화단</b> </color>
     <br/>
-    Click to select and then place a large blue flowers, which can add color and beauty to the public areas in your zoo. </LOC_STRING>
-  <LOC_STRING _locID="entityname:GambaGrass_Wetlands">Gamba Grass</LOC_STRING>
-  <LOC_STRING _locID="entityname:GambaGrass_Wetlands_stt">Gamba grass</LOC_STRING>
-  <LOC_STRING _locID="entityname:GambaGrass_Wetlands_lower">the gamba grass</LOC_STRING>
+    파란색 대형 화단을 적당한 위치에 설치하세요. 관람객이 많이 다니는 곳에 설치하면 동물원이 한결 아름답고 화려해집니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:GambaGrass_Wetlands">감바 잔디</LOC_STRING>
+  <LOC_STRING _locID="entityname:GambaGrass_Wetlands_stt">감바 잔디</LOC_STRING>
+  <LOC_STRING _locID="entityname:GambaGrass_Wetlands_lower">감바 잔디</LOC_STRING>
   <LOC_STRING _locID="entityname:GambaGrass_Wetlands_ltt">
-    <color r="255" g="248" b="178"> <b>Gamba Grass</b> </color>
+    <color r="255" g="248" b="178"> <b>감바 잔디</b> </color>
     <br/>
-    Click to select and then place gamba grass, a tall, tropical pasture grass that is native to Africa. </LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedWhiteSmall_Zoo">Small Flowers</LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedWhiteSmall_Zoo_stt">Small flowers</LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedWhiteSmall_Zoo_lower">the small flowers</LOC_STRING>
+    감바 잔디를 적당한 위치에 심으세요. 감바 잔디는 키가 큰 열대 방목지 목초로 아프리카가 원산지입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedWhiteSmall_Zoo">소형 화단</LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedWhiteSmall_Zoo_stt">소형 화단</LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedWhiteSmall_Zoo_lower">소형 화단</LOC_STRING>
   <LOC_STRING _locID="entityname:FlowerbedWhiteSmall_Zoo_ltt">
-    <color r="255" g="248" b="178"> <b>Small Flowers</b> </color>
+    <color r="255" g="248" b="178"> <b>소형 화단</b> </color>
     <br/>
-    Click to select and then place a small flowers, which can add color and beauty to the public areas in your zoo. </LOC_STRING>
-  <LOC_STRING _locID="entityname:LogSmall_Wetlands">Small Wetland Log</LOC_STRING>
-  <LOC_STRING _locID="entityname:LogSmall_Wetlands_stt">Small wetland log</LOC_STRING>
-  <LOC_STRING _locID="entityname:LogSmall_Wetlands_lower">the small wetland log</LOC_STRING>
+    소형 화단을 설치합니다. 관람객이 많이 다니는 곳에 설치하면 동물원이 한결 아름답고 화려해집니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:LogSmall_Wetlands">습지대용 소형 통나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:LogSmall_Wetlands_stt">습지대용 소형 통나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:LogSmall_Wetlands_lower">습지대용 소형 통나무</LOC_STRING>
   <LOC_STRING _locID="entityname:LogSmall_Wetlands_ltt">
-    <color r="255" g="248" b="178"> <b>Small Wetland Log</b> </color>
+    <color r="255" g="248" b="178"> <b>습지대용 소형 통나무</b> </color>
     <br/>
-    Click to select and then place a small wetland log, which can serve as both a shelter and a perch for some wetland animals. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Papyrus_Wetlands">Papyrus</LOC_STRING>
-  <LOC_STRING _locID="entityname:Papyrus_Wetlands_stt">Papyrus</LOC_STRING>
-  <LOC_STRING _locID="entityname:Papyrus_Wetlands_lower">the papyrus</LOC_STRING>
+    습지대용 소형 통나무를 적당한 위치에 놓으세요. 습지에 서식하는 일부 동물들은 습지용 통나무를 보금자리나 쉼터로 삼습니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Papyrus_Wetlands">파피루스</LOC_STRING>
+  <LOC_STRING _locID="entityname:Papyrus_Wetlands_stt">파피루스</LOC_STRING>
+  <LOC_STRING _locID="entityname:Papyrus_Wetlands_lower">파피루스</LOC_STRING>
   <LOC_STRING _locID="entityname:Papyrus_Wetlands_ltt">
-    <color r="255" g="248" b="178"> <b>Papyrus</b> </color>
+    <color r="255" g="248" b="178"> <b>파피루스</b> </color>
     <br/>
-    Click to select and then place papyrus, a plant of the sedge family that grows 3 to 10 feet high. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Larkspur_Alpine">Larkspur</LOC_STRING>
-  <LOC_STRING _locID="entityname:Larkspur_Alpine_stt">Larkspur</LOC_STRING>
-  <LOC_STRING _locID="entityname:Larkspur_Alpine_lower">the larkspur</LOC_STRING>
+    파피루스를 적당한 위치에 심으세요. 사초과에 속하는 파피루스는 1m에서 3m 정도까지 자랍니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Larkspur_Alpine">참제비고깔</LOC_STRING>
+  <LOC_STRING _locID="entityname:Larkspur_Alpine_stt">참제비고깔</LOC_STRING>
+  <LOC_STRING _locID="entityname:Larkspur_Alpine_lower">참제비고깔</LOC_STRING>
   <LOC_STRING _locID="entityname:Larkspur_Alpine_ltt">
-    <color r="255" g="248" b="178"> <b>Larkspur</b> </color>
+    <color r="255" g="248" b="178"> <b>참제비고깔</b> </color>
     <br/>
-    Click to select and then place larkspur, a member of the buttercup family. </LOC_STRING>
-  <LOC_STRING _locID="entityname:WeepingMyall_Scrub">Weeping Myall</LOC_STRING>
-  <LOC_STRING _locID="entityname:WeepingMyall_Scrub_stt">Weeping myall</LOC_STRING>
-  <LOC_STRING _locID="entityname:WeepingMyall_Scrub_lower">the weeping myall</LOC_STRING>
+    참제비고깔을 적당한 위치에 심으세요. 참제비고깔은 미나리아재비과 식물입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:WeepingMyall_Scrub">위핑아카시아</LOC_STRING>
+  <LOC_STRING _locID="entityname:WeepingMyall_Scrub_stt">위핑아카시아</LOC_STRING>
+  <LOC_STRING _locID="entityname:WeepingMyall_Scrub_lower">위핑아카시아</LOC_STRING>
   <LOC_STRING _locID="entityname:WeepingMyall_Scrub_ltt">
-    <color r="255" g="248" b="178"> <b>Weeping Myall</b> </color>
+    <color r="255" g="248" b="178"> <b>위핑아카시아</b> </color>
     <br/>
-    Click to select and then place a weeping myall tree, a native of Australia. </LOC_STRING>
-  <LOC_STRING _locID="entityname:DesertGrass_Desert">Desert Grass</LOC_STRING>
-  <LOC_STRING _locID="entityname:DesertGrass_Desert_stt">Desert grass</LOC_STRING>
-  <LOC_STRING _locID="entityname:DesertGrass_Desert_lower">the desert grass</LOC_STRING>
+    위핑아카시아를 적당한 위치에 심으세요. 위핑아카시아는 오스트레일리아가 원산지입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:DesertGrass_Desert">사막 잔디</LOC_STRING>
+  <LOC_STRING _locID="entityname:DesertGrass_Desert_stt">사막 잔디</LOC_STRING>
+  <LOC_STRING _locID="entityname:DesertGrass_Desert_lower">사막 잔디</LOC_STRING>
   <LOC_STRING _locID="entityname:DesertGrass_Desert_ltt">
-    <color r="255" g="248" b="178"> <b>Desert Grass</b> </color>
+    <color r="255" g="248" b="178"> <b>사막 잔디</b> </color>
     <br/>
-    Click to select and then place desert grass. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Dandelions_Grassland">Dandelions</LOC_STRING>
-  <LOC_STRING _locID="entityname:Dandelions_Grassland_stt">Dandelions</LOC_STRING>
-  <LOC_STRING _locID="entityname:Dandelions_Grassland_lower">the dandelions</LOC_STRING>
+    사막 잔디를 적당한 위치에 심으세요. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Dandelions_Grassland">민들레</LOC_STRING>
+  <LOC_STRING _locID="entityname:Dandelions_Grassland_stt">민들레</LOC_STRING>
+  <LOC_STRING _locID="entityname:Dandelions_Grassland_lower">민들레</LOC_STRING>
   <LOC_STRING _locID="entityname:Dandelions_Grassland_ltt">
-    <color r="255" g="248" b="178"> <b>Dandelions</b> </color>
+    <color r="255" g="248" b="178"> <b>민들레</b> </color>
     <br/>
-    Click to select and then place dandelions, a persistent weed found in all temperate regions. </LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedPurpleMedium_Zoo">Medium Purple Flowers</LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedPurpleMedium_Zoo_stt">Medium purple flowers</LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedPurpleMedium_Zoo_lower">the medium purple flowers</LOC_STRING>
+    민들레를 적당한 위치에 심으세요. 온대 지방 전역에 자생하는 민들레는 생명력이 아주 강한 식물입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedPurpleMedium_Zoo">자주색 중형 화단</LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedPurpleMedium_Zoo_stt">자주색 중형 화단</LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedPurpleMedium_Zoo_lower">자주색 중형 화단</LOC_STRING>
   <LOC_STRING _locID="entityname:FlowerbedPurpleMedium_Zoo_ltt">
-    <color r="255" g="248" b="178"> <b>Medium Purple Flowers</b> </color>
+    <color r="255" g="248" b="178"> <b>자주색 중형 화단</b> </color>
     <br/>
-    Click to select and then place a medium-sized flowers, which can add color and beauty to the public areas of your zoo. </LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedYellowMedium_Zoo">Medium Yellow Flowers</LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedYellowMedium_Zoo_stt">Medium yellow flowers</LOC_STRING>
-  <LOC_STRING _locID="entityname:FlowerbedYellowMedium_Zoo_lower">the medium yellow flowers</LOC_STRING>
+    자주색 중형 화단을 설치합니다. 관람객이 많이 다니는 곳에 설치하면 동물원이 한결 아름답고 화려해집니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedYellowMedium_Zoo">노란색 중형 화단</LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedYellowMedium_Zoo_stt">노란색 중형 화단</LOC_STRING>
+  <LOC_STRING _locID="entityname:FlowerbedYellowMedium_Zoo_lower">노란색 중형 화단</LOC_STRING>
   <LOC_STRING _locID="entityname:FlowerbedYellowMedium_Zoo_ltt">
-    <color r="255" g="248" b="178"> <b>Medium Yellow Flowers</b> </color>
+    <color r="255" g="248" b="178"> <b>노란색 중형 화단</b> </color>
     <br/>
-    Click to select and then place a medium-sized flowers, which can add color and beauty to the public areas of your zoo. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Tamarack_Boreal">Tamarack Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Tamarack_Boreal_stt">Tamarack tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Tamarack_Boreal_lower">the tamarack tree</LOC_STRING>
+    노란색 중형 화단을 설치합니다. 관람객이 많이 다니는 곳에 설치하면 동물원이 한결 아름답고 화려해집니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Tamarack_Boreal">아메리카낙엽송</LOC_STRING>
+  <LOC_STRING _locID="entityname:Tamarack_Boreal_stt">아메리카낙엽송</LOC_STRING>
+  <LOC_STRING _locID="entityname:Tamarack_Boreal_lower">아메리카낙엽송</LOC_STRING>
   <LOC_STRING _locID="entityname:Tamarack_Boreal_ltt">
-    <color r="255" g="248" b="178"> <b>Tamarack Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>아메리카낙엽송</b> </color>
     <br/>
-    Click to select and then place a tamarack tree.
-    Its rough wood is often used for rough construction and railway ties. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Cypress_Wetlands">Bald Cypress Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Cypress_Wetlands_stt">Bald cypress tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:Cypress_Wetlands_lower">the bald cypress tree</LOC_STRING>
+    아메리카낙엽송을 적당한 위치에 심으세요. 아메리카낙엽송은 목질이 단단해서 건축용 자재나 철도의 선로 받침대로 쓰입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Cypress_Wetlands">편백나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Cypress_Wetlands_stt">편백나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:Cypress_Wetlands_lower">편백나무</LOC_STRING>
   <LOC_STRING _locID="entityname:Cypress_Wetlands_ltt">
-    <color r="255" g="248" b="178"> <b>Bald Cypress Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>편백나무</b> </color>
     <br/>
-    Click to select and then place a bald cypress tree, which is often planted for its spreading branches. </LOC_STRING>
-  <LOC_STRING _locID="entityname:WaterLily_Wetlands">Water Lilies</LOC_STRING>
-  <LOC_STRING _locID="entityname:WaterLily_Wetlands_stt">Water lilies</LOC_STRING>
-  <LOC_STRING _locID="entityname:WaterLily_Wetlands_lower">the water lilies</LOC_STRING>
+    편백나무를 적당한 위치에 심으세요. 편백나무는 가지가 넓게 퍼지는 것이 특징입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:WaterLily_Wetlands">수련</LOC_STRING>
+  <LOC_STRING _locID="entityname:WaterLily_Wetlands_stt">수련</LOC_STRING>
+  <LOC_STRING _locID="entityname:WaterLily_Wetlands_lower">수련</LOC_STRING>
   <LOC_STRING _locID="entityname:WaterLily_Wetlands_ltt">
-    <color r="255" g="248" b="178"> <b>Water Lilies</b> </color>
+    <color r="255" g="248" b="178"> <b>수련</b> </color>
     <br/>
-    Click to select and then place water lilies, an aquatic flowering plant with floating leaves. </LOC_STRING>
-  <LOC_STRING _locID="entityname:HimalayanBirch_Alpine">Himalayan Birch</LOC_STRING>
-  <LOC_STRING _locID="entityname:HimalayanBirch_Alpine_stt">Himalayan birch</LOC_STRING>
-  <LOC_STRING _locID="entityname:HimalayanBirch_Alpine_lower">the Himalayan birch</LOC_STRING>
+    수련을 적당한 위치에 심으세요. 수련은 물에 잎이 떠 있는 수중 식물입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:HimalayanBirch_Alpine">히말라야 자작나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:HimalayanBirch_Alpine_stt">히말라야 자작나무</LOC_STRING>
+  <LOC_STRING _locID="entityname:HimalayanBirch_Alpine_lower">히말라야 자작나무</LOC_STRING>
   <LOC_STRING _locID="entityname:HimalayanBirch_Alpine_ltt">
-    <color r="255" g="248" b="178"> <b>Himalayan Birch</b> </color>
+    <color r="255" g="248" b="178"> <b>히말라야 자작나무</b> </color>
     <br/>
-    Click to select and then place the Himalayan birch tree, which is known for its brilliant white bark that strips off easily. </LOC_STRING>
-  <LOC_STRING _locID="entityname:ProteaWildflowers_Desert">King Protea</LOC_STRING>
-  <LOC_STRING _locID="entityname:ProteaWildflowers_Desert_stt">King protea</LOC_STRING>
-  <LOC_STRING _locID="entityname:ProteaWildflowers_Desert_lower">the king protea</LOC_STRING>
+    히말라야 자작나무를 적당한 위치에 심으세요. 히말라야 자작나무는 쉽게 벗겨지는 흰 나무 껍질이 특징입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:ProteaWildflowers_Desert">야생 프로테아</LOC_STRING>
+  <LOC_STRING _locID="entityname:ProteaWildflowers_Desert_stt">야생 프로테아</LOC_STRING>
+  <LOC_STRING _locID="entityname:ProteaWildflowers_Desert_lower">야생 프로테아</LOC_STRING>
   <LOC_STRING _locID="entityname:ProteaWildflowers_Desert_ltt">
-    <color r="255" g="248" b="178"> <b>King Protea</b> </color>
+    <color r="255" g="248" b="178"> <b>야생 프로테아</b> </color>
     <br/>
-    Click to select and then place the king protea, the state flower of South Africa. </LOC_STRING>
-  <LOC_STRING _locID="entityname:WhiteLillies_Temperate">White Lilies</LOC_STRING>
-  <LOC_STRING _locID="entityname:WhiteLillies_Temperate_stt">White lilies</LOC_STRING>
-  <LOC_STRING _locID="entityname:WhiteLillies_Temperate_lower">the white lilies</LOC_STRING>
+    야생 프로테아를 적당한 위치에 심으세요. 야생 프로테아는 남아프리카 공화국의 국화입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:WhiteLillies_Temperate">흰 백합</LOC_STRING>
+  <LOC_STRING _locID="entityname:WhiteLillies_Temperate_stt">흰 백합</LOC_STRING>
+  <LOC_STRING _locID="entityname:WhiteLillies_Temperate_lower">흰 백합</LOC_STRING>
   <LOC_STRING _locID="entityname:WhiteLillies_Temperate_ltt">
-    <color r="255" g="248" b="178"> <b>White Lilies</b> </color>
+    <color r="255" g="248" b="178"> <b>흰 백합</b> </color>
     <br/>
-    Click to select and then place the white lilies, a perennial plant with large, trumpet-shaped flowers. </LOC_STRING>
-  <LOC_STRING _locID="entityname:Cattails_Wetlands">Cattails</LOC_STRING>
-  <LOC_STRING _locID="entityname:Cattails_Wetlands_stt">Cattails</LOC_STRING>
-  <LOC_STRING _locID="entityname:Cattails_Wetlands_lower">the cattails</LOC_STRING>
+    흰 백합을 적당한 위치에 심으세요. 흰 백합은 커다란 나팔 모양의 꽃이 피는 여러해살이 식물입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:Cattails_Wetlands">큰부들</LOC_STRING>
+  <LOC_STRING _locID="entityname:Cattails_Wetlands_stt">큰부들</LOC_STRING>
+  <LOC_STRING _locID="entityname:Cattails_Wetlands_lower">큰부들</LOC_STRING>
   <LOC_STRING _locID="entityname:Cattails_Wetlands_ltt">
-    <color r="255" g="248" b="178"> <b>Cattails</b> </color>
+    <color r="255" g="248" b="178"> <b>큰부들</b> </color>
     <br/>
-    Click to select and then place the cattails, a tall perennial herb that grows in freshwater swamps. </LOC_STRING>
-  <LOC_STRING _locID="entityname:CamelThornAcacia_Desert">Camel Thorn Acacia Tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:CamelThornAcacia_Desert_stt">Camel thorn acacia tree</LOC_STRING>
-  <LOC_STRING _locID="entityname:CamelThornAcacia_Desert_lower">the camel thorn acacia tree</LOC_STRING>
+    큰부들을 적당한 위치에 심으세요. 큰부들은 민물 습지에서 자라는 키가 큰 여러해살이 식물입니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:CamelThornAcacia_Desert">가시아카시아</LOC_STRING>
+  <LOC_STRING _locID="entityname:CamelThornAcacia_Desert_stt">가시아카시아</LOC_STRING>
+  <LOC_STRING _locID="entityname:CamelThornAcacia_Desert_lower">가시아카시아</LOC_STRING>
   <LOC_STRING _locID="entityname:CamelThornAcacia_Desert_ltt">
-    <color r="255" g="248" b="178"> <b>Camel Thorn Acacia Tree</b> </color>
+    <color r="255" g="248" b="178"> <b>가시아카시아</b> </color>
     <br/>
-    Click to select and then place the camel thorn acacia tree.
-    Elephants and giraffes like to eat the leaves of this tree. </LOC_STRING>
-  <LOC_STRING _locID="entityname:ArcticMoss_Tundra">Arctic Moss</LOC_STRING>
-  <LOC_STRING _locID="entityname:ArcticMoss_Tundra_stt">Arctic moss</LOC_STRING>
-  <LOC_STRING _locID="entityname:ArcticMoss_Tundra_lower">the arctic moss</LOC_STRING>
+    가시아카시아를 적당한 위치에 심으세요. 코끼리나 기린은 가시아카시아의 잎을 좋아합니다. </LOC_STRING>
+  <LOC_STRING _locID="entityname:ArcticMoss_Tundra">북극 이끼류</LOC_STRING>
+  <LOC_STRING _locID="entityname:ArcticMoss_Tundra_stt">북극 이끼류</LOC_STRING>
+  <LOC_STRING _locID="entityname:ArcticMoss_Tundra_lower">북극 이끼류</LOC_STRING>
   <LOC_STRING _locID="entityname:ArcticMoss_Tundra_ltt">
-    <color r="255" g="248" b="178"> <b>Arctic Moss</b> </color>
+    <color r="255" g="248" b="178"> <b>북극 이끼류</b> </color>
     <br/>
-    Click to select and then place arctic moss, which grows on soil, rocks, and the barks of trees and helps to form tundra. </LOC_STRING>
+    북극 이끼류를 적당한 위치에 심으세요. 흙, 바위, 나무껍질에서 자라는 북극 이끼류는 툰드라 지대에 많습니다. </LOC_STRING>
 </ZT2Strings>
 

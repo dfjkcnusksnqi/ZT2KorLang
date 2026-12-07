@@ -117,16 +117,16 @@
             눈
          </color>
          <br/>   
-         Click to select snow Place the cursor over the world, and then click to create snow.  
+         눈으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 눈으로 이루어진 환경을 만들 수 있습니다.  
       </LOC_STRING>
-      <LOC_STRING _locID="alpine:mix"  >Snow and Rock</LOC_STRING>
-      <LOC_STRING _locID="alpine:mix_stt"  >Snow and Rock</LOC_STRING>
+      <LOC_STRING _locID="alpine:mix"  >눈과 암석</LOC_STRING>
+      <LOC_STRING _locID="alpine:mix_stt"  >눈과 암석</LOC_STRING>
       <LOC_STRING _locID="alpine:mix_ltt"  >
          <color r="255" g="255" b="255">
-            Snow and Rock
+            눈과 암석
          </color>
          <br/>
-         Click to select snow and rock. Place the cursor over the world, and then click to create an area of snow and rock.     
+         눈과 암석으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 눈과 암석으로 이루어진 환경을 만들 수 있습니다.     
       </LOC_STRING>
 
 </ZT2Strings>

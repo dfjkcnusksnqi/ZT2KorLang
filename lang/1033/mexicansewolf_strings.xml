@@ -9,7 +9,7 @@
             <b>멕시코늑대</b>
          </color>
          <br/>
-         Click to slecet and place the Mexican Wolf. 
+         멕시코늑대를 선택한 다음 우리에 배치합니다. 
       </mexicansewolf_ltt>
       <!--gift names-->
       <mexicansewolf_Gift>멕시코늑대 기념품</mexicansewolf_Gift>
@@ -19,11 +19,11 @@
          <color r="255" g="248" b="178">
             <b>멕시코늑대 기념품</b>
          </color>
-         <br/>Guests who like to see the Mexican Wolf wan to buy this souvenir.
+         <br/>멕시코늑대를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </mexicansewolf_Gift_ltt>
 </entityname>
 <zoopedia_mexicansewolf>
- <entry>Wolf, Mexican</entry>
+ <entry>멕시코늑대</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -48,26 +48,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Conservation Status:
+                     보존 상태:
                      <br/>
                         <color r="100" g="50" b="50">
-                      Critical
+                      멸종 위기
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Scrub<br/></color>
+     <color r="255" g="255" b="255">관목림<br/></color>
      <img src="ui/icon_biomes/icon_Scrub.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">Mexico<br/></color> 
+     <color r="255" g="255" b="255">멕시코<br/></color> 
      <img src="ui/icon_maplocations/Scrub_Mexico.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: Mammals <i>(Mammalia)</i><br/>Order: Carnivorans <i>(Carnivora)</i><br/>Family: Canids <i>(Canidae)</i><br/>Genus: <i>Canis</i><br/>Species: <i>C. lupus baileyi</i>
+     <color r="255" g="255" b="255">강: 포유류 <i>(Mammalia)</i><br/>목: 식육목 <i>(Carnivora)</i><br/>과: 개과 <i>(Canidae)</i><br/>속: <i>Canis</i><br/>종: <i>C. lupus baileyi</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -82,9 +82,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Facts about the Mexican Wolf</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">멕시코늑대에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -94,19 +94,19 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">The Mexican Wolf feeds on deer, peccary, pronghorn, elk and smaller mammals like rabbits, mice and squirrels.</color>
+     <color r="255" g="255" b="255">멕시코늑대는 사슴, 페커리, 가지뿔영양, 엘크를 비롯해 토끼, 쥐, 다람쥐 같은 작은 포유류를 먹고 삽니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">The only enemie of the Mexican Wolf has always been the human. Because of the human, the Mexican Wolf almost got extinct, but thanks to breeding programs it seems that this species can continue to exist.</color>
+     <color r="255" g="255" b="255">멕시코늑대의 유일한 천적은 언제나 인간이었습니다. 인간 때문에 멸종 직전까지 내몰렸지만, 번식 프로그램 덕분에 종의 명맥을 이어 갈 수 있게 되었습니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Wolves are very social animals and they live in a pack. The pack consists of a breeding alpha pair and their offspring from the current year.</color>     
+     <color r="255" g="255" b="255">늑대는 매우 사회적인 동물로 무리를 이루어 생활합니다. 무리는 번식을 맡는 우두머리 암수 한 쌍과 그해에 태어난 새끼들로 구성됩니다.</color>     
     </cell>
   </cell>
   </cell>
@@ -114,26 +114,21 @@
    <color r="255" g="248" b="178">
   
    </color>
-  <p/> The Mexican Wolf (Canis lupus baileyi) is a mammal and belongs to the family of canids. The Mexican Wolf is a subspecies from the Gray wolf (Canis lupus). The scientific name for Canis lupus baileyi comes from the man Vernon Bailey who almost destroyed the whole population. The Mexican wolf is the most endangered wolf in the world.
-<p/> The Mexican Gray Wolf is the smallest grey wolf subspecies present in North America, reaching an overall length no greater than 135 centimetres (53 inches) and a maximum height of about 80 cm (31 in). Weight ranges from 27 to 45 kilograms (60 to 100 pounds). They have long paws and a streamlined body, so they can move faster.
-<p/> Mexican wolves have long manes and a rich coloured coat. Their coat is black, white, grey and brown, their tale, paws and ears are black.
-<p/> The average age of a Mexican wolf in captivity is 15 years.
-<p/> The Mexican wolf is driven from their natural habitat and only lives in reservations. The wolves prefer oaks and fir tree forrests, mountains, meadows and shrubs.
-<p/> To mark their territory they urinate with a lifted paw, but only the dominant wolf can do that.
-<p/> The Mexican Wolf feeds on deer, peccary, pronghorn, elk and smaller mammals like rabbits, mice and squirrels.
-<p/> Wolves communicate with their bodies, but also woth sounds like howling. Wolves can communicate visually through a wide variety of expressions and moods ranging from subtle signals, such as a slight shift in weight, to more obvious ones, such as rolling on their backs to indicate complete submission. They mainly communicate with their own pack, but sometimes also with other wolves. Howling has several meanings. Howling helps pack members keep in touch, allowing them to communicate effectively in thickly forested areas or over great distances. The Wolf uses howling most often during the twilight hours, preceding the adults' departure to the hunt and following their return or to protect something like a fresh kill or their territory.  Some scientists speculate that such group sessions strengthen the wolves' social bonds
-<p/> Wolves are very social animals and they live in a pack. The pack consists of a breeding alpha pair and their offspring from the current year. Their social hierarchies determines who eats first and who is allowed to mate.
-<p/> Only the alpha pair is allow to reproduce. They mate in February or March and the pups are born in May or April. The gestation period lasts between 60 and 63 days (2 months) and the average litter size is about 4 to 6 pups. Every member of the pack takes care of the pups.
-<p/> The only enemie of the Mexican Wolf has always been the human. Because of the human, the Mexican Wolf almost got extinct, but thanks to breeding programs it seems that this species can continue to exist. 
-
-
-
-
-</cell>
+  <p/>멕시코늑대(Canis lupus baileyi)는 개과에 속하는 포유류로, 회색늑대(Canis lupus)의 아종입니다. 아종명 'baileyi'는 한때 전체 개체군을 거의 전멸시킬 뻔했던 버넌 베일리의 이름에서 유래했습니다. 멕시코늑대는 전 세계에서 가장 심각한 멸종 위기에 처한 늑대입니다.
+<p/>멕시코회색늑대는 북아메리카에 서식하는 회색늑대 아종 가운데 몸집이 가장 작아, 전체 길이는 최대 135 cm (53 in), 어깨높이는 최대 약 80 cm (31 in)에 이릅니다. 몸무게는 27~45 kg (60~100 lb) 정도입니다. 다리가 길고 몸매가 날렵하여 빠르게 달릴 수 있습니다.
+<p/>멕시코늑대는 목 주위의 갈기가 길고 털 색깔이 다채롭습니다. 털은 검은색, 흰색, 회색, 갈색이 섞여 있으며 꼬리와 발, 귀는 검은색을 띱니다.
+<p/>사육 상태에서의 평균 수명은 15년입니다.
+<p/>멕시코늑대는 본래의 자연 서식지에서 밀려나 현재는 보호구역에서만 살아갑니다. 참나무와 전나무 숲, 산악 지대, 초지 및 관목 지대를 선호합니다.
+<p/>영역을 표시할 때는 뒷다리를 들어 올려 소변을 보는데, 무리에서 우두머리 늑대만이 이 행동을 합니다.
+<p/>사슴, 페커리, 가지뿔영양, 엘크뿐 아니라 토끼, 쥐, 다람쥐 등 작은 포유류를 사냥해 먹습니다.
+<p/>늑대는 몸짓뿐만 아니라 울부짖음 같은 소리로도 의사소통합니다. 체중을 살짝 옮기는 미세한 신호부터 완전히 복종한다는 뜻으로 등을 대고 눕는 분명한 동작까지 다양한 표정과 태도를 통해 감정을 전달합니다. 주로 같은 무리 안에서 소통하지만 때로는 다른 무리의 늑대와도 신호를 주고받습니다. 울부짖음에는 여러 목적이 있으며, 울창한 숲속이나 먼 거리에서도 무리 구성원끼리 연락을 유지할 수 있게 해 줍니다. 주로 해 질 녘에 성체들이 사냥을 떠나기 전이나 돌아온 뒤, 혹은 막 잡은 먹이나 영역을 지키기 위해 자주 웁니다. 일부 과학자들은 이러한 집단 울음이 무리의 유대감을 강화한다고 봅니다.
+<p/>늑대는 사회성이 매우 뛰어나 무리를 지어 생활합니다. 무리는 번식하는 우두머리 한 쌍과 그해에 태어난 새끼들로 이루어지며, 사회적 서열에 따라 누가 먼저 먹고 누가 번식할 수 있는지가 정해집니다.
+<p/>오직 우두머리 암수 한 쌍만 번식할 수 있습니다. 2~3월에 짝짓기를 하고 4~5월에 새끼를 낳습니다. 임신 기간은 60~63일(약 2개월)이며 한 배에 평균 4~6마리의 새끼를 낳습니다. 무리의 모든 구성원이 함께 새끼를 돌봅니다.
+<p/>멕시코늑대의 유일한 천적은 언제나 인간이었습니다. 인간으로 인해 멸종 위기까지 몰렸으나, 다행히 번식 프로그램 덕분에 종이 계속 존속할 수 있을 것으로 기대됩니다.</cell>
   <p/>
   <cell width="260"/>
   <cell width="620">
-   Information from: wikipedia.org<color r="255" g="231" b="135"></color> Made by Dennis1991!
+   정보 출처: wikipedia.org<color r="255" g="231" b="135"></color> 제작: Dennis1991
   </cell>
  </text>
 </zoopedia_mexicansewolf>

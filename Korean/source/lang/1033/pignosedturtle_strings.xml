@@ -10,7 +10,7 @@
             <b>돼지코거북</b>
          </color>
          <br />
-         Click to select and place the Pignosed Turtle.
+         돼지코거북을 선택한 다음 수조에 배치합니다.
       </pignosedturtle_ltt>
 <!--egg names-->
       <pignosedturtle_Egg>돼지코거북 알</pignosedturtle_Egg>
@@ -21,7 +21,7 @@
             <b>돼지코거북 알</b>
          </color>
          <br />
-         Click on this icon to select the Pignosed Turtle Egg. Move your mouse to move the egg and to place it.
+         돼지코거북 알을 선택하려면 아이콘을 클릭하세요. 마우스를 옮긴 뒤 클릭하면 돼지코거북 알을 원하는 곳에 놓을 수 있습니다.
        </pignosedturtle_Egg_ltt>
       <!--gift names-->
       <pignosedturtle_Gift>돼지코거북 인형</pignosedturtle_Gift>
@@ -31,11 +31,11 @@
          <color r="255" g="248" b="178">
             <b>돼지코거북 인형</b>
          </color>
-         <br />Guests who like to see the Pignosed Turtle want to buy this souvenir.
+         <br />돼지코거북을 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </pignosedturtle_Gift_ltt>
 </entityname>
 <zoopedia_pignosedturtle>
- <entry>Turtle, Pignosed</entry>
+ <entry>돼지코거북</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -60,26 +60,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation Status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="0"><font name="Gulim" size="10">
-                      Vulnerable
+                      취약
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Swamp</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">습지대</font><br /></color>
      <img src="ui/icon_biomes/icon_wetlands.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Australia</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">오스트레일리아</font><br /></color> 
      <img src="ui/icon_maplocations/Scrub_Australia.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: Turtles </font><i><font name="Gulim" size="10">(Testudines)</font></i><br /><font name="Gulim" size="10">Order: Water turtles </font><i><font name="Gulim" size="10">(Carettochelyidae)</font></i><br /><font name="Gulim" size="10">Family: Softshelled turtles </font><i><font name="Gulim" size="10">(Trionychidae)</font></i><br /><font name="Gulim" size="10">Genus: </font><i><font name="Gulim" size="10">Carettochelys</font></i><br /><font name="Gulim" size="10">Species: </font><i><font name="Gulim" size="10">C. insculpta</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 파충류 </font><i><font name="Gulim" size="10">(Reptilia)</font></i><br /><font name="Gulim" size="10">목: 거북목 </font><i><font name="Gulim" size="10">(Testudines)</font></i><br /><font name="Gulim" size="10">과: 돼지코거북과 </font><i><font name="Gulim" size="10">(Carettochelyidae)</font></i><br /><font name="Gulim" size="10">속: </font><i><font name="Gulim" size="10">Carettochelys</font></i><br /><font name="Gulim" size="10">종: </font><i><font name="Gulim" size="10">C. insculpta</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -94,9 +94,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun facts about the Pignosed Turtle</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">돼지코거북에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -106,34 +106,32 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">This turlte is called in English Pignosed Turtle for a reason: it has nostrils at the end of a fleshy snout.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">살집이 있는 주둥이 끝에 콧구멍이 나 있어 '돼지코거북'이라는 이름이 붙었습니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Their mouth looks like a beak, the eyes are bulged and their shell can be about 45 to 50 cm.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">입은 부리처럼 생겼고 눈은 돌출되어 있으며, 등딱지 길이는 약 45~50 cm까지 자랍니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Their habitat consist of rivers, lakes and pools with shallow depths and a muddy bottom.</font></color>     
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">서식지는 수심이 얕고 바닥이 진흙으로 이루어진 강과 호수, 웅덩이입니다.</font></color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
-   <color r="255" g="248" b="178"><font name="Gulim" size="10"> In Challenge and Campaign mode the Pignosed Turtle will be available when your zoo has reached 1 star.
+   <color r="255" g="248" b="178"><font name="Gulim" size="10"> 챌린지 또는 캠페인 게임에서 돼지코거북을 입양하려면 동물원 명성이 별 1개에 도달해야 합니다.
    </font></color>
-   <p /><font name="Gulim" size="10"> Pignosed Turtle (Carettochelys insculpta) is a water turtle that lives in northern Australia and New Guinea. The Pignosed Turtle is the only species from the genus Carettochelys and even the only species from the family Carettochelyidae.
-</font><p /><font name="Gulim" size="10"> Their habitat consist of rivers, lakes and pools with shallow depths and a muddy bottom. The Pignosed Turtle feeds primarily on fish, but also on plants and amphibians. This turtle belongs to the superfamliy Trionychoidea along with the softshelled turtles (Trionychidae), these two families are very strong related.
-</font><p /><font name="Gulim" size="10"> This aquatic species rarely comes out of the water and is a completely adjusted to that, the belly and shell are grown together and their flippers look like oars. Their head and flippers are black, the shell brown grey to black and the belly pinkish white. Males are smaller than females, but they have a longer and bigger tale. Pignosed Turtle gets his name from the fact that every flipper has two visible  toes. This turlte is called in English Pignosed Turtle for a reason: it has nostrils at the end of a fleshy snout. Their mouth looks like a beak, the eyes are bulged and their shell can be about 45 to 50 cm.
-
-  </font></cell>
+   <p /><font name="Gulim" size="10">돼지코거북(Carettochelys insculpta)은 오스트레일리아 북부와 뉴기니에 서식하는 민물 거북입니다. 돼지코거북속(Carettochelys)의 유일한 종이자 돼지코거북과(Carettochelyidae)에 속한 유일한 종이기도 합니다.
+</font><p /><font name="Gulim" size="10">수심이 얕고 바닥이 진흙으로 이루어진 강과 호수, 웅덩이에 주로 서식합니다. 주로 물고기를 먹지만 수초나 양서류도 먹습니다. 돼지코거북은 자라과(Trionychidae)와 함께 자라상과(Trionychoidea)에 속하며 두 과는 매우 가까운 관계입니다.
+</font><p /><font name="Gulim" size="10">수생 생활에 완전히 적응하여 물 밖으로 나오는 일이 거의 없으며, 배딱지와 등딱지가 맞붙어 있고 앞발이 노처럼 생겼습니다. 머리와 지느러미 모양의 발은 검은색이고 등딱지는 갈회색에서 검은색, 배딱지는 분홍빛을 띤 흰색입니다. 수컷은 암컷보다 몸집이 작지만 꼬리가 더 길고 굵습니다. 지느러미 모양의 발마다 두 개의 발가락이 뚜렷이 드러나 있는 것도 특징입니다. 살집이 있는 주둥이 끝에 콧구멍이 나 있어 돼지코거북이라는 이름이 붙었습니다. 입은 부리처럼 생겼고 눈은 툭 튀어나와 있으며, 등딱지 길이는 약 45~50 cm에 이릅니다.</font></cell>
   <p />
   <cell width="260" />
   <cell width="620"><font name="Gulim" size="10">
-   Information from: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">http://nl.wikipedia.org/wiki/Guinese_tweeklauw </font><p /><font name="Gulim" size="10"> Made by Dennis1991!</font></color> 
+   정보 출처: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">http://nl.wikipedia.org/wiki/Guinese_tweeklauw </font><p /><font name="Gulim" size="10"> 제작: Dennis1991</font></color> 
   </cell>
  </text>
 </zoopedia_pignosedturtle>

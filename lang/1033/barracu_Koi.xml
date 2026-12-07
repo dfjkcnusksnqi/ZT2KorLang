@@ -10,10 +10,10 @@
             <b>큰꼬치고기</b>
          </color>
          <br/>
-        Click to select and place the Great Barracuda.
+         큰꼬치고기를 선택하여 배치합니다.
       </barracu_Koi_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_barracu_koi:entry">Barracuda, Great</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_barracu_koi:entry">큰꼬치고기</LOC_STRING>
       <LOC_STRING _locID="zoopedia_barracu_koi:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,23 +22,11 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/barracu/barracu_Koi_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> The Great Barracuda is a species of barracuda. Its binomial name is Sphyraena barracuda. Great barracudas often grow over 6ft long. The great barracuda is a type of ray finned fish.
-
-
-
-
-<p/> Barracudas are elongated fish with powerful jaws. The lower jaw of the large mouth juts out beyond the upper. Barracudas possess strong, fang like teeth. These are unequal in size and set in sockets in the jaws on the roof of the mouth. The head is quite large and is pointed and pike like in appearance. The gill covers do not have spines and are covered with small scales. The two dorsal fins are widely separated, with the first having five spines and the second having one spine and nine soft rays. The second dorsal fin equals the anal fin in size and is situated more or less above it. The lateral line is prominent and extends straight from head to tail. The spinous dorsal fin is placed above the pelvics. The hind end of the caudal fin is forked or concave. It is set at the end of a stout peduncle. The pectoral fins are placed low down on the sides. The barracuda swim bladder is large.
-
-
-<p/> In general, the barracudas coloration is dark green or grey above chalky white below. This varies somewhat. Sometimes there is a row of darker cross bars or black spots on each side. The fins may be yellowish or dusky.
-
-
-<p/> Barracudas appear in open seas. They are voracious predators and hunt using a classic example of lie in wait or ambush. They rely on surprise and short bursts of speed (up to 27mph (43 km/h)) to overrun their prey, sacrificing maneuverability. Barracudas are more or less solitary in their habits. Young and half grown fish frequently congregate in shoals. Their food is composed almost totally of fishes of all kinds. Large barracudas, when gorged, may attempt to herd a shoal of prey fish in shallow water, where they guard over them until they are ready for another meal.
-
-
-
-<p/>
-Made by Dennis1991
+                  <p/>큰꼬치고기(Sphyraena barracuda)는 꼬치고기과에 속하는 대형 어종으로, 몸길이가 종종 1.8m 이상까지 자라는 조기어류입니다.
+                  <p/>꼬치고기류는 몸이 길쭉하고 강력한 턱을 지니고 있습니다. 큰 입의 아래턱은 위턱보다 앞으로 돌출되어 있으며, 턱과 입천장의 홈에 크기가 서로 다른 날카로운 송곳니 모양의 이빨이 단단히 박혀 있습니다. 머리는 꽤 크고 뾰족해 강꼬치고기와 닮았습니다. 아가미뚜껑에는 가시가 없고 작은 비늘로 덮여 있습니다. 두 개의 등지느러미는 서로 멀리 떨어져 있으며, 첫째 등지느러미에는 다섯 개의 가시가, 둘째 등지느러미에는 하나의 가시와 아홉 개의 연조가 있습니다. 둘째 등지느러미는 뒷지느러미와 크기가 같으며 대체로 그 위쪽에 위치합니다. 옆줄은 뚜렷하고 머리에서 꼬리까지 곧게 뻗어 있습니다. 가시가 있는 첫째 등지느러미는 배지느러미 위쪽에 자리하며, 꼬리지느러미 뒤쪽 끝은 갈라지거나 오목하게 패어 있고 튼튼한 꼬리자루 끝에 붙어 있습니다. 가슴지느러미는 몸 옆면 아래쪽에 달려 있고 부레는 큰 편입니다.
+                  <p/>전체적인 몸빛깔은 등쪽이 짙은 녹색이나 회색, 배쪽은 분필처럼 흰색을 띱니다. 개체에 따라 차이가 있으며, 때때로 몸 양옆에 어두운 가로줄이나 검은 반점이 줄지어 나타나기도 합니다. 지느러미는 노란빛을 띠거나 거무스름한 경우가 있습니다.
+                  <p/>큰꼬치고기는 탁 트인 바다에 서식합니다. 탐욕스러운 포식자로서 전형적인 매복 사냥 방식을 사용합니다. 기습과 순간적인 폭발적 속도(최고 시속 43km)에 의존해 먹이를 덮치지만, 대신 방향 전환 능력은 떨어집니다. 성어는 대체로 단독 생활을 하는 반면, 어린 개체나 반쯤 자란 개체는 자주 무리를 지어 다닙니다. 먹이는 거의 전적으로 다양한 종류의 물고기로 이루어집니다. 덩치가 큰 개체는 배가 부르면 얕은 물가로 먹이 물고기 떼를 몰아넣은 뒤 다음 식사 때까지 그 곁을 지키는 모습을 보이기도 합니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

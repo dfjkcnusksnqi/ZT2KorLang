@@ -2,29 +2,29 @@
 <ZT2Strings>
 <entityname>
    <!--animal names-->
-      <nightshark>흉상어</nightshark>
-      <nightshark_stt>흉상어</nightshark_stt>
-      <nightshark_lower>흉상어</nightshark_lower>
+      <nightshark>밤상어</nightshark>
+      <nightshark_stt>밤상어</nightshark_stt>
+      <nightshark_lower>밤상어</nightshark_lower>
       <nightshark_ltt>
          <color r="255" g="248" b="178">
-            <b>흉상어</b>
+            <b>밤상어</b>
          </color>
          <br />
-         Click to select and place The Nightshark.
+         밤상어를 선택한 다음 수조에 배치합니다.
       </nightshark_ltt>
       <!--gift names-->
-      <nightshark_Gift>흉상어 가방</nightshark_Gift>
-      <nightshark_Gift_stt>흉상어 가방</nightshark_Gift_stt>
-      <nightshark_Gift_lower>흉상어 가방</nightshark_Gift_lower>
+      <nightshark_Gift>밤상어 가방</nightshark_Gift>
+      <nightshark_Gift_stt>밤상어 가방</nightshark_Gift_stt>
+      <nightshark_Gift_lower>밤상어 가방</nightshark_Gift_lower>
       <nightshark_Gift_ltt>
          <color r="255" g="248" b="178">
-            <b>흉상어 가방</b>
+            <b>밤상어 가방</b>
          </color>
-         <br />Gasten die graag naar The Nightshark kijken willen maar al te graag dit souvenir kopen.
+         <br />밤상어를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </nightshark_Gift_ltt>
 </entityname>
 <zoopedia_nightshark>
- <entry>Shark, Night</entry>
+ <entry>밤상어</entry>
  <text>
   <cell pady="0" width="1000" />
   <p />
@@ -49,26 +49,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                     Conservation Status:
+                     보존 상태:
                      </font><br />
                         <color r="255" g="255" b="255"><font name="Gulim" size="10">
-                      Low Risk
+                      비교적 양호
                         </font></color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Coastal</font><br /></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">연안</font><br /></color>
      <img src="ui/icon_biomes/icon_coastal.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96" />
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Atlantic Ocean</font><br /></color> 
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">대서양</font><br /></color> 
      <img src="ui/icon_maplocations/pelagic_atlantic_ocean.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96" />
     </cell>
     <br />
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Class: Sharks, Skates, and Rays </font><i><font name="Gulim" size="10">(Chondricthyes)</font></i><br /><font name="Gulim" size="10">Order: Ground or Whaler Sharks</font><i><font name="Gulim" size="10">(Carcharhiniformes)</font></i><br /><font name="Gulim" size="10">Family: Requiem sharks  </font><i><font name="Gulim" size="10">(Carcharhinidae)</font></i><br /><font name="Gulim" size="10">Genus: </font><i><font name="Gulim" size="10">Carcharhinus</font></i><br /><font name="Gulim" size="10">Species: </font><i><font name="Gulim" size="10">Signatus</font></i>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">강: 연골어류 </font><i><font name="Gulim" size="10">(Chondrichthyes)</font></i><br /><font name="Gulim" size="10">목: 흉상어목 </font><i><font name="Gulim" size="10">(Carcharhiniformes)</font></i><br /><font name="Gulim" size="10">과: 흉상어과 </font><i><font name="Gulim" size="10">(Carcharhinidae)</font></i><br /><font name="Gulim" size="10">속: </font><i><font name="Gulim" size="10">Carcharhinus</font></i><br /><font name="Gulim" size="10">종: </font><i><font name="Gulim" size="10">C. signatus</font></i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -83,9 +83,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64" />
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Nightshark Facts</font>
+     <font name="Gulim" size="12" shadowx="2" shadowy="1" shadowa="50">밤상어에 대한<br />재밌는 사실</font>
     </color>
    </cell>
    <p />
@@ -95,54 +95,38 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">Night sharks forage primarily on squids, small fishes, and shrimp.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">밤상어는 주로 오징어와 작은 물고기, 새우를 잡아먹습니다.</font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The night shark is caught mainly on longlines, usually at night as bycatch from pelagic longline fisheries targeting tunas.  </font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">밤상어는 주로 연승 어구로 잡히며, 대개 밤에 참치를 겨냥한 원양 연승 어업의 부수 어획물로 잡힙니다.  </font></color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32" />
 	</cell>        
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255"><font name="Gulim" size="10">The night shark is a slim shark with a very long, pointed snout, large eyes, and small jaws with oblique cusped serrated upper teeth.</font></color>
+     <color r="255" g="255" b="255"><font name="Gulim" size="10">밤상어는 매우 길고 뾰족한 주둥이와 큰 눈, 그리고 비스듬히 기울어진 톱니 모양의 위턱 이빨이 난 작은 턱을 지닌 날씬한 상어입니다.</font></color>
        
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178"><font name="Gulim" size="10">
-    To unlock the Night Shark in challenge or campaign games, you must earn a 3-star zoo fame rating for your zoo. 
+    챌린지 또는 캠페인 게임에서 밤상어를 입양하려면 동물원 명성이 별 3개에 도달해야 합니다. 
    </font></color>
-   <p /><font name="Gulim" size="10"> The night shark, Carcharhinus signatus, is a requiem shark of the family Carcharhinidae, found in subtropical western Atlantic Ocean waters between latitudes 43 N and 43 S, from the surface to 600 m.
-   </font><p /><font name="Gulim" size="10"> The night shark is a slim shark with a very long, pointed snout, large eyes, and small jaws with oblique cusped serrated upper teeth. The dorsal fins are low with elongated rear tips, and an interdorsal ridge is present. Its length is up to about 2.8 m.
-
-
-   </font><p /><font name="Gulim" size="10"> Coloration is grey brown above, white below, with no conspicuous fin markings .
-
-
-   </font><p /><font name="Gulim" size="10"> Little is known about the reproductive biology of this species: breeding is believed to occur in the summer, and they are viviparous (placental live birth). Litter size ranges from 12 to 18 pups of 10 to 60 cm (4 to 24 in) TL.
-
-
-   </font><p /><font name="Gulim" size="10"> Night sharks forage primarily on squids, small fishes, and shrimp. It is a coastal and semi oceanic species found on or along outer continental and insular shelves. It forms schools and is nocturnal. It is not known to be dangerous to people.
-
-
-   </font><p /><font name="Gulim" size="10"> The night shark is caught mainly on longlines, usually at night as bycatch from pelagic longline fisheries targeting tunas. Direct targeting of the shark for its fins and meat value has occurred recently off the coast of Brazil.
-
-
-   </font><p /><font name="Gulim" size="10"> The night shark is a U.S. National Marine Fisheries Service Species of Concern. Species of Concern are those species about which the U.S. Government National Oceanic and Atmospheric Administration, National Marine Fisheries Service, has some concerns regarding status and threats, but for which insufficient information is available to indicate a need to list the species under the U.S. Endangered Species Act (ESA).
-
-
-
-
-
-</font></cell>
+   <p /><font name="Gulim" size="10">밤상어(Carcharhinus signatus)는 흉상어과에 속하는 상어로, 북위 43도에서 남위 43도 사이의 서부 대서양 아열대 해역에서 수면부터 수심 600 m까지 서식합니다.
+</font><p /><font name="Gulim" size="10">날씬한 체형에 주둥이가 매우 길고 뾰족하며 눈이 크고, 턱은 작은 편이지만 위턱에는 비스듬히 기울어진 톱니 모양의 이빨이 나 있습니다. 등지느러미는 낮고 뒤쪽 끝이 길게 뻗어 있으며 두 등지느러미 사이에 융기선이 있습니다. 몸길이는 최대 약 2.8 m에 이릅니다.
+</font><p /><font name="Gulim" size="10">등쪽은 회갈색, 배쪽은 흰색을 띠며 지느러미에는 눈에 띄는 무늬가 없습니다.
+</font><p /><font name="Gulim" size="10">번식 생태에 대해서는 알려진 바가 많지 않으나, 여름에 번식하고 태반성 태생으로 새끼를 낳는 것으로 여겨집니다. 한 배에 12~18마리의 새끼를 낳으며 갓 태어난 새끼의 전체 길이는 10~60 cm (4~24 in) 정도입니다.
+</font><p /><font name="Gulim" size="10">주로 오징어, 작은 물고기, 새우를 먹습니다. 대륙붕과 도서붕 외곽을 따라 서식하는 연안성 및 반원양성 종으로, 무리를 이루어 생활하는 야행성 상어이며 사람을 위협하는 종으로 알려져 있지는 않습니다.
+</font><p /><font name="Gulim" size="10">주로 밤에 참치를 잡는 원양 연승 어선에 부수적으로 걸려 어획됩니다. 최근에는 브라질 연안에서 지느러미와 고기를 얻기 위해 밤상어를 직접 노린 어획도 이루어지고 있습니다.
+</font><p /><font name="Gulim" size="10">밤상어는 미국 국립해양어업국이 지정한 관심 대상 종입니다. 관심 대상 종이란 미국 해양대기청 산하 국립해양어업국이 보전 상태와 위협 요인에 우려를 갖고 있으나 미국 멸종위기종법에 등재하기에는 정보가 아직 충분하지 않은 종을 말합니다.</font></cell>
   <p />
   <cell width="260" />
   <cell width="620"><font name="Gulim" size="10">
-   Made by: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">Dennis1991</font></color>   <color r="0" g="0" b="0" />
+   제작: </font><color r="255" g="231" b="135"><font name="Gulim" size="10">Dennis1991</font></color>   <color r="0" g="0" b="0" />
   </cell>
  </text>
 </zoopedia_nightshark>

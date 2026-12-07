@@ -10,10 +10,10 @@
             <b>푸른 행성 아치형 입구</b>
          </color>
          <br/>
-        Click to select and place the Blue Planet Arch.
+         푸른 행성 아치형 입구를 선택하여 설치합니다.
       </blueplanetd_arch_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_blueplanetd_arch:entry">Arch, Blue Planet</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_blueplanetd_arch:entry">푸른 행성 아치형 입구</LOC_STRING>
       <LOC_STRING _locID="zoopedia_blueplanetd_arch:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,22 +22,9 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/scenery/blueplanetd_arch/blueplanetd_arch_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/>
-                  
-                  Blue Planet Arch       
-            
-            
-         
-                  
-                  <p/>
-                  
-                  The Guests will love the Blue Planet Arch and maybe you to.
-               
-                  
-                  <p/>
-                  
-                  Gemaakt door Dennis1991!
-               
+                  <p/>푸른 행성 아치형 입구
+                  <p/>관람객들은 푸른 행성 아치형 입구를 무척 좋아할 것이며, 여러분의 마음에도 쏙 들 것입니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

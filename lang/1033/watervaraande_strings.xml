@@ -1,40 +1,40 @@
 <ZT2Strings>
 <entityname>
    <!--animal names-->
-      <watervaraande>Water monitor</watervaraande>
-      <watervaraande_stt>Water monitor</watervaraande_stt>
-      <watervaraande_lower>the Water monitor</watervaraande_lower>
+      <watervaraande>물왕도마뱀</watervaraande>
+      <watervaraande_stt>물왕도마뱀</watervaraande_stt>
+      <watervaraande_lower>물왕도마뱀</watervaraande_lower>
       <watervaraande_ltt>
          <color r="255" g="248" b="178">
-            <b>Water monitor</b>
+            <b>물왕도마뱀</b>
          </color>
          <br/>
-         Click to select and then place the Water monitor.
+         물왕도마뱀을 선택한 다음 배치합니다.
       </watervaraande_ltt>
 <!--egg names-->
-      <watervaraande_Egg>Water monitor Egg</watervaraande_Egg>
-      <watervaraande_Egg_stt>Water monitor Egg</watervaraande_Egg_stt>
-      <watervaraande_Egg_lower>the Water monitor Egg</watervaraande_Egg_lower>
+      <watervaraande_Egg>물왕도마뱀 알</watervaraande_Egg>
+      <watervaraande_Egg_stt>물왕도마뱀 알</watervaraande_Egg_stt>
+      <watervaraande_Egg_lower>물왕도마뱀 알</watervaraande_Egg_lower>
       <watervaraande_Egg_ltt>
          <color r="255" g="248" b="178">
-            <b>Water monitor Egg</b>
+            <b>물왕도마뱀 알</b>
          </color>
          <br/>
-         Click this icon to select the Water monitor egg. Move the cursor over the world and click to place the little Water monitor egg.
+         물왕도마뱀 알을 선택하려면 이 아이콘을 클릭하세요. 커서를 지면 위로 옮기고 클릭하면 작은 물왕도마뱀 알을 원하는 곳에 놓을 수 있습니다.
        </watervaraande_Egg_ltt>
       <!--gift names-->
-      <watervaraande_Gift>Water monitor Pop</watervaraande_Gift>
-      <watervaraande_Gift_stt>Water monitor Pop</watervaraande_Gift_stt>
-      <watervaraande_Gift_lower>the Water monitor Pop</watervaraande_Gift_lower>
+      <watervaraande_Gift>물왕도마뱀 인형</watervaraande_Gift>
+      <watervaraande_Gift_stt>물왕도마뱀 인형</watervaraande_Gift_stt>
+      <watervaraande_Gift_lower>물왕도마뱀 인형</watervaraande_Gift_lower>
       <watervaraande_Gift_ltt>
          <color r="255" g="248" b="178">
-            <b>Water monitor Pop</b>
+            <b>물왕도마뱀 인형</b>
          </color>
-         <br/>Gasten die graag naar de Water monitor kijken willen maar al te graag dit souvenir kopen.
+         <br/>물왕도마뱀을 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </watervaraande_Gift_ltt>
 </entityname>
 <zoopedia_watervaraande>
- <entry>Monitor, Water</entry>
+ <entry>물왕도마뱀</entry>
  <text>
   <cell pady="0" width="1000"/>
   <p/>
@@ -59,26 +59,26 @@
                   </cell>                 
                   <cell width="224" padx="10" pady="0">
                      <color r="255" g="255" b="255">
-                     Conservation Status:
+                     보존 상태:
                      <br/>
                         <color r="0" g="0" b="0">
-                      Vulnerable
+                      취약
                         </color>
                      </color>                  
                   </cell>
                </cell>   
    
     <cell width="128">
-     <color r="255" g="255" b="255">Wetlands<br/></color>
+     <color r="255" g="255" b="255">습지대<br/></color>
      <img src="ui/icon_biomes/icon_wetlands.dds" sx="0" sy="0" sw="128" sh="128" width="96" height="96"/>
     </cell>
     <cell width="128">
-     <color r="255" g="255" b="255">Indonesia<br/></color> 
+     <color r="255" g="255" b="255">인도네시아<br/></color> 
      <img src="ui/icon_maplocations/Wetlands_Asia_SouthEast.dds" sx="0" sy="0" sw="256" sh="256" width="96" height="96"/>
     </cell>
     <br/>
     <cell width="284" pady="10">
-     <color r="255" g="255" b="255">Class: Reptiles <i>(Reptilia)</i><br/>Order: Lizards <i>(Sauria)</i><br/>Family: Monitor <i>(Varanidae)</i><br/>Genus: <i>Varanus</i><br/>Species: Salvator (onofficial)
+     <color r="255" g="255" b="255">강: 파충류 <i>(Reptilia)</i><br/>목: 도마뱀아목 <i>(Sauria)</i><br/>과: 왕도마뱀과 <i>(Varanidae)</i><br/>속: <i>Varanus</i><br/>종: <i>salvator</i>
      </color>
     </cell>
     <cell width="256" pady="10">
@@ -93,9 +93,9 @@
    <cell width="64">
     <img src="ui/zoopedia/fact-icon64.tga" sx="0" sy="0" sw="64" sh="64"/>
    </cell>
-   <cell width="176">
+   <cell width="236">
     <color r="255" g="255" b="255">
-     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">Fun Water monitor Facts</font>
+     <font name="arial" size="12" shadowx="2" shadowy="1" shadowa="50">물왕도마뱀에 대한<br/>재밌는 사실</font>
     </color>
    </cell>
    <p/>
@@ -105,43 +105,43 @@
      <img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
     </cell>
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">Water monitors are aggressive even though they can be tamed in captivity.</color>
+     <color r="255" g="255" b="255">물왕도마뱀은 사육 환경에서 길들일 수 있기는 하지만 본래 공격적인 성향을 지닌 파충류입니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>    
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">They use both their tail and jaw when fighting.</color>
+     <color r="255" g="255" b="255">싸울 때는 꼬리와 턱을 모두 무기처럼 사용합니다.</color>
     </cell>
 	<cell width="32" pady="10">
 		<img src="ui/zoopedia/fact-bullet.tga" sx="0" sy="0" sw="32" sh="32"/>
 	</cell>            
     <cell width="202" pady="10">
-     <color r="255" g="255" b="255">They are excellent swimmers, using their raised fin located on their tails to steer through fresh and salt water. </color>     
+     <color r="255" g="255" b="255">수영 실력이 매우 뛰어나며, 꼬리 위에 솟아 있는 지느러미 모양의 볏으로 방향을 잡으며 민물과 바닷물을 자유롭게 헤엄칩니다. </color>     
     </cell>
   </cell>
   </cell>
   <cell width="340">
    <color r="255" g="248" b="178">
-    To unlock the Water Monitor in challenge or campaign games, you must earn a 1-1/2-star zoo fame rating for your zoo.
+    챌린지 또는 캠페인 게임에서 물왕도마뱀을 입양하려면 동물원 명성을 별 1개 반까지 올려야 합니다.
    </color>
-<p/> The Water monitor Varanus salvator is a member of the monitor lizard family. They are large lizards growing up to 3 meters (9.8 ft) in length, but most adults are 1.5 meters (4.9 ft) long at most, and are close in size to the Komodo Dragon. Maximum weight of Varanus salvator can be over 75 kg, but most are half that size. Their body is muscular with a long powerful tail. Water monitors are perhaps the most ubiquitous monitor lizards in Asia, and range from Sri Lanka, India, Indochina, the Malay Peninsula and various islands of Malaysia living in tropical forested areas.
+<p/> 물왕도마뱀(<i>Varanus salvator</i>)은 왕도마뱀과에 속하는 도마뱀입니다. 최대 3m까지 자라는 대형 도마뱀이지만 대부분의 성체는 길어도 1.5m 정도이며, 크기는 코모도왕도마뱀과 비슷한 수준입니다. <i>Varanus salvator</i>의 최대 몸무게는 75kg을 넘길 수 있으나 대개 그 절반 정도입니다. 근육질의 몸체와 길고 힘센 꼬리를 가지고 있습니다. 물왕도마뱀은 아시아에서 가장 널리 퍼져 있는 왕도마뱀으로, 스리랑카, 인도, 인도차이나반도, 말레이반도 및 말레이시아 여러 섬의 열대 삼림 지대에 걸쳐 서식합니다.
 
-<p/> Water monitors are very opportunistic in their feeding, eating small mammals (like rats and monkeys), birds, reptiles,fish, insects and carrion.Large adults can also attack small deer.
+<p/> 물왕도마뱀은 기회주의적 포식자로서 쥐나 원숭이 같은 작은 포유류, 조류, 파충류, 물고기, 곤충, 그리고 동물의 사체까지 가리지 않고 먹습니다. 덩치가 큰 성체는 작은 사슴을 공격하기도 합니다.
 
-<p/> Water monitors are aggressive even though they can be tamed in captivity. They use both their tail and jaw when fighting. They are excellent swimmers, using their raised fin located on their tails to steer through fresh and salt water. 
-They lay 15 to 30 eggs. 
-
-
-<p/> In Hong Kong, it is a protected species under Wild Animals Protection Ordinance Cap 170.
+<p/> 물왕도마뱀은 사육 상태에서 길들일 수는 있지만 성질이 사나운 편입니다. 싸울 때는 꼬리와 턱을 모두 사용합니다. 헤엄을 매우 잘 치며 꼬리 위쪽에 돋아난 볏으로 물살을 가르며 민물과 바닷물을 가리지 않고 헤엄칩니다. 
+한 번에 15~30개의 알을 낳습니다. 
 
 
-
-<p/> In Thailand, the word water monitor or actually local word hia is used as an insulting word for bad and evil things including a bad person. Its name is also considered a word bringing a bad luck, so some people prefer to call them silver and gold in Thai to avoid the jinx.
+<p/> 홍콩에서는 야생동물보호법 제170장에 따라 보호종으로 지정되어 있습니다.
 
 
 
-<p/> A water monitor portrayed a Komodo Dragon in the 1990 movie, The Freshman.
+<p/> 태국에서는 물왕도마뱀을 뜻하는 현지어 '히아'가 나쁜 사람이나 불길한 것을 가리키는 욕설로 쓰입니다. 이 이름 자체가 불운을 부른다고 여겨지기 때문에, 태국에서는 액운을 피하려고 '은과 금'이라는 완곡한 표현으로 부르기도 합니다.
+
+
+
+<p/> 1990년 영화 '프레시맨'에서는 물왕도마뱀이 코모도왕도마뱀 역으로 출연하기도 했습니다.
 
 
 
@@ -157,7 +157,7 @@ They lay 15 to 30 eggs.
   <p/>
   <cell width="260"/>
   <cell width="620">
-   Gemaakt door <color r="0" g="0" b="0">Dennis1991!</color>
+   제작: <color r="0" g="0" b="0">Dennis1991!</color>
   </cell>
  </text>
 </zoopedia_watervaraande>

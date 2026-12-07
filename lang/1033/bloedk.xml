@@ -10,10 +10,10 @@
             <b>붉은 산호</b>
          </color>
          <br/>
-        Click to select and place the Precious Coral.
+         붉은 산호를 선택하여 배치합니다.
       </bloedk_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_bloedk:entry">Coral, Precious</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_bloedk:entry">붉은 산호</LOC_STRING>
       <LOC_STRING _locID="zoopedia_bloedk:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,13 +22,9 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/foliage/bloedk/bloedk_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                    <p/> Precious coral or red coral is the common name given to Corallium rubrum and several related species of marine coral. The distinguishing characteristic of precious corals is their durable and intensely colored red skeleton, which is used for making jewelry.
-
-<p/> Red corals grow on rocky seabottom with low sedimentation, typically in dark environments--either in the depths or in dark caverns or crevices. The original species, C. rubrum, is found mainly in the Mediterranean Sea. It grows at depths from 10 to 300 m, although the shallower of these habitats have been largely depleted by harvesting.[1] The same species is also found at Atlantic sites near the Strait of Gibraltar and at the Cape Verde Islands.[1] Other Corallium species are native to the western Pacific, notably around Japan (Corallium japonicum) and Taiwan;[2] these occur at depths of 350 to 1500 m in areas with strong currents.
-
-
-<p/> Made by Dennis1991! 
- 
+                  <p/>붉은 산호는 코랄리움 루브룸(Corallium rubrum)을 비롯한 여러 근연 해양 산호종을 가리키는 이름입니다. 이 산호들의 가장 큰 특징은 장신구 제작에 쓰이는 단단하고 짙은 붉은색의 석회질 골격입니다.
+                  <p/>붉은 산호는 퇴적물이 적고 어두운 암반 해저, 즉 깊은 바다나 어두운 해저 동굴, 바위 틈에서 주로 자랍니다. 원종인 코랄리움 루브룸은 주로 지중해에서 발견되며 수심 10m에서 300m 사이에서 서식하지만, 얕은 수심의 서식지는 남획으로 인해 대부분 고갈되었습니다. 지브롤터 해협 부근의 대서양 해역과 카보베르데 제도에서도 같은 종이 발견됩니다. 다른 산호속(Corallium) 종들은 서태평양, 특히 일본(일본붉은산호, Corallium japonicum)과 타이완 주변 해역이 원산지이며, 조류가 강한 수심 350m에서 1,500m 구간에 서식합니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

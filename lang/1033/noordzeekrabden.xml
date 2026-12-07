@@ -10,10 +10,10 @@
             <b>식용 게</b>
          </color>
          <br/>
-        Click to select and place the Edible crab.
+         식용 게를 선택하여 배치합니다.
       </noordzeekrabden_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_noordzeekrabden:entry">Crab, Edible</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_noordzeekrabden:entry">식용 게</LOC_STRING>
       <LOC_STRING _locID="zoopedia_noordzeekrabden:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,14 +22,9 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/noordzeekrabden/noordzeekrabden_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> The edible crab, Cancer pagurus, is a species of crab found in the North Sea, North Atlantic and the Mediterranean Sea. It is a robust crab of a reddish brown colour, having an oval carapace with a characteristic pie crust edge and black tips to the claws. Mature adults may have a carapace width of up to about 25 cm and weigh up to 3 kg. Natural lifespan is about 20 years but few individuals will reach this age because of heavy commercial exploitation.
-
-
-
-
- 
-<p/>
-Made by Dennis1991! With tanks to Dannybob!           </color>
+                  <p/>식용 게(Cancer pagurus)는 북해, 북대서양 및 지중해에 서식하는 게입니다. 적갈색을 띠는 튼튼한 몸을 지녔으며, 가장자리가 파이 크러스트처럼 물결 모양으로 오돌토돌한 타원형 등딱지와 집게발 끝의 검은빛이 특징입니다. 다 자란 성체는 등딱지 너비가 최대 약 25cm, 몸무게는 최대 3kg에 이릅니다. 자연 수명은 약 20년이지만, 상업적 남획이 심해 이 나이까지 사는 개체는 드뭅니다.
+                  <p/>제작: Dennis1991 (도움: Dannybob)
+               </color>
             </cell>
          </cell>
       </LOC_STRING>

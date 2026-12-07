@@ -10,10 +10,10 @@
             <b>보라양쥐돔</b>
          </color>
          <br/>
-        Click to select and place the Purple Tang.
+         보라양쥐돔을 선택하여 배치합니다.
       </Purpletangreef_Koi_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_Purpletangreef_koi:entry">Tang, Purple</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_Purpletangreef_koi:entry">보라양쥐돔</LOC_STRING>
       <LOC_STRING _locID="zoopedia_Purpletangreef_koi:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,19 +22,10 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/Purpletangreef/Purpletangreef_Koi_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> Gorgeous with its deep purple-blue body and a bright yellow tail, the Purple Tang or Yellowtail Tang is a great addition for a large aquarium. Once acclimated it is very hardy and disease resistant. It is also fairly easy to maintain with proper feeding and good water quality. However it is also rather rare, is expensive, and specimens imported these days are almost always adults so take more dedication to acclimate. This excellent prize is best for an experienced aquarist with deep pockets.
-
-
-
-                  <p/> The Purple Tang is a good sized agile fish so will need plenty of space for swimming along with crevices in rocks and corals for retreat and to sleep. Though it is a good community fish, it does get territorial and can be aggressive to new additions to the tank as it gets older. Keep it singly as it does not mix with others of the same genus. Like all seven of the Zebrasoma species, though quite robust it has a tendency to develop Lateral Line Disease (LLD) if tank conditions or diet are neglected. It will need good nutrition along with lots of water movement to provide plenty of oxygen, good filtration, and regular water changes. It is also good at nibbling algae so can be asset in a reef environment, but this species has been known to nip at some of the large polyp stony corals. The bottom line, keep a sharp eye on its environment, diet, and behavior.
-
-
-
-
-
-
-<p/>
-Made by Dennis1991!               </color>
+                  <p/>짙은 보랏빛 푸른 몸과 선명한 노란색 꼬리가 아름다운 보라양쥐돔(퍼플 탱 또는 옐로테일 탱)은 대형 수족관에 훌륭히 어울리는 물고기입니다. 환경에 한 번 적응하면 매우 강인하고 질병에도 잘 걸리지 않습니다. 적절한 먹이와 깨끗한 수질만 유지해 주면 관리도 비교적 쉬운 편입니다. 다만 개체 수가 귀하고 가격이 비싸며, 시중에 들어오는 개체는 대부분 성어여서 적응시키는 데 각별한 정성이 필요합니다. 이 멋진 물고기는 경험이 풍부하고 여유 있게 관리할 수 있는 사육자에게 가장 알맞습니다.
+                  <p/>보라양쥐돔은 크기가 꽤 크고 활발히 움직이는 어종이므로 헤엄칠 넓은 공간과 함께 위험할 때 숨거나 잠을 잘 수 있는 바위와 산호 틈새가 충분히 필요합니다. 다른 물고기들과 무난히 지내는 편이지만, 자랄수록 영역 의식이 강해져 새로 합사하는 개체에게 공격성을 보일 수 있습니다. 같은 속의 다른 종과는 어울리지 않으므로 한 마리만 단독으로 기르는 것이 좋습니다. 노랑양쥐돔속(Zebrasoma)의 일곱 종 모두와 마찬가지로 강인한 편이지만, 수조 환경이나 영양 관리가 소홀하면 측선질환(두부측선미란증)이 생기기 쉽습니다. 충분한 산소 공급을 위한 활발한 수류와 우수한 여과 장치, 정기적인 환수와 함께 균형 잡힌 영양이 필수적입니다. 해조류를 잘 뜯어 먹어 산호초 환경 유지에 도움이 되기도 하지만, 일부 대형 폴립 돌산호를 쪼아 먹는 경우가 알려져 있습니다. 따라서 수조 환경과 먹이, 행동을 세심하게 살펴보며 관리해야 합니다.
+                  <p/>제작: Dennis1991
+               </color>
             </cell>
          </cell>
       </LOC_STRING>

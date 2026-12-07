@@ -2,18 +2,18 @@
    <!--entity names-->
    <entityname>
       <!--scenery object names-->
-      <greeneggcrabden>초록 알 게</greeneggcrabden>
-      <greeneggcrabden_stt>초록 알 게</greeneggcrabden_stt>
-      <greeneggcrabden_lower>초록 알 게</greeneggcrabden_lower>
+      <greeneggcrabden>초록알게</greeneggcrabden>
+      <greeneggcrabden_stt>초록알게</greeneggcrabden_stt>
+      <greeneggcrabden_lower>초록알게</greeneggcrabden_lower>
       <greeneggcrabden_ltt>
          <color r="255" g="248" b="178">
-            <b>초록 알 게</b>
+            <b>초록알게</b>
          </color>
          <br/>
-        Click to select the Green Egg Crab and place it.
+         초록알게를 선택하여 배치합니다.
       </greeneggcrabden_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_greeneggcrabden:entry">crab, Green Egg</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_greeneggcrabden:entry">초록알게</LOC_STRING>
       <LOC_STRING _locID="zoopedia_greeneggcrabden:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,13 +22,14 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/units/animals/greeneggcrabden/greeneggcrabden_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/> Some tropical crabs or poison crabs are known for their toxicity ; mortal poisonings due to their eating were reported from many different indo pacific regions, including Vanuatu.
-The more frequent incriminated species belong, for most of them, to the big family of the Xanthidae, wich lived in coral recifs. However, other families are also reported (Majidae, Portunidae) and the list is growing every year, with approximately 80 species registered at this time.
-The Paralytic Shellfish Poisoning or PSP, appears within 30 minutes following consumption. The poison attacks the nervous system and death may occur within a few hours by paralysis of the breathing muscles.
-The liable toxins, first isolated from the crabs meat are molecules of the saxitonine family. This is the strongest neurotoxin known, similar to cyanide in that it stops the nervous message progression, but it is one thousand times more powerful than cyanide. These thermically stable toxins are synthetised by marine and fresh water mirco algae and incorporated intothe food chain, probably accumulating in the fish and mollusc meat, which are subsequently eaten by the crabs.
-Micro-algal proliferation varies between regions and seasons, resulting in some crabs that are considered toxic in some areas and therefore not consumed, being edible elsewhere.
-<p/> 
-<p/> Made by Dennis1991.</color>
+                  <p/>일부 열대 게류, 즉 독성을 지닌 게들은 강한 독으로 잘 알려져 있으며, 바누아투를 비롯한 인도-태평양 여러 지역에서 이들을 섭취한 뒤 치명적인 중독 사고가 발생한 사례가 보고되었습니다.
+문제가 되는 종들은 대부분 산호초에 서식하는 부채게과(Xanthidae)에 속하지만, 물맞이게과(Majidae)나 꽃게과(Portunidae) 등 다른 과의 종들도 보고되고 있으며 현재까지 등록된 독성 게는 약 80종으로 해마다 늘어나고 있습니다.
+마비성 패류독소 증상은 섭취 후 30분 이내에 나타납니다. 이 독소는 신경계를 공격하며, 호흡 근육이 마비되어 몇 시간 안에 사망에 이를 수 있습니다.
+게의 살에서 처음 분리된 독성 물질은 삭시톡신 계열 분자입니다. 이는 알려진 신경독 가운데 가장 강력한 독소로, 청산가리와 마찬가지로 신경 신호 전달을 차단하지만 그 위력은 청산가리의 천 배에 달합니다. 열에도 안정적인 이 독소는 해수와 담수의 미세조류가 합성한 뒤 먹이사슬을 거쳐 어류와 연체동물의 살 속에 축적되고, 이를 게가 섭취하면서 체내에 쌓이는 것으로 여겨집니다.
+미세조류의 번식은 지역과 계절에 따라 달라지기 때문에, 어떤 지역에서는 독성이 있어 먹지 않는 게가 다른 지역에서는 식용으로 소비되기도 합니다.
+                  <p/>
+                  <p/>제작: Dennis1991
+               </color>
             </cell>
          </cell>
       </LOC_STRING>

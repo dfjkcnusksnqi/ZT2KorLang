@@ -2,18 +2,18 @@
    <!--entity names-->
    <entityname>
       <!--scenery object names-->
-      <koloniezak>Pillow Synascidian</koloniezak>
-      <koloniezak_stt>Pillow Synascidian</koloniezak_stt>
-      <koloniezak_lower>the Pillow Synascidian</koloniezak_lower>
+      <koloniezak>방석군체멍게</koloniezak>
+      <koloniezak_stt>방석군체멍게</koloniezak_stt>
+      <koloniezak_lower>방석군체멍게</koloniezak_lower>
       <koloniezak_ltt>
          <color r="255" g="248" b="178">
-            <b>Pillow Synascidian</b>
+            <b>방석군체멍게</b>
          </color>
          <br/>
-        Click to select and place the Pillow Synascidian.
+         방석군체멍게를 선택하여 배치합니다.
       </koloniezak_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_koloniezak:entry">Pillow Synascidian</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_koloniezak:entry">방석군체멍게</LOC_STRING>
       <LOC_STRING _locID="zoopedia_koloniezak:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,13 +22,8 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/foliage/koloniezak/koloniezak_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                    <p/>Very common in areas with considerable water movement, typical of vertical rock faces in shallow water but also found on stones, shells etc. to 20m or more.
-
-
-
-
-<p/> Made by Dennis1991! 
- 
+                  <p/>물의 흐름이 활발한 해역에서 매우 흔히 볼 수 있으며, 얕은 물의 수직 암벽에서 전형적으로 나타나지만 수심 20m 이상의 돌이나 조개껍데기 등에서도 발견됩니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

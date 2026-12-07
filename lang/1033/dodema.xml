@@ -10,7 +10,7 @@
             <b>죽은 사람의 손가락 산호</b>
          </color>
          <br/>
-        Click to select and place the Dead man's fingers.
+         죽은 사람의 손가락 산호를 선택하여 배치합니다.
       </dodema_ltt>
    </entityname>
       <LOC_STRING _locID="zoopedia_dodema:entry">죽은 사람의 손가락 산호</LOC_STRING>
@@ -22,12 +22,9 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/foliage/dodema/dodema_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                    <p/> Attached to rocks, shells and stones where the otherwise dominant algae are inhibited by a lack of light and occasionally on living crabs and gastropods. Generally found in situations where strong water movement prevails. Occasionally on the lower shore but more common sublittorally, down to about 50 m.
-
-<p/> Mature colonies form thick, fleshy masses of irregular shape, typically of stout, finger-like lobes that usually exceed 20 mm in diameter. Young, developing colonies form encrustations about 5 -10mm thick. The height and breadth of colonies are up to 200 mm. Colonies are white or orange in colour, but may appear reddish or brownish during periods of inactivity when the polyps are withdrawn into the colony, owing to the development of a film of epibiota.
-
-<p/> Made by Dennis1991! 
- 
+                  <p/>빛이 부족해 우점종인 해조류가 자라기 어려운 바위나 조개껍데기, 돌에 붙어 살며, 가끔 살아 있는 게나 복족류의 껍데기에 부착하기도 합니다. 일반적으로 물의 흐름이 강한 곳에 서식합니다. 간혹 하부 조간대에서도 발견되지만 주로 수심 약 50m까지의 조하대에 더 흔합니다.
+                  <p/>성숙한 군체는 불규칙한 형태의 두껍고 살집이 있는 덩어리를 이루며, 보통 지름 20mm를 넘는 굵은 손가락 모양의 돌기들이 뻗어 있습니다. 어리고 자라는 중인 군체는 두께 약 5~10mm 정도의 껍질 형태로 표면을 덮습니다. 군체의 높이와 너비는 최대 200mm에 이릅니다. 군체의 색깔은 흰색이나 주황색이지만, 폴립이 군체 안으로 움츠러든 휴지기에는 표면에 다른 부착 생물막이 자라면서 붉은빛이나 갈색빛을 띠어 보이기도 합니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>

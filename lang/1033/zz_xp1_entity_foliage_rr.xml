@@ -1,1711 +1,1711 @@
 ﻿<ZT2Strings>
-      <LOC_STRING _locID="entityname:TestObject"  >Test Object</LOC_STRING>
-      <LOC_STRING _locID="entityname:TestObject_stt"  >Test object</LOC_STRING>
-      <LOC_STRING _locID="entityname:TestObject_lower"  >test object</LOC_STRING>
+      <LOC_STRING _locID="entityname:TestObject"  >테스트 아이템</LOC_STRING>
+      <LOC_STRING _locID="entityname:TestObject_stt"  >테스트 아이템</LOC_STRING>
+      <LOC_STRING _locID="entityname:TestObject_lower"  >테스트 아이템</LOC_STRING>
       <LOC_STRING _locID="entityname:TestObject_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Test Object</b>
+            <b>테스트 아이템</b>
          </color>
          <br/>
-         Click to select and then place a test object.
+         테스트 아이템을 선택하고 적당한 위치에 놓습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:ObjectCrate_df"  >Test Object</LOC_STRING>
-      <LOC_STRING _locID="entityname:ObjectCrate_df_stt"  >Test object</LOC_STRING>
-      <LOC_STRING _locID="entityname:ObjectCrate_df_lower"  >test object</LOC_STRING>
+      <LOC_STRING _locID="entityname:ObjectCrate_df"  >테스트 아이템</LOC_STRING>
+      <LOC_STRING _locID="entityname:ObjectCrate_df_stt"  >테스트 아이템</LOC_STRING>
+      <LOC_STRING _locID="entityname:ObjectCrate_df_lower"  >테스트 아이템</LOC_STRING>
       <LOC_STRING _locID="entityname:ObjectCrate_df_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Test Object</b>
+            <b>테스트 아이템</b>
          </color>
          <br/>
-         Click to select and then place a test object.
+         테스트 아이템을 선택하고 적당한 위치에 놓습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:FoxFennec"  >Fennec Fox</LOC_STRING>
-      <LOC_STRING _locID="entityname:FoxFennec_stt"  >Fennec fox</LOC_STRING>
-      <LOC_STRING _locID="entityname:FoxFennec_lower"  >the fennec fox</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoxFennec"  >페넥여우</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoxFennec_stt"  >페넥여우</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoxFennec_lower"  >페넥여우</LOC_STRING>
       <LOC_STRING _locID="entityname:FoxFennec_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Fennec Fox</b>
+            <b>페넥여우</b>
          </color>
          <br/>
-         Click to select and then place a fennec fox, a fox adapted for living in a desert environment.
+         페넥여우를 선택하고 적당한 우리에 넣어 주세요. 사막 환경에 적응해 사는 여우입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:BearSpectacled"  >Spectacled Bear</LOC_STRING>
-      <LOC_STRING _locID="entityname:BearSpectacled_stt"  >Spectacled bear</LOC_STRING>
-      <LOC_STRING _locID="entityname:BearSpectacled_lower"  >the spectacled bear</LOC_STRING>
+      <LOC_STRING _locID="entityname:BearSpectacled"  >안경곰</LOC_STRING>
+      <LOC_STRING _locID="entityname:BearSpectacled_stt"  >안경곰</LOC_STRING>
+      <LOC_STRING _locID="entityname:BearSpectacled_lower"  >안경곰</LOC_STRING>
       <LOC_STRING _locID="entityname:BearSpectacled_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Spectacled Bear</b>
+            <b>안경곰</b>
          </color>
          <br/>
-         Click to select and then place a spectacled bear, an arboreal, herbivorous bear with distinct facial markings.
+         안경곰을 선택하고 적당한 우리에 넣어 주세요. 나무 위에 살며 눈 둘레에 안경 모양의 테가 둘러진 초식 동물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:OryxScimitarHorned"  >Scimitar Horned Oryx</LOC_STRING>
-      <LOC_STRING _locID="entityname:OryxScimitarHorned_stt"  >Scimitar horned oryx</LOC_STRING>
-      <LOC_STRING _locID="entityname:OryxScimitarHorned_lower"  >the scimitar horned oryx</LOC_STRING>
+      <LOC_STRING _locID="entityname:OryxScimitarHorned"  >굽은뿔오릭스</LOC_STRING>
+      <LOC_STRING _locID="entityname:OryxScimitarHorned_stt"  >굽은뿔오릭스</LOC_STRING>
+      <LOC_STRING _locID="entityname:OryxScimitarHorned_lower"  >굽은뿔오릭스</LOC_STRING>
       <LOC_STRING _locID="entityname:OryxScimitarHorned_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Scimitar Horned Oryx</b>
+            <b>굽은뿔오릭스</b>
          </color>
          <br/>
-         Click to select and then place a scimitar horned oryx, a nomadic desert oryx.
+         굽은뿔오릭스를 선택하고 적당한 우리에 넣어 주세요. 사막을 떠돌며 사는 동물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:BisonAmerican"  >American Bison</LOC_STRING>
-      <LOC_STRING _locID="entityname:BisonAmerican_stt"  >American bison</LOC_STRING>
-      <LOC_STRING _locID="entityname:BisonAmerican_lower"  >the American bison</LOC_STRING>
+      <LOC_STRING _locID="entityname:BisonAmerican"  >아메리카들소</LOC_STRING>
+      <LOC_STRING _locID="entityname:BisonAmerican_stt"  >아메리카들소</LOC_STRING>
+      <LOC_STRING _locID="entityname:BisonAmerican_lower"  >아메리카들소</LOC_STRING>
       <LOC_STRING _locID="entityname:BisonAmerican_ltt"  >
          <color r="255" g="248" b="178">
-            <b>American Bison</b>
+            <b>아메리카들소</b>
          </color>
          <br/>
-         Click to select and then place an American bison, a large bovine that once roamed North America in great herds.
+         아메리카들소를 선택하고 적당한 우리에 넣어 주세요. 한때 북미 대륙을 떼 지어 다니며 살던 몸집이 큰 소입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PantherFlorida"  >Florida Panther</LOC_STRING>
-      <LOC_STRING _locID="entityname:PantherFlorida_stt"  >Florida panther</LOC_STRING>
-      <LOC_STRING _locID="entityname:PantherFlorida_lower"  >the Florida panther</LOC_STRING>
+      <LOC_STRING _locID="entityname:PantherFlorida"  >플로리다퓨마</LOC_STRING>
+      <LOC_STRING _locID="entityname:PantherFlorida_stt"  >플로리다퓨마</LOC_STRING>
+      <LOC_STRING _locID="entityname:PantherFlorida_lower"  >플로리다퓨마</LOC_STRING>
       <LOC_STRING _locID="entityname:PantherFlorida_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Florida Panther</b>
+            <b>플로리다퓨마</b>
          </color>
          <br/>
-         Click to select and then place a Florida panther, an endangered subspecies of puma adapted to the wetlands.
+         플로리다퓨마를 선택하고 적당한 우리에 넣어 주세요. 습지에 서식하는 멸종 위기 동물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:RhinocerosJavan"  >Javan Rhinoceros</LOC_STRING>
-      <LOC_STRING _locID="entityname:RhinocerosJavan_stt"  >Javan rhinoceros</LOC_STRING>
-      <LOC_STRING _locID="entityname:RhinocerosJavan_lower"  >the Javan rhinoceros</LOC_STRING>
+      <LOC_STRING _locID="entityname:RhinocerosJavan"  >자바코뿔소</LOC_STRING>
+      <LOC_STRING _locID="entityname:RhinocerosJavan_stt"  >자바코뿔소</LOC_STRING>
+      <LOC_STRING _locID="entityname:RhinocerosJavan_lower"  >자바코뿔소</LOC_STRING>
       <LOC_STRING _locID="entityname:RhinocerosJavan_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Javan Rhinoceros</b>
+            <b>자바코뿔소</b>
          </color>
          <br/>
-         Click to select and then place a Javan rhinoceros, a reclusive, heavily armored rhinoceros.
+         자바코뿔소를 선택하고 적당한 우리에 넣어 주세요. 갑옷과 같은 피부를 가졌으며 혼자 살아갑니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:TapirBairds"  >Baird's Tapir</LOC_STRING>
-      <LOC_STRING _locID="entityname:TapirBairds_stt"  >Baird's tapir</LOC_STRING>
-      <LOC_STRING _locID="entityname:TapirBairds_lower"  >the Baird's tapir</LOC_STRING>
+      <LOC_STRING _locID="entityname:TapirBairds"  >베어드테이퍼</LOC_STRING>
+      <LOC_STRING _locID="entityname:TapirBairds_stt"  >베어드테이퍼</LOC_STRING>
+      <LOC_STRING _locID="entityname:TapirBairds_lower"  >베어드테이퍼</LOC_STRING>
       <LOC_STRING _locID="entityname:TapirBairds_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Baird's Tapir</b>
+            <b>베어드테이퍼</b>
          </color>
          <br/>
-         Click to select and then place a Baird's Tapir, an endangered ungulate from Central America.
+         베어드테이퍼를 선택하고 적당한 우리에 넣어 주세요. 중앙아메리카에 서식하는 유제류로서 개체 수가 줄어 위험 수준에 이른 동물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Caribou"  >Barren-Ground Caribou</LOC_STRING>
-      <LOC_STRING _locID="entityname:Caribou_stt"  >Barren-ground caribou</LOC_STRING>
-      <LOC_STRING _locID="entityname:Caribou_lower"  >the barren-ground caribou</LOC_STRING>
+      <LOC_STRING _locID="entityname:Caribou"  >순록</LOC_STRING>
+      <LOC_STRING _locID="entityname:Caribou_stt"  >순록</LOC_STRING>
+      <LOC_STRING _locID="entityname:Caribou_lower"  >순록</LOC_STRING>
       <LOC_STRING _locID="entityname:Caribou_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Barren-Ground Caribou</b>
+            <b>순록</b>
          </color>
          <br/>
-         Click to select and then place a barren-ground caribou, also known as a reindeer.
+         순록을 선택하고 적당한 우리에 넣어 주세요. 카리부라고도 합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:AntelopeSableGiant"  >Giant Sable Antelope</LOC_STRING>
-      <LOC_STRING _locID="entityname:AntelopeSableGiant_stt"  >Giant sable antelope</LOC_STRING>
-      <LOC_STRING _locID="entityname:AntelopeSableGiant_lower"  >the giant sable antelope</LOC_STRING>
+      <LOC_STRING _locID="entityname:AntelopeSableGiant"  >자이언트세이블영양</LOC_STRING>
+      <LOC_STRING _locID="entityname:AntelopeSableGiant_stt"  >자이언트세이블영양</LOC_STRING>
+      <LOC_STRING _locID="entityname:AntelopeSableGiant_lower"  >자이언트세이블영양</LOC_STRING>
       <LOC_STRING _locID="entityname:AntelopeSableGiant_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Giant Sable Antelope</b>
+            <b>자이언트세이블영양</b>
          </color>
          <br/>
-         Click to select and then place a giant sable antelope, a large, aggressive antelope.
+         자이언트세이블영양을 선택하고 적당한 우리에 넣어 주세요. 몸집이 크고 공격적인 동물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Wolverine"  >Wolverine</LOC_STRING>
-      <LOC_STRING _locID="entityname:Wolverine_stt"  >Wolverine</LOC_STRING>
-      <LOC_STRING _locID="entityname:Wolverine_lower"  >the wolverine</LOC_STRING>
+      <LOC_STRING _locID="entityname:Wolverine"  >울버린</LOC_STRING>
+      <LOC_STRING _locID="entityname:Wolverine_stt"  >울버린</LOC_STRING>
+      <LOC_STRING _locID="entityname:Wolverine_lower"  >울버린</LOC_STRING>
       <LOC_STRING _locID="entityname:Wolverine_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Wolverine</b>
+            <b>울버린</b>
          </color>
          <br/>
-         Click to select and then place a wolverine, a small mustelid with enthusiastic eating habits.
+         울버린을 선택하고 적당한 우리에 넣어 주세요. 몸집이 작은 족제비과 동물로 게걸스럽게 먹는 습관이 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Koala"  >Koala</LOC_STRING>
-      <LOC_STRING _locID="entityname:Koala_stt"  >Koala</LOC_STRING>
-      <LOC_STRING _locID="entityname:Koala_lower"  >the koala</LOC_STRING>
+      <LOC_STRING _locID="entityname:Koala"  >코알라</LOC_STRING>
+      <LOC_STRING _locID="entityname:Koala_stt"  >코알라</LOC_STRING>
+      <LOC_STRING _locID="entityname:Koala_lower"  >코알라</LOC_STRING>
       <LOC_STRING _locID="entityname:Koala_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Koala</b>
+            <b>코알라</b>
          </color>
          <br/>
-         Click to select and then place a koala, the best known Australian animal.
+         코알라를 선택하고 적당한 우리에 넣어 주세요. 코알라는 오스트레일리아의 대표적인 동물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:WolfGray"  >Eastern Timber Wolf</LOC_STRING>
-      <LOC_STRING _locID="entityname:WolfGray_stt"  >Eastern timber wolf</LOC_STRING>
-      <LOC_STRING _locID="entityname:WolfGray_lower"  >the eastern wolf</LOC_STRING>
+      <LOC_STRING _locID="entityname:WolfGray"  >회색늑대</LOC_STRING>
+      <LOC_STRING _locID="entityname:WolfGray_stt"  >회색늑대</LOC_STRING>
+      <LOC_STRING _locID="entityname:WolfGray_lower"  >회색늑대</LOC_STRING>
       <LOC_STRING _locID="entityname:WolfGray_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Gray Wolf</b>
+            <b>회색늑대</b>
          </color>
          <br/>
-         Click to select and then place a gray wolf, also known as a timber wolf.
+         회색늑대를 선택하고 적당한 우리에 넣어 주세요. 회색늑대는 이리라고도 불립니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Orangutan"  >Borenean Orangutan</LOC_STRING>
-      <LOC_STRING _locID="entityname:Orangutan_stt"  >Bornean orangutan</LOC_STRING>
-      <LOC_STRING _locID="entityname:Orangutan_lower"  >the Bornean orangutan</LOC_STRING>
+      <LOC_STRING _locID="entityname:Orangutan"  >오랑우탄</LOC_STRING>
+      <LOC_STRING _locID="entityname:Orangutan_stt"  >오랑우탄</LOC_STRING>
+      <LOC_STRING _locID="entityname:Orangutan_lower"  >오랑우탄</LOC_STRING>
       <LOC_STRING _locID="entityname:Orangutan_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Bornean Orangutan</b>
+            <b>오랑우탄</b>
          </color>
          <br/>
-         Click to select and then place a Bornean orangutan, an endangered primate from Southeast Asia.
+         오랑우탄을 선택하고 적당한 우리에 넣어 주세요. 오랑우탄은 동남아시아 지역에 서식하는 영장류로서 개체 수가 줄어 위험 수준에 이른 동물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:WildDogAfrican"  >African Wild Dog</LOC_STRING>
-      <LOC_STRING _locID="entityname:WildDogAfrican_stt"  >African wild dog</LOC_STRING>
-      <LOC_STRING _locID="entityname:WildDogAfrican_lower"  >the African wild dog</LOC_STRING>
+      <LOC_STRING _locID="entityname:WildDogAfrican"  >리카온</LOC_STRING>
+      <LOC_STRING _locID="entityname:WildDogAfrican_stt"  >리카온</LOC_STRING>
+      <LOC_STRING _locID="entityname:WildDogAfrican_lower"  >리카온</LOC_STRING>
       <LOC_STRING _locID="entityname:WildDogAfrican_ltt"  >
          <color r="255" g="248" b="178">
-            <b>African Wild Dog</b>
+            <b>리카온</b>
          </color>
          <br/>
-         Click to select and then place an African wild dog, easily recognized by its vivid markings.
+         리카온을 선택하고 적당한 우리에 넣어 주세요. 털에 독특한 무늬가 있는 것이 특징인 동물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:GibbonCrested"  >Northern White-Cheeked Gibbon</LOC_STRING>
-      <LOC_STRING _locID="entityname:GibbonCrested_stt"  >Northern white-cheeked gibbon</LOC_STRING>
-      <LOC_STRING _locID="entityname:GibbonCrested_lower"  >the northern white-cheeked gibbon</LOC_STRING>
+      <LOC_STRING _locID="entityname:GibbonCrested"  >긴팔원숭이</LOC_STRING>
+      <LOC_STRING _locID="entityname:GibbonCrested_stt"  >긴팔원숭이</LOC_STRING>
+      <LOC_STRING _locID="entityname:GibbonCrested_lower"  >긴팔원숭이</LOC_STRING>
       <LOC_STRING _locID="entityname:GibbonCrested_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Northern White-Cheeked Gibbon</b>
+            <b>긴팔원숭이</b>
          </color>
          <br/>
-         Click to select and then place a northern white-cheeked gibbon, an endangered primate from Asia.
+         긴팔원숭이를 선택하고 적당한 우리에 넣어 주세요. 긴팔원숭이는 아시아 지역에 서식하는 영장류로서 개체 수가 줄어 위험 수준에 이른 동물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:HorsePrzewalskisWild"  >Przewalski's Wild Horse</LOC_STRING>
-      <LOC_STRING _locID="entityname:HorsePrzewalskisWild_stt"  >Przewalski's wild horse</LOC_STRING>
-      <LOC_STRING _locID="entityname:HorsePrzewalskisWild_lower"  >the Przewalski's wild horse</LOC_STRING>
+      <LOC_STRING _locID="entityname:HorsePrzewalskisWild"  >프셰발스키말</LOC_STRING>
+      <LOC_STRING _locID="entityname:HorsePrzewalskisWild_stt"  >프셰발스키말</LOC_STRING>
+      <LOC_STRING _locID="entityname:HorsePrzewalskisWild_lower"  >프셰발스키말</LOC_STRING>
       <LOC_STRING _locID="entityname:HorsePrzewalskisWild_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Przewalski's Wild Horse</b>
+            <b>프셰발스키말</b>
          </color>
          <br/>
-         Click to select and then place a Przewalski's wild horse, an endangered horse from central Asia.
+         프셰발스키말을 선택하고 적당한 우리에 넣어 주세요. 프셰발스키말은 중앙아시아 지역에 서식하는 유제류로서 멸종 위기 동물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:KomodoDragon"  >Komodo Dragon</LOC_STRING>
-      <LOC_STRING _locID="entityname:KomodoDragon_stt"  >Komodo dragon</LOC_STRING>
-      <LOC_STRING _locID="entityname:KomodoDragon_lower"  >the Komodo dragon</LOC_STRING>
+      <LOC_STRING _locID="entityname:KomodoDragon"  >코모도왕도마뱀</LOC_STRING>
+      <LOC_STRING _locID="entityname:KomodoDragon_stt"  >코모도왕도마뱀</LOC_STRING>
+      <LOC_STRING _locID="entityname:KomodoDragon_lower"  >코모도왕도마뱀</LOC_STRING>
       <LOC_STRING _locID="entityname:KomodoDragon_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Komodo Dragon</b>
+            <b>코모도왕도마뱀</b>
          </color>
          <br/>
-         Click to select and then place a Komodo dragon, the largest living lizard.
+         코모도왕도마뱀을 선택하고 적당한 우리에 넣어 주세요. 코모도왕도마뱀은 현존하는 도마뱀 중 몸집이 가장 큽니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Markhor"  >Markhor</LOC_STRING>
-      <LOC_STRING _locID="entityname:Markhor_stt"  >Markhor</LOC_STRING>
-      <LOC_STRING _locID="entityname:Markhor_lower"  >the markhor</LOC_STRING>
+      <LOC_STRING _locID="entityname:Markhor"  >마코르염소</LOC_STRING>
+      <LOC_STRING _locID="entityname:Markhor_stt"  >마코르염소</LOC_STRING>
+      <LOC_STRING _locID="entityname:Markhor_lower"  >마코르염소</LOC_STRING>
       <LOC_STRING _locID="entityname:Markhor_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Markhor</b>
+            <b>마코르염소</b>
          </color>
          <br/>
-         Click to select and then place a markhor, a nimble-footed alpine animal.
+         마코르염소를 선택하고 적당한 우리에 넣어 주세요. 마코르염소는 행동이 민첩한 고산 지대 동물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:LynxSpanish"  >Spanish Lynx</LOC_STRING>
-      <LOC_STRING _locID="entityname:LynxSpanish_stt"  >Spanish lynx</LOC_STRING>
-      <LOC_STRING _locID="entityname:LynxSpanish_lower"  >the Spanish lynx</LOC_STRING>
+      <LOC_STRING _locID="entityname:LynxSpanish"  >스페인스라소니</LOC_STRING>
+      <LOC_STRING _locID="entityname:LynxSpanish_stt"  >스페인스라소니</LOC_STRING>
+      <LOC_STRING _locID="entityname:LynxSpanish_lower"  >스페인스라소니</LOC_STRING>
       <LOC_STRING _locID="entityname:LynxSpanish_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Spanish Lynx</b>
+            <b>스페인스라소니</b>
          </color>
          <br/>
-         Click to select and then place a Spanish lynx, a critically endangered big cat.
+         스페인스라소니를 선택하고 적당한 우리에 넣어 주세요. 스페인스라소니는 멸종 위기의 고양이과 동물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:TortoiseGalapagos"  >Galapagos Giant Tortoise</LOC_STRING>
-      <LOC_STRING _locID="entityname:TortoiseGalapagos_stt"  >Galapagos giant tortoise</LOC_STRING>
-      <LOC_STRING _locID="entityname:TortoiseGalapagos_lower"  >the Galapagos giant tortoise</LOC_STRING>
+      <LOC_STRING _locID="entityname:TortoiseGalapagos"  >갈라파고스코끼리거북</LOC_STRING>
+      <LOC_STRING _locID="entityname:TortoiseGalapagos_stt"  >갈라파고스코끼리거북</LOC_STRING>
+      <LOC_STRING _locID="entityname:TortoiseGalapagos_lower"  >갈라파고스코끼리거북</LOC_STRING>
       <LOC_STRING _locID="entityname:TortoiseGalapagos_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Galapagos Giant Tortoise</b>
+            <b>갈라파고스코끼리거북</b>
          </color>
          <br/>
-         Click to select and then place a Galapagos giant tortoise, an endangered tortoise from the remote Galapagos islands.
+         갈라파고스코끼리거북을 선택하고 적당한 우리에 넣어 주세요. 외딴 갈라파고스군도에 서식하며 개체 수가 줄어 위험 수준에 이른 동물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:TortoiseGalapagos_Egg"  >Galapagos Giant Tortoise Egg</LOC_STRING>
-      <LOC_STRING _locID="entityname:TortoiseGalapagos_Egg_stt"  >Galapagos giant tortoise egg</LOC_STRING>
-      <LOC_STRING _locID="entityname:TortoiseGalapagos_Egg_lower"  >the Galapagos giant tortoise egg</LOC_STRING>
+      <LOC_STRING _locID="entityname:TortoiseGalapagos_Egg"  >갈라파고스코끼리거북 알</LOC_STRING>
+      <LOC_STRING _locID="entityname:TortoiseGalapagos_Egg_stt"  >갈라파고스코끼리거북 알</LOC_STRING>
+      <LOC_STRING _locID="entityname:TortoiseGalapagos_Egg_lower"  >갈라파고스코끼리거북 알</LOC_STRING>
       <LOC_STRING _locID="entityname:TortoiseGalapagos_Egg_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Galapagos Giant Tortoise Egg</b>
+            <b>갈라파고스코끼리거북 알</b>
          </color>
          <br/>
-         Click to select and then place a Galapagos giant tortoise egg.
+         갈라파고스코끼리거북 알을 선택하고 적당한 우리에 넣어 주세요.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:AlpineSeaHolly_Alpine"  >Alpine Sea Holly</LOC_STRING>
-      <LOC_STRING _locID="entityname:AlpineSeaHolly_Alpine_stt"  >Alpine sea holly</LOC_STRING>
-      <LOC_STRING _locID="entityname:AlpineSeaHolly_Alpine_lower"  >the alpine sea holly</LOC_STRING>
+      <LOC_STRING _locID="entityname:AlpineSeaHolly_Alpine"  >씨홀리</LOC_STRING>
+      <LOC_STRING _locID="entityname:AlpineSeaHolly_Alpine_stt"  >씨홀리</LOC_STRING>
+      <LOC_STRING _locID="entityname:AlpineSeaHolly_Alpine_lower"  >씨홀리</LOC_STRING>
       <LOC_STRING _locID="entityname:AlpineSeaHolly_Alpine_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Alpine Sea Holly</b>
+            <b>씨홀리</b>
          </color>
          <br/>
-         Click to select and then place alpine sea holly, a beautiful but endangered blue flower.
+         씨홀리를 선택하고 적당한 위치에 심으세요. 씨홀리는 멸종할 위험에 처한 파란색의 아름다운 꽃입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:EvergreenOak_Alpine"  >Himalayan Oak</LOC_STRING>
-      <LOC_STRING _locID="entityname:EvergreenOak_Alpine_stt"  >Himalayan oak</LOC_STRING>
-      <LOC_STRING _locID="entityname:EvergreenOak_Alpine_lower"  >the Himalayan oak</LOC_STRING>
+      <LOC_STRING _locID="entityname:EvergreenOak_Alpine"  >상록참나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:EvergreenOak_Alpine_stt"  >상록참나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:EvergreenOak_Alpine_lower"  >상록참나무</LOC_STRING>
       <LOC_STRING _locID="entityname:EvergreenOak_Alpine_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Himalayan Oak</b>
+            <b>상록참나무</b>
          </color>
          <br/>
-         Click to select and then place a Himalayan oak, a large hardy tree.
+         상록참나무를 선택하고 적당한 위치에 심으세요. 상록참나무는 크고 단단한 수종입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:GiantSequoia_Boreal"  >Giant Sequoia</LOC_STRING>
-      <LOC_STRING _locID="entityname:GiantSequoia_Boreal_stt"  >Giant sequoia</LOC_STRING>
-      <LOC_STRING _locID="entityname:GiantSequoia_Boreal_lower"  >the giant sequoia</LOC_STRING>
+      <LOC_STRING _locID="entityname:GiantSequoia_Boreal"  >자이언트세쿼이아</LOC_STRING>
+      <LOC_STRING _locID="entityname:GiantSequoia_Boreal_stt"  >자이언트세쿼이아</LOC_STRING>
+      <LOC_STRING _locID="entityname:GiantSequoia_Boreal_lower"  >자이언트세쿼이아</LOC_STRING>
       <LOC_STRING _locID="entityname:GiantSequoia_Boreal_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Giant Sequoia</b>
+            <b>자이언트세쿼이아</b>
          </color>
          <br/>
-         Click to select and then place a giant sequoia, the most massive living thing on earth.
+         자이언트세쿼이아를 선택하고 적당한 위치에 심으세요. 자이언트세쿼이아는 지구상에서 가장 큰 생물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:JoshuaTree_Desert"  >Joshua Tree</LOC_STRING>
-      <LOC_STRING _locID="entityname:JoshuaTree_Desert_stt"  >Joshua tree</LOC_STRING>
-      <LOC_STRING _locID="entityname:JoshuaTree_Desert_lower"  >the Joshua tree</LOC_STRING>
+      <LOC_STRING _locID="entityname:JoshuaTree_Desert"  >조슈아나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:JoshuaTree_Desert_stt"  >조슈아나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:JoshuaTree_Desert_lower"  >조슈아나무</LOC_STRING>
       <LOC_STRING _locID="entityname:JoshuaTree_Desert_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Joshua Tree</b>
+            <b>조슈아나무</b>
          </color>
          <br/>
-         Click to select and then place a Joshua tree, a spiny yucca tree native to western North America.
+         조슈아나무를 선택하고 적당한 위치에 심으세요. 조슈아나무는 북아메리카 서부 지역 원산의 가시가 많은 유카나무입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PinkLadySlipper_Boreal"  >Pink Lady's Slipper</LOC_STRING>
-      <LOC_STRING _locID="entityname:PinkLadySlipper_Boreal_stt"  >Pink lady's slipper</LOC_STRING>
-      <LOC_STRING _locID="entityname:PinkLadySlipper_Boreal_lower"  >the pink lady's slipper</LOC_STRING>
+      <LOC_STRING _locID="entityname:PinkLadySlipper_Boreal"  >분홍개불알꽃</LOC_STRING>
+      <LOC_STRING _locID="entityname:PinkLadySlipper_Boreal_stt"  >분홍개불알꽃</LOC_STRING>
+      <LOC_STRING _locID="entityname:PinkLadySlipper_Boreal_lower"  >분홍개불알꽃</LOC_STRING>
       <LOC_STRING _locID="entityname:PinkLadySlipper_Boreal_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Pink Lady's Slipper</b>
+            <b>분홍개불알꽃</b>
          </color>
          <br/>
-         Click to select and then place pink lady's slipper, an orchid found in temperate climates.
+         분홍개불알꽃을 선택하고 적당한 위치에 심으세요. 분홍개불알꽃은 온대 지역에 서식하는 난초입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PuyaPlant_Temperate"  >Puya Plant</LOC_STRING>
-      <LOC_STRING _locID="entityname:PuyaPlant_Temperate_stt"  >Puya plant</LOC_STRING>
-      <LOC_STRING _locID="entityname:PuyaPlant_Temperate_lower"  >the puya plant</LOC_STRING>
+      <LOC_STRING _locID="entityname:PuyaPlant_Temperate"  >푸이아</LOC_STRING>
+      <LOC_STRING _locID="entityname:PuyaPlant_Temperate_stt"  >푸이아</LOC_STRING>
+      <LOC_STRING _locID="entityname:PuyaPlant_Temperate_lower"  >푸이아</LOC_STRING>
       <LOC_STRING _locID="entityname:PuyaPlant_Temperate_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Puya Plant</b>
+            <b>푸이아</b>
          </color>
          <br/>
-         Click to select and then place a puya plant, a native of South America and a favorite of spectacled bears.
+         푸이아를 선택하고 적당한 위치에 심으세요. 푸이아는 남아메리카가 원산으로 안경곰이 좋아하는 먹이입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:BurOak_Grassland"  >Bur Oak</LOC_STRING>
-      <LOC_STRING _locID="entityname:BurOak_Grassland_stt"  >Bur oak</LOC_STRING>
-      <LOC_STRING _locID="entityname:BurOak_Grassland_lower"  >the bur oak</LOC_STRING>
+      <LOC_STRING _locID="entityname:BurOak_Grassland"  >가시참나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:BurOak_Grassland_stt"  >가시참나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:BurOak_Grassland_lower"  >가시참나무</LOC_STRING>
       <LOC_STRING _locID="entityname:BurOak_Grassland_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Bur Oak</b>
+            <b>가시참나무</b>
          </color>
          <br/>
-         Click to select and then place a bur oak, a common prairie tree.
+         가시참나무를 선택하고 적당한 위치에 심으세요. 가시참나무는 초원 지대에서 흔히 볼 수 있는 나무입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:FeathertopWiregrass_Scrub"  >Feathertop Wiregrass</LOC_STRING>
-      <LOC_STRING _locID="entityname:FeathertopWiregrass_Scrub_stt"  >Feathertop wiregrass</LOC_STRING>
-      <LOC_STRING _locID="entityname:FeathertopWiregrass_Scrub_lower"  >the feathertop wiregrass</LOC_STRING>
+      <LOC_STRING _locID="entityname:FeathertopWiregrass_Scrub"  >페더탑그래스</LOC_STRING>
+      <LOC_STRING _locID="entityname:FeathertopWiregrass_Scrub_stt"  >페더탑그래스</LOC_STRING>
+      <LOC_STRING _locID="entityname:FeathertopWiregrass_Scrub_lower"  >페더탑그래스</LOC_STRING>
       <LOC_STRING _locID="entityname:FeathertopWiregrass_Scrub_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Feathertop Wiregrass</b>
+            <b>페더탑그래스</b>
          </color>
          <br/>
-         Click to select and then place feathertop wiregrass, a common Australian grass.
+         페더탑그래스를 선택하고 적당한 위치에 심으세요. 페더탑그래스는 오스트레일리아에서 흔히 볼 수 있는 식물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:GoldenBarrelCactus_Desert"  >Golden Barrel Cactus</LOC_STRING>
-      <LOC_STRING _locID="entityname:GoldenBarrelCactus_Desert_stt"  >Golden barrel cactus</LOC_STRING>
-      <LOC_STRING _locID="entityname:GoldenBarrelCactus_Desert_lower"  >the golden barrel cactus</LOC_STRING>
+      <LOC_STRING _locID="entityname:GoldenBarrelCactus_Desert"  >금호</LOC_STRING>
+      <LOC_STRING _locID="entityname:GoldenBarrelCactus_Desert_stt"  >금호</LOC_STRING>
+      <LOC_STRING _locID="entityname:GoldenBarrelCactus_Desert_lower"  >금호</LOC_STRING>
       <LOC_STRING _locID="entityname:GoldenBarrelCactus_Desert_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Golden Barrel Cactus</b>
+            <b>금호</b>
          </color>
          <br/>
-         Click to select and then place a golden barrel cactus, which is endangered in the wild due to collectors.
+         금호를 선택하고 적당한 위치에 심으세요. 야생에서 자라는 금호는 수집가들 때문에 멸종할 위험에 처해 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:RedOatGrass_Savannah"  >Red Oat Grass</LOC_STRING>
-      <LOC_STRING _locID="entityname:RedOatGrass_Savannah_stt"  >Red oat grass</LOC_STRING>
-      <LOC_STRING _locID="entityname:RedOatGrass_Savannah_lower"  >the red oat grass</LOC_STRING>
+      <LOC_STRING _locID="entityname:RedOatGrass_Savannah"  >솔새</LOC_STRING>
+      <LOC_STRING _locID="entityname:RedOatGrass_Savannah_stt"  >솔새</LOC_STRING>
+      <LOC_STRING _locID="entityname:RedOatGrass_Savannah_lower"  >솔새</LOC_STRING>
       <LOC_STRING _locID="entityname:RedOatGrass_Savannah_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Red Oat Grass</b>
+            <b>솔새</b>
          </color>
          <br/>
-         Click to select and then place red oat grass, a common savannah grass in Africa and Australia.
+         솔새를 선택하고 적당한 위치에 심으세요. 솔새는 아프리카와 오스트레일리아의 사바나 지역에 많이 서식하는 식물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:ShepardsTree_Scrub"  >Shepherd's Tree</LOC_STRING>
-      <LOC_STRING _locID="entityname:ShepardsTree_Scrub_stt"  >Shepherd's tree</LOC_STRING>
-      <LOC_STRING _locID="entityname:ShepardsTree_Scrub_lower"  >the shepherd's tree</LOC_STRING>
+      <LOC_STRING _locID="entityname:ShepardsTree_Scrub"  >셰퍼즈나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:ShepardsTree_Scrub_stt"  >셰퍼즈나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:ShepardsTree_Scrub_lower"  >셰퍼즈나무</LOC_STRING>
       <LOC_STRING _locID="entityname:ShepardsTree_Scrub_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Shepherd's Tree</b>
+            <b>셰퍼즈나무</b>
          </color>
          <br/>
-         Click to select and then place a shepherd's tree, a common sight in Africa.
+         셰퍼즈나무를 선택하고 적당한 위치에 심으세요. 셰퍼즈나무는 아프리카에서 흔히 볼 수 있는 나무입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:YellowIpeTree_Savannah"  >Yellow Ipe Tree</LOC_STRING>
-      <LOC_STRING _locID="entityname:YellowIpeTree_Savannah_stt"  >Yellow ipe tree</LOC_STRING>
-      <LOC_STRING _locID="entityname:YellowIpeTree_Savannah_lower"  >the yellow ipe tree</LOC_STRING>
+      <LOC_STRING _locID="entityname:YellowIpeTree_Savannah"  >옐로우이페나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:YellowIpeTree_Savannah_stt"  >옐로우이페나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:YellowIpeTree_Savannah_lower"  >옐로우이페나무</LOC_STRING>
       <LOC_STRING _locID="entityname:YellowIpeTree_Savannah_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Yellow Ipe Tree</b>
+            <b>옐로우이페나무</b>
          </color>
          <br/>
-         Click to select and then place a yellow ipe tree, a typical tree of the South American cerrado.
+         옐로우이페나무를 선택하고 적당한 위치에 심으세요. 옐로우이페나무는 남아메리카의 세라도에서 흔히 볼 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:LadyFern_Temperate"  >Lady Fern</LOC_STRING>
-      <LOC_STRING _locID="entityname:LadyFern_Temperate_stt"  >Lady fern</LOC_STRING>
-      <LOC_STRING _locID="entityname:LadyFern_Temperate_lower"  >the lady fern</LOC_STRING>
+      <LOC_STRING _locID="entityname:LadyFern_Temperate"  >레이디고사리</LOC_STRING>
+      <LOC_STRING _locID="entityname:LadyFern_Temperate_stt"  >레이디고사리</LOC_STRING>
+      <LOC_STRING _locID="entityname:LadyFern_Temperate_lower"  >레이디고사리</LOC_STRING>
       <LOC_STRING _locID="entityname:LadyFern_Temperate_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Lady Fern</b>
+            <b>레이디고사리</b>
          </color>
          <br/>
-         Click to select and then place a lady fern, a common sight in temperate forests.
+         레이디고사리를 선택하고 적당한 위치에 심으세요. 레이디고사리는 온대림에서 흔히 볼 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:BigBluestem_Grassland"  >Big Bluestem</LOC_STRING>
-      <LOC_STRING _locID="entityname:BigBluestem_Grassland_stt"  >Big bluestem</LOC_STRING>
-      <LOC_STRING _locID="entityname:BigBluestem_Grassland_lower"  >the big bluestem</LOC_STRING>
+      <LOC_STRING _locID="entityname:BigBluestem_Grassland"  >큰쇠풀</LOC_STRING>
+      <LOC_STRING _locID="entityname:BigBluestem_Grassland_stt"  >큰쇠풀</LOC_STRING>
+      <LOC_STRING _locID="entityname:BigBluestem_Grassland_lower"  >큰쇠풀</LOC_STRING>
       <LOC_STRING _locID="entityname:BigBluestem_Grassland_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Big Bluestem</b>
+            <b>큰쇠풀</b>
          </color>
          <br/>
-         Click to select and then place big bluestem, a prairie grass that can grow up to 10 feet tall.
+         큰쇠풀을 선택하고 적당한 위치에 심으세요. 큰쇠풀은 초원에서 3미터까지 자라는 풀입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PricklyPearCactus_Scrub"  >Prickly Pear Cactus</LOC_STRING>
-      <LOC_STRING _locID="entityname:PricklyPearCactus_Scrub_stt"  >Prickly pear cactus</LOC_STRING>
-      <LOC_STRING _locID="entityname:PricklyPearCactus_Scrub_lower"  >the prickly pear cactus</LOC_STRING>
+      <LOC_STRING _locID="entityname:PricklyPearCactus_Scrub"  >프리클리페어선인장</LOC_STRING>
+      <LOC_STRING _locID="entityname:PricklyPearCactus_Scrub_stt"  >프리클리페어선인장</LOC_STRING>
+      <LOC_STRING _locID="entityname:PricklyPearCactus_Scrub_lower"  >프리클리페어선인장</LOC_STRING>
       <LOC_STRING _locID="entityname:PricklyPearCactus_Scrub_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Prickly Pear Cactus</b>
+            <b>프리클리페어선인장</b>
          </color>
          <br/>
-         Click to select and then place a prickly pear cactus, one of the Galapagos giant tortoise's favorite foods.
+         프리클리페어선인장을 선택하고 적당한 위치에 심으세요. 프리클리페어선인장은 갈라파고스코끼리거북이 좋아하는 먹이입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:ScythianLamb_Rainforest"  >Scythian Lamb</LOC_STRING>
-      <LOC_STRING _locID="entityname:ScythianLamb_Rainforest_stt"  >Scythian lamb</LOC_STRING>
-      <LOC_STRING _locID="entityname:ScythianLamb_Rainforest_lower"  >the Scythian lamb</LOC_STRING>
+      <LOC_STRING _locID="entityname:ScythianLamb_Rainforest"  >씨디안램</LOC_STRING>
+      <LOC_STRING _locID="entityname:ScythianLamb_Rainforest_stt"  >씨디안램</LOC_STRING>
+      <LOC_STRING _locID="entityname:ScythianLamb_Rainforest_lower"  >씨디안램</LOC_STRING>
       <LOC_STRING _locID="entityname:ScythianLamb_Rainforest_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Scythian Lamb</b>
+            <b>씨디안램</b>
          </color>
          <br/>
-         Click to select and then place a Scythian lamb, an endangered tree fern used in traditional Asian medicine.
+         씨디안램을 선택하고 적당한 위치에 심으세요. 씨디안램은 아시아 지역에서 전통 약재로 사용되는 식물로 멸종할 위험에 처해 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:DurianTree_Rainforest"  >Durian Tree</LOC_STRING>
-      <LOC_STRING _locID="entityname:DurianTree_Rainforest_stt"  >Durian tree</LOC_STRING>
-      <LOC_STRING _locID="entityname:DurianTree_Rainforest_lower"  >the durian tree</LOC_STRING>
+      <LOC_STRING _locID="entityname:DurianTree_Rainforest"  >두리안나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:DurianTree_Rainforest_stt"  >두리안나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:DurianTree_Rainforest_lower"  >두리안나무</LOC_STRING>
       <LOC_STRING _locID="entityname:DurianTree_Rainforest_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Durian Tree</b>
+            <b>두리안나무</b>
          </color>
          <br/>
-         Click to select and then place a durian tree, which produces a delicious but pungent fruit.
+         두리안나무를 선택하고 적당한 위치에 심으세요. 두리안나무에는 맛은 좋지만 냄새가 고약한 열매가 열립니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:LingonBerry_Tundra"  >Lingonberry</LOC_STRING>
-      <LOC_STRING _locID="entityname:LingonBerry_Tundra_stt"  >Lingonberry</LOC_STRING>
-      <LOC_STRING _locID="entityname:LingonBerry_Tundra_lower"  >the lingonberry</LOC_STRING>
+      <LOC_STRING _locID="entityname:LingonBerry_Tundra"  >링건베리</LOC_STRING>
+      <LOC_STRING _locID="entityname:LingonBerry_Tundra_stt"  >링건베리</LOC_STRING>
+      <LOC_STRING _locID="entityname:LingonBerry_Tundra_lower"  >링건베리</LOC_STRING>
       <LOC_STRING _locID="entityname:LingonBerry_Tundra_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Lingonberry</b>
+            <b>링건베리</b>
          </color>
          <br/>
-         Click to select and then place lingonberry, a member of the cranberry family.
+         링건베리를 선택하고 적당한 위치에 심으세요. 링건베리는 크랜베리의 일종입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:GreenPitcherPlant_Wetlands"  >Green Pitcher Plant</LOC_STRING>
-      <LOC_STRING _locID="entityname:GreenPitcherPlant_Wetlands_stt"  >Green pitcher plant</LOC_STRING>
-      <LOC_STRING _locID="entityname:GreenPitcherPlant_Wetlands_lower"  >the green pitcher plant</LOC_STRING>
+      <LOC_STRING _locID="entityname:GreenPitcherPlant_Wetlands"  >녹색벌레잡이식물</LOC_STRING>
+      <LOC_STRING _locID="entityname:GreenPitcherPlant_Wetlands_stt"  >녹색벌레잡이식물</LOC_STRING>
+      <LOC_STRING _locID="entityname:GreenPitcherPlant_Wetlands_lower"  >녹색벌레잡이식물</LOC_STRING>
       <LOC_STRING _locID="entityname:GreenPitcherPlant_Wetlands_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Green Pitcher Plant</b>
+            <b>녹색벌레잡이식물</b>
          </color>
          <br/>
-         Click to select and then place a green pitcher plant, an endangered carnivorous plant that traps insects.
+         녹색벌레잡이식물을 선택하고 적당한 위치에 심으세요. 녹색벌레잡이식물은 곤충을 잡아 삼키는 식물로 멸종 위험에 처해 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:LabradorTea_Tundra"  >Labrador Tea</LOC_STRING>
-      <LOC_STRING _locID="entityname:LabradorTea_Tundra_stt"  >Labrador tea</LOC_STRING>
-      <LOC_STRING _locID="entityname:LabradorTea_Tundra_lower"  >the Labrador tea</LOC_STRING>
+      <LOC_STRING _locID="entityname:LabradorTea_Tundra"  >래브라도차</LOC_STRING>
+      <LOC_STRING _locID="entityname:LabradorTea_Tundra_stt"  >래브라도차</LOC_STRING>
+      <LOC_STRING _locID="entityname:LabradorTea_Tundra_lower"  >래브라도차</LOC_STRING>
       <LOC_STRING _locID="entityname:LabradorTea_Tundra_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Labrador Tea</b>
+            <b>래브라도차</b>
          </color>
          <br/>
-         Click to select and then place Labrador tea, a common bush.
+         래브라도차를 선택하고 적당한 위치에 심으세요. 래브라도차는 흔히 볼 수 있는 관목입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:SydneyBlueGum_Temperate"  >Sydney Blue Gum</LOC_STRING>
-      <LOC_STRING _locID="entityname:SydneyBlueGum_Temperate_stt"  >Sydney blue gum</LOC_STRING>
-      <LOC_STRING _locID="entityname:SydneyBlueGum_Temperate_lower"  >the Sydney blue gum</LOC_STRING>
+      <LOC_STRING _locID="entityname:SydneyBlueGum_Temperate"  >시드니블루검나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:SydneyBlueGum_Temperate_stt"  >시드니블루검나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:SydneyBlueGum_Temperate_lower"  >시드니블루검나무</LOC_STRING>
       <LOC_STRING _locID="entityname:SydneyBlueGum_Temperate_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Sydney Blue Gum</b>
+            <b>시드니블루검나무</b>
          </color>
          <br/>
-         Click to select and then place Sydney blue gum, a species of eucalyptus tree.
+         시드니블루검나무를 선택하고 적당한 위치에 심으세요. 시드니블루검나무는 유칼립투스나무의 일종입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PerepatTree_Wetlands"  >Perepat Tree</LOC_STRING>
-      <LOC_STRING _locID="entityname:PerepatTree_Wetlands_stt"  >Perepat tree</LOC_STRING>
-      <LOC_STRING _locID="entityname:PerepatTree_Wetlands_lower"  >the perepat tree</LOC_STRING>
+      <LOC_STRING _locID="entityname:PerepatTree_Wetlands"  >페레팻나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:PerepatTree_Wetlands_stt"  >페레팻나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:PerepatTree_Wetlands_lower"  >페레팻나무</LOC_STRING>
       <LOC_STRING _locID="entityname:PerepatTree_Wetlands_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Perepat Tree</b>
+            <b>페레팻나무</b>
          </color>
          <br/>
-         Click to select and then place a Perepat tree, a type of mangrove.
+         페레팻나무를 선택하고 적당한 위치에 심으세요. 페레팻나무는 맹그로브나무의 일종입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:ElevatedDish_Eucalyptus"  >Elevated Food Dish with Eucalyptus</LOC_STRING>
-      <LOC_STRING _locID="entityname:ElevatedDish_Eucalyptus_stt"  >Elevated food dish with eucalyptus</LOC_STRING>
-      <LOC_STRING _locID="entityname:ElevatedDish_Eucalyptus_lower"  >the elevated food dish with eucalyptus</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElevatedDish_Eucalyptus"  >나무 계단에 놓인 유칼립투스</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElevatedDish_Eucalyptus_stt"  >나무 계단에 놓인 유칼립투스</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElevatedDish_Eucalyptus_lower"  >나무 계단에 놓인 유칼립투스</LOC_STRING>
       <LOC_STRING _locID="entityname:ElevatedDish_Eucalyptus_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Elevated Food Dish with Eucalyptus</b>
+            <b>나무 계단에 놓인 유칼립투스</b>
          </color>
          <br/>
-         Click to select and then place the elevated food dish containing eucalyptus leaves, the koala's favorite food.
+         나무 계단에 놓인 유칼립투스를 선택하고 적당한 위치에 놓으세요. 코알라가 좋아하는 먹이입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:ElevatedDish_Berries"  >Elevated Food Dish with Berries</LOC_STRING>
-      <LOC_STRING _locID="entityname:ElevatedDish_Berries_stt"  >Elevated food dish with berries</LOC_STRING>
-      <LOC_STRING _locID="entityname:ElevatedDish_Berries_lower"  >the elevated food dish with berries</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElevatedDish_Berries"  >나무 계단에 놓인 산딸기</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElevatedDish_Berries_stt"  >나무 계단에 놓인 산딸기</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElevatedDish_Berries_lower"  >나무 계단에 놓인 산딸기</LOC_STRING>
       <LOC_STRING _locID="entityname:ElevatedDish_Berries_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Elevated Food Dish with Berries</b>
+            <b>나무 계단에 놓인 산딸기</b>
          </color>
          <br/>
-         Click to select and then place the elevated food dish with berries, which enables tall animals to reach their food more easily.
+         나무 계단에 놓인 산딸기를 선택하고 적당한 위치에 놓으세요. 나무 계단은 키 큰 동물들을 위한 시설입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:HollowLog_Berries"  >Hollow Log with Berries</LOC_STRING>
-      <LOC_STRING _locID="entityname:HollowLog_Berries_stt"  >Hollow log with berries</LOC_STRING>
-      <LOC_STRING _locID="entityname:HollowLog_Berries_lower"  >the hollow log with berries</LOC_STRING>
+      <LOC_STRING _locID="entityname:HollowLog_Berries"  >산딸기를 넣은 통나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:HollowLog_Berries_stt"  >산딸기를 넣은 통나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:HollowLog_Berries_lower"  >산딸기를 넣은 통나무</LOC_STRING>
       <LOC_STRING _locID="entityname:HollowLog_Berries_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Hollow Log with Berries</b>
+            <b>산딸기를 넣은 통나무</b>
          </color>
          <br/>
-         Click to select and then place the hollow log with berries. Many animals instinctively forage for food in hollow logs.
+         산딸기를 넣은 통나무를 선택하고 적당한 위치에 놓으세요. 동물들은 본능적으로 통나무에 든 먹이를 꺼내 먹습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:FoodDish_Eucalyptus"  >Food Dish with Eucalyptus</LOC_STRING>
-      <LOC_STRING _locID="entityname:FoodDish_Eucalyptus_stt"  >Food dish with eucalyptus</LOC_STRING>
-      <LOC_STRING _locID="entityname:FoodDish_Eucalyptus_lower"  >the food dish with eucalyptus</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoodDish_Eucalyptus"  >그릇에 담긴 유칼립투스</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoodDish_Eucalyptus_stt"  >그릇에 담긴 유칼립투스</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoodDish_Eucalyptus_lower"  >그릇에 담긴 유칼립투스</LOC_STRING>
       <LOC_STRING _locID="entityname:FoodDish_Eucalyptus_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Food Dish with Eucalyptus</b>
+            <b>그릇에 담긴 유칼립투스</b>
          </color>
          <br/>
-         Click to select and then place the food dish with eucalyptus leaves. Since they're small, food dishes needed to be refilled often.
+         그릇에 담긴 유칼립투스를 선택하고 적당한 위치에 놓으세요. 그릇은 크기가 작기 때문에 자주 먹이를 채워야 합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:FoodDish_Berries"  >Food Dish with Berries</LOC_STRING>
-      <LOC_STRING _locID="entityname:FoodDish_Berries_stt"  >Food dish with berries</LOC_STRING>
-      <LOC_STRING _locID="entityname:FoodDish_Berries_lower"  >the food dish with berries</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoodDish_Berries"  >그릇에 담긴 산딸기</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoodDish_Berries_stt"  >그릇에 담긴 산딸기</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoodDish_Berries_lower"  >그릇에 담긴 산딸기</LOC_STRING>
       <LOC_STRING _locID="entityname:FoodDish_Berries_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Food Dish with Berries</b>
+            <b>그릇에 담긴 산딸기</b>
          </color>
          <br/>
-         Click to select and then place the food dish with berries. Since they're small, food dishes needed to be refilled often.
+         그릇에 담긴 산딸기를 선택하고 적당한 위치에 놓으세요. 그릇은 크기가 작기 때문에 자주 먹이를 채워야 합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Terrain_Eucalyptus"  >Eucalyptus</LOC_STRING>
-      <LOC_STRING _locID="entityname:Terrain_Eucalyptus_stt"  >Eucalyptus</LOC_STRING>
-      <LOC_STRING _locID="entityname:Terrain_Eucalyptus_lower"  >the eucalyptus</LOC_STRING>
+      <LOC_STRING _locID="entityname:Terrain_Eucalyptus"  >유칼립투스 잎</LOC_STRING>
+      <LOC_STRING _locID="entityname:Terrain_Eucalyptus_stt"  >유칼립투스 잎</LOC_STRING>
+      <LOC_STRING _locID="entityname:Terrain_Eucalyptus_lower"  >유칼립투스 잎</LOC_STRING>
       <LOC_STRING _locID="entityname:Terrain_Eucalyptus_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Eucalyptus</b>
+            <b>유칼립투스 잎</b>
          </color>
          <br/>
-         Click to select and then place eucalyptus leaves, the koala's favorite food.
+         유칼립투스 잎을 선택하고 적당한 위치에 놓으세요. 코알라가 좋아하는 먹이입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Terrain_Berries"  >Berries</LOC_STRING>
-      <LOC_STRING _locID="entityname:Terrain_Berries_stt"  >Berries</LOC_STRING>
-      <LOC_STRING _locID="entityname:Terrain_Berries_lower"  >the berries</LOC_STRING>
+      <LOC_STRING _locID="entityname:Terrain_Berries"  >산딸기</LOC_STRING>
+      <LOC_STRING _locID="entityname:Terrain_Berries_stt"  >산딸기</LOC_STRING>
+      <LOC_STRING _locID="entityname:Terrain_Berries_lower"  >산딸기</LOC_STRING>
       <LOC_STRING _locID="entityname:Terrain_Berries_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Berries</b>
+            <b>산딸기</b>
          </color>
          <br/>
-         Click to select and then place berries, a tasty fruit treat for woodland creatures.
+         산딸기를 선택하고 적당한 위치에 놓으세요. 삼림 지대 동물들이 좋아하는 먹이입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:SubstratePile_Berries"  >Substrate Pile with Berries</LOC_STRING>
-      <LOC_STRING _locID="entityname:SubstratePile_Berries_stt"  >Substrate pile with berries</LOC_STRING>
-      <LOC_STRING _locID="entityname:SubstratePile_Berries_lower"  >the substrate pile with berries</LOC_STRING>
+      <LOC_STRING _locID="entityname:SubstratePile_Berries"  >산딸기 사료</LOC_STRING>
+      <LOC_STRING _locID="entityname:SubstratePile_Berries_stt"  >산딸기 사료</LOC_STRING>
+      <LOC_STRING _locID="entityname:SubstratePile_Berries_lower"  >산딸기 사료</LOC_STRING>
       <LOC_STRING _locID="entityname:SubstratePile_Berries_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Substrate Pile with Berries</b>
+            <b>산딸기 사료</b>
          </color>
          <br/>
-         Click to select and then place substrate (a pile of earth and other organic materials) mixed with berries.
+         산딸기 사료를 선택하고 적당한 위치에 놓으세요. 산딸기 사료는 유기물을 섞은 사료에 산딸기를 넣은 것입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:ElephantLog"  >Elephant Enrichment Log</LOC_STRING>
-      <LOC_STRING _locID="entityname:ElephantLog_stt"  >Elephant enrichment log</LOC_STRING>
-      <LOC_STRING _locID="entityname:ElephantLog_lower"  >the elephant enrichment log</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElephantLog"  >코끼리 통나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElephantLog_stt"  >코끼리 통나무</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElephantLog_lower"  >코끼리 통나무</LOC_STRING>
       <LOC_STRING _locID="entityname:ElephantLog_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Elephant Enrichment Log</b>
+            <b>코끼리 통나무</b>
          </color>
          <br/>
-         Click to select and then place an elephant enrichment log, which elephants love to lift.
+         코끼리 통나무를 선택하고 적당한 위치에 놓으세요. 코끼리 통나무는 코끼리가 잘 가지고 놉니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:SaltLick"  >Salt Lick</LOC_STRING>
-      <LOC_STRING _locID="entityname:SaltLick_stt"  >Salt lick</LOC_STRING>
-      <LOC_STRING _locID="entityname:SaltLick_lower"  >the salt lick</LOC_STRING>
+      <LOC_STRING _locID="entityname:SaltLick"  >소금 덩어리</LOC_STRING>
+      <LOC_STRING _locID="entityname:SaltLick_stt"  >소금 덩어리</LOC_STRING>
+      <LOC_STRING _locID="entityname:SaltLick_lower"  >소금 덩어리</LOC_STRING>
       <LOC_STRING _locID="entityname:SaltLick_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Salt Lick</b>
+            <b>소금 덩어리</b>
          </color>
          <br/>
-         Click to select and then place a salt lick, which all ungulates enjoy.
+         소금 덩어리를 선택하고 적당한 위치에 놓으세요. 말 등의 유제류가 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:FeederBall"  >Feeder Ball</LOC_STRING>
-      <LOC_STRING _locID="entityname:FeederBall_stt"  >Feeder ball</LOC_STRING>
-      <LOC_STRING _locID="entityname:FeederBall_lower"  >the feeder ball</LOC_STRING>
+      <LOC_STRING _locID="entityname:FeederBall"  >사육용 공</LOC_STRING>
+      <LOC_STRING _locID="entityname:FeederBall_stt"  >사육용 공</LOC_STRING>
+      <LOC_STRING _locID="entityname:FeederBall_lower"  >사육용 공</LOC_STRING>
       <LOC_STRING _locID="entityname:FeederBall_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Feeder Ball</b>
+            <b>사육용 공</b>
          </color>
          <br/>
-         Click to select and then place a feeder ball, which primates love to play with and eat from.
+         사육용 공을 선택하고 적당한 위치에 놓으세요. 침팬지 등의 영장류가 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:DurianFruit_df"  >Durian</LOC_STRING>
-      <LOC_STRING _locID="entityname:DurianFruit_df_stt"  >Durian</LOC_STRING>
-      <LOC_STRING _locID="entityname:DurianFruit_df_lower"  >the durian</LOC_STRING>
+      <LOC_STRING _locID="entityname:DurianFruit_df"  >두리안</LOC_STRING>
+      <LOC_STRING _locID="entityname:DurianFruit_df_stt"  >두리안</LOC_STRING>
+      <LOC_STRING _locID="entityname:DurianFruit_df_lower"  >두리안</LOC_STRING>
       <LOC_STRING _locID="entityname:DurianFruit_df_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Durian</b>
+            <b>두리안</b>
          </color>
          <br/>
-         Click to select and then place a durian, a spiny, pungent fruit beloved by orangutans.
+         두리안을 선택하고 적당한 위치에 놓으세요. 가시가 많고 냄새가 강한 열매로 오랑우탄이 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:TireSwing"  >Tire Swing</LOC_STRING>
-      <LOC_STRING _locID="entityname:TireSwing_stt"  >Tire swing</LOC_STRING>
-      <LOC_STRING _locID="entityname:TireSwing_lower"  >the tire swing</LOC_STRING>
+      <LOC_STRING _locID="entityname:TireSwing"  >타이어 그네</LOC_STRING>
+      <LOC_STRING _locID="entityname:TireSwing_stt"  >타이어 그네</LOC_STRING>
+      <LOC_STRING _locID="entityname:TireSwing_lower"  >타이어 그네</LOC_STRING>
       <LOC_STRING _locID="entityname:TireSwing_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Tire Swing</b>
+            <b>타이어 그네</b>
          </color>
          <br/>
-         Click to select and then place a tire swing, which primates love to play on.
+         타이어 그네를 선택하고 적당한 위치에 놓으세요. 영장류가 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:CatClimber_end"  >Cat Climber</LOC_STRING>
-      <LOC_STRING _locID="entityname:CatClimber_end_stt"  >Cat climber</LOC_STRING>
-      <LOC_STRING _locID="entityname:CatClimber_end_lower"  >the cat climber</LOC_STRING>
+      <LOC_STRING _locID="entityname:CatClimber_end"  >호랑이 바위</LOC_STRING>
+      <LOC_STRING _locID="entityname:CatClimber_end_stt"  >호랑이 바위</LOC_STRING>
+      <LOC_STRING _locID="entityname:CatClimber_end_lower"  >호랑이 바위</LOC_STRING>
       <LOC_STRING _locID="entityname:CatClimber_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Cat Climber</b>
+            <b>호랑이 바위</b>
          </color>
          <br/>
-         Click to select and then place a cat climber, which big cats rest on, climb, and scratch.
+         호랑이 바위를 선택하고 적당한 위치에 놓으세요. 큰 고양이과 동물이 올라가 쉬거나 가려운 곳을 긁는 곳입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Small"  >Boreal Small Burrow</LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Small_stt"  >Boreal small burrow</LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Small_lower"  >the boreal small burrow</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Small"  >소형 북방림 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Small_stt"  >소형 북방림 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Small_lower"  >소형 북방림 동굴</LOC_STRING>
       <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Small_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Boreal Small Burrow</b>
+            <b>소형 북방림 동굴</b>
          </color>
          <br/>
-         Click to select and then place a boreal-themed small burrow, used by animals such as the wolverine.
+         소형 북방림 동굴을 설치합니다. 북방림 동굴은 울버린 등의 안식처입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Large"  >Boreal Large Burrow</LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Large_stt"  >Boreal large burrow</LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Large_lower"  >the boreal large burrow</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Large"  >대형 북방림 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Large_stt"  >대형 북방림 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Large_lower"  >대형 북방림 동굴</LOC_STRING>
       <LOC_STRING _locID="entityname:AnimalBurrows_Boreal_Large_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Boreal Large Burrow</b>
+            <b>대형 북방림 동굴</b>
          </color>
          <br/>
-         Click to select and then place a boreal-themed large burrow, used by animals such as the gray wolf.
+         대형 북방림 동굴을 설치합니다. 북방림 동굴은 회색늑대 등의 안식처입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Small"  >Desert Small Burrow</LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Small_stt"  >Desert small burrow</LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Small_lower"  >the desert small burrow</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Small"  >소형 사막 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Small_stt"  >소형 사막 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Small_lower"  >소형 사막 동굴</LOC_STRING>
       <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Small_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Desert Small Burrow</b>
+            <b>소형 사막 동굴</b>
          </color>
          <br/>
-         Click to select and then place a desert-themed small burrow, used by animals such as the fennec fox.
+         소형 사막 동굴을 설치합니다. 사막 동굴은 페넥여우 등의 안식처입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Large"  >Desert Large Burrow</LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Large_stt"  >Desert large burrow</LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Large_lower"  >the desert large burrow</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Large"  >대형 사막 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Large_stt"  >대형 사막 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Large_lower"  >대형 사막 동굴</LOC_STRING>
       <LOC_STRING _locID="entityname:AnimalBurrows_Desert_Large_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Desert Large Burrow</b>
+            <b>대형 사막 동굴</b>
          </color>
          <br/>
-         Click to select and then place a desert-themed large burrow, used by animals such as the fennec fox.
+         대형 사막 동굴을 설치합니다. 사막 동굴은 페넥여우 등의 안식처입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Small"  >Scrub Small Burrow</LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Small_stt"  >Scrub small burrow</LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Small_lower"  >the scrub small burrow</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Small"  >소형 관목림 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Small_stt"  >소형 관목림 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Small_lower"  >소형 관목림 동굴</LOC_STRING>
       <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Small_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Scrub Small Burrow</b>
+            <b>소형 관목림 동굴</b>
          </color>
          <br/>
-         Click to select and then place a scrub-themed small burrow, used by animals such as the Komodo dragon.
+         소형 관목림 동굴을 설치합니다. 관목림 동굴은 코모도왕도마뱀 등의 안식처입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Large"  >Scrub Large Burrow</LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Large_stt"  >Scrub large burrow</LOC_STRING>
-      <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Large_lower"  >the scrub large burrow</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Large"  >대형 관목림 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Large_stt"  >대형 관목림 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Large_lower"  >대형 관목림 동굴</LOC_STRING>
       <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Large_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Scrub Large Burrow</b>
+            <b>대형 관목림 동굴</b>
          </color>
          <br/>
-         Click to select and then place a scrub-themed large burrow, used by animals such as the Komodo dragon.
+         대형 관목림 동굴을 설치합니다. 관목림 동굴은 코모도왕도마뱀 등의 안식처입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:bathroomsmall_end"  >Small Restroom</LOC_STRING>
-      <LOC_STRING _locID="entityname:bathroomsmall_end_stt"  >Small restroom</LOC_STRING>
-      <LOC_STRING _locID="entityname:bathroomsmall_end_lower"  >the small restroom</LOC_STRING>
+      <LOC_STRING _locID="entityname:bathroomsmall_end"  >소형 화장실</LOC_STRING>
+      <LOC_STRING _locID="entityname:bathroomsmall_end_stt"  >소형 화장실</LOC_STRING>
+      <LOC_STRING _locID="entityname:bathroomsmall_end_lower"  >소형 화장실</LOC_STRING>
       <LOC_STRING _locID="entityname:bathroomsmall_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Small Restroom</b>
+            <b>소형 화장실</b>
          </color>
          <br/>
-         Click to select and then place the small restroom, which can accommodate one guest at a time.
+         소형 화장실을 설치합니다. 소형 화장실은 한 번에 한 명의 관람객이 이용할 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:bathroomlarge_end"  >Family Restroom</LOC_STRING>
-      <LOC_STRING _locID="entityname:bathroomlarge_end_stt"  >Family restroom</LOC_STRING>
-      <LOC_STRING _locID="entityname:bathroomlarge_end_lower"  >the family restroom</LOC_STRING>
+      <LOC_STRING _locID="entityname:bathroomlarge_end"  >대형 화장실</LOC_STRING>
+      <LOC_STRING _locID="entityname:bathroomlarge_end_stt"  >대형 화장실</LOC_STRING>
+      <LOC_STRING _locID="entityname:bathroomlarge_end_lower"  >대형 화장실</LOC_STRING>
       <LOC_STRING _locID="entityname:bathroomlarge_end_ltt"  >
 		   <color r="255" g="248" b="178">
-		      <b>Family Restroom</b>
+		      <b>대형 화장실</b>
 		   </color>
 		   <br/>
-		   Click to select and then place the family restroom. They cost more than small restrooms, but accommodate six more guests.
+		   대형 화장실을 설치합니다. 소형 화장실보다 설치 비용이 많이 들지만 6명이 더 들어갈 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_burger_end"  >Hamburger Food Stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_burger_end_stt"  >Hamburger food stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_burger_end_lower"  >the hamburger food stand</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_burger_end"  >햄버거 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_burger_end_stt"  >햄버거 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_burger_end_lower"  >햄버거 판매대</LOC_STRING>
       <LOC_STRING _locID="entityname:foodstand_burger_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Hamburger Food Stand</b>
+            <b>햄버거 판매대</b>
          </color>
          <br/>
-         Click to select and then place the hamburger food stand. Hamburgers are reasonably priced and reasonably filling.     
+         햄버거 판매대를 설치합니다. 햄버거는 비싸지 않은 가격으로 허기를 채울 수 있는 음식입니다.     
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_hotdog_end"  >Hot Dog Food Stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_hotdog_end_stt"  >Hot dog food stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_hotdog_end_lower"  >the hot dog food stand</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_hotdog_end"  >핫도그 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_hotdog_end_stt"  >핫도그 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_hotdog_end_lower"  >핫도그 판매대</LOC_STRING>
       <LOC_STRING _locID="entityname:foodstand_hotdog_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Hot Dog Food Stand</b>
+            <b>핫도그 판매대</b>
          </color>
          <br/>
-         Click to select and then place the hot dog food stand.  Especially popular with kids, hot dogs are a classic American food.
+         핫도그 판매대를 설치합니다. 핫도그는 아이들이 특히 좋아하는 음식입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_salad_end"  >Salad Food Stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_salad_end_stt"  >Salad food stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_salad_end_lower"  >the salad food stand</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_salad_end"  >샐러드 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_salad_end_stt"  >샐러드 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_salad_end_lower"  >샐러드 판매대</LOC_STRING>
       <LOC_STRING _locID="entityname:foodstand_salad_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Salad Food Stand</b>
+            <b>샐러드 판매대</b>
          </color>
          <br/>
-         Click to select and then place the salad food stand. Kids usually don't like salads, but adults love them.
+         샐러드 판매대를 설치합니다. 아이들은 샐러드를 싫어하지만 어른들은 아주 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_soda_end"  >Soda Drink Stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_soda_end_stt"  >Soda drink stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_soda_end_lower"  >the soda drink stand</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_soda_end"  >음료수 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_soda_end_stt"  >음료수 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_soda_end_lower"  >음료수 판매대</LOC_STRING>
       <LOC_STRING _locID="entityname:foodstand_soda_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Soda Drink Stand</b>
+            <b>음료수 판매대</b>
          </color>
          <br/>
-          Click to select and then place the soda drink stand. Sodas are the most popular drink among zoo guests. 
+          음료수 판매대를 설치합니다. 관람객들은 음료수를 아주 좋아합니다. 
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_sub_end"  >Sub Food Stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_sub_end_stt"  >Sub food stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_sub_end_lower"  >the sub food stand</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_sub_end"  >샌드위치 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_sub_end_stt"  >샌드위치 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_sub_end_lower"  >샌드위치 판매대</LOC_STRING>
       <LOC_STRING _locID="entityname:foodstand_sub_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Sub Food Stand</b>
+            <b>샌드위치 판매대</b>
          </color>
          <br/>
-          Click to select and then place the sub food stand. Subs are meat-filled sandwiches that are commonly devoured for lunch.
+          샌드위치 판매대를 설치합니다. 샌드위치에는 고기가 들어 있어서 점심 식사로 손색이 없습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_sushi_end"  >Sushi Food Stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_sushi_end_stt"  >Sushi food stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_sushi_end_lower"  >the sushi food stand</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_sushi_end"  >초밥 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_sushi_end_stt"  >초밥 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_sushi_end_lower"  >초밥 판매대</LOC_STRING>
       <LOC_STRING _locID="entityname:foodstand_sushi_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Sushi Food Stand</b>
+            <b>초밥 판매대</b>
          </color>
          <br/>
-          Click to select and then place the sushi food stand. An expensive food choice, sushi is more popular with adults than kids. 
+          초밥 판매대를 설치합니다. 가격이 비싼 편인 초밥은 아이들보다 어른들이 더 좋아합니다. 
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_water_end"  >Water Drink Stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_water_end_stt"  >Water drink stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_water_end_lower"  >the water drink stand</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_water_end"  >생수 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_water_end_stt"  >생수 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_water_end_lower"  >생수 판매대</LOC_STRING>
       <LOC_STRING _locID="entityname:foodstand_water_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Water Drink Stand</b>
+            <b>생수 판매대</b>
          </color>
          <br/>
-          Click to select and then place the water drink stand.  Water will satisfy your guests' most basic thirst needs.
+          생수 판매대를 설치합니다. 생수는 관람객들의 갈증을 해소해 줍니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_shishkabob_end"  >Shish Kebab Food Stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_shishkabob_end_stt"  >Shish kebab food stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_shishkabob_end_lower"  >the shish kebab food stand</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_shishkabob_end"  >꼬치구이 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_shishkabob_end_stt"  >꼬치구이 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_shishkabob_end_lower"  >꼬치구이 판매대</LOC_STRING>
       <LOC_STRING _locID="entityname:foodstand_shishkabob_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Shish Kebab Food Stand</b>
+            <b>꼬치구이 판매대</b>
          </color>
          <br/>
-          Click to select and then place the shish kebab food stand, which offers protein-rich food at a reasonable price.
+          꼬치구이 판매대를 설치합니다. 꼬치구이는 단백질이 풍부하고 가격도 적당한 음식입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_coffee_end"  >Coffee Drink Stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_coffee_end_stt"  >Coffee drink stand</LOC_STRING>
-      <LOC_STRING _locID="entityname:foodstand_coffee_end_lower"  >the coffee drink stand</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_coffee_end"  >커피 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_coffee_end_stt"  >커피 판매대</LOC_STRING>
+      <LOC_STRING _locID="entityname:foodstand_coffee_end_lower"  >커피 판매대</LOC_STRING>
       <LOC_STRING _locID="entityname:foodstand_coffee_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Coffee Drink Stand</b>
+            <b>커피 판매대</b>
          </color>
          <br/>
-          Click to select and then place the coffee drink stand. Adult guests love the caffeine jolt, and some younger guests are willing to try it too.
+          커피 판매대를 설치합니다. 어른들은 커피를 즐겨 마시며 일부 아이들도 커피를 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_cheesecake_end"  >Cheesecake Cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_cheesecake_end_stt"  >Cheesecake cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_cheesecake_end_lower"  >the cheesecake cart</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_cheesecake_end"  >치즈케이크 가판대</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_cheesecake_end_stt"  >치즈케이크 가판대</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_cheesecake_end_lower"  >치즈케이크 가판대</LOC_STRING>
       <LOC_STRING _locID="entityname:snackcart_cheesecake_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Cheesecake Cart</b>
+            <b>치즈케이크 가판대</b>
          </color>
          <br/>
-         Click to select and then place the cheesecake cart. Adult guests love cheesecake for dessert.
+         치즈케이크 가판대를 설치합니다. 어른들은 디저트로 치즈케이크를 즐깁니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_popcorn_end"  >Popcorn Cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_popcorn_end_stt"  >Popcorn cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_popcorn_end_lower"  >the popcorn cart</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_popcorn_end"  >팝콘 가판대</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_popcorn_end_stt"  >팝콘 가판대</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_popcorn_end_lower"  >팝콘 가판대</LOC_STRING>
       <LOC_STRING _locID="entityname:snackcart_popcorn_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Popcorn Cart</b>
+            <b>팝콘 가판대</b>
          </color>
          <br/>
-          Click to select and then place the popcorn cart. Popcorn is a filling snack that may make your guests thirsty.
+          팝콘 가판대를 설치합니다. 팝콘을 먹은 관람객들은 갈증을 느끼게 됩니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_pretzel_end"  >Pretzel Cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_pretzel_end_stt"  >Pretzel cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_pretzel_end_lower"  >the pretzel cart</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_pretzel_end"  >프레첼 가판대</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_pretzel_end_stt"  >프레첼 가판대</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_pretzel_end_lower"  >프레첼 가판대</LOC_STRING>
       <LOC_STRING _locID="entityname:snackcart_pretzel_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Pretzel Cart</b>
+            <b>프레첼 가판대</b>
          </color>
          <br/>
-          Click to select and then place the pretzel cart. Pretzels may make guests thirsty.   
+          프레첼 가판대를 설치합니다. 프레첼을 먹고 나면 갈증을 느끼게 됩니다.   
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_cottoncandy_end"  >Cotton Candy Cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_cottoncandy_end_stt"  >Cotton candy cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_cottoncandy_end_lower"  >the cotton candy cart</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_cottoncandy_end"  >솜사탕 가판대</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_cottoncandy_end_stt"  >솜사탕 가판대</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_cottoncandy_end_lower"  >솜사탕 가판대</LOC_STRING>
       <LOC_STRING _locID="entityname:snackcart_cottoncandy_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Cotton Candy Cart</b>
+            <b>솜사탕 가판대</b>
          </color>
          <br/>
-          Click to select and then place the cotton candy cart. Cotton candy is a classic kids' treat.
+          솜사탕 가판대를 설치합니다. 솜사탕은 아이들이 좋아하는 간식입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_fruitcup_end"  >Fruit Cup Cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_fruitcup_end_stt"  >Fruit cup cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_fruitcup_end_lower"  >the fruit cup cart</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_fruitcup_end"  >생과일 가판대</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_fruitcup_end_stt"  >생과일 가판대</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_fruitcup_end_lower"  >생과일 가판대</LOC_STRING>
       <LOC_STRING _locID="entityname:snackcart_fruitcup_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Fruit Cup Cart</b>
+            <b>생과일 가판대</b>
          </color>
          <br/>
-          Click to select and then place the fruit cup cart. Many guests enjoy fruit as a healthy snack alternative.
+          생과일 가판대를 설치합니다. 몸에 좋은 음식을 원하는 관람객들은 생과일을 즐겨 먹습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_icecream_end"  >Ice Cream Cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_icecream_end_stt"  >Ice cream cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:snackcart_icecream_end_lower"  >the ice cream cart</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_icecream_end"  >아이스크림 가판대</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_icecream_end_stt"  >아이스크림 가판대</LOC_STRING>
+      <LOC_STRING _locID="entityname:snackcart_icecream_end_lower"  >아이스크림 가판대</LOC_STRING>
       <LOC_STRING _locID="entityname:snackcart_icecream_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Ice Cream Cart</b>
+            <b>아이스크림 가판대</b>
          </color>
          <br/>
-          Click to select and then place the ice cream cart, a favorite with young zoo guests.
+          아이스크림 가판대를 설치합니다. 아이들은 아이스크림을 아주 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:DiscoveryKiosk_df"  >Discovery Kiosk</LOC_STRING>
-      <LOC_STRING _locID="entityname:DiscoveryKiosk_stt"  >Discovery kiosk</LOC_STRING>
-      <LOC_STRING _locID="entityname:DiscoveryKiosk_lower"  >the discovery kiosk</LOC_STRING>
+      <LOC_STRING _locID="entityname:DiscoveryKiosk_df"  >영상 자료 데스크</LOC_STRING>
+      <LOC_STRING _locID="entityname:DiscoveryKiosk_stt"  >영상 자료 데스크</LOC_STRING>
+      <LOC_STRING _locID="entityname:DiscoveryKiosk_lower"  >영상 자료 데스크</LOC_STRING>
       <LOC_STRING _locID="entityname:DiscoveryKiosk_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Discovery Kiosk</b>
+            <b>영상 자료 데스크</b>
          </color>
          <br/>
-          Click to select and then place a discovery kiosk, which increases educational donations.
+          영상 자료 데스크를 설치합니다. 영상 자료 데스크를 설치하면 교육 관련 기부금이 늘어납니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:TropicalBounceHouse"  >Tropical Bounce House</LOC_STRING>
-      <LOC_STRING _locID="entityname:TropicalBounceHouse_stt"  >Tropical bounce house</LOC_STRING>
-      <LOC_STRING _locID="entityname:TropicalBounceHouse_lower"  >the tropical bounce house</LOC_STRING>
+      <LOC_STRING _locID="entityname:TropicalBounceHouse"  >덤블링 하우스</LOC_STRING>
+      <LOC_STRING _locID="entityname:TropicalBounceHouse_stt"  >덤블링 하우스</LOC_STRING>
+      <LOC_STRING _locID="entityname:TropicalBounceHouse_lower"  >덤블링 하우스</LOC_STRING>
       <LOC_STRING _locID="entityname:TropicalBounceHouse_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Tropical Bounce House</b>
+            <b>덤블링 하우스</b>
          </color>
          <br/>
-          Click to select and then place a tropical bounce house, which children love to play in.
+          덤블링 하우스를 설치합니다. 아이들이 좋아하는 놀이 기구입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:ConservationBreedingCenter_end"  >Conservation Breeding Center</LOC_STRING>
-      <LOC_STRING _locID="entityname:ConservationBreedingCenter_end_stt"  >Conservation breeding center</LOC_STRING>
-      <LOC_STRING _locID="entityname:ConservationBreedingCenter_end_lower"  >the conservation breeding center</LOC_STRING>
+      <LOC_STRING _locID="entityname:ConservationBreedingCenter_end"  >동물 번식 센터</LOC_STRING>
+      <LOC_STRING _locID="entityname:ConservationBreedingCenter_end_stt"  >동물 번식 센터</LOC_STRING>
+      <LOC_STRING _locID="entityname:ConservationBreedingCenter_end_lower"  >동물 번식 센터</LOC_STRING>
       <LOC_STRING _locID="entityname:ConservationBreedingCenter_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Conservation Breeding Center</b>
+            <b>동물 번식 센터</b>
          </color>
          <br/>
-          Click to select and then place a conservation breeding center, which helps you breed endangered species.
+          동물 번식 센터를 설치합니다. 멸종 위기 동물을 번식시키는 시설입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:FacePaintingKiosk_end"  >Face Painting Kiosk</LOC_STRING>
-      <LOC_STRING _locID="entityname:FacePaintingKiosk_end_stt"  >Face painting kiosk</LOC_STRING>
-      <LOC_STRING _locID="entityname:FacePaintingKiosk_end_lower"  >the face painting kiosk</LOC_STRING>
+      <LOC_STRING _locID="entityname:FacePaintingKiosk_end"  >페이스 페인팅 코너</LOC_STRING>
+      <LOC_STRING _locID="entityname:FacePaintingKiosk_end_stt"  >페이스 페인팅 코너</LOC_STRING>
+      <LOC_STRING _locID="entityname:FacePaintingKiosk_end_lower"  >페이스 페인팅 코너</LOC_STRING>
       <LOC_STRING _locID="entityname:FacePaintingKiosk_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Face Painting Kiosk</b>
+            <b>페이스 페인팅 코너</b>
          </color>
          <br/>
-          Click to select and then place a face painting kiosk, where children can get their faces painted.
+          페이스 페인팅 코너를 설치합니다. 아이들은 얼굴에 그림을 그려 주면 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:HeadphoneKiosk_end"  >Headset Kiosk</LOC_STRING>
-      <LOC_STRING _locID="entityname:HeadphoneKiosk_end_stt"  >Headset kiosk</LOC_STRING>
-      <LOC_STRING _locID="entityname:HeadphoneKiosk_end_lower"  >the headset kiosk</LOC_STRING>
+      <LOC_STRING _locID="entityname:HeadphoneKiosk_end"  >음성 정보 안내 데스크</LOC_STRING>
+      <LOC_STRING _locID="entityname:HeadphoneKiosk_end_stt"  >음성 정보 안내 데스크</LOC_STRING>
+      <LOC_STRING _locID="entityname:HeadphoneKiosk_end_lower"  >음성 정보 안내 데스크</LOC_STRING>
       <LOC_STRING _locID="entityname:HeadphoneKiosk_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Headset Kiosk</b>
+            <b>음성 정보 안내 데스크</b>
          </color>
          <br/>
-          Click to select and then place a headset kiosk, which provides wireless headsets to your guests.
+          음성 정보 안내 데스크를 설치합니다. 무선 헤드폰을 이용해 정보를 얻는 곳입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PhotoExhibitStand_df"  >Photo Kiosk</LOC_STRING>
-      <LOC_STRING _locID="entityname:PhotoExhibitStand_df_stt"  >Photo kiosk</LOC_STRING>
-      <LOC_STRING _locID="entityname:PhotoExhibitStand_df_lower"  >the photo kiosk</LOC_STRING>
+      <LOC_STRING _locID="entityname:PhotoExhibitStand_df"  >사진 게시판</LOC_STRING>
+      <LOC_STRING _locID="entityname:PhotoExhibitStand_df_stt"  >사진 게시판</LOC_STRING>
+      <LOC_STRING _locID="entityname:PhotoExhibitStand_df_lower"  >사진 게시판</LOC_STRING>
       <LOC_STRING _locID="entityname:PhotoExhibitStand_df_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Photo Kiosk</b>
+            <b>사진 게시판</b>
          </color>
          <br/>
-          Click to select and then place a photo kiosk, where guests can admire your zoo photos.
+          사진 게시판을 설치합니다. 여러분이 동물원에서 찍은 사진을 관람객이 감상하는 곳입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_BearSpectacled"  >Spectacled Bear Statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_BearSpectacled_stt"  >Spectacled bear statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_BearSpectacled_lower"  >the spectacled bear statue</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_BearSpectacled"  >안경곰 동상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_BearSpectacled_stt"  >안경곰 동상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_BearSpectacled_lower"  >안경곰 동상</LOC_STRING>
       <LOC_STRING _locID="entityname:Statue_BearSpectacled_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Spectacled Bear Statue</b>
+            <b>안경곰 동상</b>
          </color>
          <br/>
-         Click to select and then place a spectacled bear statue, a magnificent sculpture of the South American animal.
+         안경곰 동상을 설치합니다. 남아메리카에서 서식하는 멋진 안경곰 동상입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:trashcan_end"  >Endangered Species Trash Can</LOC_STRING>
-      <LOC_STRING _locID="entityname:trashcan_end_stt"  >Endangered species trash can</LOC_STRING>
-      <LOC_STRING _locID="entityname:trashcan_end_lower"  >the endangered species trash can</LOC_STRING>
+      <LOC_STRING _locID="entityname:trashcan_end"  >멸종 위기 동물 쓰레기통</LOC_STRING>
+      <LOC_STRING _locID="entityname:trashcan_end_stt"  >멸종 위기 동물 쓰레기통</LOC_STRING>
+      <LOC_STRING _locID="entityname:trashcan_end_lower"  >멸종 위기 동물 쓰레기통</LOC_STRING>
       <LOC_STRING _locID="entityname:trashcan_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Endangered Species Trash Can</b>
+            <b>멸종 위기 동물 쓰레기통</b>
          </color>
          <br/>
-         Click to select and then place a trash can with an endangered species theme. Trash cans should be placed all over your zoo so that guests can dispose of their garbage.
+         멸종 위기 동물 쓰레기통을 설치합니다. 관람객들이 쓰레기를 쉽게 버릴 수 있도록 동물원 곳곳에 쓰레기통을 설치하는 것이 좋습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PathArch_end"  >Endangered Species Arch</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathArch_end_stt"  >Endangered species arch</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathArch_end_lower"  >the endangered species arch</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathArch_end"  >멸종 위기 동물 아치</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathArch_end_stt"  >멸종 위기 동물 아치</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathArch_end_lower"  >멸종 위기 동물 아치</LOC_STRING>
       <LOC_STRING _locID="entityname:PathArch_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Endangered Species Arch</b>
+            <b>멸종 위기 동물 아치</b>
          </color>
          <br/>
-         Click to select and then place an arch with an endangered species theme. Arches are an attractive addition to paths or entrances to themed areas in your zoo.
+         멸종 위기 동물 아치를 설치합니다. 아치는 길이나 입구, 테마가 있는 공간을 멋지게 꾸며줍니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:bench_end"  >Endangered Species Bench</LOC_STRING>
-      <LOC_STRING _locID="entityname:bench_end_stt"  >Endangered species bench</LOC_STRING>
-      <LOC_STRING _locID="entityname:bench_end_lower"  >the endangered species bench</LOC_STRING>
+      <LOC_STRING _locID="entityname:bench_end"  >멸종 위기 동물 벤치</LOC_STRING>
+      <LOC_STRING _locID="entityname:bench_end_stt"  >멸종 위기 동물 벤치</LOC_STRING>
+      <LOC_STRING _locID="entityname:bench_end_lower"  >멸종 위기 동물 벤치</LOC_STRING>
       <LOC_STRING _locID="entityname:bench_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Endangered Species Bench</b>
+            <b>멸종 위기 동물 벤치</b>
          </color>
          <br/>
-         Click to select and then place a bench with an endangered species theme. Guests enjoy visiting themed areas in your zoo.
+         멸종 위기 동물 벤치를 설치합니다. 관람객은 동물원에서 테마가 있는 공간을 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:lamp_end"  >Endangered Species Lamp</LOC_STRING>
-      <LOC_STRING _locID="entityname:lamp_end_stt"  >Endangered species lamp</LOC_STRING>
-      <LOC_STRING _locID="entityname:lamp_end_lower"  >the endangered species lamp</LOC_STRING>
+      <LOC_STRING _locID="entityname:lamp_end"  >멸종 위기 동물 가로등</LOC_STRING>
+      <LOC_STRING _locID="entityname:lamp_end_stt"  >멸종 위기 동물 가로등</LOC_STRING>
+      <LOC_STRING _locID="entityname:lamp_end_lower"  >멸종 위기 동물 가로등</LOC_STRING>
       <LOC_STRING _locID="entityname:lamp_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Endangered Species Lamp</b>
+            <b>멸종 위기 동물 가로등</b>
          </color>
          <br/>
-         Click to select and then place a lamp post with an endangered species theme. Guests enjoy visiting themed areas in your zoo.
+         멸종 위기 동물 가로등을 설치합니다. 관람객은 동물원에서 테마가 있는 공간을 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:DonationBox_end"  >Endangered Donation Box</LOC_STRING>
-      <LOC_STRING _locID="entityname:DonationBox_end_stt"  >Endangered donation box</LOC_STRING>
-      <LOC_STRING _locID="entityname:DonationBox_end_lower"  >the endangered donation box</LOC_STRING>
+      <LOC_STRING _locID="entityname:DonationBox_end"  >멸종 위기 동물 기부함</LOC_STRING>
+      <LOC_STRING _locID="entityname:DonationBox_end_stt"  >멸종 위기 동물 기부함</LOC_STRING>
+      <LOC_STRING _locID="entityname:DonationBox_end_lower"  >멸종 위기 동물 기부함</LOC_STRING>
       <LOC_STRING _locID="entityname:DonationBox_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Endangered Donation Box</b>
+            <b>멸종 위기 동물 기부함</b>
          </color>
          <br/>
-         Click to select and then place a donation box with an endangered species theme. Guests won't donate money if they can't find a donation box, so place them all over your zoo.
+         멸종 위기 동물 기부함을 설치합니다. 주변에 기부함이 없으면 관람객들의 기부를 받을 수가 없습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:umbrellatable_end"  >Endangered Umbrella Table</LOC_STRING>
-      <LOC_STRING _locID="entityname:umbrellatable_end_stt"  >Endangered umbrella table</LOC_STRING>
-      <LOC_STRING _locID="entityname:umbrellatable_end_lower"  >the endangered umbrella table</LOC_STRING>
+      <LOC_STRING _locID="entityname:umbrellatable_end"  >멸종 위기 동물 파라솔</LOC_STRING>
+      <LOC_STRING _locID="entityname:umbrellatable_end_stt"  >멸종 위기 동물 파라솔</LOC_STRING>
+      <LOC_STRING _locID="entityname:umbrellatable_end_lower"  >멸종 위기 동물 파라솔</LOC_STRING>
       <LOC_STRING _locID="entityname:umbrellatable_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Endangered Umbrella Table</b>
+            <b>멸종 위기 동물 파라솔</b>
          </color>
          <br/>
-         Click to select and then place an umbrella table with an endangered species theme. Umbrella tables provide guests with a shaded place to rest and eat.
+         멸종 위기 동물 파라솔을 설치합니다. 관람객들이 파라솔 그늘 밑에서 편안하게 식사를 할 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Fountain_end"  >Endangered Species Fountain</LOC_STRING>
-      <LOC_STRING _locID="entityname:Fountain_end_stt"  >Endangered species fountain</LOC_STRING>
-      <LOC_STRING _locID="entityname:Fountain_end_lower"  >the endangered species fountain</LOC_STRING>
+      <LOC_STRING _locID="entityname:Fountain_end"  >멸종 위기 동물 분수</LOC_STRING>
+      <LOC_STRING _locID="entityname:Fountain_end_stt"  >멸종 위기 동물 분수</LOC_STRING>
+      <LOC_STRING _locID="entityname:Fountain_end_lower"  >멸종 위기 동물 분수</LOC_STRING>
       <LOC_STRING _locID="entityname:Fountain_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Endangered Species Fountain</b>
+            <b>멸종 위기 동물 분수</b>
          </color>
          <br/>
-         Click to select and then place a fountain with an endangered species theme. Guests appreciate the beauty of a well-placed fountain.
+         멸종 위기 동물 분수를 설치합니다. 주위 경관과 어울리는 분수대는 동물원을 한층 아름답게 만들어 줍니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:ViewingArea_end"  >Endangered Viewing Canopy</LOC_STRING>
-      <LOC_STRING _locID="entityname:ViewingArea_end_stt"  >Endangered viewing canopy</LOC_STRING>
-      <LOC_STRING _locID="entityname:ViewingArea_end_lower"  >the endangered viewing canopy</LOC_STRING>
+      <LOC_STRING _locID="entityname:ViewingArea_end"  >멸종 위기 동물 그늘 지붕</LOC_STRING>
+      <LOC_STRING _locID="entityname:ViewingArea_end_stt"  >멸종 위기 동물 그늘 지붕</LOC_STRING>
+      <LOC_STRING _locID="entityname:ViewingArea_end_lower"  >멸종 위기 동물 그늘 지붕</LOC_STRING>
       <LOC_STRING _locID="entityname:ViewingArea_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Endangered Viewing Canopy</b>
+            <b>멸종 위기 동물 그늘 지붕</b>
          </color>
          <br/>
-         Click to select and then place a viewing canopy with an endangered species theme. Viewing canopies allow guests to view animals in shaded comfort.
+         멸종 위기 동물 그늘 지붕을 설치합니다. 관람객들은 그늘 지붕 밑에서 편안하게 동물을 구경할 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:MusicalRock_end"  >Endangered Music Rock</LOC_STRING>
-      <LOC_STRING _locID="entityname:MusicalRock_end_stt"  >Endangered music rock</LOC_STRING>
-      <LOC_STRING _locID="entityname:MusicalRock_end_lower"  >the endangered music rock</LOC_STRING>
+      <LOC_STRING _locID="entityname:MusicalRock_end"  >멸종 위기 동물 소리 바위</LOC_STRING>
+      <LOC_STRING _locID="entityname:MusicalRock_end_stt"  >멸종 위기 동물 소리 바위</LOC_STRING>
+      <LOC_STRING _locID="entityname:MusicalRock_end_lower"  >멸종 위기 동물 소리 바위</LOC_STRING>
       <LOC_STRING _locID="entityname:MusicalRock_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Endangered Music Rock</b>
+            <b>멸종 위기 동물 소리 바위</b>
          </color>
          <br/>
-         Click to select and then place a music rock with an endangered species theme, which plays music from speakers hidden inside.
+         멸종 위기 동물 소리 바위를 설치합니다. 소리 바위는 스피커가 들어 있어서 음악이 나오는 바위입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:RockPool"  >Rock Pool</LOC_STRING>
-      <LOC_STRING _locID="entityname:RockPool_stt"  >Rock pool</LOC_STRING>
-      <LOC_STRING _locID="entityname:RockPool_lower"  >the rock pool</LOC_STRING>
+      <LOC_STRING _locID="entityname:RockPool"  >바위 연못</LOC_STRING>
+      <LOC_STRING _locID="entityname:RockPool_stt"  >바위 연못</LOC_STRING>
+      <LOC_STRING _locID="entityname:RockPool_lower"  >바위 연못</LOC_STRING>
       <LOC_STRING _locID="entityname:RockPool_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Rock Pool</b>
+            <b>바위 연못</b>
          </color>
          <br/>
-         Click to select and then place a rock pool, which your guests enjoy seeing while on a tour.
+         바위 연못을 설치합니다. 투어를 즐기는 관람객이 좋아하는 시설입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Geyser"  >Geyser</LOC_STRING>
-      <LOC_STRING _locID="entityname:Geyser_stt"  >Geyser</LOC_STRING>
-      <LOC_STRING _locID="entityname:Geyser_lower"  >the geyser</LOC_STRING>
+      <LOC_STRING _locID="entityname:Geyser"  >간헐 온천</LOC_STRING>
+      <LOC_STRING _locID="entityname:Geyser_stt"  >간헐 온천</LOC_STRING>
+      <LOC_STRING _locID="entityname:Geyser_lower"  >간헐 온천</LOC_STRING>
       <LOC_STRING _locID="entityname:Geyser_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Geyser</b>
+            <b>간헐 온천</b>
          </color>
          <br/>
-         Click to select and then place a geyser, which your guest enjoy seeing while on a tour.
+         간헐 온천을 설치합니다. 투어를 즐기는 관람객이 좋아하는 시설입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Balloon_Bouquet"  >Balloon Bouquet</LOC_STRING>
-      <LOC_STRING _locID="entityname:Balloon_Bouquet_stt"  >Balloon bouquet</LOC_STRING>
-      <LOC_STRING _locID="entityname:Balloon_Bouquet_lower"  >the balloon bouquet</LOC_STRING>
+      <LOC_STRING _locID="entityname:Balloon_Bouquet"  >풍선 다발</LOC_STRING>
+      <LOC_STRING _locID="entityname:Balloon_Bouquet_stt"  >풍선 다발</LOC_STRING>
+      <LOC_STRING _locID="entityname:Balloon_Bouquet_lower"  >풍선 다발</LOC_STRING>
       <LOC_STRING _locID="entityname:Balloon_Bouquet_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Balloon Bouquet</b>
+            <b>풍선 다발</b>
          </color>
          <br/>
-         Click to select and then place a balloon bouquet, a colorful reminder of your baby animal arrival.
+         풍선 다발을 설치합니다. 새끼 동물을 환영하는 화려한 장식물입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:BatCave"  >Bat Cave</LOC_STRING>
-      <LOC_STRING _locID="entityname:BatCave_stt"  >Bat cave</LOC_STRING>
-      <LOC_STRING _locID="entityname:BatCave_lower"  >the bat cave</LOC_STRING>
+      <LOC_STRING _locID="entityname:BatCave"  >박쥐 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:BatCave_stt"  >박쥐 동굴</LOC_STRING>
+      <LOC_STRING _locID="entityname:BatCave_lower"  >박쥐 동굴</LOC_STRING>
       <LOC_STRING _locID="entityname:BatCave_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Bat Cave</b>
+            <b>박쥐 동굴</b>
          </color>
          <br/>
-         Click to select and then place a bat cave, which your guests enjoy seeing while on a tour.
+         박쥐 동굴을 설치합니다. 투어를 즐기는 관람객이 좋아하는 시설입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Dormant_Volcano"  >Volcano</LOC_STRING>
-      <LOC_STRING _locID="entityname:Dormant_Volcano_stt"  >Volcano</LOC_STRING>
-      <LOC_STRING _locID="entityname:Dormant_Volcano_lower"  >the volcano</LOC_STRING>
+      <LOC_STRING _locID="entityname:Dormant_Volcano"  >화산</LOC_STRING>
+      <LOC_STRING _locID="entityname:Dormant_Volcano_stt"  >화산</LOC_STRING>
+      <LOC_STRING _locID="entityname:Dormant_Volcano_lower"  >화산</LOC_STRING>
       <LOC_STRING _locID="entityname:Dormant_Volcano_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Volcano</b>
+            <b>화산</b>
          </color>
          <br/>
-         Click to select and then place a volcano, which your guests enjoy seeing while on a tour.
+         화산을 설치합니다. 투어를 즐기는 관람객이 좋아하는 시설입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Fog_Machine"  >Fog Machine</LOC_STRING>
-      <LOC_STRING _locID="entityname:Fog_Machine_stt"  >Fog machine</LOC_STRING>
-      <LOC_STRING _locID="entityname:Fog_Machine_lower"  >the fog machine</LOC_STRING>
+      <LOC_STRING _locID="entityname:Fog_Machine"  >안개 분사기</LOC_STRING>
+      <LOC_STRING _locID="entityname:Fog_Machine_stt"  >안개 분사기</LOC_STRING>
+      <LOC_STRING _locID="entityname:Fog_Machine_lower"  >안개 분사기</LOC_STRING>
       <LOC_STRING _locID="entityname:Fog_Machine_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Fog Machine</b>
+            <b>안개 분사기</b>
          </color>
          <br/>
-         Click to select and then place a fog machine, which your guests enjoy while on a tour.
+         안개 분사기를 설치합니다. 투어를 즐기는 관람객이 좋아하는 시설입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Mineral_Deposit"  >Mineral Deposit</LOC_STRING>
-      <LOC_STRING _locID="entityname:Mineral_Deposit_stt"  >Mineral deposit</LOC_STRING>
-      <LOC_STRING _locID="entityname:Mineral_Deposit_lower"  >the mineral deposit</LOC_STRING>
+      <LOC_STRING _locID="entityname:Mineral_Deposit"  >자수정 바위</LOC_STRING>
+      <LOC_STRING _locID="entityname:Mineral_Deposit_stt"  >자수정 바위</LOC_STRING>
+      <LOC_STRING _locID="entityname:Mineral_Deposit_lower"  >자수정 바위</LOC_STRING>
       <LOC_STRING _locID="entityname:Mineral_Deposit_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Mineral Deposit</b>
+            <b>자수정 바위</b>
          </color>
          <br/>
-         Click to select and then place a mineral deposit, which your guests enjoy seeing while on a tour.
+         자수정 바위를 설치합니다. 투어를 즐기는 관람객이 좋아하는 시설입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Snow_Machine"  >Snow Machine</LOC_STRING>
-      <LOC_STRING _locID="entityname:Snow_Machine_stt"  >Snow machine</LOC_STRING>
-      <LOC_STRING _locID="entityname:Snow_Machine_lower"  >the snow machine</LOC_STRING>
+      <LOC_STRING _locID="entityname:Snow_Machine"  >제설기</LOC_STRING>
+      <LOC_STRING _locID="entityname:Snow_Machine_stt"  >제설기</LOC_STRING>
+      <LOC_STRING _locID="entityname:Snow_Machine_lower"  >제설기</LOC_STRING>
       <LOC_STRING _locID="entityname:Snow_Machine_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Snow Machine</b>
+            <b>제설기</b>
          </color>
          <br/>
-         Click to select and then place a snow machine, which your guests enjoy while on a tour.
+         제설기를 설치합니다. 투어를 즐기는 관람객이 좋아하는 시설입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Sky_Tower_Reward"  >Sky Tower</LOC_STRING>
-      <LOC_STRING _locID="entityname:Sky_Tower_Reward_stt"  >Sky tower</LOC_STRING>
-      <LOC_STRING _locID="entityname:Sky_Tower_Reward_lower"  >the sky tower</LOC_STRING>
+      <LOC_STRING _locID="entityname:Sky_Tower_Reward"  >전망대</LOC_STRING>
+      <LOC_STRING _locID="entityname:Sky_Tower_Reward_stt"  >전망대</LOC_STRING>
+      <LOC_STRING _locID="entityname:Sky_Tower_Reward_lower"  >전망대</LOC_STRING>
       <LOC_STRING _locID="entityname:Sky_Tower_Reward_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Sky Tower</b>
+            <b>전망대</b>
          </color>
          <br/>
-         Click to select and then place a sky tower, which provides spectacular views of your zoo.
+         전망대를 설치합니다. 동물원을 한눈에 내려다볼 수 있는 시설입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:CrystalTunnel"  >Crystal Tunnel</LOC_STRING>
-      <LOC_STRING _locID="entityname:CrystalTunnel_stt"  >Crystal tunnel</LOC_STRING>
-      <LOC_STRING _locID="entityname:CrystalTunnel_lower"  >the crystal tunnel</LOC_STRING>
+      <LOC_STRING _locID="entityname:CrystalTunnel"  >수정 터널</LOC_STRING>
+      <LOC_STRING _locID="entityname:CrystalTunnel_stt"  >수정 터널</LOC_STRING>
+      <LOC_STRING _locID="entityname:CrystalTunnel_lower"  >수정 터널</LOC_STRING>
       <LOC_STRING _locID="entityname:CrystalTunnel_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Crystal Tunnel</b>
+            <b>수정 터널</b>
          </color>
          <br/>
-         Click to select and then place a crystal tunnel, which your guests enjoy while on a tour.
+         수정 터널을 설치합니다. 투어를 즐기는 관람객이 좋아하는 시설입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Redwood_Tunnel"  >Sequoia Tunnel</LOC_STRING>
-      <LOC_STRING _locID="entityname:Redwood_Tunnel_stt"  >Sequoia tunnel</LOC_STRING>
-      <LOC_STRING _locID="entityname:Redwood_Tunnel_lower"  >the sequoia tunnel</LOC_STRING>
+      <LOC_STRING _locID="entityname:Redwood_Tunnel"  >세쿼이아 나무 터널</LOC_STRING>
+      <LOC_STRING _locID="entityname:Redwood_Tunnel_stt"  >세쿼이아 나무 터널</LOC_STRING>
+      <LOC_STRING _locID="entityname:Redwood_Tunnel_lower"  >세쿼이아 나무 터널</LOC_STRING>
       <LOC_STRING _locID="entityname:Redwood_Tunnel_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Sequoia Tunnel</b>
+            <b>세쿼이아 나무 터널</b>
          </color>
          <br/>
-         Click to select and then place a sequoia tunnel, which your guests enjoy while on a tour.
+         세쿼이아 나무 터널을 설치합니다. 투어를 즐기는 관람객이 좋아하는 시설입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Zoo_Attendance_Statue"  >Zoo Attendance Statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Zoo_Attendance_Statue_stt"  >Zoo attendance statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Zoo_Attendance_Statue_lower"  >the zoo attendance statue</LOC_STRING>
+      <LOC_STRING _locID="entityname:Zoo_Attendance_Statue"  >관람객 유치 기념 동상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Zoo_Attendance_Statue_stt"  >관람객 유치 기념 동상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Zoo_Attendance_Statue_lower"  >관람객 유치 기념 동상</LOC_STRING>
       <LOC_STRING _locID="entityname:Zoo_Attendance_Statue_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Zoo Attendance Statue</b>
+            <b>관람객 유치 기념 동상</b>
          </color>
          <br/>
-         Click to select and then place a zoo attendance statue, awarded in recognition of your zoo's outstanding popularity.
+         관람객 유치 기념 동상을 설치합니다. 동물원 인기가 매우 높을 때 포상으로 받는 동상입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_AnimalBabies"  >Animal Babies Statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_AnimalBabies_stt"  >Animal babies statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_AnimalBabies_lower"  >the animal babies statue</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_AnimalBabies"  >새끼 동물 동상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_AnimalBabies_stt"  >새끼 동물 동상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_AnimalBabies_lower"  >새끼 동물 동상</LOC_STRING>
       <LOC_STRING _locID="entityname:Statue_AnimalBabies_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Animal Babies Statue</b>
+            <b>새끼 동물 동상</b>
          </color>
          <br/>
-         Click to select and then place an animal babies statue, awarded in recognition of your efforts to breed endangered animals.
+         새끼 동물 동상을 설치합니다. 멸종 위기 동물 번식을 위한 노력을 인정받아 포상으로 받는 동상입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:mosaicfence"  >Endangered Species Fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:mosaicfence_stt"  >Endangered species fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:mosaicfence_lower"  >the endangered species fence</LOC_STRING>
+      <LOC_STRING _locID="entityname:mosaicfence"  >멸종 위기 동물 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:mosaicfence_stt"  >멸종 위기 동물 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:mosaicfence_lower"  >멸종 위기 동물 울타리</LOC_STRING>
       <LOC_STRING _locID="entityname:mosaicfence_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Endangered Species Fence</b>
+            <b>멸종 위기 동물 울타리</b>
          </color>
          <br/>
-         Click to select and then place sections of fence with an endangered species theme, a sturdy fence decorated with attractive mosaics.
+         멸종 위기 동물 울타리를 설치합니다. 멸종 위기 동물 울타리는 아름다운 모자이크로 장식된 견고한 울타리입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:lowmosaicfence"  >Low Endangered Species Fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:lowmosaicfence_stt"  >Low endangered species fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:lowmosaicfence_lower"  >the low endangered species fence</LOC_STRING>
+      <LOC_STRING _locID="entityname:lowmosaicfence"  >낮은 멸종 위기 동물 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:lowmosaicfence_stt"  >낮은 멸종 위기 동물 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:lowmosaicfence_lower"  >낮은 멸종 위기 동물 울타리</LOC_STRING>
       <LOC_STRING _locID="entityname:lowmosaicfence_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Low Endangered Species Fence</b>
+            <b>낮은 멸종 위기 동물 울타리</b>
          </color>
          <br/>
-         Click to select and then place sections of low fence with an endangered species theme, a sturdy fence decorated with attractive mosaics.
+         낮은 멸종 위기 동물 울타리를 설치합니다. 낮은 멸종 위기 동물 울타리는 아름다운 모자이크로 장식된 견고한 울타리입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:mosaicwindow_end"  >Endangered Window Fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:mosaicwindow_end_stt"  >Endangered window fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:mosaicwindow_end_lower"  >the endangered window fence</LOC_STRING>
+      <LOC_STRING _locID="entityname:mosaicwindow_end"  >멸종 위기 동물 창문 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:mosaicwindow_end_stt"  >멸종 위기 동물 창문 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:mosaicwindow_end_lower"  >멸종 위기 동물 창문 울타리</LOC_STRING>
       <LOC_STRING _locID="entityname:mosaicwindow_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Endangered Window Fence</b>
+            <b>멸종 위기 동물 창문 울타리</b>
          </color>
          <br/>
-         Click to select and then place sections of window fence with an endangered species theme. Guests enjoy visiting themed areas in your zoo.
+         멸종 위기 동물 창문 울타리를 설치합니다. 관람객들은 색다른 분위기의 멸종 위기 동물 창문 울타리를 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:conservation"  >Conservation Fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:conservation_stt"  >Conservation fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:conservation_lower"  >the conservation fence</LOC_STRING>
+      <LOC_STRING _locID="entityname:conservation"  >보호 구역 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:conservation_stt"  >보호 구역 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:conservation_lower"  >보호 구역 울타리</LOC_STRING>
       <LOC_STRING _locID="entityname:conservation_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Conservation Fence</b>
+            <b>보호 구역 울타리</b>
          </color>
          <br/>
-         Click to select and then place sections of conservation fence, a fence designed to enclose conservation areas.
+         보호 구역 울타리를 설치합니다. 보호 구역 울타리는 보호 구역을 둘러싸도록 제작된 울타리입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:lowconservation"  >Low Conservation Fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:lowconservation_stt"  >Low conservation fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:lowconservation_lower"  >the low conservation fence</LOC_STRING>
+      <LOC_STRING _locID="entityname:lowconservation"  >낮은 보호 구역 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:lowconservation_stt"  >낮은 보호 구역 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:lowconservation_lower"  >낮은 보호 구역 울타리</LOC_STRING>
       <LOC_STRING _locID="entityname:lowconservation_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Low Conservation Fence</b>
+            <b>낮은 보호 구역 울타리</b>
          </color>
          <br/>
-         Click to select and then place sections of conservation fence, a fence designed to enclose conservation areas.
+         낮은 보호 구역 울타리를 설치합니다. 낮은 보호 구역 울타리는 보호 구역을 둘러싸도록 제작된 울타리입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:wroughtiron"  >Wrought Iron Fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:wroughtiron_stt"  >Wrought iron fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:wroughtiron_lower"  >the wrought iron fence</LOC_STRING>
+      <LOC_STRING _locID="entityname:wroughtiron"  >장식 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:wroughtiron_stt"  >장식 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:wroughtiron_lower"  >장식 울타리</LOC_STRING>
       <LOC_STRING _locID="entityname:wroughtiron_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Wrought Iron Fence</b>
+            <b>장식 울타리</b>
          </color>
          <br/>
-         Click to select and then place sections of wrought iron fence, a fence that is decorative, strong and doesn't block the guests' view.
+         장식 울타리를 설치합니다. 장식 울타리는 견고하고 아름다우며 관람객의 시야를 가리지 않습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:lowwroughtiron"  >Low Wrought Iron Fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:lowwroughtiron_stt"  >Low wrought iron fence</LOC_STRING>
-      <LOC_STRING _locID="entityname:lowwroughtiron_lower"  >the low wrought iron fence</LOC_STRING>
+      <LOC_STRING _locID="entityname:lowwroughtiron"  >낮은 장식 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:lowwroughtiron_stt"  >낮은 장식 울타리</LOC_STRING>
+      <LOC_STRING _locID="entityname:lowwroughtiron_lower"  >낮은 장식 울타리</LOC_STRING>
       <LOC_STRING _locID="entityname:lowwroughtiron_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Low Wrought Iron Fence</b>
+            <b>낮은 장식 울타리</b>
          </color>
          <br/>
-         Click to select and then place sections of low wrought iron fence, a fence that is both decorative and strong.
+         낮은 장식 울타리를 설치합니다. 낮은 장식 울타리는 견고하면서도 아름답습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:vehiclegate"  >Vehicle Gate</LOC_STRING>
-      <LOC_STRING _locID="entityname:vehiclegate_stt"  >Vehicle gate</LOC_STRING>
-      <LOC_STRING _locID="entityname:vehiclegate_lower"  >the vehicle gate</LOC_STRING>
+      <LOC_STRING _locID="entityname:vehiclegate"  >차량 출입문</LOC_STRING>
+      <LOC_STRING _locID="entityname:vehiclegate_stt"  >차량 출입문</LOC_STRING>
+      <LOC_STRING _locID="entityname:vehiclegate_lower"  >차량 출입문</LOC_STRING>
       <LOC_STRING _locID="entityname:vehiclegate_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Vehicle Gate</b>
+            <b>차량 출입문</b>
          </color>
          <br/>
-         Click to select and then place a vehicle gate, which allows Jeep&#xAE; vehicles to enter and exit animal exhibits.
+         차량 출입문을 설치합니다. 차량 출입문을 통해 지프가 우리를 드나듭니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:vehiclegate_reward_end"  >Decorated Vehicle Gate</LOC_STRING>
-      <LOC_STRING _locID="entityname:vehiclegate_reward_end_stt"  >Decorated vehicle gate</LOC_STRING>
-      <LOC_STRING _locID="entityname:vehiclegate_reward_end_lower"  >the decorated vehicle gate</LOC_STRING>
+      <LOC_STRING _locID="entityname:vehiclegate_reward_end"  >장식 차량 출입문</LOC_STRING>
+      <LOC_STRING _locID="entityname:vehiclegate_reward_end_stt"  >장식 차량 출입문</LOC_STRING>
+      <LOC_STRING _locID="entityname:vehiclegate_reward_end_lower"  >장식 차량 출입문</LOC_STRING>
       <LOC_STRING _locID="entityname:vehiclegate_reward_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Decorated Vehicle Gate</b>
+            <b>장식 차량 출입문</b>
          </color>
          <br/>
-         Click to select and then place a decorated vehicle gate, which allows Jeep&#xAE; vehicles to enter and exit animal exhibits.
+         장식 차량 출입문을 설치합니다. 장식 차량 출입문을 통해 지프가 우리를 드나듭니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:FoxFennec_Gift"  >Fennec Fox Hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:FoxFennec_Gift_stt"  >Fennec fox hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:FoxFennec_Gift_lower"  >the fennec fox hat</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoxFennec_Gift"  >페넥여우 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoxFennec_Gift_stt"  >페넥여우 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoxFennec_Gift_lower"  >페넥여우 모자</LOC_STRING>
       <LOC_STRING _locID="entityname:FoxFennec_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Fennec Fox Hat</b>
+            <b>페넥여우 모자</b>
          </color>
          <br/>   
-         Guests who enjoy watching the fennec fox will buy this gift.
+         페넥여우를 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:WildDogAfrican_Gift"  >African Wild Dog Puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:WildDogAfrican_Gift_stt"  >African wild dog puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:WildDogAfrican_Gift_lower"  >the African wild dog puppet</LOC_STRING>
+      <LOC_STRING _locID="entityname:WildDogAfrican_Gift"  >리카온 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:WildDogAfrican_Gift_stt"  >리카온 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:WildDogAfrican_Gift_lower"  >리카온 인형</LOC_STRING>
       <LOC_STRING _locID="entityname:WildDogAfrican_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>African Wild Dog Puppet</b>
+            <b>리카온 인형</b>
          </color>
-         <br/>Guests who enjoy watching the African wild dog will buy this gift.
+         <br/>리카온을 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift"  >Galapagos Giant Tortoise Hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift_stt"  >Galapagos giant tortoise hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift_lower"  >the Galapagos giant tortoise hat</LOC_STRING>
+      <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift"  >갈라파고스코끼리거북 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift_stt"  >갈라파고스코끼리거북 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift_lower"  >갈라파고스코끼리거북 모자</LOC_STRING>
       <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Galapagos Giant Tortoise Hat</b>
+            <b>갈라파고스코끼리거북 모자</b>
          </color>
          <br/>
-         Guests who enjoy watching the Galapagos giant tortoise will buy this gift.
+         갈라파고스코끼리거북을 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Caribou_Gift"  >Caribou Backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Caribou_Gift_stt"  >Caribou backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Caribou_Gift_lower"  >the caribou backpack</LOC_STRING>
+      <LOC_STRING _locID="entityname:Caribou_Gift"  >순록 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Caribou_Gift_stt"  >순록 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Caribou_Gift_lower"  >순록 가방</LOC_STRING>
       <LOC_STRING _locID="entityname:Caribou_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Caribou Backpack</b>
+            <b>순록 가방</b>
          </color>
          <br/>
-         Guests who enjoy watching the caribou will buy this gift.
+         순록을 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift_Adult"  >Galapagos Giant Tortoise Hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift_Adult_stt"  >Galapagos giant tortoise hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift_Adult_lower"  >the Galapagos giant tortoise hat</LOC_STRING>
+      <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift_Adult"  >갈라파고스코끼리거북 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift_Adult_stt"  >갈라파고스코끼리거북 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift_Adult_lower"  >갈라파고스코끼리거북 모자</LOC_STRING>
       <LOC_STRING _locID="entityname:TortoiseGalapagos_Gift_Adult_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Galapagos Giant Tortoise Hat</b>
+            <b>갈라파고스코끼리거북 모자</b>
          </color>
          <br/>
-         Guests who enjoy watching the Galapagos giant tortoise will buy this gift.
+         갈라파고스코끼리거북을 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:KomodoDragon_Gift"  >Komodo Dragon Puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:KomodoDragon_Gift_stt"  >Komodo dragon puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:KomodoDragon_Gift_lower"  >the Komodo dragon puppet</LOC_STRING>
+      <LOC_STRING _locID="entityname:KomodoDragon_Gift"  >코모도왕도마뱀 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:KomodoDragon_Gift_stt"  >코모도왕도마뱀 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:KomodoDragon_Gift_lower"  >코모도왕도마뱀 인형</LOC_STRING>
       <LOC_STRING _locID="entityname:KomodoDragon_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Komodo Dragon Puppet</b>
+            <b>코모도왕도마뱀 인형</b>
          </color>
          <br/>
-         Guests who enjoy watching the Komodo dragon will buy this gift.
+         코모도왕도마뱀을 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:KomodoDragon_Gift_Adult"  >Komodo Dragon Puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:KomodoDragon_Gift_Adult_stt"  >Komodo dragon puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:KomodoDragon_Gift_Adult_lower"  >the Komodo dragon puppet</LOC_STRING>
+      <LOC_STRING _locID="entityname:KomodoDragon_Gift_Adult"  >코모도왕도마뱀 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:KomodoDragon_Gift_Adult_stt"  >코모도왕도마뱀 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:KomodoDragon_Gift_Adult_lower"  >코모도왕도마뱀 인형</LOC_STRING>
       <LOC_STRING _locID="entityname:KomodoDragon_Gift_Adult_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Komodo Dragon Puppet</b>
+            <b>코모도왕도마뱀 인형</b>
          </color>
          <br/>
-         Guests who enjoy watching the Komodo dragon will buy this gift.
+         코모도왕도마뱀을 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:HorsePrzewalskisWild_Gift"  >Przewalski's Wild Horse Shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:HorsePrzewalskisWild_Gift_stt"  >Przewalski's wild horse shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:HorsePrzewalskisWild_Gift_lower"  >the Przewalski's wild horse shirt</LOC_STRING>
+      <LOC_STRING _locID="entityname:HorsePrzewalskisWild_Gift"  >프셰발스키말 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:HorsePrzewalskisWild_Gift_stt"  >프셰발스키말 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:HorsePrzewalskisWild_Gift_lower"  >프셰발스키말 티셔츠</LOC_STRING>
       <LOC_STRING _locID="entityname:HorsePrzewalskisWild_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Przewalski's Wild Horse Shirt</b>
+            <b>프셰발스키말 티셔츠</b>
          </color>
          <br/>
-         Guests who enjoy watching the Przewalski's wild horse will buy this gift.
+         프셰발스키말을 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:AntelopeSableGiant_Gift"  >Giant Sable Antelope Backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:AntelopeSableGiant_Gift_stt"  >Giant sable antelope backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:AntelopeSableGiant_Gift_lower"  >the giant sable antelope backpack</LOC_STRING>
+      <LOC_STRING _locID="entityname:AntelopeSableGiant_Gift"  >자이언트세이블영양 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:AntelopeSableGiant_Gift_stt"  >자이언트세이블영양 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:AntelopeSableGiant_Gift_lower"  >자이언트세이블영양 가방</LOC_STRING>
       <LOC_STRING _locID="entityname:AntelopeSableGiant_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Giant Sable Antelope Backpack</b>
+            <b>자이언트세이블영양 가방</b>
          </color>
          <br/>
-         Guests who enjoy watching the giant sable antelope will buy this gift.
+         자이언트세이블영양을 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:BearSpectacled_Gift"  >Spectacled Bear Hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:BearSpectacled_Gift_stt"  >Spectacled bear hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:BearSpectacled_Gift_lower"  >the spectacled bear hat</LOC_STRING>
+      <LOC_STRING _locID="entityname:BearSpectacled_Gift"  >안경곰 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:BearSpectacled_Gift_stt"  >안경곰 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:BearSpectacled_Gift_lower"  >안경곰 모자</LOC_STRING>
       <LOC_STRING _locID="entityname:BearSpectacled_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Spectacled Bear Hat</b>
+            <b>안경곰 모자</b>
          </color>
          <br/>
-         Guests who enjoy watching the spectacled bear will buy this gift.
+         안경곰을 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:BisonAmerican_Gift"  >American Bison Backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:BisonAmerican_Gift_stt"  >American bison backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:BisonAmerican_Gift_lower"  >the American bison backpack</LOC_STRING>
+      <LOC_STRING _locID="entityname:BisonAmerican_Gift"  >아메리카들소 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:BisonAmerican_Gift_stt"  >아메리카들소 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:BisonAmerican_Gift_lower"  >아메리카들소 가방</LOC_STRING>
       <LOC_STRING _locID="entityname:BisonAmerican_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>American Bison Backpack</b>
+            <b>아메리카들소 가방</b>
          </color>
          <br/>
-         Guests who enjoy watching the American bison will buy this gift.
+         아메리카들소를 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Koala_Gift"  >Koala Hip Pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Koala_Gift_stt"  >Koala hip pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Koala_Gift_lower"  >the koala hip pack</LOC_STRING>
+      <LOC_STRING _locID="entityname:Koala_Gift"  >코알라 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Koala_Gift_stt"  >코알라 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Koala_Gift_lower"  >코알라 허리 가방</LOC_STRING>
       <LOC_STRING _locID="entityname:Koala_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Koala Hip Pack</b>
+            <b>코알라 허리 가방</b>
          </color>
          <br/>
-         Guests who enjoy watching the koala will buy this gift.
+         코알라를 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:LynxSpanish_Gift"  >Spanish Lynx Hip Pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:LynxSpanish_Gift_stt"  >Spanish lynx hip pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:LynxSpanish_Gift_lower"  >the Spanish lynx hip pack</LOC_STRING>
+      <LOC_STRING _locID="entityname:LynxSpanish_Gift"  >스페인스라소니 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:LynxSpanish_Gift_stt"  >스페인스라소니 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:LynxSpanish_Gift_lower"  >스페인스라소니 허리 가방</LOC_STRING>
       <LOC_STRING _locID="entityname:LynxSpanish_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Spanish Lynx Hip Pack</b>
+            <b>스페인스라소니 허리 가방</b>
          </color>
          <br/>
-         Guests who enjoy watching the Spanish lynx will buy this gift.
+         스페인스라소니를 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Orangutan_Gift"  >Orangutan Stuffed Animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:Orangutan_Gift_stt"  >Orangutan stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:Orangutan_Gift_lower"  >the orangutan stuffed animal</LOC_STRING>
+      <LOC_STRING _locID="entityname:Orangutan_Gift"  >오랑우탄 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Orangutan_Gift_stt"  >오랑우탄 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Orangutan_Gift_lower"  >오랑우탄 인형</LOC_STRING>
       <LOC_STRING _locID="entityname:Orangutan_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Orangutan Stuffed Animal</b>
+            <b>오랑우탄 인형</b>
          </color>
          <br/>
-         Guests who enjoy watching the orangutan will buy this gift.
+         오랑우탄을 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Markhor_Gift"  >Markhor Stuffed Hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:Markhor_Gift_stt"  >Markhor hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:Markhor_Gift_lower"  >the markhor hat</LOC_STRING>
+      <LOC_STRING _locID="entityname:Markhor_Gift"  >마코르염소 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:Markhor_Gift_stt"  >마코르염소 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:Markhor_Gift_lower"  >마코르염소 모자</LOC_STRING>
       <LOC_STRING _locID="entityname:Markhor_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Markhor Hat</b>
+            <b>마코르염소 모자</b>
          </color>
          <br/>
-         Guests who enjoy watching the markhor will buy this gift.
+         마코르염소를 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:GibbonCrested_Gift"  >Crested Gibbon Shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:GibbonCrested_Gift_stt"  >Crested gibbon shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:GibbonCrested_Gift_lower"  >the crested gibbon shirt</LOC_STRING>
+      <LOC_STRING _locID="entityname:GibbonCrested_Gift"  >긴팔원숭이 셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:GibbonCrested_Gift_stt"  >긴팔원숭이 셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:GibbonCrested_Gift_lower"  >긴팔원숭이 셔츠</LOC_STRING>
       <LOC_STRING _locID="entityname:GibbonCrested_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Crested Gibbon Shirt</b>
+            <b>긴팔원숭이 셔츠</b>
          </color>
          <br/>
-         Guests who enjoy watching the crested gibbon will buy this gift.
+         긴팔원숭이를 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:OryxScimitarHorned_Gift"  >Scimitar Horned Oryx Shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:OryxScimitarHorned_Gift_stt"  >Scimitar horned oryx shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:OryxScimitarHorned_Gift_lower"  >the scimitar horned oryx shirt</LOC_STRING>
+      <LOC_STRING _locID="entityname:OryxScimitarHorned_Gift"  >굽은뿔오릭스 셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:OryxScimitarHorned_Gift_stt"  >굽은뿔오릭스 셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:OryxScimitarHorned_Gift_lower"  >굽은뿔오릭스 셔츠</LOC_STRING>
       <LOC_STRING _locID="entityname:OryxScimitarHorned_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Scimitar Horned Oryx Shirt</b>
+            <b>굽은뿔오릭스 셔츠</b>
          </color>
          <br/>
-         Guests who enjoy watching the scimitar horned oryx will buy this gift.
+         굽은뿔오릭스를 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PantherFlorida_Gift"  >Florida Panther Backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:PantherFlorida_Gift_stt"  >Florida panther backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:PantherFlorida_Gift_lower"  >the Florida panther backpack</LOC_STRING>
+      <LOC_STRING _locID="entityname:PantherFlorida_Gift"  >플로리다퓨마 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:PantherFlorida_Gift_stt"  >플로리다퓨마 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:PantherFlorida_Gift_lower"  >플로리다퓨마 가방</LOC_STRING>
       <LOC_STRING _locID="entityname:PantherFlorida_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Florida Panther Backpack</b>
+            <b>플로리다퓨마 가방</b>
          </color>
          <br/>
-         Guests who enjoy watching the Florida panther will buy this gift.
+         플로리다퓨마를 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:RhinocerosJavan_Gift"  >Javan Rhinoceros Stuffed Animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:RhinocerosJavan_Gift_stt"  >Javan rhinoceros stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:RhinocerosJavan_Gift_lower"  >the Javan rhinoceros stuffed animal</LOC_STRING>
+      <LOC_STRING _locID="entityname:RhinocerosJavan_Gift"  >자바코뿔소 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:RhinocerosJavan_Gift_stt"  >자바코뿔소 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:RhinocerosJavan_Gift_lower"  >자바코뿔소 인형</LOC_STRING>
       <LOC_STRING _locID="entityname:RhinocerosJavan_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Javan Rhinoceros Stuffed Animal</b>
+            <b>자바코뿔소 인형</b>
          </color>
          <br/>
-         Guests who enjoy watching the Javan rhinoceros will buy this gift.
+         자바코뿔소를 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:TapirBairds_Gift"  >Baird's Tapir Stuffed Animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:TapirBairds_Gift_stt"  >Baird's tapir stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:TapirBairds_Gift_lower"  >the Baird's tapir stuffed animal</LOC_STRING>
+      <LOC_STRING _locID="entityname:TapirBairds_Gift"  >베어드테이퍼 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:TapirBairds_Gift_stt"  >베어드테이퍼 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:TapirBairds_Gift_lower"  >베어드테이퍼 인형</LOC_STRING>
       <LOC_STRING _locID="entityname:TapirBairds_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Baird's Tapir Stuffed Animal</b>
+            <b>베어드테이퍼 인형</b>
          </color>
          <br/>
-         Guests who enjoy watching the Baird's tapir will buy this gift.
+         베어드테이퍼를 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:WolfGray_Gift"  >Gray Wolf Shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:WolfGray_Gift_stt"  >Gray wolf shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:WolfGray_Gift_lower"  >the gray wolf shirt</LOC_STRING>
+      <LOC_STRING _locID="entityname:WolfGray_Gift"  >회색늑대 셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:WolfGray_Gift_stt"  >회색늑대 셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:WolfGray_Gift_lower"  >회색늑대 셔츠</LOC_STRING>
       <LOC_STRING _locID="entityname:WolfGray_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Gray Wolf Shirt</b>
+            <b>회색늑대 셔츠</b>
          </color>
          <br/>
-         Guests who enjoy watching the gray wolf will buy this gift.
+         회색늑대를 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Wolverine_Gift"  >Wolverine Stuffed Animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:Wolverine_Gift_stt"  >Wolverine stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:Wolverine_Gift_lower"  >the wolverine stuffed animal</LOC_STRING>
+      <LOC_STRING _locID="entityname:Wolverine_Gift"  >울버린 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Wolverine_Gift_stt"  >울버린 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Wolverine_Gift_lower"  >울버린 인형</LOC_STRING>
       <LOC_STRING _locID="entityname:Wolverine_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Wolverine Stuffed Animal</b>
+            <b>울버린 인형</b>
          </color>
          <br/>
-         Guests who enjoy watching the wolverine will buy this gift.
+         울버린을 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Headphones_Gift"  >Headphones</LOC_STRING>
-      <LOC_STRING _locID="entityname:Headphones_Gift_stt"  >Headphones</LOC_STRING>
-      <LOC_STRING _locID="entityname:Headphones_Gift_lower"  >the headphones</LOC_STRING>
+      <LOC_STRING _locID="entityname:Headphones_Gift"  >헤드폰</LOC_STRING>
+      <LOC_STRING _locID="entityname:Headphones_Gift_stt"  >헤드폰</LOC_STRING>
+      <LOC_STRING _locID="entityname:Headphones_Gift_lower"  >헤드폰</LOC_STRING>
       <LOC_STRING _locID="entityname:Headphones_Gift_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Headphones</b>
+            <b>헤드폰</b>
          </color>
          <br/>
-         Click to place headphones in your zoo.
+         무선 헤드폰을 통해 동물에 대한 유용한 정보를 배울 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Meat_Regurgitated"  >Regurgitated Meat</LOC_STRING>
-      <LOC_STRING _locID="entityname:Meat_Regurgitated_stt"  >Regurgitated meat</LOC_STRING>
-      <LOC_STRING _locID="entityname:Meat_Regurgitated_lower"  >the regurgitated meat</LOC_STRING>
+      <LOC_STRING _locID="entityname:Meat_Regurgitated"  >토한 고기</LOC_STRING>
+      <LOC_STRING _locID="entityname:Meat_Regurgitated_stt"  >토한 고기</LOC_STRING>
+      <LOC_STRING _locID="entityname:Meat_Regurgitated_lower"  >토한 고기</LOC_STRING>
       <LOC_STRING _locID="entityname:Meat_Regurgitated_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Regurgitated Meat</b>
+            <b>토한 고기</b>
          </color>
          <br/>
-         Click and then place regurgitated meat in your zoo.
+         토한 고기를 선택하고 적당한 위치에 놓으세요.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Meat_Komodo_Regurgitated"  >Regurgitated Meat</LOC_STRING>
-      <LOC_STRING _locID="entityname:Meat_Komodo_Regurgitated_stt"  >Regurgitated meat</LOC_STRING>
-      <LOC_STRING _locID="entityname:Meat_Komodo_Regurgitated_lower"  >the regurgitated meat</LOC_STRING>
+      <LOC_STRING _locID="entityname:Meat_Komodo_Regurgitated"  >토한 고기</LOC_STRING>
+      <LOC_STRING _locID="entityname:Meat_Komodo_Regurgitated_stt"  >토한 고기</LOC_STRING>
+      <LOC_STRING _locID="entityname:Meat_Komodo_Regurgitated_lower"  >토한 고기</LOC_STRING>
       <LOC_STRING _locID="entityname:Meat_Komodo_Regurgitated_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Regurgitated Meat</b>
+            <b>토한 고기</b>
          </color>
          <br/>
-         Click and then place regurgitated meat in your zoo.
+         토한 고기를 선택하고 적당한 위치에 놓으세요.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:GroundStation_end"  >Jeep&#xAE; Vehicle Station</LOC_STRING>
-      <LOC_STRING _locID="entityname:GroundStation_end_stt"  >Jeep&#xAE; vehicle station</LOC_STRING>
-      <LOC_STRING _locID="entityname:GroundStation_end_lower"  >the Jeep&#xAE; vehicle station</LOC_STRING>
+      <LOC_STRING _locID="entityname:GroundStation_end"  >지프 탑승장</LOC_STRING>
+      <LOC_STRING _locID="entityname:GroundStation_end_stt"  >지프 탑승장</LOC_STRING>
+      <LOC_STRING _locID="entityname:GroundStation_end_lower"  >지프 탑승장</LOC_STRING>
       <LOC_STRING _locID="entityname:GroundStation_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Jeep&#xAE; Vehicle Station</b>
+            <b>지프 탑승장</b>
          </color>
          <br/>
-         Click to select and then place a Jeep&#xAE; vehicle station. After you place the station and build a road circuit, you can purchase Jeep vehicles that guests will ride for tours and transportation.
+         지프 탑승장을 설치합니다. 탑승장을 설치하고 도로 노선을 완성하면 투어나 이동을 위해 관람객이 이용할 차량을 구입할 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:SkyStation_end"  >Sky Tram Station</LOC_STRING>
-      <LOC_STRING _locID="entityname:SkyStation_end_stt"  >Sky tram station</LOC_STRING>
-      <LOC_STRING _locID="entityname:SkyStation_end_lower"  >the sky tram station</LOC_STRING>
+      <LOC_STRING _locID="entityname:SkyStation_end"  >리프트 탑승장</LOC_STRING>
+      <LOC_STRING _locID="entityname:SkyStation_end_stt"  >리프트 탑승장</LOC_STRING>
+      <LOC_STRING _locID="entityname:SkyStation_end_lower"  >리프트 탑승장</LOC_STRING>
       <LOC_STRING _locID="entityname:SkyStation_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Sky Tram Station</b>
+            <b>리프트 탑승장</b>
          </color>
          <br/>
-         Click to select and then place a sky tram station. After you place the station and build a sky tram circuit, you can buy sky tram vehicles that guests will ride for tours and transportation.
+         리프트 탑승장을 설치합니다. 탑승장을 설치하고 리프트 노선을 완성하면 투어나 이동을 위해 관람객이 이용할 차량을 구입할 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:SkyTower"  >Sky Tram Pole</LOC_STRING>
-      <LOC_STRING _locID="entityname:SkyTower_stt"  >Sky tram pole</LOC_STRING>
-      <LOC_STRING _locID="entityname:SkyTower_lower"  >the sky tram pole</LOC_STRING>
+      <LOC_STRING _locID="entityname:SkyTower"  >리프트 기둥</LOC_STRING>
+      <LOC_STRING _locID="entityname:SkyTower_stt"  >리프트 기둥</LOC_STRING>
+      <LOC_STRING _locID="entityname:SkyTower_lower"  >리프트 기둥</LOC_STRING>
       <LOC_STRING _locID="entityname:SkyTower_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Sky Tram Pole</b>
+            <b>리프트 기둥</b>
          </color>
          <br/>
-         Click to select and then place a sky tram pole, which is used to create a sky tram circuit.
+         리프트 기둥을 설치합니다. 리프트 기둥을 세워 리프트 노선을 만듭니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:SkyTowerT_end"  >Sky Tram T-Pole</LOC_STRING>
-      <LOC_STRING _locID="entityname:SkyTowerT_end_stt"  >Sky tram t-pole</LOC_STRING>
-      <LOC_STRING _locID="entityname:SkyTowerT_end_lower"  >the sky tram t-pole</LOC_STRING>
+      <LOC_STRING _locID="entityname:SkyTowerT_end"  >리프트 T자 기둥</LOC_STRING>
+      <LOC_STRING _locID="entityname:SkyTowerT_end_stt"  >리프트 T자 기둥</LOC_STRING>
+      <LOC_STRING _locID="entityname:SkyTowerT_end_lower"  >리프트 T자 기둥</LOC_STRING>
       <LOC_STRING _locID="entityname:SkyTowerT_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Sky Tram T-Pole</b>
+            <b>리프트 T자 기둥</b>
          </color>
          <br/>
-         Click to select and then place a sky tram t-pole, which carries two strands of sky tram cable.
+         리프트 T자 기둥을 설치합니다. 케이블 선이 2개인 리프트 기둥입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:GroundTrack"  >Road</LOC_STRING>
-      <LOC_STRING _locID="entityname:GroundTrack_stt"  >Road</LOC_STRING>
-      <LOC_STRING _locID="entityname:GroundTrack_lower"  >the road</LOC_STRING>
+      <LOC_STRING _locID="entityname:GroundTrack"  >도로</LOC_STRING>
+      <LOC_STRING _locID="entityname:GroundTrack_stt"  >도로</LOC_STRING>
+      <LOC_STRING _locID="entityname:GroundTrack_lower"  >도로</LOC_STRING>
       <LOC_STRING _locID="entityname:GroundTrack_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Road</b>
+            <b>도로</b>
          </color>
          <br/>
-         Click to select and then place sections of road, which is used to create a Jeep&#xAE; vehicle tour.
+         도로를 설치합니다. 도로를 설치해 지프 노선을 만듭니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:CrossingGate_end"  >Crossing Gate</LOC_STRING>
-      <LOC_STRING _locID="entityname:CrossingGate_end_stt"  >Crossing gate</LOC_STRING>
-      <LOC_STRING _locID="entityname:CrossingGate_end_lower"  >the crossing gate</LOC_STRING>
+      <LOC_STRING _locID="entityname:CrossingGate_end"  >건널목 차단기</LOC_STRING>
+      <LOC_STRING _locID="entityname:CrossingGate_end_stt"  >건널목 차단기</LOC_STRING>
+      <LOC_STRING _locID="entityname:CrossingGate_end_lower"  >건널목 차단기</LOC_STRING>
       <LOC_STRING _locID="entityname:CrossingGate_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Crossing Gate</b>
+            <b>건널목 차단기</b>
          </color>
          <br/>
-         Click to select and then place a crossing gate, which keeps pedestrians from crossing a road while a Jeep&#xAE; vehicle is passing.
+         건널목 차단기를 설치합니다. 차단기는 지프가 다가올 때 보행자가 도로를 건너지 못하도록 막는 시설입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:ElevatedPath_Wood"  >Wood Elevated Path</LOC_STRING>
-      <LOC_STRING _locID="entityname:ElevatedPath_Wood_stt"  >Wood elevated path</LOC_STRING>
-      <LOC_STRING _locID="entityname:ElevatedPath_Wood_lower"  >the wood elevated path</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElevatedPath_Wood"  >목조 다리</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElevatedPath_Wood_stt"  >목조 다리</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElevatedPath_Wood_lower"  >목조 다리</LOC_STRING>
       <LOC_STRING _locID="entityname:ElevatedPath_Wood_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Wood Elevated Path</b>
+            <b>목조 다리</b>
          </color>
          <br/>
-         Click to select and then place sections of wood elevated path.
+         목조 다리를 설치합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PathSupport_Wood"  >Wood Elevated Path Support</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathSupport_Wood_stt"  >Wood elevated path support</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathSupport_Wood_lower"  >the wood elevated path support</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathSupport_Wood"  >목조 다리 기둥</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathSupport_Wood_stt"  >목조 다리 기둥</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathSupport_Wood_lower"  >목조 다리 기둥</LOC_STRING>
       <LOC_STRING _locID="entityname:PathSupport_Wood_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Wood Elevated Path Support</b>
+            <b>목조 다리 기둥</b>
          </color>
          <br/>
-         Click to select and then place a wood elevated path support.
+         목조 다리 기둥을 설치합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PathRailing_Wood"  >Low Wood Elevated Path Railing</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathRailing_Wood_stt"  >Low wood elevated path railing</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathRailing_Wood_lower"  >the Low wood elevated path railing</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathRailing_Wood"  >낮은 목조 난간</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathRailing_Wood_stt"  >낮은 목조 난간</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathRailing_Wood_lower"  >낮은 목조 난간</LOC_STRING>
       <LOC_STRING _locID="entityname:PathRailing_Wood_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Low Wood Elevated Path Railing</b>
+            <b>낮은 목조 난간</b>
          </color>
          <br/>
-         Click to select and then place sections of low railing for a wood elevated path.
+         낮은 목조 난간을 설치합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PathRailingHigh_Wood"  >Wood Elevated Path Railing</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathRailingHigh_Wood_stt"  >Wood elevated path railing</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathRailingHigh_Wood_lower"  >the wood elevated path railing</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathRailingHigh_Wood"  >목조 난간</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathRailingHigh_Wood_stt"  >목조 난간</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathRailingHigh_Wood_lower"  >목조 난간</LOC_STRING>
       <LOC_STRING _locID="entityname:PathRailingHigh_Wood_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Wood Elevated Path Railing</b>
+            <b>목조 난간</b>
          </color>
          <br/>
-         Click to select and then place sections of railing for a wood elevated path.
+         목조 난간을 설치합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:ElevatedPath_Stone"  >Stone Elevated Path</LOC_STRING>
-      <LOC_STRING _locID="entityname:ElevatedPath_Stone_stt"  >Stone elevated path</LOC_STRING>
-      <LOC_STRING _locID="entityname:ElevatedPath_Stone_lower"  >the stone elevated path</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElevatedPath_Stone"  >석조 다리</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElevatedPath_Stone_stt"  >석조 다리</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElevatedPath_Stone_lower"  >석조 다리</LOC_STRING>
       <LOC_STRING _locID="entityname:ElevatedPath_Stone_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Stone Elevated Path</b>
+            <b>석조 다리</b>
          </color>
          <br/>
-         Click to select and then place sections of stone elevated path.
+         석조 다리를 설치합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PathSupport_Stone"  >Stone Elevated Path Support</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathSupport_Stone_stt"  >Stone elevated path support</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathSupport_Stone_lower"  >the stone elevated path support</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathSupport_Stone"  >석조 다리 기둥</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathSupport_Stone_stt"  >석조 다리 기둥</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathSupport_Stone_lower"  >석조 다리 기둥</LOC_STRING>
       <LOC_STRING _locID="entityname:PathSupport_Stone_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Stone Elevated Path Support</b>
+            <b>석조 다리 기둥</b>
          </color>
          <br/>
-         Click to select and then place a stone elevated path support.
+         석조 다리 기둥을 설치합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PathRailing_Stone"  >Low Stone Elevated Path Railing</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathRailing_Stone_stt"  >Low stone elevated path railing</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathRailing_Stone_lower"  >the low stone elevated path railing</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathRailing_Stone"  >낮은 석조 난간</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathRailing_Stone_stt"  >낮은 석조 난간</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathRailing_Stone_lower"  >낮은 석조 난간</LOC_STRING>
       <LOC_STRING _locID="entityname:PathRailing_Stone_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Low Stone Elevated Path Railing</b>
+            <b>낮은 석조 난간</b>
          </color>
          <br/>
-         Click to select and then place sections of low railing for a stone elevated path.
+         낮은 석조 난간을 설치합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:PathRailingHigh_Stone"  >Stone Elevated Path Railing</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathRailingHigh_Stone_stt"  >Stone elevated path railing</LOC_STRING>
-      <LOC_STRING _locID="entityname:PathRailingHigh_Stone_lower"  >the stone elevated path railing</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathRailingHigh_Stone"  >석조 난간</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathRailingHigh_Stone_stt"  >석조 난간</LOC_STRING>
+      <LOC_STRING _locID="entityname:PathRailingHigh_Stone_lower"  >석조 난간</LOC_STRING>
       <LOC_STRING _locID="entityname:PathRailingHigh_Stone_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Stone Elevated Path Railing</b>
+            <b>석조 난간</b>
          </color>
          <br/>
-         Click to select and then place sections of railing for a stone elevated path.
+         석조 난간을 설치합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_1Seat_end"  >Upgraded One-Seat Cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_1Seat_end_stt"  >Upgraded one-seat cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_1Seat_end_lower"  >the upgraded one-seat cart</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_1Seat_end"  >신형 1인승 리프트</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_1Seat_end_stt"  >신형 1인승 리프트</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_1Seat_end_lower"  >신형 1인승 리프트</LOC_STRING>
       <LOC_STRING _locID="entityname:Gondola_1Seat_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Upgraded One-Seat Cart</b>
+            <b>신형 1인승 리프트</b>
          </color>
          <br/>
-         Click to select and then place the upgraded one-seat cart.
+         신형 1인승 리프트를 구입합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_end"  >Upgraded Two-Seat Cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_end_stt"  >Upgraded two-seat cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_end_lower"  >the upgraded two-seat cart</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_end"  >신형 2인승 리프트</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_end_stt"  >신형 2인승 리프트</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_end_lower"  >신형 2인승 리프트</LOC_STRING>
       <LOC_STRING _locID="entityname:Gondola_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Upgraded Two-Seat Cart</b>
+            <b>신형 2인승 리프트</b>
          </color>
          <br/>
-         Click to select and then place the upgraded two-seat cart.
+         신형 2인승 리프트를 구입합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_4Seat_end"  >Upgraded Four-Seat Cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_4Seat_end_stt"  >Upgraded four-seat cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_4Seat_end_lower"  >the upgraded four-seat cart</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_4Seat_end"  >신형 4인승 리프트</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_4Seat_end_stt"  >신형 4인승 리프트</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_4Seat_end_lower"  >신형 4인승 리프트</LOC_STRING>
       <LOC_STRING _locID="entityname:Gondola_4Seat_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Upgraded Four-Seat Cart</b>
+            <b>신형 4인승 리프트</b>
          </color>
          <br/>
-         Click to select and then place the upgraded four-seat cart.
+         신형 4인승 리프트를 구입합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_OneSeat_basic"  >One-Seat Sky Tram Cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_OneSeat_basic_stt"  >One-seat sky tram cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_OneSeat_basic_lower"  >the one-seat sky tram cart</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_OneSeat_basic"  >1인승 리프트</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_OneSeat_basic_stt"  >1인승 리프트</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_OneSeat_basic_lower"  >1인승 리프트</LOC_STRING>
       <LOC_STRING _locID="entityname:Gondola_OneSeat_basic_ltt"  >
          <color r="255" g="248" b="178">
-            <b>One-Seat Sky Tram Cart</b>
+            <b>1인승 리프트</b>
          </color>
          <br/>
-         Click to select and then place the one-seat sky tram cart.
+         1인승 리프트를 구입합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_basic"  >Two-Seat Sky Tram Cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_basic_stt"  >Two-seat sky tram cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_basic_lower"  >the two-seat sky tram cart</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_basic"  >2인승 리프트</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_basic_stt"  >2인승 리프트</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_basic_lower"  >2인승 리프트</LOC_STRING>
       <LOC_STRING _locID="entityname:Gondola_basic_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Two-Seat Sky Tram Cart</b>
+            <b>2인승 리프트</b>
          </color>
          <br/>
-         Click to select and then place the two-seat sky tram cart.
+         2인승 리프트를 구입합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_FourSeats_basic"  >Four-Seat Sky Tram Cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_FourSeats_basic_stt"  >Four-seat sky tram cart</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gondola_FourSeats_basic_lower"  >the four-seat sky tram cart</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_FourSeats_basic"  >4인승 리프트</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_FourSeats_basic_stt"  >4인승 리프트</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gondola_FourSeats_basic_lower"  >4인승 리프트</LOC_STRING>
       <LOC_STRING _locID="entityname:Gondola_FourSeats_basic_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Four-Seat Sky Tram Cart</b>
+            <b>4인승 리프트</b>
          </color>
          <br/>
-         Click to select and then place the four-seat sky tram cart.
+         4인승 리프트를 구입합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:SixSeater_end"  >Jeep&#xAE; Commander</LOC_STRING>
-      <LOC_STRING _locID="entityname:SixSeater_end_stt"  >Jeep&#xAE; Commander</LOC_STRING>
-      <LOC_STRING _locID="entityname:SixSeater_end_lower"  >the Jeep&#xAE; Commander</LOC_STRING>
+      <LOC_STRING _locID="entityname:SixSeater_end"  >7인승 지프</LOC_STRING>
+      <LOC_STRING _locID="entityname:SixSeater_end_stt"  >7인승 지프</LOC_STRING>
+      <LOC_STRING _locID="entityname:SixSeater_end_lower"  >7인승 지프</LOC_STRING>
       <LOC_STRING _locID="entityname:SixSeater_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Jeep&#xAE; Commander</b>
+            <b>7인승 지프</b>
          </color>
          <br/>
-         Click to select and then place the Jeep&#xAE; Commander.
+         7인승 지프를 구입합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:EightSeater_end"  >Eight-Seat Vehicle</LOC_STRING>
-      <LOC_STRING _locID="entityname:EightSeater_end_stt"  >Eight-seat vehicle</LOC_STRING>
-      <LOC_STRING _locID="entityname:EightSeater_end_lower"  >the eight-seat vehicle</LOC_STRING>
+      <LOC_STRING _locID="entityname:EightSeater_end"  >8인승 지프</LOC_STRING>
+      <LOC_STRING _locID="entityname:EightSeater_end_stt"  >8인승 지프</LOC_STRING>
+      <LOC_STRING _locID="entityname:EightSeater_end_lower"  >8인승 지프</LOC_STRING>
       <LOC_STRING _locID="entityname:EightSeater_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Eight-Seat Vehicle</b>
+            <b>8인승 지프</b>
          </color>
          <br/>
-         Click to select and then place the eight-seat vehicle.
+         8인승 지프를 구입합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:FourSeater_end"  >Jeep&#xAE; Wrangler</LOC_STRING>
-      <LOC_STRING _locID="entityname:FourSeater_end_stt"  >Jeep&#xAE; Wrangler</LOC_STRING>
-      <LOC_STRING _locID="entityname:FourSeater_end_lower"  >the Jeep&#xAE; Wrangler</LOC_STRING>
+      <LOC_STRING _locID="entityname:FourSeater_end"  >4인승 지프</LOC_STRING>
+      <LOC_STRING _locID="entityname:FourSeater_end_stt"  >4인승 지프</LOC_STRING>
+      <LOC_STRING _locID="entityname:FourSeater_end_lower"  >4인승 지프</LOC_STRING>
       <LOC_STRING _locID="entityname:FourSeater_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Jeep&#xAE; Wrangler</b>
+            <b>4인승 지프</b>
          </color>
          <br/>
-         Click to select and then place the Jeep&#xAE; Wrangler.
+         4인승 지프를 구입합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:SixSeater_Upgraded_end"  >Decorated Jeep&#xAE; Commander</LOC_STRING>
-      <LOC_STRING _locID="entityname:SixSeater_Upgraded_end_stt"  >Decorated Jeep&#xAE; Commander</LOC_STRING>
-      <LOC_STRING _locID="entityname:SixSeater_Upgraded_end_lower"  >the decorated Jeep&#xAE; Commander</LOC_STRING>
+      <LOC_STRING _locID="entityname:SixSeater_Upgraded_end"  >7인승 사파리 지프</LOC_STRING>
+      <LOC_STRING _locID="entityname:SixSeater_Upgraded_end_stt"  >7인승 사파리 지프</LOC_STRING>
+      <LOC_STRING _locID="entityname:SixSeater_Upgraded_end_lower"  >7인승 사파리 지프</LOC_STRING>
       <LOC_STRING _locID="entityname:SixSeater_Upgraded_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Decorated Jeep&#xAE; Commander</b>
+            <b>7인승 사파리 지프</b>
          </color>
          <br/>
-         Click to select and then place the decorated Jeep&#xAE; Commander.
+         7인승 사파리 지프를 구입합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:EightSeater_Upgraded_end"  >Upgraded Eight-Seat Vehicle</LOC_STRING>
-      <LOC_STRING _locID="entityname:EightSeater_Upgraded_end_stt"  >Upgraded eight-seat vehicle</LOC_STRING>
-      <LOC_STRING _locID="entityname:EightSeater_Upgraded_end_lower"  >the upgraded eight-seat vehicle</LOC_STRING>
+      <LOC_STRING _locID="entityname:EightSeater_Upgraded_end"  >신형 8인승 지프</LOC_STRING>
+      <LOC_STRING _locID="entityname:EightSeater_Upgraded_end_stt"  >신형 8인승 지프</LOC_STRING>
+      <LOC_STRING _locID="entityname:EightSeater_Upgraded_end_lower"  >신형 8인승 지프</LOC_STRING>
       <LOC_STRING _locID="entityname:EightSeater_Upgraded_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Upgraded Eight-Seat Vehicle</b>
+            <b>신형 8인승 지프</b>
          </color>
          <br/>
-         Click to select and then place the upgraded eight-seat vehicle.
+         신형 8인승 지프를 구입합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:FourSeater_Upgraded_end"  >Decorated Jeep&#xAE; Wrangler</LOC_STRING>
-      <LOC_STRING _locID="entityname:FourSeater_Upgraded_end_stt"  >Decorated Jeep&#xAE; Wrangler</LOC_STRING>
-      <LOC_STRING _locID="entityname:FourSeater_Upgraded_end_lower"  >the decorated Jeep&#xAE; Wrangler</LOC_STRING>
+      <LOC_STRING _locID="entityname:FourSeater_Upgraded_end"  >4인승 사파리 지프</LOC_STRING>
+      <LOC_STRING _locID="entityname:FourSeater_Upgraded_end_stt"  >4인승 사파리 지프</LOC_STRING>
+      <LOC_STRING _locID="entityname:FourSeater_Upgraded_end_lower"  >4인승 사파리 지프</LOC_STRING>
       <LOC_STRING _locID="entityname:FourSeater_Upgraded_end_ltt"  >
          <color r="255" g="248" b="178">
-            <b>Decorated Jeep&#xAE; Wrangler</b>
+            <b>4인승 사파리 지프</b>
          </color>
          <br/>
-         Click to select and then place the decorated Jeep&#xAE; Wrangler.
+         4인승 사파리 지프를 구입합니다.
       </LOC_STRING>
 </ZT2Strings>

@@ -2,18 +2,18 @@
    <!--entity names-->
    <entityname>
       <!--scenery object names-->
-      <Aquarium_paardsea>점박이 해마</Aquarium_paardsea>
-      <Aquarium_paardsea_stt>점박이 해마</Aquarium_paardsea_stt>
-      <Aquarium_paardsea_lower>점박이 해마</Aquarium_paardsea_lower>
+      <Aquarium_paardsea>줄무늬해마</Aquarium_paardsea>
+      <Aquarium_paardsea_stt>줄무늬해마</Aquarium_paardsea_stt>
+      <Aquarium_paardsea_lower>줄무늬해마</Aquarium_paardsea_lower>
       <Aquarium_paardsea_ltt>
          <color r="255" g="248" b="178">
-            <b>점박이 해마</b>
+            <b>줄무늬해마</b>
          </color>
          <br/>
-        Click to select and place the Lined Seahorse.
+         줄무늬해마를 선택하여 배치합니다.
       </Aquarium_paardsea_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_Aquarium_paardsea:entry">Seahorse, Lined</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_Aquarium_paardsea:entry">줄무늬해마</LOC_STRING>
       <LOC_STRING _locID="zoopedia_Aquarium_paardsea:text">
          <cell pady="0" width="1000"/>
          <p/>

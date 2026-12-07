@@ -10,10 +10,10 @@
             <b>옷주름 채찍말</b>
          </color>
          <br/>
-        Click to select and place the Furbelows.
+         옷주름 채찍말을 적당한 위치에 심으세요.
       </knolwierbp_ltt>
    </entityname>
-      <LOC_STRING _locID="zoopedia_knolwierbp:entry">Furbelows</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_knolwierbp:entry">옷주름 채찍말</LOC_STRING>
       <LOC_STRING _locID="zoopedia_knolwierbp:text">
          <cell pady="0" width="1000"/>
          <p/>
@@ -22,14 +22,9 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/foliage/knolwierbp/knolwierbp_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                    <p/>Saccorhiza polyschides grows from extreme low water springs to a depth of 35 m. It normally attaches to rocks but is occasionally found loose lying on small stones or shells. It can form dense stands in sheltered areas and can tolerate strong currents. 
-
-<p/>Saccorhiza polyschides is kelp species with a distinctive large warty holdfast and a flattened stipe with a frilly margin. The stipe is twisted at the base and widens to form a large flat lamina, which is divided into ribbon like sections. The species is an annual, and very fast growing. It is opportunistic and colonizes available hard substrata in the sublittoral.
-
-
-
-<p/> Made by Dennis1991! 
- 
+                  <p/>옷주름 채찍말(Saccorhiza polyschides)은 대조 간조 수선부터 수심 35m까지 자라는 갈조류입니다. 대개 바위에 붙어 자라지만, 때로는 작은 돌이나 조개껍데기 위에서 느슨하게 붙은 채 발견되기도 합니다. 물결이 잔잔한 곳에서는 빽빽한 군락을 이루며, 강한 조류도 잘 견뎌 냅니다.
+                  <p/>옷주름 채찍말은 혹이 도드라진 크고 독특한 부착기와 가장자리가 주름진 납작한 줄기를 가진 다시마목 해조류입니다. 줄기는 밑부분이 꼬여 있고 위로 갈수록 넓어져 커다란 납작한 엽상체를 이루며, 이 엽상체는 리본 모양의 갈래로 갈라집니다. 한해살이 종으로 생장이 매우 빠르며, 조하대의 단단한 기질에 빠르게 정착해 군락을 이루는 기회주의적 생물입니다.
+                  <p/>제작: Dennis1991
                </color>
             </cell>
          </cell>
