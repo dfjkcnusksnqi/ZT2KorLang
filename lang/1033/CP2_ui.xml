@@ -1,8 +1,8 @@
 <ZT2Strings>
       <LOC_STRING _locID="mainmenu" version="9" />
-      <LOC_STRING _locID="mainmenu:legalcopy1"  version="2" >
+      <LOC_STRING _locID="mainmenu:legalcopy1" version="9">
          <font name="굴림" size="10" shadowx="0" shadowy="0">
-            (c) &amp; (p) 2007 Microsoft Corporation. All rights reserved.
+            © &amp; (p) 2007 마이크로소프트 코퍼레이션. 모든 권리를 보유합니다.
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="mainmenu:legalcopy2"  version="2" >
@@ -127,71 +127,71 @@
       <p/>
       All of the fossils you collect will be placed at the Extinct Research Lab.  When you have enough pieces to assemble a complete fossil, go to the Lab, select the Fossil Building tab and start the Fossil Building game!
       </LOC_STRING>
-      <LOC_STRING _locID="minigameHelp:minigameHelp_FossilBuilding"  >
-      <u>Controls:</u>
-      <br/>
-      Move Pieces: Click and drag pieces.
-      <br/>
-      Rotate Pieces: &lt; and &gt; 
-      <br/>
-      Reset Puzzle: Ctrl-R
-      <br/>
-      NOTE: Pieces must be inside the skeleton outline to lock in place.      
-      <p/>
-      Welcome to the Extinct Research Lab's fossil building room.  
-      <p/>
-      You must correctly arrange the fossil pieces you found to assemble a complete fossilized skeleton. Click and drag the pieces to move them. When a piece is correctly placed, it changes color when you release the left mouse button. To help you, one piece -- an anchor piece -- is in place when you start.   
-      <p/>
-      If you would like to reset the puzzle, press Ctrl-R.  This will give you a new starting piece, but it will reset all the other pieces, so be careful!
+      <LOC_STRING _locID="minigameHelp:minigameHelp_FossilBuilding">
+      <u>조작 방법:</u>
+      <br />
+      조각 이동: 조각을 클릭한 채 끌어 놓으세요.
+      <br />
+      조각 회전: &lt; 및 &gt; 
+      <br />
+      퍼즐 초기화: 컨트롤-R
+      <br />
+      주의: 조각이 제자리에 고정되려면 골격 윤곽선 안에 있어야 합니다.      
+      <p />
+      멸종 동물 연구소의 화석 조립실에 오신 것을 환영합니다.  
+      <p />
+      찾은 화석 조각을 올바르게 배치해 완전한 화석 골격을 조립해야 합니다. 조각을 클릭한 채 끌어서 옮기세요. 조각을 올바른 위치에 놓으면 마우스 왼쪽 버튼을 놓을 때 색이 바뀝니다. 조립을 돕기 위해 한 조각 -- 기준 조각 -- 은 시작할 때부터 제자리에 놓여 있습니다.   
+      <p />
+      퍼즐을 초기화하려면 컨트롤-R을 누르세요. 새로운 기준 조각이 주어지지만 나머지 조각은 모두 초기화되므로 주의하세요!
       </LOC_STRING>
-      <LOC_STRING _locID="minigameHelp:minigameHelp_Cloning"  >
-      <u>Controls:</u>
-      <br/>
-      Start Game: SPACEBAR
-      <br/>
-      To Play: Press the correct arrow key or click the mouse button when the scan line crosses the icon. 
-      <p/>
-      On higher-star animals, ? icons may appear and cover the symbols that you must press. Memorize the pattern when it flashes, and then press the right key when the scan line crosses or you won't get a perfect score!
-      <p/>
-      Welcome to the Extinct Research Lab's animal creation room! If you found the fossil pieces of an animal and put them together, you can create that animal here at the lab! By selecting the animal to create, you have started the animal creation pattern-matching game!  
-      <p/>
-      Pressing SPACEBAR or clicking the computer screen starts the process. You need to match the pattern of icons on the computer screen as the scan line crosses over them. 
-      <p/>
-      If you do a great job, you create a super version of the animal. These are the happiest, healthiest, and strongest animals, and guests enjoy them most. Do an okay job and you get a regular version. Fail and you could get ... something entirely different. 
+      <LOC_STRING _locID="minigameHelp:minigameHelp_Cloning">
+      <u>조작 방법:</u>
+      <br />
+      게임 시작: 스페이스바
+      <br />
+      게임 진행: 스캔 라인이 아이콘에 닿을 때 올바른 화살표 키를 누르거나 마우스 버튼을 클릭하세요. 
+      <p />
+      별 등급이 높은 동물의 경우 ? 아이콘이 나타나 눌러야 할 기호를 가릴 수 있습니다. 기호가 잠깐 보일 때 순서를 외운 뒤 스캔 라인이 지나갈 때 올바른 키를 누르세요. 그래야 만점을 받을 수 있습니다!
+      <p />
+      멸종 동물 연구소의 동물 생성실에 오신 것을 환영합니다! 동물의 화석 조각을 찾아 조립했다면 연구소에서 그 동물을 만들 수 있습니다! 만들 동물을 선택하면 순서에 맞춰 입력하는 동물 생성 게임이 시작됩니다!  
+      <p />
+      스페이스바를 누르거나 컴퓨터 화면을 클릭하면 시작됩니다. 스캔 라인이 컴퓨터 화면의 아이콘에 닿을 때 아이콘 순서에 맞춰 입력해야 합니다. 
+      <p />
+      아주 잘하면 슈퍼 동물을 만들 수 있습니다. 슈퍼 동물은 가장 행복하고 건강하며 힘도 세서 관람객들이 가장 좋아합니다. 적당히 잘하면 일반 동물이 만들어집니다. 실패하면 ... 전혀 다른 무언가가 나올 수도 있습니다. 
       </LOC_STRING>
-      <LOC_STRING _locID="minigameHelp:minigameHelp_DiseaseResearch"  >
-      <u>Controls:</u>
-      <br/>
-      Movement: Arrow Keys (Hold SHIFT to run)
-      <br/>
-      Take a sample: SPACEBAR
-      <p/>
-      Welcome to disease curing mode. If your animals catch a disease, you can conduct research to find a cure.  
-      <p/>
-      In this mode, you walk around your zoo and use SPACEBAR to sample possible cure items. First, you need to take a small sample from one of your sick animals.  
-      <p/>
-      Once your research team analyzes the sample, you get your first research report from the lab. These reports help you find what you need to assemble the cure. You can use the research report button to get additional research updates from the lab, but for each one of these hints, you earn less money when you finally find the cure. Keep in mind that the items you need for the cure might not be in your zoo yet!
-      <p/>
-      Once you find the cure, go into Zoo Guest Mode and cure your animals the same way you would wash or heal them. You can also give your zookeepers the disease cure, so they can cure your animals for you!
+      <LOC_STRING _locID="minigameHelp:minigameHelp_DiseaseResearch">
+      <u>조작 방법:</u>
+      <br />
+      이동: 화살표 키 (시프트를 누른 채로 이동하면 달립니다)
+      <br />
+      표본 채취: 스페이스바
+      <p />
+      질병 치료 모드에 오신 것을 환영합니다. 동물이 병에 걸리면 치료제를 찾기 위한 연구를 진행할 수 있습니다.  
+      <p />
+      이 모드에서는 동물원을 돌아다니며 스페이스바를 눌러 치료제 재료가 될 만한 물체에서 표본을 채취합니다. 먼저 병에 걸린 동물 한 마리에게서 소량의 표본을 채취해야 합니다.  
+      <p />
+      연구팀이 표본을 분석하면 연구소에서 첫 연구 보고서를 보내 줍니다. 보고서는 치료제를 만드는 데 필요한 재료를 찾는 데 도움이 됩니다. 연구 보고서 버튼을 누르면 연구소에서 추가 연구 결과를 받을 수 있지만, 힌트를 받을 때마다 나중에 치료제를 찾았을 때 받는 보상금이 줄어듭니다. 치료제에 필요한 재료가 아직 동물원에 없을 수도 있다는 점을 기억하세요!
+      <p />
+      치료제를 찾았다면 1인칭 시점으로 전환하고 동물을 씻기거나 치료할 때와 같은 방법으로 병을 치료하세요. 사육사에게 치료제를 주면 사육사가 대신 동물을 치료할 수도 있습니다!
       </LOC_STRING>
-      <LOC_STRING _locID="minigameHelp:minigameHelp_Tranquilize"  >
-      <u>Controls:</u>
-      <br/>
-      Movement: Arrow Keys (Hold SHIFT to run)
-      <br/>
-      Turn/Look: Move mouse
-      <br/>
-      Charge tranquilization gun: 
-      <br/>
-      Center your target on a rampaging animal.
-      <br/>
-      Fire tranquilization gun: SPACEBAR
-      <br/>
-      <u>NOTE:</u> The gun must be fully charged to have any effect.
-      <p/>
+      <LOC_STRING _locID="minigameHelp:minigameHelp_Tranquilize">
+      <u>조작 방법:</u>
+      <br />
+      이동: 화살표 키 (시프트를 누른 채로 이동하면 달립니다)
+      <br />
+      회전/둘러보기: 마우스 움직임
+      <br />
+      마취총 충전: 
+      <br />
+      난동을 부리는 동물을 조준선 중앙에 맞추세요.
+      <br />
+      마취총 발사: 스페이스바
+      <br />
+      <u>주의:</u> 마취총을 완전히 충전해야 효과가 있습니다.
+      <p />
 
-      Got a rampaging dino, eh? You've got the right tools for the job! To calm down a rampaging dino, get one in your sights, steady your aim on the target, and press SPACEBAR to fire the tranquilizer after your gun powers up to a full charge. The charge time on larger dinos is longer than for smaller ones, because the larger dinos need a stronger dose. Hold steady! If your aim wavers from your target, your tranquilizer gun loses some of its charge.  
-      <p/>
-      When you tranquilize a rampaging dino, it settles down and sleeps for a little while. You can then pick it up, crate it, and move it back to its exhibit. If an animal doesn't show up on your target display, it's not a rampaging dino.   
+      공룡이 난동을 부리고 있나요? 진정시키는 데 필요한 도구가 있습니다! 난동을 부리는 공룡을 진정시키려면 조준선에 맞춘 채 안정적으로 조준하고, 마취총이 완전히 충전된 뒤 스페이스바를 눌러 마취제를 발사하세요. 큰 공룡은 더 많은 마취제가 필요하므로 작은 공룡보다 충전에 오래 걸립니다. 조준을 유지하세요! 조준선이 목표에서 벗어나면 마취총의 충전량이 일부 줄어듭니다.  
+      <p />
+      난동을 부리는 공룡을 마취하면 진정되어 잠시 잠듭니다. 그때 공룡을 집어 운반 상자에 넣고 원래 우리로 돌려보낼 수 있습니다. 목표 표시창에 나타나지 않는 동물은 난동을 부리는 공룡이 아닙니다.   
       </LOC_STRING>
 </ZT2Strings>

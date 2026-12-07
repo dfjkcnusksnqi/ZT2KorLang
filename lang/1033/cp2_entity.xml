@@ -606,305 +606,305 @@
          <br/>
          Click to select and then place giant ground sloth poop (sick).
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Ankylosaurus_Gift"  >Ankylosaurus Hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:Ankylosaurus_Gift_stt"  >Ankylosaurus hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:Ankylosaurus_Gift_lower"  >the ankylosaurus hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:Ankylosaurus_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Ankylosaurus_Gift">안킬로사우루스 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:Ankylosaurus_Gift_stt">안킬로사우루스 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:Ankylosaurus_Gift_lower">안킬로사우루스 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:Ankylosaurus_Gift_ltt">
          <color r="255" g="248" b="178">
-            Ankylosaurus Hat
+            안킬로사우루스 모자
          </color>
-         <br/>
-         Guests who enjoy watching the ankylosaurus will buy this gift.
+         <br />
+         안킬로사우루스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:CowAuroch_Gift"  >Aurochs Hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:CowAuroch_Gift_stt"  >Aurochs hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:CowAuroch_Gift_lower"  >the aurochs hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:CowAuroch_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:CowAuroch_Gift">오록스 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:CowAuroch_Gift_stt">오록스 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:CowAuroch_Gift_lower">오록스 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:CowAuroch_Gift_ltt">
          <color r="255" g="248" b="178">
-            Aurochs Hat
+            오록스 모자
          </color>
-         <br/>
-         Guests who enjoy watching the aurochs will buy this gift.
+         <br />
+         오록스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:BearShortfaced_Gift"  >Short-faced Bear Hip Pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:BearShortfaced_Gift_stt"  >Short-faced bear hip pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:BearShortfaced_Gift_lower"  >the short-faced bear hip pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:BearShortfaced_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:BearShortfaced_Gift">아르크토두스 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:BearShortfaced_Gift_stt">아르크토두스 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:BearShortfaced_Gift_lower">아르크토두스 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:BearShortfaced_Gift_ltt">
          <color r="255" g="248" b="178">
-            Short-faced Bear Hip Pack
+            아르크토두스 허리 가방
          </color>
-         <br/>
-         Guests who enjoy watching the short-faced bear will buy this gift.
+         <br />
+         아르크토두스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:BirdElephant_Gift"  >Elephant Bird Hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:BirdElephant_Gift_stt"  >Elephant bird hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:BirdElephant_Gift_lower"  >the elephant bird hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:BirdElephant_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:BirdElephant_Gift">에피오르니스 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:BirdElephant_Gift_stt">에피오르니스 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:BirdElephant_Gift_lower">에피오르니스 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:BirdElephant_Gift_ltt">
          <color r="255" g="248" b="178">
-            Elephant Bird Hat
+            에피오르니스 모자
          </color>
-         <br/>
-         Guests who enjoy watching the elephant bird will buy this gift.
+         <br />
+         에피오르니스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Bluebuck_Gift"  >Bluebuck Shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:Bluebuck_Gift_stt"  >Bluebuck shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:Bluebuck_Gift_lower"  >the Bluebuck shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:Bluebuck_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Bluebuck_Gift">파란영양 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:Bluebuck_Gift_stt">파란영양 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:Bluebuck_Gift_lower">파란영양 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:Bluebuck_Gift_ltt">
          <color r="255" g="248" b="178">
-            Bluebuck Shirt
+            파란영양 티셔츠
          </color>
-         <br/>
-         Guests who enjoy watching the Bluebuck will buy this gift.
+         <br />
+         파란영양을 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:CamelGiant_Gift"  >Giant Camel Backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:CamelGiant_Gift_stt"  >Giant camel backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:CamelGiant_Gift_lower"  >the giant camel backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:CamelGiant_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:CamelGiant_Gift">티타노틸로푸스 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:CamelGiant_Gift_stt">티타노틸로푸스 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:CamelGiant_Gift_lower">티타노틸로푸스 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:CamelGiant_Gift_ltt">
          <color r="255" g="248" b="178">
-            Giant Camel Backpack
+            티타노틸로푸스 가방
          </color>
-         <br/>
-         Guests who enjoy watching the giant camel will buy this gift.
+         <br />
+         티타노틸로푸스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:CatSaberToothed_Gift"  >Saber-Toothed Cat Puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:CatSaberToothed_Gift_stt"  >Saber-toothed cat puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:CatSaberToothed_Gift_lower"  >the saber-toothed cat puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:CatSaberToothed_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:CatSaberToothed_Gift">스밀로돈 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:CatSaberToothed_Gift_stt">스밀로돈 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:CatSaberToothed_Gift_lower">스밀로돈 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:CatSaberToothed_Gift_ltt">
          <color r="255" g="248" b="178">
-            Saber-Toothed Cat Puppet
+            스밀로돈 인형
          </color>
-         <br/>
-         Guests who enjoy watching the saber-toothed cat will buy this gift.
+         <br />
+         스밀로돈을 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:DeerBushAntlered_Gift"  >Bush-Antlered Deer Hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:DeerBushAntlered_Gift_stt"  >Bush-antlered deer hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:DeerBushAntlered_Gift_lower"  >the bush-antlered deer hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:DeerBushAntlered_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:DeerBushAntlered_Gift">에우클라도케로스 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:DeerBushAntlered_Gift_stt">에우클라도케로스 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:DeerBushAntlered_Gift_lower">에우클라도케로스 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:DeerBushAntlered_Gift_ltt">
          <color r="255" g="248" b="178">
-            Bush-Antlered Deer Hat
+            에우클라도케로스 모자
          </color>
-         <br/>
-         Guests who enjoy watching the bush-antlered deer will buy this gift.
+         <br />
+         에우클라도케로스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Deinonychus_Gift"  >Deinonychus Shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:Deinonychus_Gift_stt"  >Deinonychus shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:Deinonychus_Gift_lower"  >the deinonychus shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:Deinonychus_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Deinonychus_Gift">데이노니쿠스 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:Deinonychus_Gift_stt">데이노니쿠스 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:Deinonychus_Gift_lower">데이노니쿠스 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:Deinonychus_Gift_ltt">
          <color r="255" g="248" b="178">
-            Deinonychus Shirt
+            데이노니쿠스 티셔츠
          </color>
-         <br/>
-         Guests who enjoy watching the deinonychus will buy this gift.
+         <br />
+         데이노니쿠스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Deinosuchus_Gift"  >Deinosuchus Stuffed Animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:Deinosuchus_Gift_stt"  >Deinosuchus stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:Deinosuchus_Gift_lower"  >the deinosuchus stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:Deinosuchus_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Deinosuchus_Gift">데이노수쿠스 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Deinosuchus_Gift_stt">데이노수쿠스 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Deinosuchus_Gift_lower">데이노수쿠스 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Deinosuchus_Gift_ltt">
          <color r="255" g="248" b="178">
-            Deinosuchus Stuffed Animal
+            데이노수쿠스 인형
          </color>
-         <br/>
-         Guests who enjoy watching the deinosuchus will buy this gift.
+         <br />
+         데이노수쿠스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Dimetrodon_Gift"  >Dimetrodon Backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Dimetrodon_Gift_stt"  >Dimetrodon backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Dimetrodon_Gift_lower"  >the dimetrodon backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Dimetrodon_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Dimetrodon_Gift">디메트로돈 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Dimetrodon_Gift_stt">디메트로돈 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Dimetrodon_Gift_lower">디메트로돈 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Dimetrodon_Gift_ltt">
          <color r="255" g="248" b="178">
-            Dimetrodon Backpack
+            디메트로돈 가방
          </color>
-         <br/>
-         Guests who enjoy watching the dimetrodon will buy this gift.
+         <br />
+         디메트로돈을 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Diprotodon_Gift"  >Diprotodon Backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Diprotodon_Gift_stt"  >Diprotodon backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Diprotodon_Gift_lower"  >the Diprotodon backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Diprotodon_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Diprotodon_Gift">디프로토돈 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Diprotodon_Gift_stt">디프로토돈 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Diprotodon_Gift_lower">디프로토돈 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Diprotodon_Gift_ltt">
          <color r="255" g="248" b="178">
-            Diprotodon Backpack
+            디프로토돈 가방
          </color>
-         <br/>
-         Guests who enjoy watching the Diprotodon will buy this gift.
+         <br />
+         디프로토돈을 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Dodo_Gift"  >Dodo Stuffed Animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:Dodo_Gift_stt"  >Dodo stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:Dodo_Gift_lower"  >the dodo stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:Dodo_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Dodo_Gift">도도새 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Dodo_Gift_stt">도도새 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Dodo_Gift_lower">도도새 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Dodo_Gift_ltt">
          <color r="255" g="248" b="178">
-            Dodo Stuffed Animal
+            도도새 인형
          </color>
-         <br/>
-         Guests who enjoy watching the dodo will buy this gift.
+         <br />
+         도도새를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Doedicurus_Gift"  >Doedicurus Shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:Doedicurus_Gift_stt"  >Doedicurus shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:Doedicurus_Gift_lower"  >the Doedicurus shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:Doedicurus_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Doedicurus_Gift">도에디쿠루스 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:Doedicurus_Gift_stt">도에디쿠루스 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:Doedicurus_Gift_lower">도에디쿠루스 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:Doedicurus_Gift_ltt">
          <color r="255" g="248" b="178">
-            Doedicurus Shirt
+            도에디쿠루스 티셔츠
          </color>
-         <br/>
-         Guests who enjoy watching the Doedicurus will buy this gift.
+         <br />
+         도에디쿠루스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:ElephantDwarfSicilian_Gift"  >Dwarf Sicilian Elephant Shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:ElephantDwarfSicilian_Gift_stt"  >dwarf Sicilian elephant shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:ElephantDwarfSicilian_Gift_lower"  >the dwarf Sicilian elephant shirt</LOC_STRING>
-      <LOC_STRING _locID="entityname:ElephantDwarfSicilian_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:ElephantDwarfSicilian_Gift">난쟁이코끼리 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElephantDwarfSicilian_Gift_stt">난쟁이코끼리 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElephantDwarfSicilian_Gift_lower">난쟁이코끼리 티셔츠</LOC_STRING>
+      <LOC_STRING _locID="entityname:ElephantDwarfSicilian_Gift_ltt">
          <color r="255" g="248" b="178">
-            Dwarf Sicilian Elephant Shirt
+            난쟁이코끼리 티셔츠
          </color>
-         <br/>
-         Guests who enjoy watching the dwarf Sicilian elephant will buy this gift.
+         <br />
+         난쟁이코끼리를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Gigantopithecus_Gift"  >Gigantopithecus Backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gigantopithecus_Gift_stt"  >Gigantopithecus backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gigantopithecus_Gift_lower"  >the Gigantopithecus backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Gigantopithecus_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Gigantopithecus_Gift">기간토피테쿠스 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gigantopithecus_Gift_stt">기간토피테쿠스 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gigantopithecus_Gift_lower">기간토피테쿠스 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Gigantopithecus_Gift_ltt">
          <color r="255" g="248" b="178">
-            Gigantopithecus Backpack
+            기간토피테쿠스 가방
          </color>
-         <br/>
-         Guests who enjoy watching the Gigantopithecus will buy this gift.
+         <br />
+         기간토피테쿠스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Kentrosaurus_Gift"  >Kentrosaurus Backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Kentrosaurus_Gift_stt"  >Kentrosaurus backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Kentrosaurus_Gift_lower"  >the kentrosaurus backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Kentrosaurus_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Kentrosaurus_Gift">켄트로사우루스 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Kentrosaurus_Gift_stt">켄트로사우루스 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Kentrosaurus_Gift_lower">켄트로사우루스 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Kentrosaurus_Gift_ltt">
          <color r="255" g="248" b="178">
-            Kentrosaurus Backpack
+            켄트로사우루스 가방
          </color>
-         <br/>
-         Guests who enjoy watching the kentrosaurus will buy this gift.
+         <br />
+         켄트로사우루스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:LionCave_Gift"  >Cave Lion Hip Pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:LionCave_Gift_stt"  >Cave lion hip pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:LionCave_Gift_lower"  >the cave lion hip pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:LionCave_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:LionCave_Gift">동굴사자 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:LionCave_Gift_stt">동굴사자 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:LionCave_Gift_lower">동굴사자 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:LionCave_Gift_ltt">
          <color r="255" g="248" b="178">
-            Cave Lion Hip Pack
+            동굴사자 허리 가방
          </color>
-         <br/>
-         Guests who enjoy watching the cave lion will buy this gift.
+         <br />
+         동굴사자를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:MastodonAmerican_Gift"  >American Mastodon Stuffed Animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:MastodonAmerican_Gift_stt"  >American mastodon stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:MastodonAmerican_Gift_lower"  >the American mastodon stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:MastodonAmerican_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:MastodonAmerican_Gift">마스토돈 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:MastodonAmerican_Gift_stt">마스토돈 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:MastodonAmerican_Gift_lower">마스토돈 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:MastodonAmerican_Gift_ltt">
          <color r="255" g="248" b="178">
-            American Mastodon Stuffed Animal
+            마스토돈 인형
          </color>
-         <br/>
-         Guests who enjoy watching the American mastodon will buy this gift.
+         <br />
+         마스토돈을 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Protarchaeopteryx_Gift"  >Protarchaeopteryx Hip Pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Protarchaeopteryx_Gift_stt"  >Protarchaeopteryx hip pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Protarchaeopteryx_Gift_lower"  >the protarchaeopteryx hip pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Protarchaeopteryx_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Protarchaeopteryx_Gift">프로트아르케옵테릭스 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Protarchaeopteryx_Gift_stt">프로트아르케옵테릭스 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Protarchaeopteryx_Gift_lower">프로트아르케옵테릭스 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Protarchaeopteryx_Gift_ltt">
          <color r="255" g="248" b="178">
-            Protarchaeopteryx Hip Pack
+            프로트아르케옵테릭스 허리 가방
          </color>
-         <br/>
-         Guests who enjoy watching the protarchaeopteryx will buy this gift.
+         <br />
+         프로트아르케옵테릭스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:RhinocerosWooly_Gift"  >Woolly Rhinoceros Hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:RhinocerosWooly_Gift_stt"  >Woolly rhinoceros hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:RhinocerosWooly_Gift_lower"  >the woolly rhinoceros hat</LOC_STRING>
-      <LOC_STRING _locID="entityname:RhinocerosWooly_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:RhinocerosWooly_Gift">코엘로돈타 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:RhinocerosWooly_Gift_stt">코엘로돈타 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:RhinocerosWooly_Gift_lower">코엘로돈타 모자</LOC_STRING>
+      <LOC_STRING _locID="entityname:RhinocerosWooly_Gift_ltt">
          <color r="255" g="248" b="178">
-            Woolly Rhinoceros Hat
+            코엘로돈타 모자
          </color>
-         <br/>
-         Guests who enjoy watching the woolly rhinoceros will buy this gift.
+         <br />
+         코엘로돈타를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Sivatherium_Gift"  >Sivatherium Backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Sivatherium_Gift_stt"  >Sivatherium backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Sivatherium_Gift_lower"  >the Sivatherium backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Sivatherium_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Sivatherium_Gift">시바테리움 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Sivatherium_Gift_stt">시바테리움 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Sivatherium_Gift_lower">시바테리움 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Sivatherium_Gift_ltt">
          <color r="255" g="248" b="178">
-            Sivatherium Backpack
+            시바테리움 가방
          </color>
-         <br/>
-         Guests who enjoy watching the Sivatherium will buy this gift.
+         <br />
+         시바테리움을 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:SlothGroundGiant_Gift"  >Giant Ground Sloth Stuffed Animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:SlothGroundGiant_Gift_stt"  >Giant ground sloth stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:SlothGroundGiant_Gift_lower"  >the giant ground sloth stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:SlothGroundGiant_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:SlothGroundGiant_Gift">메가테리움 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:SlothGroundGiant_Gift_stt">메가테리움 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:SlothGroundGiant_Gift_lower">메가테리움 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:SlothGroundGiant_Gift_ltt">
          <color r="255" g="248" b="178">
-            Giant Ground Sloth Stuffed Animal
+            메가테리움 인형
          </color>
-         <br/>
-         Guests who enjoy watching the giant ground sloth will buy this gift.
+         <br />
+         메가테리움을 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Stegosaurus_Gift"  >Stegosaurus Backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Stegosaurus_Gift_stt"  >Stegosaurus backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Stegosaurus_Gift_lower"  >the stegosaurus backpack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Stegosaurus_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Stegosaurus_Gift">스테고사우루스 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Stegosaurus_Gift_stt">스테고사우루스 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Stegosaurus_Gift_lower">스테고사우루스 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Stegosaurus_Gift_ltt">
          <color r="255" g="248" b="178">
-            Stegosaurus Backpack
+            스테고사우루스 가방
          </color>
-         <br/>
-         Guests who enjoy watching the stegosaurus will buy this gift.
+         <br />
+         스테고사우루스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Stokesosaurus_Gift"  >Stokesosaurus Puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:Stokesosaurus_Gift_stt"  >Stokesosaurus puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:Stokesosaurus_Gift_lower"  >the stokesosaurus puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:Stokesosaurus_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Stokesosaurus_Gift">스토케소사우루스 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Stokesosaurus_Gift_stt">스토케소사우루스 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Stokesosaurus_Gift_lower">스토케소사우루스 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Stokesosaurus_Gift_ltt">
          <color r="255" g="248" b="178">
-            Stokesosaurus Puppet
+            스토케소사우루스 인형
          </color>
-         <br/>
-         Guests who enjoy watching the stokesosaurus will buy this gift.
+         <br />
+         스토케소사우루스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Thylacine_Gift"  >Thylacine Puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:Thylacine_Gift_stt"  >Thylacine puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:Thylacine_Gift_lower"  >the thylacine puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:Thylacine_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Thylacine_Gift">태즈메이니아주머니늑대 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Thylacine_Gift_stt">태즈메이니아주머니늑대 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Thylacine_Gift_lower">태즈메이니아주머니늑대 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Thylacine_Gift_ltt">
          <color r="255" g="248" b="178">
-            Thylacine Puppet
+            태즈메이니아주머니늑대 인형
          </color>
-         <br/>
-         Guests who enjoy watching the thylacine will buy this gift.
+         <br />
+         태즈메이니아주머니늑대를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Utahraptor_Gift"  >Utahraptor Puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:Utahraptor_Gift_stt"  >Utahraptor puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:Utahraptor_Gift_lower"  >the utahraptor puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:Utahraptor_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Utahraptor_Gift">유타랍토르 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Utahraptor_Gift_stt">유타랍토르 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Utahraptor_Gift_lower">유타랍토르 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Utahraptor_Gift_ltt">
          <color r="255" g="248" b="178">
-            Utahraptor Puppet
+            유타랍토르 인형
          </color>
-         <br/>
-         Guests who enjoy watching the utahraptor will buy this gift.
+         <br />
+         유타랍토르를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Velociraptor_Gift"  >Velociraptor Stuffed Animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:Velociraptor_Gift_stt"  >Velociraptor stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:Velociraptor_Gift_lower"  >the Velociraptor stuffed animal</LOC_STRING>
-      <LOC_STRING _locID="entityname:Velociraptor_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Velociraptor_Gift">벨로키랍토르 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Velociraptor_Gift_stt">벨로키랍토르 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Velociraptor_Gift_lower">벨로키랍토르 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:Velociraptor_Gift_ltt">
          <color r="255" g="248" b="178">
-            Velociraptor Stuffed Animal
+            벨로키랍토르 인형
          </color>
-         <br/>
-         Guests who enjoy watching the Velociraptor will buy this gift.
+         <br />
+         벨로키랍토르를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Warrah_Gift"  >Warrah Hip Pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Warrah_Gift_stt"  >Warrah hip pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Warrah_Gift_lower"  >the Warrah hip pack</LOC_STRING>
-      <LOC_STRING _locID="entityname:Warrah_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:Warrah_Gift">포클랜드늑대 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Warrah_Gift_stt">포클랜드늑대 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Warrah_Gift_lower">포클랜드늑대 허리 가방</LOC_STRING>
+      <LOC_STRING _locID="entityname:Warrah_Gift_ltt">
          <color r="255" g="248" b="178">
-            Warrah Hip Pack
+            포클랜드늑대 허리 가방
          </color>
-         <br/>
-         Guests who enjoy watching the Warrah will buy this gift.
+         <br />
+         포클랜드늑대를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:WarthogGiant_Gift"  >Giant Warthog Puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:WarthogGiant_Gift_stt"  >Giant warthog puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:WarthogGiant_Gift_lower"  >the giant warthog puppet</LOC_STRING>
-      <LOC_STRING _locID="entityname:WarthogGiant_Gift_ltt"  >
+      <LOC_STRING _locID="entityname:WarthogGiant_Gift">메트리디오코에루스 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:WarthogGiant_Gift_stt">메트리디오코에루스 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:WarthogGiant_Gift_lower">메트리디오코에루스 인형</LOC_STRING>
+      <LOC_STRING _locID="entityname:WarthogGiant_Gift_ltt">
          <color r="255" g="248" b="178">
-            Giant Warthog Puppet
+            메트리디오코에루스 인형
          </color>
-         <br/>
-         Guests who enjoy watching the giant warthog will buy this gift.
+         <br />
+         메트리디오코에루스를 구경하는 것을 좋아하는 관람객이 구입하는 기념품입니다.
       </LOC_STRING>
       <LOC_STRING _locID="entityname:AnkylosaurusNest"  >안킬로사우루스 둥지</LOC_STRING>
       <LOC_STRING _locID="entityname:AnkylosaurusNest_stt"  >안킬로사우루스 둥지</LOC_STRING>
@@ -976,60 +976,59 @@
          <br/>
          Click to select and then place a Velociraptor nest, where Velociraptors lay their eggs.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Terrain_Roots"  >Roots</LOC_STRING>
-      <LOC_STRING _locID="entityname:Terrain_Roots_stt"  >Roots</LOC_STRING>
-      <LOC_STRING _locID="entityname:Terrain_Roots_lower"  >the roots</LOC_STRING>
-      <LOC_STRING _locID="entityname:Terrain_Roots_ltt"  >
+      <LOC_STRING _locID="entityname:Terrain_Roots">뿌리</LOC_STRING>
+      <LOC_STRING _locID="entityname:Terrain_Roots_stt">뿌리</LOC_STRING>
+      <LOC_STRING _locID="entityname:Terrain_Roots_lower">뿌리</LOC_STRING>
+      <LOC_STRING _locID="entityname:Terrain_Roots_ltt">
          <color r="255" g="248" b="178">
-            Roots
+            뿌리
          </color>
-         <br/>
+         <br />
          
          
-         Click to select and then place roots, which are popular as a food source and a nesting material.
+         먹이와 둥지 재료로 많이 쓰이는 뿌리를 선택한 다음 배치합니다.
       
       
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:FoodDish_Roots"  >Food Dish with Roots</LOC_STRING>
-      <LOC_STRING _locID="entityname:FoodDish_Roots_stt"  >Food dish with roots</LOC_STRING>
-      <LOC_STRING _locID="entityname:FoodDish_Roots_lower"  >the food dish</LOC_STRING>
-      <LOC_STRING _locID="entityname:FoodDish_Roots_ltt"  >
+      <LOC_STRING _locID="entityname:FoodDish_Roots">그릇에 담긴 뿌리</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoodDish_Roots_stt">그릇에 담긴 뿌리</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoodDish_Roots_lower">먹이 그릇</LOC_STRING>
+      <LOC_STRING _locID="entityname:FoodDish_Roots_ltt">
          <color r="255" g="248" b="178">
-            Food Dish with Roots
+            그릇에 담긴 뿌리
          </color>
-         <br/>
+         <br />
          
          
-          Click to select, and then place the food dish with roots. Because it's small, food dishes need to be refilled often.
+          그릇에 담긴 뿌리를 선택한 다음 배치합니다. 먹이 그릇은 작기 때문에 자주 채워 주어야 합니다.
 
       
       
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Trough_Roots"  >Food Trough with Roots</LOC_STRING>
-      <LOC_STRING _locID="entityname:Trough_Roots_stt"  >Food trough with roots</LOC_STRING>
-      <LOC_STRING _locID="entityname:Trough_Roots_lower"  >the food trough</LOC_STRING>
-      <LOC_STRING _locID="entityname:Trough_Roots_ltt"  >
+      <LOC_STRING _locID="entityname:Trough_Roots">여물통에 든 뿌리</LOC_STRING>
+      <LOC_STRING _locID="entityname:Trough_Roots_stt">여물통에 든 뿌리</LOC_STRING>
+      <LOC_STRING _locID="entityname:Trough_Roots_lower">여물통</LOC_STRING>
+      <LOC_STRING _locID="entityname:Trough_Roots_ltt">
          <color r="255" g="248" b="178">
-            Food Trough with Roots
+            여물통에 든 뿌리
          </color>
-         <br/>
+         <br />
          
          
-         Click to select and then place the food trough with roots. A food trough can accommodate up to six small animals at a time.
+         여물통에 든 뿌리를 선택한 다음 배치합니다. 작은 동물 최대 6마리가 동시에 이용할 수 있습니다.
       
       
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:SubstratePile_Roots"  >Substrate Pile with Roots</LOC_STRING>
-      <LOC_STRING _locID="entityname:SubstratePile_Roots_stt"  >Substrate pile with roots</LOC_STRING>
-      <LOC_STRING _locID="entityname:SubstratePile_Roots_lower"  >the substrate pile</LOC_STRING>
-      <LOC_STRING _locID="entityname:SubstratePile_Roots_ltt"  >
+      <LOC_STRING _locID="entityname:SubstratePile_Roots">뿌리 사료</LOC_STRING>
+      <LOC_STRING _locID="entityname:SubstratePile_Roots_stt">뿌리 사료</LOC_STRING>
+      <LOC_STRING _locID="entityname:SubstratePile_Roots_lower">사료</LOC_STRING>
+      <LOC_STRING _locID="entityname:SubstratePile_Roots_ltt">
          <color r="255" g="248" b="178">
-            Substrate Pile with Roots
+            뿌리 사료
          </color>
-         <br/>
+         <br />
          
-         Click to select and then place a pile of forest bark and other organic materials mixed with roots.
-.
+         뿌리가 섞인 나무껍질과 기타 유기물 더미를 선택한 다음 배치합니다.
       
       
       </LOC_STRING>
@@ -1103,69 +1102,69 @@
       
       
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:FossilDigPit"  >Play Dig Pit</LOC_STRING>
-      <LOC_STRING _locID="entityname:FossilDigPit_stt"  >Play dig pit</LOC_STRING>
-      <LOC_STRING _locID="entityname:FossilDigPit_lower"  >the play dig pit</LOC_STRING>
-      <LOC_STRING _locID="entityname:FossilDigPit_ltt"  >
+      <LOC_STRING _locID="entityname:FossilDigPit">발굴 체험장</LOC_STRING>
+      <LOC_STRING _locID="entityname:FossilDigPit_stt">발굴 체험장</LOC_STRING>
+      <LOC_STRING _locID="entityname:FossilDigPit_lower">발굴 체험장</LOC_STRING>
+      <LOC_STRING _locID="entityname:FossilDigPit_ltt">
          <color r="255" g="248" b="178">
-            Play Dig Pit
+            발굴 체험장
          </color>
-         <br/>
+         <br />
          
-         Click to select and then place the play dig pit.  Guests get a chance to learn while digging in the dirt.
+         발굴 체험장을 선택한 다음 설치합니다. 관람객들이 흙을 파며 배울 수 있는 곳입니다.
 
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:FossilEducationCenter"  >Extinct Education Center</LOC_STRING>
-      <LOC_STRING _locID="entityname:FossilEducationCenter_stt"  >Extinct Education Center</LOC_STRING>
-      <LOC_STRING _locID="entityname:FossilEducationCenter_lower"  >the Extinct Education Center</LOC_STRING>
-      <LOC_STRING _locID="entityname:FossilEducationCenter_ltt"  >
+      <LOC_STRING _locID="entityname:FossilEducationCenter">멸종 동물 교육관</LOC_STRING>
+      <LOC_STRING _locID="entityname:FossilEducationCenter_stt">멸종 동물 교육관</LOC_STRING>
+      <LOC_STRING _locID="entityname:FossilEducationCenter_lower">멸종 동물 교육관</LOC_STRING>
+      <LOC_STRING _locID="entityname:FossilEducationCenter_ltt">
          <color r="255" g="248" b="178">
-            Extinct Education Center
+            멸종 동물 교육관
          </color>
-         <br/>
+         <br />
          
-         Click to select and then place the Extinct Education Center. Educators and paleontologists lecture here and guests help build extinct statues from bones they find at the play dig pit.
+         멸종 동물 교육관을 선택한 다음 설치합니다. 안내원과 고생물학자가 이곳에서 강의하며, 관람객들은 화석 발굴 체험장에서 찾은 뼈로 멸종 동물 조각상을 만드는 일을 돕습니다.
 
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_IrishElk"  >Irish Elk Statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_IrishElk_stt"  >Irish elk statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_IrishElk_lower"  >the Irish elk statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_IrishElk_ltt"  >
+      <LOC_STRING _locID="entityname:Statue_IrishElk">메갈로케로스 조각상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_IrishElk_stt">메갈로케로스 조각상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_IrishElk_lower">메갈로케로스 조각상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_IrishElk_ltt">
          <color r="255" g="248" b="178">
-            Irish Elk Statue
+            메갈로케로스 조각상
          </color>
-         <br/>
-         Click to select and then place an Irish elk statue. Guests appreciate the beauty of a well-placed statue, especially one they helped create.
+         <br />
+         메갈로케로스 조각상을 선택한 다음 설치합니다. 관람객들은 잘 배치된 조각상의 아름다움을 감상하며, 직접 만드는 데 참여한 조각상을 특히 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_Mammoth"  >Imperial Mammoth Statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_Mammoth_stt"  >Imperial mammoth statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_Mammoth_lower"  >the imperial mammoth statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_Mammoth_ltt"  >
+      <LOC_STRING _locID="entityname:Statue_Mammoth">황제매머드 조각상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_Mammoth_stt">황제매머드 조각상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_Mammoth_lower">황제매머드 조각상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_Mammoth_ltt">
          <color r="255" g="248" b="178">
-            Imperial Mammoth Statue
+            황제매머드 조각상
          </color>
-         <br/>
-         Click to select and then place an imperial mammoth statue. Guests appreciate the beauty of a well-placed statue, especially one they helped create.
+         <br />
+         황제매머드 조각상을 선택한 다음 설치합니다. 관람객들은 잘 배치된 조각상의 아름다움을 감상하며, 직접 만드는 데 참여한 조각상을 특히 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_TyrannosaurusRex"  >Tyrannosaurus rex Statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_TyrannosaurusRex_stt"  >Tyrannosaurus rex statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_TyrannosaurusRex_lower"  >the Tyrannosaurus rex statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_TyrannosaurusRex_ltt"  >
+      <LOC_STRING _locID="entityname:Statue_TyrannosaurusRex">티라노사우루스 렉스 조각상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_TyrannosaurusRex_stt">티라노사우루스 렉스 조각상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_TyrannosaurusRex_lower">티라노사우루스 렉스 조각상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_TyrannosaurusRex_ltt">
          <color r="255" g="248" b="178">
-            Tyrannosaurus rex Statue
+            티라노사우루스 렉스 조각상
          </color>
-         <br/>
-         Click to select and then place a Tyrannosaurus rex statue. Guests appreciate the beauty of a well-placed statue, especially one they helped create.
+         <br />
+         티라노사우루스 렉스 조각상을 선택한 다음 설치합니다. 관람객들은 잘 배치된 조각상의 아름다움을 감상하며, 직접 만드는 데 참여한 조각상을 특히 좋아합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_Pteranodon"  >Pteranodon Statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_Pteranodon_stt"  >Pteranodon statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_Pteranodon_lower"  >the pteranodon statue</LOC_STRING>
-      <LOC_STRING _locID="entityname:Statue_Pteranodon_ltt"  >
+      <LOC_STRING _locID="entityname:Statue_Pteranodon">프테라노돈 조각상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_Pteranodon_stt">프테라노돈 조각상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_Pteranodon_lower">프테라노돈 조각상</LOC_STRING>
+      <LOC_STRING _locID="entityname:Statue_Pteranodon_ltt">
          <color r="255" g="248" b="178">
-            Imperial Pteranodon Statue
+            프테라노돈 조각상
          </color>
-         <br/>
-         Click to select and then place a pteranodon statue. Guests appreciate the beauty of a well-placed statue, especially one they helped create.
+         <br />
+         프테라노돈 조각상을 선택한 다음 설치합니다. 관람객들은 잘 배치된 조각상의 아름다움을 감상하며, 직접 만드는 데 참여한 조각상을 특히 좋아합니다.
       </LOC_STRING>
       <LOC_STRING _locID="entityname:SizeMural"  >크기 비교 벽화</LOC_STRING>
       <LOC_STRING _locID="entityname:SizeMural_stt"  >크기 비교 벽화</LOC_STRING>
@@ -2014,14 +2013,14 @@
          <br/>
          Guests really like looking at the bone, their piece of a bigger puzzle.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:CavemanClub"  >Caveman Club</LOC_STRING>
-      <LOC_STRING _locID="entityname:CavemanClub_stt"  >Caveman club</LOC_STRING>
-      <LOC_STRING _locID="entityname:CavemanClub_lower"  >the caveman club</LOC_STRING>
-      <LOC_STRING _locID="entityname:CavemanClub_ltt"  >
+      <LOC_STRING _locID="entityname:CavemanClub">원시인 곤봉</LOC_STRING>
+      <LOC_STRING _locID="entityname:CavemanClub_stt">원시인 곤봉</LOC_STRING>
+      <LOC_STRING _locID="entityname:CavemanClub_lower">원시인 곤봉</LOC_STRING>
+      <LOC_STRING _locID="entityname:CavemanClub_ltt">
          <color r="255" g="248" b="178">
-            Caveman Club
+            원시인 곤봉
          </color>
-         <br/>
-         Guests who really liked the caveman buy this fun and safe replica of a club, made to the highest safety standards.
+         <br />
+         원시인을 아주 좋아하는 관람객들이 구입하는 재미있고 안전한 모형 곤봉입니다. 가장 엄격한 안전 기준에 맞춰 만들었습니다.
 	</LOC_STRING>
 </ZT2Strings>

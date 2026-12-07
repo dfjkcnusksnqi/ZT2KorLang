@@ -803,4 +803,257 @@
       <LOC_STRING _locID="itemunlock:newitemgeneral"  >
 	   	축하합니다! 새로운 편의 시설을 사용할 수 있게 되었습니다! 사용 가능해진 편의 시설:	
    	</LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthKangaroo_name">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>멸종 위기 동물 탄생 인증서</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthKangaroo_pre_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>붉은 캥거루가 새끼를 낳으면  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthKangaroo_post_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>축하합니다! 붉은 캥거루가 새끼를 낳았습니다.  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받았습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthOkapi_name">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>멸종 위기 동물 탄생 인증서</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthOkapi_pre_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>오카피가 새끼를 낳으면  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthOkapi_post_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>축하합니다! 오카피가 새끼를 낳았습니다.  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받았습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthRhino_name">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>멸종 위기 동물 탄생 인증서</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthRhino_pre_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>검은코뿔소가 새끼를 낳으면  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthRhino_post_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>축하합니다! 검은코뿔소가 새끼를 낳았습니다.  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받았습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthTiger_name">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>멸종 위기 동물 탄생 인증서</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthTiger_pre_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>벵골 호랑이가 새끼를 낳으면  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthTiger_post_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>축하합니다! 벵골 호랑이가 새끼를 낳았습니다.  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받았습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthChimp_name">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>멸종 위기 동물 탄생 인증서</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthChimp_pre_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>침팬지가 새끼를 낳으면  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthChimp_post_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>축하합니다! 침팬지가 새끼를 낳았습니다.  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받았습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthGrizzly_name">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>멸종 위기 동물 탄생 인증서</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthGrizzly_pre_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>회색곰이 새끼를 낳으면  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthGrizzly_post_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>축하합니다! 회색곰이 새끼를 낳았습니다.  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받았습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthElephant_name">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>멸종 위기 동물 탄생 인증서</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthElephant_pre_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>아프리카 코끼리가 새끼를 낳으면  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthElephant_post_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>축하합니다! 아프리카 코끼리가 새끼를 낳았습니다.  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받았습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthGorilla_name">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>멸종 위기 동물 탄생 인증서</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthGorilla_pre_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>마운틴고릴라가 새끼를 낳으면  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthGorilla_post_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>축하합니다! 마운틴고릴라가 새끼를 낳았습니다.  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받았습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthSnowLeopard_name">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>멸종 위기 동물 탄생 인증서</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthSnowLeopard_pre_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>눈표범이 새끼를 낳으면  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthSnowLeopard_post_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>축하합니다! 눈표범이 새끼를 낳았습니다.  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받았습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthRedPanda_name">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>멸종 위기 동물 탄생 인증서</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthRedPanda_pre_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>붉은 팬더가 새끼를 낳으면  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthRedPanda_post_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>축하합니다! 붉은 팬더가 새끼를 낳았습니다.  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받았습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthGiantPanda_name">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>멸종 위기 동물 탄생 인증서</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthGiantPanda_pre_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>자이언트 팬더가 새끼를 낳으면  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받습니다.</b>
+         </font>
+      </LOC_STRING>
+      <LOC_STRING _locID="awards:AnimalBirthGiantPanda_post_ltt">
+         <font name="굴림" size="10" shadowx="-1" shadowy="1" shadowa="32">
+            <b>축하합니다! 자이언트 팬더가 새끼를 낳았습니다.  </b>
+            <color r="255" g="255" b="0" a="255">
+               <b>멸종 위기 동물 탄생 인증서</b>
+            </color>
+            <b>를 받았습니다.</b>
+         </font>
+      </LOC_STRING>
 </ZT2Strings>

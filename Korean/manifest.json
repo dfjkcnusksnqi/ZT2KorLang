@@ -5226,11 +5226,11 @@
     },
     {
       "path": "lang/1033/animal_entries_CP2_edits.xml",
-      "sha256": "a816bd863a37e46c686903c8430877a34677a4f3c21ee9b808706598ad2b9f7a"
+      "sha256": "66f9bd3a93e874dba853a0af2eca2efc5a24e6b6567267394b84df8916f82451"
     },
     {
       "path": "lang/1033/animal_entries_PDLC1_CP2_edits.xml",
-      "sha256": "c62e007b0e569500f1e0f8ae533c0d00ccd2382fe13e21eab5e62b54d51fcd57"
+      "sha256": "8377b760fe12af3833889331346b471f768439ad3302c9115af69e047edd9b83"
     },
     {
       "path": "lang/1033/animal_entries_xp2_edits.xml",
@@ -5250,7 +5250,7 @@
     },
     {
       "path": "lang/1033/animalenrichment_entries_CP2_edits.xml",
-      "sha256": "3d8db9a196da3e1b1d0fbd48b993f9df83ce3423036e455144007bf6dd6c0f95"
+      "sha256": "8504ea496b91758ac5077dfcf522e08a5ce823912ae905d34aeb43dc2eaeefde"
     },
     {
       "path": "lang/1033/animalenrichment_entries_xp2_edits.xml",
@@ -5278,7 +5278,7 @@
     },
     {
       "path": "lang/1033/awards.xml",
-      "sha256": "10de2aa53c658e6cb54aef49ee91e9fbfe45f96fc054bd7940eedb9c32047b76"
+      "sha256": "c173dd23b7458e346a28d58fdf9a052ba1b6611d64f6ec5d7c1fed9655afc47c"
     },
     {
       "path": "lang/1033/awards_xp2_edits.xml",
@@ -5346,7 +5346,7 @@
     },
     {
       "path": "lang/1033/campaign1_entries_cp2_edits.xml",
-      "sha256": "0ebea5ee167bcefade0f2a0b4868409afe1d4c544122a9a599fa1f1b3ffb3b16"
+      "sha256": "80580e206bc5a4e5d42fcf011821225464f74ef10c1839c4bc71f3030e785609"
     },
     {
       "path": "lang/1033/campaign2_entries.xml",
@@ -5426,7 +5426,7 @@
     },
     {
       "path": "lang/1033/cp1_patched_glossary_entries.xml",
-      "sha256": "db7e6af0a335c652fea65eeecac2aa4091e8af8607b75fe2f20f86dbbad2a073"
+      "sha256": "a24f5cc56f2acd6482fcecb86ae1d203041eba0c22da11ef882ef2f36d45ac18"
     },
     {
       "path": "lang/1033/cp1_patched_legal_entries.xml",
@@ -5458,119 +5458,119 @@
     },
     {
       "path": "lang/1033/cp1_ui.xml",
-      "sha256": "8a8d50560a717543c0c90b3b84dd796e156c787647e26f18c91fefb88b9b7e42"
+      "sha256": "93be1706c87f7fd4f3f5f47c9cbfcc2e0fdadf0540b103e05fcc54f1fbf72772"
     },
     {
       "path": "lang/1033/CP2_animal_actions.xml",
-      "sha256": "59786cd58ecf009510e9cf1223fbb405a0d911806dd7a1536772a86aa1997be1"
+      "sha256": "60ce73a01b86fa6374a772d49cd523400dff466492e39f4fe09f079c3bac364d"
     },
     {
       "path": "lang/1033/CP2_animal_entries.xml",
-      "sha256": "fcedab3dfb341e05fb559412a223f5534688e625d849982c1a44e180069425a0"
+      "sha256": "20401d0ae78c4ebe683b6362388e0d2ed24ca066effc4083ed3ee1eb186d7cb3"
     },
     {
       "path": "lang/1033/CP2_animal_thoughts.xml",
-      "sha256": "05804cb44392a90924517c80a95d339832316e96a3b5561ee76a543f3dd25d90"
+      "sha256": "894a162941471b9f9f5415a2dd8bb0acce6a6bac084c88f4f267eea40d46d094"
     },
     {
       "path": "lang/1033/CP2_awards.xml",
-      "sha256": "aac080b69a51fee055fc809001fc36a6c40f3109f1b5aca8b7ef1c37f523d71a"
+      "sha256": "d982fe0d1e260928872def86fd45a367d8e3978da41d6468ce603db199f5e0f5"
     },
     {
       "path": "lang/1033/CP2_building_entries.xml",
-      "sha256": "0a41ddda730035fded13ae00c5c6e224477523f56501fe0c2eb1ca1205c6065d"
+      "sha256": "eaf738939c6e1cc433312d6d5c7ba9b8f36713c1059fc653f8c0057a42bbee7b"
     },
     {
       "path": "lang/1033/CP2_campaign1.xml",
-      "sha256": "ab1235db8226bee6cb6844c58cb3e21f9d7e08f1af1553f070cc7b32fcf1b556"
+      "sha256": "a3c4076518749b6113c898b91e7a968f5418d6193c7613cf7758bcaaf2ea6737"
     },
     {
       "path": "lang/1033/CP2_campaign2.xml",
-      "sha256": "9f3524e763f085812952e17b25f3543eda874acd027c9ab9d64b0354a6104f7d"
+      "sha256": "1a5c8221378a9427611b0109736433fd4067c83dc0bde3cd090e53491a20ac1a"
     },
     {
       "path": "lang/1033/CP2_challenge_text.xml",
-      "sha256": "e0408783500165982a99020df988f566e113da084568aa6d3f3dd0130624768e"
+      "sha256": "af1c2925acf8535fc899b2cfe17b6fe22853ddbb6195e200d592cebd9e12fdf6"
     },
     {
       "path": "lang/1033/CP2_disease_messages.xml",
-      "sha256": "5b09c1a63df59b69ab7e2e321a63eb86ddc9df6d368f15f57d0da7aeb8bf526b"
+      "sha256": "a9f3c885bcde229ecda014b5aed068ad62bc3b3fee7c134726e86c79eee48508"
     },
     {
       "path": "lang/1033/CP2_enrichment_entries.xml",
-      "sha256": "d8c3f71f6726696aa384d2ab6801a95246323d0d1f51ef0fb66c61414a81b8ed"
+      "sha256": "226e0cd78143a062fc0dd2581fa49f4a7677b32e225999eb3a3ee55de8f94989"
     },
     {
       "path": "lang/1033/cp2_entity.xml",
-      "sha256": "1a74591ed2fd8357cbb33e4ff5a30ff8452b631d8ab40cd1789d548d905acc60"
+      "sha256": "beceea7e22b09c1940236bf55de0c0547e243b15bea367b7b357669fdd142035"
     },
     {
       "path": "lang/1033/CP2_fence_entries.xml",
-      "sha256": "8bb7e384a7a1d53490c719cbf40efecfadffdc0bceb1ddebfa6e8f0db7cc9593"
+      "sha256": "845a838b7d6bb3562d7318a9e62f8c0b0da4f1acca4901bcf4c13b5ab8d792b4"
     },
     {
       "path": "lang/1033/CP2_foliage_entries.xml",
-      "sha256": "c701d8b84e1d908efb06997fefb98bf08e21582452d42825731abde87f2c6e1d"
+      "sha256": "f5afa268eb574d9bc5dfcc0418483124f97127d936e63205dcf843986e8e7b92"
     },
     {
       "path": "lang/1033/CP2_food_entries.xml",
-      "sha256": "8da2d288165483a504e94d29f58d8589bd2f7d4b889e1823d2737515a771e913"
+      "sha256": "7347d62a45762cba00ba40de0fbbf7b97a5500b3d4b247f930c4c3c23bf86ada"
     },
     {
       "path": "lang/1033/CP2_gameplay_entries.xml",
-      "sha256": "663ae9eb922e0b688ce84b09e49af80fa6a28b6bc61b8271ca94386b0ebee8de"
+      "sha256": "2b8cc36b472952c162b204c5657af0c0c097dc79384b410d4f822ad04a8c6941"
     },
     {
       "path": "lang/1033/CP2_guest_actions.xml",
-      "sha256": "9f8bf371473756d72882db97dcad538bdda0a3157ca46e39433dcd95c154d369"
+      "sha256": "d1020dabb601ff4804923da10f8f70c0839d77d67aebc1730bbfb434651fef18"
     },
     {
       "path": "lang/1033/CP2_guest_animalthoughts.xml",
-      "sha256": "02ea016613419ce86d53998b1ba764d785e69826d497847de113255a7d4df5c0"
+      "sha256": "108c3b3104ad94b73bf9944a2ea5b45137202b4fe60428f8fcf74cb87b55a1d1"
     },
     {
       "path": "lang/1033/CP2_guest_thoughts.xml",
-      "sha256": "824d6520467d26dd19e40e49252bfef987fdc35f1e6b24d0e6a83012322a0254"
+      "sha256": "642f9ef60872414cbbe0213a8d63bbe74b675ba2907d2321a2a95d84049082ed"
     },
     {
       "path": "lang/1033/CP2_locations.xml",
-      "sha256": "56232896b2d17975501e920aa047494ba638c4aeafb7fad55b40c3c06ca011d7"
+      "sha256": "1c2249cc48713e23b82acd154c7d8d6f4d7baea7b9d60e2b32041bd3844a2c3e"
     },
     {
       "path": "lang/1033/CP2_mapname.xml",
-      "sha256": "9e2268455a71c35ea514a52e97e966be7a78751d32b1e17f3f78a767351db00f"
+      "sha256": "d9b4aaa06088b3b355d97015b69a72be0e663c27869ead8bebbff7e23ccc53cb"
     },
     {
       "path": "lang/1033/CP2_photo_text.xml",
-      "sha256": "9779b7df6cc538d0fc6d79a61514afda60d9467ae70d91fbcff036a867dbc1d2"
+      "sha256": "bb50bd941640bbb5cb12d8e313b2bd811d7e451f11a6bc14b2a01d6874d1ca11"
     },
     {
       "path": "lang/1033/CP2_sceneryobjects_entries.xml",
-      "sha256": "43445ac2ab53d2cf609f4f2d440e1e27d3f2546386e08c1282f316db58fb916c"
+      "sha256": "2822c23d85afcc8115c9fd28f57b2548c3cd8752ee04e7e6637305d47f01767c"
     },
     {
       "path": "lang/1033/CP2_shelter_entries.xml",
-      "sha256": "ee8c1a1aa31fccfe3962aee8dd7351e790fcbbd6eb3eba61f70cbae5a1df8716"
+      "sha256": "1188a19df5d277d4bfb9af777ffd5fc649cea8c15b382135140ccb7b2d759338"
     },
     {
       "path": "lang/1033/CP2_staff_actions.xml",
-      "sha256": "a7d9c5d07344c4d5b94a8d6bfb59753dfc42e31df64a1dc1b07f79ceb17deefe"
+      "sha256": "719c6fef5cfe1f701d5d329e1ce8cf4349904ea2068857ab9a699d996611e062"
     },
     {
       "path": "lang/1033/CP2_staff_entries.xml",
-      "sha256": "4a083cb44d4255881ce3d695605fa1cacb12624e183d28f492d1d92d6d21935f"
+      "sha256": "dfbe8526f29abc6198ee839ee1b074b40ed855e2428d06fb830342bbe6d2db91"
     },
     {
       "path": "lang/1033/CP2_staff_thoughts.xml",
-      "sha256": "7ea5aeea73bc7052e40b0f0efdd4cb8a78846aba4f4e2ef89175da3830177568"
+      "sha256": "3d960cc148edbd7899ae2764b2bda7f47b79412a55d95ff8782a3eddfaeb3ab5"
     },
     {
       "path": "lang/1033/CP2_tools.xml",
-      "sha256": "a1624c1783bf7a03f19c90c204eed00f170e0d39575dde973b9d6452e9b96daa"
+      "sha256": "700d700a18b821ca5acfb0c0bc3860ae509116be16b2c9f53475b5bc50122995"
     },
     {
       "path": "lang/1033/CP2_ui.xml",
-      "sha256": "c35c22d4c8e71e7c5071f1bcdf6845c2e0ff6ce2f16d2fcf3386171e2300d8db"
+      "sha256": "60a0ba18446719cefc5452de5672e8a02b7aa63a277041875eb0adf47cd067e7"
     },
     {
       "path": "lang/1033/CP2_zoo_messages.xml",
@@ -5578,11 +5578,11 @@
     },
     {
       "path": "lang/1033/CP2_ztphotomode.xml",
-      "sha256": "dccf9c07cac7a506f54db48a773610d8e5cc96c8a08da3f201680303489e4df5"
+      "sha256": "b1256fb0923a341d84fc1bced376364b8d00c6083bc2534de368aba89f5ce427"
     },
     {
       "path": "lang/1033/credits.xml",
-      "sha256": "4767e0b8851bd38a3a2e8aba84adf092594abc6ff74dfdb067c625fcff1d5487"
+      "sha256": "a45e6962b30a4994adcf13a6cdfd1bfa8312581dc6048c042a41e375d29afcf4"
     },
     {
       "path": "lang/1033/cubanfishb_strings.xml",
@@ -5658,7 +5658,7 @@
     },
     {
       "path": "lang/1033/foodcontainer_entries_CP2_edits.xml",
-      "sha256": "109d2b5b9df5226526300e96f26441b1164787c1d88edfe66bb088c9d9c738ad"
+      "sha256": "ec81f6346ce848b98bb14882fcf5dcd2f2ac2ec0a13ade45929512fee9d4aac8"
     },
     {
       "path": "lang/1033/foodtypes_entries.xml",
@@ -5678,7 +5678,7 @@
     },
     {
       "path": "lang/1033/glossary_entries.xml",
-      "sha256": "e582aa28b88f4aaa5dcf76a5e720694741faf104ea0c3323e7bf887ef5c54135"
+      "sha256": "3dd710700411f97223773cc515feb6cc8eb6d23c4edcee1097fe265b7a86a4b4"
     },
     {
       "path": "lang/1033/glossary_entries_xp2_edits.xml",
@@ -5722,7 +5722,7 @@
     },
     {
       "path": "lang/1033/help_entries_cp2_edits.xml",
-      "sha256": "e4a94ef6527aef9983b84f90b614165871a9e065818df36e54c831bb18a17487"
+      "sha256": "3467de1336222091a01e703fbe90f633c7c8fe9c920ac563e73ef423b0f727fe"
     },
     {
       "path": "lang/1033/hourglassdolphin_strings.xml",
@@ -5898,7 +5898,7 @@
     },
     {
       "path": "lang/1033/patched_legal_entries_CP2_edits.xml",
-      "sha256": "bb737a6865cfbb90eb6c08e0743d70f729dc2a2cd359e48d7873990fb604ff17"
+      "sha256": "965d359ded5cb17fefe71b90d64981f62ad896506b520468111290e1a36d2ed2"
     },
     {
       "path": "lang/1033/patched_locations.xml",
@@ -5934,7 +5934,7 @@
     },
     {
       "path": "lang/1033/path_entries_CP2_edits.xml",
-      "sha256": "3dcc86905e16031a7417197345b2d6442f41524bbd4875ad9363a27a77b7e4fe"
+      "sha256": "50343328d9d3eb45655f44222e72d8f0bfdcad43c67ac137b3efe4d9d516ede4"
     },
     {
       "path": "lang/1033/path_entries_xp2_edits.xml",
@@ -5942,47 +5942,47 @@
     },
     {
       "path": "lang/1033/pdlc1_animal_actions.xml",
-      "sha256": "8fbcfdd0117eca218ce83bf7ce4b5482372838e56864ef2ce509009da3921495"
+      "sha256": "03e845440df8c9702fda53e9bd0a7c021d5c09ce3f6306c77c470a3b6f422dcb"
     },
     {
       "path": "lang/1033/pdlc1_animal_entries.xml",
-      "sha256": "4fbe1c7b36f11f2b7698c0bc0080dc94bd298a45ebe992195b6b7e81ad321d4a"
+      "sha256": "efa64cee3470d8e2883e8cbfdf4633822a403500e8763fb816cb79845a01a64c"
     },
     {
       "path": "lang/1033/pdlc1_campaign1.xml",
-      "sha256": "d89d68d99f9c5f31e65242fafc194c09cb4cc78b71dbeca67a88a52bac4d5881"
+      "sha256": "9ef26c301603d4d7d0b367a7435e80e4e7c4c9adb5e7ffba06b8c48460bd90eb"
     },
     {
       "path": "lang/1033/pdlc1_challenge_text.xml",
-      "sha256": "8c447a77e467a061541874ad31c074cc6d9056940c8c23ecb775c320b75eb227"
+      "sha256": "cff46da5e2b5e4c078252943f141a5eec2053abed491a70ba3e5db86db0abac3"
     },
     {
       "path": "lang/1033/pdlc1_filtertext.xml",
-      "sha256": "d9dcafd7051be16654f13dafc7a307cd1f335dc39e91f7dc62d9fa08f7411671"
+      "sha256": "4d3320fa6c275425a48fad0765e0e9de11422e7de8059df92f5379f0126e9c82"
     },
     {
       "path": "lang/1033/pdlc1_foliage_entries.xml",
-      "sha256": "47ad18cc1d1bd8dae6c73afb9d166fb3a3ce2826226c63eeebfa0cc5dc8b9f56"
+      "sha256": "25508e092c3aa113148d6e6a0d97c0bdbebf8107fc0a377bd066963fa5a3a4f0"
     },
     {
       "path": "lang/1033/pdlc1_guest_thoughts.xml",
-      "sha256": "bd889cb2afd1ffce66173853858c64b64351f26ef085458f1f02e013a6f60524"
+      "sha256": "74cef88afd90802bfb2a3e32250ed8363702c8662703953226101b00f74ae1f1"
     },
     {
       "path": "lang/1033/pdlc1_patched_legal_entries.xml",
-      "sha256": "e6e8795e899b2cc20ba4cf186e4f8a8f94167e60d09a562f70b18fe52dc2b28f"
+      "sha256": "8b93c4251610d2fb96055649dccc7cf583fd3ddb2192824565af0f33e0201648"
     },
     {
       "path": "lang/1033/pdlc1_photo_text.xml",
-      "sha256": "ca766989d6c4d44b489ca328398fb9979fdc1f9698c1938eb4094aa142ff3dd5"
+      "sha256": "af5e157b008a2d95697a4722299c3c9d57f6e4f601a0add4924d115cc1959e05"
     },
     {
       "path": "lang/1033/PDLC1_strings.xml",
-      "sha256": "897b90318a7e00e1e793d548cc82b9872c8b408b1333a0ed89ef54617a6104ba"
+      "sha256": "5cd973e51939b9a21dc364b56187586e1de41425f510d2cb09a5aaa69a54b8c8"
     },
     {
       "path": "lang/1033/pdlc1_ui.xml",
-      "sha256": "6210b4bf3df2125b235d1b780aba8176c83ea5604f0e8b30adcdfecdef42504b"
+      "sha256": "1f1059faf2b6cabadfbe12abe7133499c35e7a8a017eb73c5fa0bfc5d40bc9fd"
     },
     {
       "path": "lang/1033/pdlc1_zoo_messages.xml",
@@ -5994,7 +5994,7 @@
     },
     {
       "path": "lang/1033/peoplenames.xml",
-      "sha256": "fba8006f47f9fe17972ad3e77ee2baf86cb820f531d371b07f319880a6bb3e97"
+      "sha256": "540a5fb2df39a1de933becc7e25e4119e8bb67a0aae0f98c24a7c4a9e4558962"
     },
     {
       "path": "lang/1033/photo_text.xml",
@@ -6002,7 +6002,7 @@
     },
     {
       "path": "lang/1033/photo_text_cp2_edits.xml",
-      "sha256": "739b66c841c000e154ee109c552599fa33e06f0d36f7b1e36814cc8a43ef657b"
+      "sha256": "925f84f36e5056455edaa4d40a2be8767bc4b89e36be6824a1d72f346f55f857"
     },
     {
       "path": "lang/1033/photo_text_patch.xml",
@@ -6074,7 +6074,7 @@
     },
     {
       "path": "lang/1033/sceneryobjects_entries_CP2_edits.xml",
-      "sha256": "34116e1cd640ce7a4f2cd7c0626c4900d6c23cf0476ebb46b9d94b97b7c8924c"
+      "sha256": "5aef413eb3c28005d9f0022f937b51aef55fafa2184775cade0fdb4042f58c6f"
     },
     {
       "path": "lang/1033/sceneryobjects_entries_xp2_edits.xml",
@@ -6118,7 +6118,7 @@
     },
     {
       "path": "lang/1033/speciessurvival_entries_cp2_edits.xml",
-      "sha256": "3a9ab804e5ab54aaef096a624d1663f717239cc465c36f2fa0b4adb7f488e10f"
+      "sha256": "4209de7979e13188075aab56e548553fe3d8bf0ca0ad7432027ae2161bf5bac3"
     },
     {
       "path": "lang/1033/spinnerdolfijnden_strings.xml",
@@ -6194,7 +6194,7 @@
     },
     {
       "path": "lang/1033/ui.xml",
-      "sha256": "9430168a10e9a0b9cef84e62e993e6faae99a0523042da80fa6f3204d4ddb7ba"
+      "sha256": "a8dcd6fbaba00d00ff552bd186fed8af820edcb440f79fb282c4630e06bf4678"
     },
     {
       "path": "lang/1033/ui2.xml",
@@ -6362,7 +6362,7 @@
     },
     {
       "path": "lang/1033/xp1_sceneryobjects_entries_CP2_edits.xml",
-      "sha256": "b048412ffd9c1634b0bcaefbc39a4965a3bab7573f56981d39d3303751e1f966"
+      "sha256": "6aeca7e1b6dac9b7a21b5c23d20e6d7082b2bad850a75b272495b89d22a07e40"
     },
     {
       "path": "lang/1033/xp1_sceneryobjects_entries_xp2_edits.xml",
@@ -6474,7 +6474,7 @@
     },
     {
       "path": "lang/1033/xp2_locations.xml",
-      "sha256": "24dc14d69deded8a89f53a3e14d41fd087256976defb046ca629f754bd96d4f7"
+      "sha256": "169879127d286e5d7bc5c6a375d7a3b4f2677d7aa1907bc4ca79ed911c430ed0"
     },
     {
       "path": "lang/1033/xp2_mapname.xml",
@@ -6486,7 +6486,7 @@
     },
     {
       "path": "lang/1033/xp2_needs_cp2_edits.xml",
-      "sha256": "e2c8b89d234def8806a5f8af5dcac227e9b207c034048521fa15982e98b1926a"
+      "sha256": "06958ab7520528372877827fb80bd9d9c9b2ccaccaeb9d166594262f1723936c"
     },
     {
       "path": "lang/1033/xp2_patched_legal_entries.xml",
@@ -6546,7 +6546,7 @@
     },
     {
       "path": "lang/1033/xp2_zoo_messages_cp2_edits.xml",
-      "sha256": "302b63fee121c65cf3c4b10bd76aa9cecdeeedcac92d78fa256cdf3f29399e21"
+      "sha256": "94999bdd39518af8cdb59abe5f2f45083c90c31b39d747c40bc9705acd843385"
     },
     {
       "path": "lang/1033/xp2_zoonames.xml",
@@ -6570,7 +6570,7 @@
     },
     {
       "path": "lang/1033/zoo_messages_cp2_edits.xml",
-      "sha256": "f4038a28b4d37f25b4b8ed006e0b06fb4cc669a117da8589d2f08e83d188321f"
+      "sha256": "2775bb61cc616951c6042c0016683ea9fcd3e323a2313d88b4e2f9d22c0b9da7"
     },
     {
       "path": "lang/1033/zookeepertraining_entries.xml",

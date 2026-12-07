@@ -1,5 +1,5 @@
 <ZT2Strings>	 
-      <LOC_STRING _locID="worldlocation:cp2extinct"  >Extinct Animals</LOC_STRING>
+      <LOC_STRING _locID="worldlocation:cp2extinct">멸종 동물</LOC_STRING>
       <LOC_STRING _locID="worldlocation:europe_iceage"  >유럽</LOC_STRING>
       <LOC_STRING _locID="worldlocation:europe_iceage_ltt"  >
          <color r="255" g="248" b="178">

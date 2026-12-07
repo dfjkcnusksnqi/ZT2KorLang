@@ -1,4 +1,4 @@
-﻿<ZT2Strings>
+<ZT2Strings>
       <LOC_STRING _locID="FilterText:s_Product_PDLC1"  >Dino Danger Pack</LOC_STRING>
-      <LOC_STRING _locID="FilterText:s_Endangerment_Extinct"  >Extinct</LOC_STRING>
+      <LOC_STRING _locID="FilterText:s_Endangerment_Extinct">멸종</LOC_STRING>
 </ZT2Strings>

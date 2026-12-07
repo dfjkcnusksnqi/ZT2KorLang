@@ -1,13 +1,13 @@
 <ZT2Strings>
-      <LOC_STRING _locID="guestthoughts:RunningFromAnimal_Happy"  >Whoa! %s scared me a little.</LOC_STRING>
-      <LOC_STRING _locID="guestthoughts:AnimalMotionGood"  >Hey, %1s is motioning toward %2s.</LOC_STRING>
-      <LOC_STRING _locID="guestthoughts:AnimalBeckonChildGood"  >Sweet! %s is beckoning her child over!</LOC_STRING>
-      <LOC_STRING _locID="guestthoughts:AnimalGapeWideGood"  >%s is amazing! Look how wide its mouth is gaping!</LOC_STRING>
-      <LOC_STRING _locID="guestthoughts:AnimalGapeBad"  >Oh, no! %s looks frightening to me!</LOC_STRING>
-      <LOC_STRING _locID="guestthoughts:AnimalTryStandTwoLegsGood"  >Oh, look! %s is trying to stand on two legs!</LOC_STRING>
-      <LOC_STRING _locID="guestthoughts:AnimalSnowGood"  >Cool! %s is rolling in the snow!</LOC_STRING>
-      <LOC_STRING _locID="guestthoughts:AnimalGrowlGood"  >Hear that?! %s is growling for attention!</LOC_STRING>
-      <LOC_STRING _locID="guestthoughts:AnimalAttemptEscape"  >Oh, snap! %s is trying to escape from its exhibit!</LOC_STRING>
-      <LOC_STRING _locID="guestthoughts:AnimalTestFence"  >Uh oh, %s is checking if its fence is electrified</LOC_STRING>
-      <LOC_STRING _locID="guestthoughts:AnimalShockedFence"  >Oh no! That fence shocked %s a little bit!</LOC_STRING>
+      <LOC_STRING _locID="guestthoughts:RunningFromAnimal_Happy">우와! %s 때문에 조금 놀랐어요.</LOC_STRING>
+      <LOC_STRING _locID="guestthoughts:AnimalMotionGood">저기요, %1s이(가) %2s 쪽으로 몸짓하고 있어요.</LOC_STRING>
+      <LOC_STRING _locID="guestthoughts:AnimalBeckonChildGood">멋져요! %s이(가) 새끼에게 오라고 손짓하고 있어요!</LOC_STRING>
+      <LOC_STRING _locID="guestthoughts:AnimalGapeWideGood">%s 정말 굉장해요! 입을 얼마나 크게 벌리는지 보세요!</LOC_STRING>
+      <LOC_STRING _locID="guestthoughts:AnimalGapeBad">이런! %s 무서워 보여요!</LOC_STRING>
+      <LOC_STRING _locID="guestthoughts:AnimalTryStandTwoLegsGood">저것 봐요! %s이(가) 두 발로 서려고 해요!</LOC_STRING>
+      <LOC_STRING _locID="guestthoughts:AnimalSnowGood">멋져요! %s이(가) 눈 위에서 뒹굴고 있어요!</LOC_STRING>
+      <LOC_STRING _locID="guestthoughts:AnimalGrowlGood">들었어요?! %s이(가) 관심을 끌려고 으르렁거려요!</LOC_STRING>
+      <LOC_STRING _locID="guestthoughts:AnimalAttemptEscape">이런! %s이(가) 우리에서 탈출하려고 해요!</LOC_STRING>
+      <LOC_STRING _locID="guestthoughts:AnimalTestFence">어쩌죠, %s이(가) 울타리에 전기가 흐르는지 확인하고 있어요.</LOC_STRING>
+      <LOC_STRING _locID="guestthoughts:AnimalShockedFence">이런! 저 울타리 때문에 %s이(가) 살짝 감전됐어요!</LOC_STRING>
 </ZT2Strings>

@@ -68,118 +68,118 @@
       <LOC_STRING _locID="Challengetext:CHQuarantineTimeFailure"  >
       두 달 내에 %s를 치유하고 질병을 제거할 수 없었습니다. 동물을 돌보는 일을 계속 할 수 있지만, 그 동물의 배우자는 다른 동물원에서 보살핌을 받을 것 입니다. 기억하세요, 병든 동물은 손님들과 다른 동물들로부터 멀리 떨어져 있어야 합니다. 그렇게 하면 병을 퍼뜨리지 않고도 동물이 치료될 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHCaptureCavemen"  >
-      Oh, no! Your glacier is melting and five prehistoric cavemen are loose in your zoo! It's up to you to round them up before they escape! Hint: To capture them, go into Zoo Guest Mode. Difficulty: Easy  
+      <LOC_STRING _locID="Challengetext:CHCaptureCavemen">
+      이런! 빙하가 녹으면서 선사 시대의 원시인 다섯 명이 동물원 안을 돌아다니고 있습니다! 원시인들이 탈출하기 전에 모두 붙잡아야 합니다! 도움말: 원시인을 붙잡으려면 1인칭 시점으로 전환하세요. 난이도: 초급  
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHCaptureCavemenShort"  >
-      Capture the wandering cavemen before they escape your zoo!
+      <LOC_STRING _locID="Challengetext:CHCaptureCavemenShort">
+      원시인들이 동물원에서 탈출하기 전에 붙잡으세요!
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHCaptureCavemenSuccessShort"  >
-      You captured all the cavemen!  
+      <LOC_STRING _locID="Challengetext:CHCaptureCavemenSuccessShort">
+      원시인을 모두 붙잡았습니다!  
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHCaptureCavemenSuccess"  >
-      Because you could account for all your cavemen, you received a $3,000 grant from the International Prehistoric Security Fund -- and another glacier to put anywhere in your zoo.
+      <LOC_STRING _locID="Challengetext:CHCaptureCavemenSuccess">
+      원시인들을 모두 찾아냈으므로 국제 선사 시대 안전 기금에서 $3,000의 지원금을 받았습니다. 동물원 어디에나 놓을 수 있는 빙하도 하나 더 받았습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHCaptureCavemenFailureShort"  >
-      One of your cavemen escaped! You received a $500 fine.
+      <LOC_STRING _locID="Challengetext:CHCaptureCavemenFailureShort">
+      원시인 한 명이 탈출했습니다! 벌금 $500을 부과받았습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHCaptureCavemenFailure"  >
-      One of your cavemen escaped into a nearby park. A park ranger captured him and brought him back to your zoo. Unfortunately, your caveman violated a city ordinance against carrying big clubs, so you received a $500 fine!
+      <LOC_STRING _locID="Challengetext:CHCaptureCavemenFailure">
+      원시인 한 명이 근처 공원으로 탈출했습니다. 공원 관리인이 원시인을 붙잡아 동물원으로 데려왔습니다. 하지만 원시인이 커다란 몽둥이를 들고 다니지 못하게 하는 시 조례를 위반했기 때문에 벌금 $500을 부과받았습니다!
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:Caveman1"  >
-      Grunt Rockbasher
+      <LOC_STRING _locID="Challengetext:Caveman1">
+      그런트 록배셔
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:Caveman2"  >
-      Flint Boulder
+      <LOC_STRING _locID="Challengetext:Caveman2">
+      플린트 볼더
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:Caveman3"  >
-      Stone Fillmore
+      <LOC_STRING _locID="Challengetext:Caveman3">
+      스톤 필모어
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:Caveman4"  >
-      Slate Grindstone
+      <LOC_STRING _locID="Challengetext:Caveman4">
+      슬레이트 그라인드스톤
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:Caveman5"  >
-      Clyde Cavedweller
+      <LOC_STRING _locID="Challengetext:Caveman5">
+      클라이드 케이브드웰러
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHCraftyCloning"  >
-      Scientists around the world are competing for the coveted new Crafty Creations Prize! Your state-of-the-art Extinct Research Lab has everything you need to put your (and your animals') best feet forward. If you create three different animals of exceptional quality (a score of 90 or better), you win the prize and a $7,500 award! You have two months to earn this prize. Difficulty: Easy
+      <LOC_STRING _locID="Challengetext:CHCraftyCloning">
+      전 세계의 과학자들이 새로 제정된 능숙한 동물 생성상을 받기 위해 경쟁하고 있습니다! 최첨단 멸종 동물 연구소에는 여러분과 동물들의 실력을 마음껏 뽐내는 데 필요한 모든 것이 갖춰져 있습니다. 서로 다른 종의 동물을 뛰어난 품질로 세 마리 생성하면(90점 이상) 이 상과 상금 $7,500을 받습니다! 상을 받을 수 있는 기간은 두 달입니다. 난이도: 초급
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHCraftyCloningShort"  >
-      Create three exceptional animals from different species within two months to win the Crafty Creations Prize!
+      <LOC_STRING _locID="Challengetext:CHCraftyCloningShort">
+      두 달 안에 서로 다른 종의 동물을 뛰어난 품질로 세 마리 생성하여 능숙한 동물 생성상을 받으세요!
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHCraftyCloningSuccessShort"  >
-      Your created three perfect extinct animal specimens! You won the Crafty Creations Prize!
+      <LOC_STRING _locID="Challengetext:CHCraftyCloningSuccessShort">
+      완벽한 멸종 동물 세 마리를 생성했습니다! 능숙한 동물 생성상을 받았습니다!
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHCraftyCloningSuccess"  >
-      Your skills in the Extinct Research Lab didn't go unnoticed. You won the Crafty Creations Prize! In addition to keeping your three perfect animals, you also won $7,500! You should have a few extra guests visiting your zoo this month because of all the positive publicity! 
+      <LOC_STRING _locID="Challengetext:CHCraftyCloningSuccess">
+      멸종 동물 연구소에서 발휘한 솜씨를 인정받아 능숙한 동물 생성상을 받았습니다! 완벽하게 생성한 동물 세 마리와 함께 상금 $7,500도 받았습니다! 좋은 소문이 널리 퍼져 이번 달에는 동물원을 찾는 관람객이 조금 더 늘어날 것입니다! 
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHCraftyCloningFailureShort"  >
-      Two months have passed and your animals didn't quite make the cut. You didn't win the Crafty Creations Prize.  
+      <LOC_STRING _locID="Challengetext:CHCraftyCloningFailureShort">
+      두 달이 지났지만 생성한 동물들이 기준에 미치지 못했습니다. 능숙한 동물 생성상을 받지 못했습니다.  
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHCraftyCloningFailure"  >
-      Two months have passed and your animals weren't quite good enough to win the Crafty Creations Prize -- but you do get to keep them! Better luck next year. Keep practicing!
+      <LOC_STRING _locID="Challengetext:CHCraftyCloningFailure">
+      두 달이 지났지만 생성한 동물들이 능숙한 동물 생성상을 받을 만큼 뛰어나지는 않았습니다. 그래도 동물들은 계속 데리고 있을 수 있습니다! 내년에는 더 좋은 결과가 있기를 바랍니다. 계속 연습하세요!
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHKillerPenguin"  >
-      A zoologist recently came upon a lone penguin wandering in the Arctic. Wanting to find a good home for it, she decided to donate the penguin to your zoo free of charge. Want a free penguin? Click the Check for yes or the X for no.
+      <LOC_STRING _locID="Challengetext:CHKillerPenguin">
+      최근 한 동물학자가 북극에서 홀로 돌아다니는 펭귄을 발견했습니다. 펭귄에게 좋은 보금자리를 찾아 주려고 여러분의 동물원에 무료로 기증하기로 했습니다. 펭귄을 받으시겠습니까? 받으려면 확인 단추를, 거절하려면 X 단추를 클릭하세요.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHKillerPenguinSuccessShort"  >
-      You received a free penguin!
+      <LOC_STRING _locID="Challengetext:CHKillerPenguinSuccessShort">
+      펭귄 한 마리를 무료로 받았습니다!
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHKillerPenguinSuccess"  >
-      Your new penguin sure doesn't look like any other penguin you've seen, but it's going to make an interesting addition to your zoo. You can find it crated at the front gate.
+      <LOC_STRING _locID="Challengetext:CHKillerPenguinSuccess">
+      새 펭귄은 지금까지 보았던 다른 펭귄들과는 전혀 다르게 생겼지만 동물원에 흥미로운 새 식구가 될 것입니다. 정문 앞의 운반 상자에서 펭귄을 찾을 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHFossilFinding"  >
-      A local paleontologists' union is approaching you with a unique offer to share information. They want some data on which fossils you are finding in your zoo. If you find all the pieces for an animal you haven't already discovered yet, they promise to share some of their fossils with you! This is a limited time offer. If you don't get it done in one month, they go to another zoo. Difficulty: Easy
+      <LOC_STRING _locID="Challengetext:CHFossilFinding">
+      지역 고생물학자 협회에서 특별한 정보 교환을 제안했습니다. 여러분의 동물원에서 어떤 화석을 발견하는지 알고 싶어 합니다. 아직 발견하지 못했던 동물의 화석 조각을 모두 찾으면 협회에서 보유한 화석 일부를 나눠 주겠다고 약속했습니다! 이 제안에는 기한이 있습니다. 한 달 안에 끝내지 못하면 다른 동물원에 제안할 것입니다. 난이도: 초급
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHFossilFindingShort"  >
-      Find all the pieces to a fossilized animal you haven't discovered yet.
+      <LOC_STRING _locID="Challengetext:CHFossilFindingShort">
+      아직 발견하지 못했던 동물의 화석 조각을 모두 찾으세요.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHFossilFindingSuccessShort"  >
-      Your information sharing is a success! You can now build the %s at your Extinct Research Lab!
+      <LOC_STRING _locID="Challengetext:CHFossilFindingSuccessShort">
+      정보 교환이 성공했습니다! 이제 멸종 동물 연구소에서 %s 화석을 조립할 수 있습니다!
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHFossilFindingSuccess"  >
-      The paleontologists' union was so happy you let them study your fossils that they donated some of their collection to your zoo! You can now build %s at your Extinct Research Lab -- without having to find all the pieces yourself!
+      <LOC_STRING _locID="Challengetext:CHFossilFindingSuccess">
+      고생물학자 협회는 여러분의 화석을 연구할 수 있게 해 준 데 매우 고마워하며 보유한 화석 일부를 동물원에 기증했습니다! 이제 모든 조각을 직접 찾지 않고도 멸종 동물 연구소에서 %s 화석을 조립할 수 있습니다!
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHFossilFindingFailureShort"  >
-      You didn't find the fossils fast enough. The paleontologists' union decided to go to another zoo. 
+      <LOC_STRING _locID="Challengetext:CHFossilFindingFailureShort">
+      화석을 제시간에 찾지 못했습니다. 고생물학자 협회는 다른 동물원으로 가기로 했습니다. 
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHFossilFindingFailure"  >
-      You didn't find the fossils fast enough. The paleontologists' union decided to go to another zoo.
+      <LOC_STRING _locID="Challengetext:CHFossilFindingFailure">
+      화석을 제시간에 찾지 못했습니다. 고생물학자 협회는 다른 동물원으로 가기로 했습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHFossilBuilding"  >
-      Researchers at the local science museum recently came across a collection of fossil pieces in storage. They need your help in putting these pieces together. They know that the fossilized bones are from the %s. If you assemble the pieces in one month or less, they are going to give you the research needed to create that animal in your Extinct Research Lab. They are asking for a $2,000 deposit, in case you aren't able to piece together their fossil. Don't worry -- you get the $2,000 back if you succeed. Difficulty: Easy 
+      <LOC_STRING _locID="Challengetext:CHFossilBuilding">
+      지역 과학 박물관의 연구원들이 최근 창고에서 화석 조각들을 발견했습니다. 이 조각들을 조립하려면 여러분의 도움이 필요합니다. 연구원들은 이 화석 뼈들이 %s의 것임을 알고 있습니다. 한 달 안에 조각들을 조립하면 멸종 동물 연구소에서 이 동물을 생성하는 데 필요한 연구 자료를 줄 것입니다. 화석을 조립하지 못할 경우에 대비하여 보증금 $2,000을 요구하고 있습니다. 걱정하지 마세요. 성공하면 $2,000을 돌려받습니다. 난이도: 초급 
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHFossilBuildingShort"  >
-      Assemble the %s at the Extinct Research Lab.  
+      <LOC_STRING _locID="Challengetext:CHFossilBuildingShort">
+      멸종 동물 연구소에서 %s 화석을 조립하세요.  
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHFossilBuildingSuccessShort"  >
-      You managed to put together the %s! Now you can create it at the Extinct Research Lab. The museum also refunded your $2,000 deposit.
+      <LOC_STRING _locID="Challengetext:CHFossilBuildingSuccessShort">
+      %s 화석을 조립했습니다! 이제 멸종 동물 연구소에서 이 동물을 생성할 수 있습니다. 박물관에서 보증금 $2,000도 돌려주었습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHFossilBuildingSuccess"  >
-      Congratulations! Once again your fossil-building skills are proven to be topnotch. The science museum uploaded all the files you need to create the %s in your Extinct Research Lab! They also refunded your $2,000 deposit.
+      <LOC_STRING _locID="Challengetext:CHFossilBuildingSuccess">
+      축하합니다! 여러분의 뛰어난 화석 조립 솜씨를 다시 한번 증명했습니다. 과학 박물관에서 멸종 동물 연구소에 %s 생성에 필요한 모든 자료를 전송했습니다! 보증금 $2,000도 돌려주었습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHFossilBuildingFailureShort"  >
-      Looks like the fossil was too puzzling for you. The museum asked you to return their fossil pieces.
+      <LOC_STRING _locID="Challengetext:CHFossilBuildingFailureShort">
+      화석 조립이 너무 어려웠던 것 같습니다. 박물관에서 화석 조각들을 돌려 달라고 했습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHFossilBuildingFailure"  >
-      You weren't able to piece together the fossil pieces in one month. The museum asked you to return them, and they are keeping your $2,000 deposit.
+      <LOC_STRING _locID="Challengetext:CHFossilBuildingFailure">
+      한 달 안에 화석 조각들을 조립하지 못했습니다. 박물관에서 조각들을 돌려 달라고 했으며 보증금 $2,000은 돌려받지 못합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHAnimalCreation"  >
-      Your sister zoo wants you to participate in an experimental new study in extinct animal research. They are offering to give you the data needed to create the %s in the Extinct Research Lab for $5,000. If you prove your skills by creating three super specimens of the %s in two months, you get a $5,000 grant to offset the costs and get the animal data. Difficulty: Intermediate
+      <LOC_STRING _locID="Challengetext:CHAnimalCreation">
+      자매 동물원에서 새로운 멸종 동물 연구 실험에 참여해 달라고 합니다. $5,000을 내면 멸종 동물 연구소에서 %s 생성에 필요한 자료를 주겠다고 합니다. 두 달 안에 %s 슈퍼 동물 세 마리를 생성하여 실력을 증명하면 비용을 보전할 지원금 $5,000과 동물 자료를 받습니다. 난이도: 중급
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHAnimalCreationShort"  >
-      Create three super versions of the %s at the Extinct Research Lab.
+      <LOC_STRING _locID="Challengetext:CHAnimalCreationShort">
+      멸종 동물 연구소에서 %s 슈퍼 동물 세 마리를 생성하세요.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHAnimalCreationSuccessShort"  >
-      Whoa! You squeezed plenty of super out of your Extinct Research Lab! You received $5,000.
+      <LOC_STRING _locID="Challengetext:CHAnimalCreationSuccessShort">
+      대단합니다! 멸종 동물 연구소에서 슈퍼 동물을 멋지게 생성했습니다! $5,000을 받았습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHAnimalCreationSuccess"  >
-      Once again you showed your skills at creating a family of super animals! Your sister zoo is pleased with the results. They awarded you the $5,000 grant.
+      <LOC_STRING _locID="Challengetext:CHAnimalCreationSuccess">
+      슈퍼 동물 가족을 생성하는 솜씨를 다시 한번 증명했습니다! 자매 동물원에서도 이 결과를 기뻐하며 지원금 $5,000을 주었습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHAnimalCreationFailureShort"  >
-      Two months have passed and you didn't create the required animals. You missed out on the $5,000 grant.
+      <LOC_STRING _locID="Challengetext:CHAnimalCreationFailureShort">
+      두 달이 지났지만 필요한 동물을 생성하지 못했습니다. 지원금 $5,000을 받지 못했습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="Challengetext:CHAnimalCreationFailure"  >
-      Two months have passed and you didn't create the required animals. Your sister zoo couldn't complete its extinct animal experiment, and you missed out on the $5,000 grant.
+      <LOC_STRING _locID="Challengetext:CHAnimalCreationFailure">
+      두 달이 지났지만 필요한 동물을 생성하지 못했습니다. 자매 동물원은 멸종 동물 실험을 끝내지 못했고, 여러분도 지원금 $5,000을 받지 못했습니다.
       </LOC_STRING>
 </ZT2Strings>

@@ -1,6 +1,6 @@
 <ZT2Strings>
       <LOC_STRING _locID="zoopedia_encarta" version="2" />
-      <LOC_STRING _locID="zoopedia_encarta:entry" version="2"  >Encarta</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_encarta:entry" version="2">엔카르타 소개</LOC_STRING>
       <LOC_STRING _locID="zoopedia_encarta:text" version="2"  >
          <color r="255" g="255" b="255">
             <cell pady="0" width="1000"/>

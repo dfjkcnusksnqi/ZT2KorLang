@@ -1,4 +1,4 @@
-﻿<ZT2Strings>
+<ZT2Strings>
       <LOC_STRING _locID="personname:Guest_Young_F"  delimiter=" " >
          <first>
             <name>김</name>
@@ -13142,86 +13142,86 @@
          <name>검치호</name>
        </last>
      </LOC_STRING>
-      <LOC_STRING _locID="personname:EntertainerExtinct_Adult_M"  delimiter=" " >
+      <LOC_STRING _locID="personname:EntertainerExtinct_Adult_M" delimiter=" ">
        <first>
-         <name>Ali</name>
-         <name>Bandit</name>
-         <name>Beau</name>
-         <name>Ben</name>
-         <name>Bill</name>
-         <name>Billy</name>         
-         <name>Bobo</name>
-         <name>Brutus</name>
-         <name>Buster</name>
-         <name>Callahan</name>
-         <name>Calvin</name>
-         <name>Cecil</name>
-         <name>Cedric</name>
-         <name>Chester</name>
-         <name>Cletus</name>
-         <name>Clyde</name>
-         <name>Dave</name>
-         <name>Dwayne</name>
-         <name>Dudley</name>
-         <name>Floyd</name>
-         <name>Freddy</name>
-         <name>George</name>
-         <name>Georgey</name>
-         <name>Hamilton</name>
-         <name>Hamish</name>
-         <name>Otis</name>
-         <name>Olaf</name>
-         <name>Joey</name>
-         <name>Jag</name>
-         <name>Juan</name>
-         <name>Kirk</name>
-         <name>Leo</name>
-         <name>Max</name>
-         <name>Monty</name>
-         <name>Oscar</name>
-         <name>Pancho</name>
-         <name>Ping</name>
-         <name>Quincy</name>
-         <name>Rick</name>
-         <name>Ricko</name>
-         <name>Roscoe</name>
-         <name>Sam</name>
-         <name>Sami</name>
-         <name>Sammy</name>
-         <name>Sanchez</name>
-         <name>Scamp</name>
-         <name>Scampers</name>
-         <name>Scat</name>
-         <name>Scooter</name>
-         <name>Scotty</name>
-         <name>Sebastian</name>
-         <name>Shawn</name>
-         <name>Shumba</name>
-         <name>Sherwood</name>
-         <name>Sidney</name>
-         <name>Simon</name>
-         <name>Slappy</name>
-         <name>Slim</name>
-         <name>Smiles</name>
-         <name>Smiley</name>
-         <name>Smitty</name>
-         <name>Sparkles</name>
-         <name>Spencer</name>
-         <name>Spike</name>
-         <name>Spot</name>
-         <name>Stanly</name>
-         <name>Stanley</name>
-         <name>Steve</name>
-         <name>Stevie</name>
-         <name>Stuart</name>
-         <name>Tiago</name>
-         <name>Toby</name>
-         <name>Toothy</name>
-         <name>Zach</name>
-         <name>Zeke</name>
+         <name>알리</name>
+         <name>밴딧</name>
+         <name>보</name>
+         <name>벤</name>
+         <name>빌</name>
+         <name>빌리</name>         
+         <name>보보</name>
+         <name>브루투스</name>
+         <name>버스터</name>
+         <name>캘러핸</name>
+         <name>캘빈</name>
+         <name>세실</name>
+         <name>세드릭</name>
+         <name>체스터</name>
+         <name>클리터스</name>
+         <name>클라이드</name>
+         <name>데이브</name>
+         <name>드웨인</name>
+         <name>더들리</name>
+         <name>플로이드</name>
+         <name>프레디</name>
+         <name>조지</name>
+         <name>조지</name>
+         <name>해밀턴</name>
+         <name>헤이미시</name>
+         <name>오티스</name>
+         <name>올라프</name>
+         <name>조이</name>
+         <name>재그</name>
+         <name>후안</name>
+         <name>커크</name>
+         <name>레오</name>
+         <name>맥스</name>
+         <name>몬티</name>
+         <name>오스카</name>
+         <name>판초</name>
+         <name>핑</name>
+         <name>퀸시</name>
+         <name>릭</name>
+         <name>리코</name>
+         <name>로스코</name>
+         <name>샘</name>
+         <name>새미</name>
+         <name>새미</name>
+         <name>산체스</name>
+         <name>스캠프</name>
+         <name>스캠퍼스</name>
+         <name>스캣</name>
+         <name>스쿠터</name>
+         <name>스코티</name>
+         <name>세바스찬</name>
+         <name>숀</name>
+         <name>슘바</name>
+         <name>셔우드</name>
+         <name>시드니</name>
+         <name>사이먼</name>
+         <name>슬래피</name>
+         <name>슬림</name>
+         <name>스마일스</name>
+         <name>스마일리</name>
+         <name>스미티</name>
+         <name>스파클스</name>
+         <name>스펜서</name>
+         <name>스파이크</name>
+         <name>스폿</name>
+         <name>스탠리</name>
+         <name>스탠리</name>
+         <name>스티브</name>
+         <name>스티비</name>
+         <name>스튜어트</name>
+         <name>티아구</name>
+         <name>토비</name>
+         <name>투시</name>
+         <name>잭</name>
+         <name>지크</name>
        </first>
        <last>
-         <name>the Saber Tooth</name>
+         <name>스밀로돈</name>
        </last>
      </LOC_STRING>
       <LOC_STRING _locID="personname:EntertainerDinosaur_Adult_F"  delimiter=" " >
@@ -13375,38 +13375,38 @@
          <name>Zeke</name>
        </last>
      </LOC_STRING>
-      <LOC_STRING _locID="personname:Guest_Adult_M_Caveman"  delimiter=" " >
+      <LOC_STRING _locID="personname:Guest_Adult_M_Caveman" delimiter=" ">
        <first>
-         <name>Kronk</name>
-         <name>Tog</name>
-         <name>Trawg</name>
-         <name>Grawg</name>
-         <name>Larry</name>
-         <name>Gonk</name>
-         <name>Grunt</name>
-         <name>Flint</name>
-         <name>Stone</name>
-         <name>Blaarg</name>
-         <name>Slate</name>
-         <name>Clyde</name>
-         <name>Benjamin</name>
-         <name>Ugh</name>
-         <name>Unh</name>
-         <name>Gork</name>
-         <name>Grag</name>
-         <name>Thag</name>
-         <name>Lunk</name>
+         <name>크롱크</name>
+         <name>토그</name>
+         <name>트로그</name>
+         <name>그로그</name>
+         <name>래리</name>
+         <name>공크</name>
+         <name>그런트</name>
+         <name>플린트</name>
+         <name>스톤</name>
+         <name>블라그</name>
+         <name>슬레이트</name>
+         <name>클라이드</name>
+         <name>벤저민</name>
+         <name>어그</name>
+         <name>언</name>
+         <name>고크</name>
+         <name>그랙</name>
+         <name>태그</name>
+         <name>렁크</name>
        </first>
        <last>
-         <name>Grindstone</name>
-         <name>Boulder</name>
-         <name>Fillmore</name>
-         <name>Rockbasher</name>
-         <name>Cavedweller</name>
-         <name>Rothrock</name>
-         <name>Granite</name>
-         <name>Rockson</name>
-         <name>McStoneyrock</name>
+         <name>그라인드스톤</name>
+         <name>볼더</name>
+         <name>필모어</name>
+         <name>록배셔</name>
+         <name>케이브드웰러</name>
+         <name>로스록</name>
+         <name>그래니트</name>
+         <name>록슨</name>
+         <name>맥스토니록</name>
        </last>
      </LOC_STRING>
       <LOC_STRING _locID="personname:Paleontologist_Adult_F"  delimiter=" " >

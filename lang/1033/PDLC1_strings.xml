@@ -1,4 +1,4 @@
-﻿<ZT2Strings>
+<ZT2Strings>
 <!-- 공룡팩 스트링 -->
       <LOC_STRING _locID="entityname:TyrannosaurusRex"  >티라노사우루스 렉스</LOC_STRING>
       <LOC_STRING _locID="entityname:TyrannosaurusRex_stt"  >티라노사우루스 렉스</LOC_STRING>
@@ -190,77 +190,77 @@
          <br/>
          Click to select and then place a dinosaur prey dummy, which dinosaurs like to claw, bite, and ram.
       </LOC_STRING>
-      <LOC_STRING _locID="zoopedia_dinomeat:entry"  >Dinosaur Meat</LOC_STRING>
-      <LOC_STRING _locID="zoopedia_dinomeat:text"  >
-         <cell pady="40" width="1000"/>
-         <p/>
-         <cell width="260"/>
+      <LOC_STRING _locID="zoopedia_dinomeat:entry">공룡 고기</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_dinomeat:text">
+         <cell pady="40" width="1000" />
+         <p />
+         <cell width="260" />
          <cell width="640" height="320" bgimg="ui/zoopedia/topCellBg.dds">
             <cell width="600" padx="20" pady="20">
-               <color r="255" g="255" b="255">
-                  <img src="entities/objects/food/Terrain/Terrain_DinoMeat_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/>These giant chunks of meat have been formed into fun dinosaur shapes. They make the perfect food for carnivorous dinosaurs, such as Tyrannosaurus rex and Carnotaurus.
-               </color>
+               <color r="60" g="54" b="38">
+                  <img src="entities/objects/food/Terrain/Terrain_DinoMeat_icon.dds" sx="0" sy="0" sw="64" sh="64" />
+                  <p /><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">이 거대한 고깃덩어리는 재미있는 공룡 모양으로 만들어졌습니다. 티라노사우루스 렉스나 카르노타우루스 같은 육식 공룡에게 완벽한 먹이가 됩니다.
+               </font></color>
             </cell>
          </cell>
       </LOC_STRING>
-      <LOC_STRING _locID="zoopedia_cycadleaves:entry"  >Cycad Leaves</LOC_STRING>
-      <LOC_STRING _locID="zoopedia_cycadleaves:text"  >
-         <cell pady="40" width="1000"/>
-         <p/>
-         <cell width="260"/>
+      <LOC_STRING _locID="zoopedia_cycadleaves:entry">소철 잎</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_cycadleaves:text">
+         <cell pady="40" width="1000" />
+         <p />
+         <cell width="260" />
          <cell width="640" height="320" bgimg="ui/zoopedia/topCellBg.dds">
             <cell width="600" padx="20" pady="20">
-               <color r="255" g="255" b="255">
-                  <img src="entities/objects/food/Terrain/Terrain_CycadLeaves_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/>
-                  Cycad plants, such as the king sago, were one of the most common types of vegetation during the age of the dinosaurs. Cycad leaves probably made up a large part of the diet of herbivorous dinosaurs, such as Styracosaurus and Triceratops.  
-               </color>
+               <color r="60" g="54" b="38">
+                  <img src="entities/objects/food/Terrain/Terrain_CycadLeaves_icon.dds" sx="0" sy="0" sw="64" sh="64" />
+                  <p /><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">
+                  소철 같은 소철류 식물은 공룡 시대에 가장 흔한 식물 종류 중 하나였습니다. 소철 잎은 스티라코사우루스와 트리케라톱스 같은 초식 공룡의 먹이에서 큰 비중을 차지했을 것으로 보입니다.  
+               </font></color>
             </cell>
          </cell>
       </LOC_STRING>
-      <LOC_STRING _locID="zoopedia_dinofence:entry"  >Dinosaur Fence</LOC_STRING>
-      <LOC_STRING _locID="zoopedia_dinofence:text"  >
-         <cell pady="0" width="1000"/>
-         <p/>
-         <cell width="260"/>
+      <LOC_STRING _locID="zoopedia_dinofence:entry">공룡 울타리</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_dinofence:text">
+         <cell pady="0" width="1000" />
+         <p />
+         <cell width="260" />
          <cell width="640" bgimg="ui/zoopedia/topCellBg.dds">
             <cell width="600" padx="20" pady="20">
-               <color r="255" g="255" b="255">
-                  <img src="entities\objects\fences\dino_fence\dinofence_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-               <p/>Made from reinforced steel, dinosaur fence is strong enough to prevent even mighty prehistoric beasts from breaking out of their exhibits. The upper portion of the fence is also electrified to discourage large dinosaurs, such as Tyrannosaurus rex, from climbing over.
-               </color>
+               <color r="60" g="54" b="38">
+                  <img src="entities\objects\fences\dino_fence\dinofence_icon.dds" sx="0" sy="0" sw="64" sh="64" />
+               <p /><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">강화 강철로 만든 공룡 울타리는 강력한 선사 시대의 거대한 동물도 우리에서 탈출하지 못하게 할 만큼 튼튼합니다. 티라노사우루스 렉스 같은 큰 공룡이 넘어가지 못하도록 울타리 위쪽에는 전기도 흐릅니다.
+               </font></color>
             </cell>
          </cell>
       </LOC_STRING>
-      <LOC_STRING _locID="zoopedia_dinosaurnest:entry"  >Dinosaur Nest</LOC_STRING>
-      <LOC_STRING _locID="zoopedia_dinosaurnest:text"  >
-			<cell pady="0" width="1000"/>
-			<p/>
-			<cell width="260"/>
+      <LOC_STRING _locID="zoopedia_dinosaurnest:entry">공룡 둥지</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_dinosaurnest:text">
+			<cell pady="0" width="1000" />
+			<p />
+			<cell width="260" />
 			<cell width="640" height="320" bgimg="ui/zoopedia/topCellBg.dds">
 				<cell width="600" padx="20" pady="20">
-					<color r="255" g="255" b="255">
-						<img src="entities\objects\eggs\Dinosaur_Nest\DinosaurNest_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-						<p/>Many dinosaurs built ground nests for their eggs, just as many modern reptiles and flightless birds do today. The first fossil evidence of dinosaur nests was found in 1923 in the Gobi desert.
-					</color>
+					<color r="60" g="54" b="38">
+						<img src="entities\objects\eggs\Dinosaur_Nest\DinosaurNest_icon.dds" sx="0" sy="0" sw="64" sh="64" />
+						<p /><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">오늘날의 많은 파충류와 날지 못하는 새처럼, 많은 공룡도 알을 낳기 위해 땅에 둥지를 만들었습니다. 공룡 둥지의 첫 화석 증거는 1923년 고비 사막에서 발견되었습니다.
+					</font></color>
 				</cell>
 			</cell>
 		</LOC_STRING>
-      <LOC_STRING _locID="zoopedia_dinopreydummy:entry"  >Dinosaur Prey Dummy</LOC_STRING>
-      <LOC_STRING _locID="zoopedia_dinopreydummy:text"  >
-         <cell pady="0" width="1000"/>
-         <p/>
-         <cell width="260"/>
+      <LOC_STRING _locID="zoopedia_dinopreydummy:entry">공룡 먹잇감 모형</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_dinopreydummy:text">
+         <cell pady="0" width="1000" />
+         <p />
+         <cell width="260" />
          <cell width="640" height="320" bgimg="ui/zoopedia/topCellBg.dds">
             <cell width="600" padx="20" pady="20">
-               <color r="255" g="255" b="255">
-                  <p/>
-                  <img src="entities\objects\enrichment\Dino_Prey_Dummy\DinoPreyDummy_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/>The dinosaur prey dummy is a dinosaur-shaped dummy made from matting and a tensile steel armature.
-                  <p/>Carnivores enjoy practicing their attacks by biting or clawing the dummy because it moves in reaction to their attacks.
-                  <p/>Territorial dinosaurs, such as Styracosaurus and Triceratops, enjoy ramming the dummy with their horns.
-               </color>
+               <color r="60" g="54" b="38">
+                  <p />
+                  <img src="entities\objects\enrichment\Dino_Prey_Dummy\DinoPreyDummy_icon.dds" sx="0" sy="0" sw="64" sh="64" />
+                  <p /><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">공룡 먹잇감 모형은 매트 재료와 인장력을 견디는 강철 골조로 만든 공룡 모양의 모형입니다.
+                  </font><p /><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">이 모형은 공격에 반응하여 움직이므로 육식 동물은 물거나 할퀴며 공격 연습을 하는 것을 즐깁니다.
+                  </font><p /><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">스티라코사우루스와 트리케라톱스처럼 영역을 지키는 공룡은 뿔로 모형을 들이받는 것을 즐깁니다.
+               </font></color>
             </cell>
          </cell>
       </LOC_STRING>

@@ -1,8 +1,8 @@
-﻿<ZT2Strings>
+<ZT2Strings>
       <LOC_STRING _locID="mainmenu" version="9" />
-      <LOC_STRING _locID="mainmenu:legalcopy1"  version="2" >
+      <LOC_STRING _locID="mainmenu:legalcopy1" version="3">
          <font name="굴림" size="10" shadowx="0" shadowy="0">
-            (c) &amp; (p) 2007 Microsoft Corporation. All rights reserved.
+            <b>© &amp; (p) 2006 마이크로소프트 코퍼레이션. 모든 권리를 보유합니다.</b>
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="mainmenu:legalcopy2"  version="2" >

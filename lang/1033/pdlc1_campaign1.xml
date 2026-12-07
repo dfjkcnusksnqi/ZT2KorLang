@@ -1,48 +1,48 @@
  <ZT2Strings>
       <LOC_STRING _locID="DinosaurZoo:DinosaurZooIntro"  >공룡 동물원</LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooOverviewShort"  >Acquire a mighty Tyrannosaurus rex to save your struggling zoo.
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooOverviewShort">위풍당당한 티라노사우루스 렉스를 데려와 어려움을 겪고 있는 동물원을 구하세요.
       </LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFame1Overview"  >When scientists discovered how to bring back dinosaurs using extinct animal recovery techniques, your zoo was one of the first to offer a Styracosaurus exhibit. Attendance skyrocketed for a while, but now guests have gotten bored with your exhibit, and zoo attendance has declined.
-      <p/>
-		Your zoo's board of directors wants you to display a Tyrannosaurus rex in your zoo, but only the finest zoos can adopt this magnificent predator. Before you can adopt a T. rex, you must improve your zoo's fame rating and attract more guests to your zoo.
-      <p/>The board of directors has agreed to fund an aggressive campaign to develop your zoo. If you bring the zoo up to 3 stars of fame, the board of directors will give you a cash grant.       
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFame1Overview">과학자들이 멸종 동물 복원 기술로 공룡을 되살리는 방법을 알아냈을 때, 여러분의 동물원은 가장 먼저 스티라코사우루스를 전시한 동물원 중 하나였습니다. 한동안 입장객이 크게 늘었지만 이제 관람객들이 전시에 싫증을 느끼면서 동물원 입장객이 줄었습니다.
+      <p />
+		동물원 이사회에서는 티라노사우루스 렉스를 동물원에 전시하기를 바랍니다. 하지만 이 훌륭한 포식자는 최고의 동물원만 입양할 수 있습니다. 티라노사우루스 렉스를 입양하려면 먼저 동물원 명성을 높이고 더 많은 관람객을 끌어들여야 합니다.
+      <p />이사회에서는 동물원을 발전시키기 위한 적극적인 활동에 자금을 지원하기로 했습니다. 동물원 명성을 별 3개까지 올리면 이사회에서 현금 지원금을 줄 것입니다.       
       </LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuest1Overview"  >Your zoo's board of directors is pleased with your progress so far but would like you to bring more guests into the zoo. As an incentive, the board has offered to donate a Carnotaurus if you can attract a total of 100 guests to your zoo.      
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuest1Overview">동물원 이사회에서는 지금까지의 성과를 만족스럽게 생각하지만 관람객을 더 많이 끌어들이기를 바랍니다. 격려 차원에서 동물원을 찾은 총 관람객 수가 100명에 도달하면 카르노타우루스를 기증하겠다고 했습니다.      
 		</LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuest1Success"  >More than 100 guests have visited your zoo! Heartened by the zoo's new popularity, your board of directors has adopted a Carnotaurus at no cost to you. You will find the Carnotaurus in a crate near the entrance of your zoo.
-      <p/>The board of directors is so pleased with your success that they have agreed to adopt a Triceratops if you can attract a total of 150 guests to your zoo.
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuest1Success">100명이 넘는 관람객이 동물원을 방문했습니다! 동물원의 새로운 인기에 고무된 이사회에서 여러분이 비용을 부담하지 않고도 카르노타우루스를 입양할 수 있게 해 주었습니다. 동물원 입구 근처의 운반 상자에서 카르노타우루스를 찾을 수 있습니다.
+      <p />이사회에서는 이 성공을 매우 기뻐하며 동물원을 찾은 총 관람객 수가 150명에 도달하면 트리케라톱스를 입양해 주기로 했습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuest2Success"  >More than 150 guests have visited your zoo! In recognition of your zoo's continuing popularity, the board of directors has adopted a Triceratops at no cost to you. You will find the Triceratops in a crate near the entrance of your zoo.
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuest2Success">150명이 넘는 관람객이 동물원을 방문했습니다! 계속 높아지는 동물원의 인기를 인정받아 이사회에서 여러분이 비용을 부담하지 않고도 트리케라톱스를 입양할 수 있게 해 주었습니다. 동물원 입구 근처의 운반 상자에서 트리케라톱스를 찾을 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFame1Success"  >Your progress in developing your zoo has impressed your zoo's board of directors so much that they have given you a cash grant!
-      <p/>
-      The board of directors has promised you an even larger cash grant if you can increase your zoo fame to 4 stars.
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFame1Success">동물원을 발전시킨 성과에 이사회가 깊은 인상을 받아 현금 지원금을 주었습니다!
+      <p />
+      동물원 명성을 별 4개까지 올리면 이사회에서 더 많은 현금 지원금을 주겠다고 약속했습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFame2Success"  >Your zoo is more famous than ever! As a reward for your efforts, the board of directors has given you a cash grant.
-      <p/>
-      The board of directors has promised you an even larger cash grant if you can increase your zoo fame to 5 stars.      
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFame2Success">동물원 명성이 그 어느 때보다 높아졌습니다! 이사회에서 여러분의 노력에 대한 보상으로 현금 지원금을 주었습니다.
+      <p />
+      동물원 명성을 별 5개까지 올리면 이사회에서 더 많은 현금 지원금을 주겠다고 약속했습니다.      
       </LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFame3Success"  >You've reached 5 stars -- the pinnacle of zoo fame! The board of directors has awarded you a cash grant in recognition of your achievement.
-      <p/>
-      To win the scenario, adopt a Tyrannosaurus rex and meet its basic needs.
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFame3Success">동물원 명성의 최고 수준인 별 5개에 도달했습니다! 이사회에서 이 성과를 인정하여 현금 지원금을 주었습니다.
+      <p />
+      이 시나리오에서 승리하려면 티라노사우루스 렉스를 입양하고 기본적인 생활 조건을 만족시키세요.
       </LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooSuccessOverview"  >
-      Your new Tyrannosaurus rex is a huge hit! Your guests are delighted with the new animal, and your board of directors is impressed with the success of your dinosaur zoo. Congratulations on a job well done!
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooSuccessOverview">
+      새로운 티라노사우루스 렉스가 엄청난 인기를 끌고 있습니다! 관람객들은 새 동물에 매우 기뻐하며 이사회에서도 공룡 동물원의 성공에 깊은 인상을 받았습니다. 훌륭한 성과를 축하합니다!
       </LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooOverallGoal"  >Build a 5-star zoo, acquire a Tyrannosaurus rex, and then meet the T. rex's basic needs.
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooOverallGoal">별 5개 동물원을 만들고 티라노사우루스 렉스를 데려온 뒤, 티라노사우루스 렉스의 기본적인 생활 조건을 만족시키세요.
       </LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooOverallGoalDone"  >You have acquired a Tyrannosaurus rex and met its basic needs!
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooOverallGoalDone">티라노사우루스 렉스를 데려와 기본적인 생활 조건을 만족시켰습니다!
       </LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuestGoal1"  >Attract a grand total of 100 guests to your zoo to receive a free Carnotaurus.</LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuestGoal1Done"  >You received a free Carnotaurus after 100 guests visited your zoo.</LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuestGoal2"  >Attract a grand total of 150 guests to your zoo to receive a free Triceratops.</LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuestGoal2Done"  >You received a free Triceratops after 150 guests visited your zoo.</LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFameGoal1"  >Reach 3 stars of zoo fame to receive a cash grant.</LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFameGoal1Done"  >You received a cash grant for reaching 3 stars of fame!</LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFameGoal2"  >Reach 4 stars of zoo fame to receive a cash grant.</LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFameGoal2Done"  >You received a cash grant for reaching 4 stars of fame!</LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFameGoal3"  >Reach 5 stars of zoo fame to receive a cash grant.</LOC_STRING>
-      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFameGoal3Done"  >You received a cash grant for reaching 5 stars of fame!</LOC_STRING>
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuestGoal1">동물원을 찾은 총 관람객 수를 100명으로 늘려 카르노타우루스를 무료로 받으세요.</LOC_STRING>
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuestGoal1Done">동물원 관람객 수가 100명에 도달하여 카르노타우루스를 무료로 받았습니다.</LOC_STRING>
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuestGoal2">동물원을 찾은 총 관람객 수를 150명으로 늘려 트리케라톱스를 무료로 받으세요.</LOC_STRING>
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooGuestGoal2Done">동물원 관람객 수가 150명에 도달하여 트리케라톱스를 무료로 받았습니다.</LOC_STRING>
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFameGoal1">동물원 명성을 별 3개까지 올려 현금 지원금을 받으세요.</LOC_STRING>
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFameGoal1Done">동물원 명성이 별 3개에 도달하여 현금 지원금을 받았습니다!</LOC_STRING>
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFameGoal2">동물원 명성을 별 4개까지 올려 현금 지원금을 받으세요.</LOC_STRING>
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFameGoal2Done">동물원 명성이 별 4개에 도달하여 현금 지원금을 받았습니다!</LOC_STRING>
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFameGoal3">동물원 명성을 별 5개까지 올려 현금 지원금을 받으세요.</LOC_STRING>
+      <LOC_STRING _locID="DinosaurZoo:DinosaurZooFameGoal3Done">동물원 명성이 별 5개에 도달하여 현금 지원금을 받았습니다!</LOC_STRING>
       <LOC_STRING _locID="DinosaurZooLabels:DinosaurZooCampaignshort"  >공룡 동물원</LOC_STRING>
       <LOC_STRING _locID="DinosaurZooLabels:DinosaurZooCampaignS1"  >공룡 동물원</LOC_STRING>
       <LOC_STRING _locID="DinosaurZooLabels:DinosaurZooCampaignS1short"  >공룡 동물원</LOC_STRING>

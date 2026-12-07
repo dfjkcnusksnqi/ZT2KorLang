@@ -167,7 +167,7 @@
             </cell>
          </color>
       </LOC_STRING>
-      <LOC_STRING _locID="zoopedia_encarta:entry">Encarta</LOC_STRING>
+      <LOC_STRING _locID="zoopedia_encarta:entry">엔카르타 소개</LOC_STRING>
       <LOC_STRING _locID="zoopedia_encarta:text">
          <color r="255" g="255" b="255">
             <cell pady="0" width="1000"/>
