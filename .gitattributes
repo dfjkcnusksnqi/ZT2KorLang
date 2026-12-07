@@ -3,3 +3,6 @@
 
 # Preserve reviewed XML hashes on Windows and Unix.
 Korean/source/** text eol=lf
+
+# Preserve Windows PowerShell CRLF line endings.
+*.ps1 text eol=crlf
