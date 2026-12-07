@@ -1,0 +1,4 @@
+<BFPhysObj>
+  <BFFPSCameraComponent pitchRotate="0.0" hasFramerate="1" framerateX="10" framerateY="10" minPitch="-1.0f" maxPitch="1.25f" firstPerson="false" minMaxViewDist="300" medMaxViewDist="1000" maxMaxViewDist="1200" nofreelook="true">
+  </BFFPSCameraComponent>
+</BFPhysObj>

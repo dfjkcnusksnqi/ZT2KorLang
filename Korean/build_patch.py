@@ -22,6 +22,7 @@ OUTPUT_NAME = "ZZZZZZKorlang" + RELEASE_DATE + "-Complete-Gulim.z2f"
 PRETENDARD_OUTPUT_NAME = "ZZZZZZKorlang" + RELEASE_DATE + "-Complete-Pretendard.z2f"
 FONT_FAMILIES = {"system": "Gulim", "pretendard": "Pretendard"}
 ADDON_EDITIONS = {
+    "bugfix-modernpc": ("bugfix_modernpc", "-Addon-Bugfix-ModernPC"),
     "rr-zoopedia": ("rr_zoopedia", "-Addon-RR-Zoopedia"),
     "bp-zoopedia": ("bp_zoopedia", "-Addon-BluePlanet-Zoopedia"),
 }
@@ -109,6 +110,28 @@ def validate_path(name):
     if not (name.startswith("lang/1033/") or path.parts[0].lower() == "ui"
             or name in ("config/imeui.xml", "config/locale.xml")):
         raise ValueError("언어/UI 폴더와 지정된 IME 글꼴 XML만 허용합니다: " + name)
+    return path
+
+
+def validate_addon_path(name, edition):
+    if edition in ("rr-zoopedia", "bp-zoopedia"):
+        return validate_path(name)
+    if edition != "bugfix-modernpc":
+        raise ValueError("지원하지 않는 애드온 배포판입니다: " + str(edition))
+    if not isinstance(name, str) or "\\" in name or ":" in name:
+        raise ValueError("허용되지 않은 XML 경로입니다.")
+    path = PurePosixPath(name)
+    if path.is_absolute() or ".." in path.parts or str(path) != name or not path.parts:
+        raise ValueError("허용되지 않은 XML 경로입니다: " + name)
+    if path.suffix != ".xml":
+        raise ValueError("XML 파일만 허용합니다: " + name)
+    lower = name.lower()
+    if (lower in ("config/locale.xml", "config/imeui.xml")
+            or lower.startswith("lang/")
+            or lower.startswith("ui/zoopedia/")):
+        raise ValueError("한글판 및 글꼴·주피디아 설정 경로는 애드온에서 덮어쓸 수 없습니다: " + name)
+    if path.parts[0].lower() not in ("config", "ui", "world", "entities"):
+        raise ValueError("bugfix-modernpc 애드온에서 허용되지 않은 상위 경로입니다: " + name)
     return path
 
 
@@ -304,7 +327,7 @@ def merge_base_sources(verified, manifest):
 
 
 def load_addon_sources(edition):
-    """선택형 주피디아 애드온 XML을 경로·구문 검증 후 읽습니다."""
+    """선택형 애드온 XML을 경로·구문 검증 후 읽습니다."""
     if edition not in ADDON_EDITIONS:
         raise ValueError('지원하지 않는 애드온 배포판입니다: ' + edition)
     addon_dir_name, _ = ADDON_EDITIONS[edition]
@@ -342,7 +365,7 @@ def load_addon_sources(edition):
             if entry.name == '.DS_Store':
                 return
             rel = entry.relative_to(resolved_root).as_posix()
-            validate_path(rel)
+            validate_addon_path(rel, edition)
             if rel.casefold() in seen:
                 raise ValueError('애드온에 중복 경로가 있습니다: ' + rel)
             seen.add(rel.casefold())
@@ -404,11 +427,80 @@ def release_filename(release_date, font, edition='complete'):
         return 'ZZZZZZKorlang' + release_date + '.z2f'
     if edition in ADDON_EDITIONS:
         if font != 'system':
-            raise ValueError('주피디아 애드온에는 글꼴 변환을 적용하지 않습니다.')
+            raise ValueError('애드온에는 글꼴 변환을 적용하지 않습니다.')
         _, suffix = ADDON_EDITIONS[edition]
         return 'ZZZZZZZKorlang' + release_date + suffix + '.z2f'
     suffix = '-Complete-Gulim' if font == 'system' else '-Complete-Pretendard'
     return 'ZZZZZZKorlang' + release_date + suffix + '.z2f'
+
+
+def render_release_notes(release_date):
+    """GitHub Releases 및 로컬 배포용 한국어 릴리즈 노트를 생성합니다."""
+    if date.fromisoformat(release_date).isoformat() != release_date:
+        raise ValueError('릴리스 날짜는 YYYY-MM-DD 형식이어야 합니다.')
+    complete_gulim = release_filename(release_date, 'system', 'complete')
+    complete_pretendard = release_filename(release_date, 'pretendard', 'complete')
+    legacy_name = release_filename(release_date, 'system', 'legacy')
+    bugfix_name = release_filename(release_date, 'system', 'bugfix-modernpc')
+    rr_name = release_filename(release_date, 'system', 'rr-zoopedia')
+    bp_name = release_filename(release_date, 'system', 'bp-zoopedia')
+    optimizer_name = 'ZT2-ModernPC-Optimizer.ps1'
+
+    lines = [
+        f"# 주타이쿤 2 비공식 한국어 패치 ({release_date})",
+        "",
+        f"주타이쿤 2 비공식 한국어 패치 단독 릴리즈(`{release_date}`)입니다. 본편과 공식 확장팩·다운로드 팩의 한국어 번역·UI·글꼴 보정에 더해, 화석 조립 해제 버그 및 바닐라 오류 수정 애드온과 Windows 10/11 최신 PC 최적화 스크립트를 함께 제공합니다.",
+        "",
+        "## 배포 파일 안내 (7종)",
+        "",
+        "| 구분 | 파일명 | 설명 |",
+        "|---|---|---|",
+        f"| 보완판·굴림 (권장) | `{complete_gulim}` | 권장: 기본판 + 공식 확장팩·다운로드 팩 + UI/글꼴 크기·굵기 보정 (Windows 굴림 사용) |",
+        f"| 보완판·프리텐다드 | `{complete_pretendard}` | 선택: Pretendard 글꼴 사용 시 ([정적 TTF Regular·Bold](https://github.com/orioncactus/pretendard) 별도 설치 필요) |",
+        f"| 기존판 | `{legacy_name}` | 기존판: `lang`/`config` 원본 기반 (Extinct Animals·Dino Danger Pack·크레딧 등 공식 번역 역이식 포함) |",
+        f"| 버그 수정·최신 PC 애드온 (권장 선택) | `{bugfix_name}` | 권장 선택: 화석 조립 해제 방지 + 바닐라 버그 수정 + 최신 PC 카메라/길찾기/VRAM 최적화 |",
+        f"| 주피디아 애드온·RR 바위 | `{rr_name}` | 선택: Radical Remake 바위 8토픽 가나다순 주피디아 목차 (보완판 전용) |",
+        f"| 주피디아 애드온·Blue Planet 등 | `{bp_name}` | 선택: Blue Planet 및 내장 비공식 모드 80토픽 가나다순 주피디아 목차 (보완판 전용) |",
+        f"| 최신 PC 최적화 스크립트 | `{optimizer_name}` | Windows 10/11 최신 PC 최적화 파워쉘 스크립트 (4GB LAA, 16:9/21:9 와이드스크린 해제, High-DPI 마우스 오프셋 보정, 모니터 해상도 자동 설정, DXVK 60FPS/2GB VRAM 래퍼, `-InstallKoreanPatch`·`-Restore` 지원) |",
+        "",
+        "## 설치 방법",
+        "",
+        "1. 실행 중인 주타이쿤 2(`zt.exe`)를 종료합니다.",
+        "2. 기존 한국어 패치(`*Korlang*.z2f` 등)가 있다면 백업한 뒤 게임 설치 폴더에서 빼 둡니다.",
+        f"3. 기본 패치(`{complete_gulim}`, `{complete_pretendard}`, `{legacy_name}` 중 **하나만**)와 필요한 애드온(`ZZZZZZZ*`)만 `zt.exe`가 있는 폴더에 복사합니다. **`.z2f` 파일은 압축을 풀지 마십시오.**",
+        f"4. `{bugfix_name}`는 보완판·기존판 모두와 함께 사용할 수 있으며 Radical Remake·Blue Planet과 충돌하지 않습니다. 주피디아 목차 애드온(`{rr_name}`, `{bp_name}`)은 보완판(`Complete-*`)을 선택한 경우에만 필요에 따라 함께 배치합니다.",
+        f"5. `{complete_pretendard}`를 선택한 경우 [Pretendard 정적 TTF Regular·Bold](https://github.com/orioncactus/pretendard)를 Windows에 먼저 설치한 뒤 게임을 실행하십시오.",
+        "",
+        "## 주요 버그 수정 및 최신 PC 최적화 요약",
+        "",
+        f"### 1. 화석 조립 해제 버그 3중 원인 해결 (`{bugfix_name}`)",
+        "- **저장 상태 유실 방지**: `config/freeform_mode.xml`, `config/challenge_mode.xml`, `config/campaign_mode.xml`에서 `ZTPuzzleMgr`의 `saveable=\"true\"` 및 `configData=\"config/puzzlemgr.xml\"` 설정을 보존해 구형 모드 파일 덮어쓰기로 화석 조립 상태가 초기화되는 현상을 차단했습니다.",
+        "- **판정·완료 지연 보정**: `ui/modes/modes.xml`의 `ZTPuzzleMode` 스냅 거리(`snapDistance`)를 `0.25`에서 `0.45`로 넓혀 고해상도에서 고정 실패로 나가는 현상을 줄이고, 완료 후 `autoExitDelay`를 `20`초에서 `2`초(`ZTCloningGestureMode`는 `4`초)로 단축했습니다.",
+        "- **초기화 단축키 오입력 방지**: `ui/hotkeys/hotkeys.xml`의 `<puzzlemode>`에서 확인창 없이 조립을 초기화하는 `Ctrl-R`(`ZT_RESET_PUZZLE`) 단축키를 제거했습니다.",
+        "",
+        f"### 2. 바닐라 버그 수정 및 인게임 그래픽·길찾기 개선 (`{bugfix_name}`)",
+        "- **재활용품 수거함 수익 버그 수정**: `RecyclingBin_df.xml`의 `recycle` 거래가 돈을 차감(`type=\"debit\"`)하던 오류를 `type=\"credit\"`으로 바로잡았습니다.",
+        "- **고용량 VRAM 저화질 강등(`lowmem`) 및 세부 오브젝트 프리셋 수정**: `ui/options/settings.xml`의 `terrainTextureSize`·`objectTextureDetail` `lowmem`을 `2`로 고정해 2GB 초과 GPU에서 저화질로 떨어지는 문제를 방지하고, `detailObjects` `high=\"2\"`, `specularEffects`·`screenDetail` `high=\"1\"`로 프리셋을 교정했습니다.",
+        "- **길찾기·카메라·기본 해상도 상향**: `config/pathfindermgr.xml` 탐색 예산을 상향하고, `config/graphics.xml` 기본 해상도를 `1920x1080`으로 조정했으며, `world/cameras/`(`overheadcam.xml`, `fpscam.xml`, `puzzlecam.xml`)의 줌 범위와 시야 거리를 넓혔습니다(명성 별 UI 정렬을 위해 `<frustum>`은 원본 유지).",
+        "",
+        f"### 3. Windows 10/11 최신 PC 최적화 (`{optimizer_name}`)",
+        "- **지원 기능**: `zt.exe` 4GB Large Address Aware PE 패치, 16:9·21:9 와이드스크린 비율 제한 해제, Windows High-DPI 마우스 오프셋 보정(`~ HIGHDPIAWARE`), 모니터 물리 해상도 자동 감지 및 `options.xml` 최고 화질 반영, 32비트 DXVK(`x32\\d3d9.dll`, 최대 60 FPS·2048MB VRAM `dxvk.conf`) 자동 구성, `-InstallKoreanPatch`·`-Restore` 지원.",
+        "- **실행 예시** (PowerShell):",
+        "  ```powershell",
+        f"  powershell -ExecutionPolicy Bypass -File .\\{optimizer_name}",
+        f"  powershell -ExecutionPolicy Bypass -File .\\{optimizer_name} -InstallKoreanPatch",
+        "  ```",
+        "- **원상 복구(롤백)**: 백업된 `zt.exe.bak`·`options.xml.bak`·`d3d9.dll.bak` 및 High-DPI 레지스트리를 되돌리려면 `-Restore` 옵션을 사용하십시오.",
+        "  ```powershell",
+        f"  powershell -ExecutionPolicy Bypass -File .\\{optimizer_name} -Restore",
+        "  ```",
+        "",
+        "## 출처",
+        "",
+        "- 초기 한국어 작업: GaMERCaT ([원 카페 글](https://cafe.naver.com/newzootycooncafe/187))",
+        "- 기존 번역·배포 기반: [hijae/ZT2KorLang](https://github.com/hijae/ZT2KorLang)",
+    ]
+    return "\n".join(lines) + "\n"
 
 
 def build_patch(verified, font="system", release_date=RELEASE_DATE, edition="complete", output_dir=None):
@@ -449,9 +541,11 @@ def main():
     parser.add_argument('--date', default=RELEASE_DATE, help='릴리스 파일명 날짜: YYYY-MM-DD')
     parser.add_argument("--edition", choices=("legacy", "complete") + tuple(ADDON_EDITIONS),
                         default="complete",
-                        help="legacy: 원본 lang/config, complete: 공식 콘텐츠 보완 통합판, rr-zoopedia/bp-zoopedia: 주피디아 호환 애드온")
+                        help="legacy: 원본 lang/config, complete: 공식 콘텐츠 보완 통합판, bugfix-modernpc: 버그 수정·최신 PC 최적화 애드온, rr-zoopedia/bp-zoopedia: 주피디아 호환 애드온")
     parser.add_argument("--output-dir", type=Path, default=None,
                         help="생성할 .z2f 파일을 저장할 디렉터리 (기본값: Korean 패키지 폴더)")
+    parser.add_argument("--write-release-notes", type=Path, default=None,
+                        help="지정 경로에 한국어 릴리즈 노트 마크다운을 저장합니다.")
     args = parser.parse_args()
     try:
         release_filename(args.date, args.font, args.edition)
@@ -466,6 +560,11 @@ def main():
             verified = merge_base_sources(verified, manifest)
             verified = apply_ui_weight(verified, args.font)
         print("배포판: %s, 파일 %d개" % (args.edition, len(verified)))
+        if args.write_release_notes is not None:
+            args.write_release_notes.parent.mkdir(parents=True, exist_ok=True)
+            notes = render_release_notes(args.date)
+            args.write_release_notes.write_bytes(notes.encode("utf-8"))
+            print("릴리즈 노트 저장 완료: " + str(args.write_release_notes))
         if not args.check:
             destination = build_patch(verified, args.font, args.date, args.edition,
                                       output_dir=args.output_dir)

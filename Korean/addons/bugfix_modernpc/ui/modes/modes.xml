@@ -1,0 +1,1509 @@
+<ZTMainMode name="mode_main" camera="world/cameras/simplecam.xml" startingCash="50000">
+  <layout>
+    <gui>ui/layout/mainmenu.xml</gui>
+    <gui>ui/layout/freeformselection.xml</gui>
+    <!--ui/layout/credits.xml-->
+    <gui>ui/layout/credits.xml</gui>
+    <gui>ui/layout/zoopedia.xml</gui>
+    <gui>ui/layout/confirm.xml</gui>
+    <gui>ui/layout/profiledialog.xml</gui>
+    <gui>ui/layout/customer.xml</gui>
+  </layout>
+  <on>
+    <event msg="UI_CHILD" data="UIChildData" name="continue_button">
+      <child msg="UI_ACTIVATE" />
+    </event>
+  </on>
+  <children>
+    <ZTGameMode name="mode_game" firstRunLoadCount="2756" loadCount="2000">
+      <layout>
+        <gui>ui/layout/message.xml</gui>
+        <gui>ui/layout/cameraset.xml</gui>
+        <gui>ui/layout/overview.xml</gui>
+        <gui>ui/layout/photoalbum.xml</gui>
+        <gui>ui/layout/modehelp.xml</gui>
+        <gui>ui/layout/timer.xml</gui>
+        <gui>ui/layout/zoostatus.xml</gui>
+        <gui>ui/layout/alert.xml</gui>
+        <gui>ui/layout/ingameoptions.xml</gui>
+        <gui>ui/layout/goals.xml</gui>
+        <gui>ui/layout/challenge.xml</gui>
+        <gui>ui/layout/tutorial.xml</gui>
+        <gui>tool/entityeditor/entityeditor.xml</gui>
+        <gui>ui/layout/multilist.xml</gui>
+        <gui>ui/layout/pause.xml</gui>
+        <gui>ui/layout/soundtest.xml</gui>
+        <gui>ui/layout/zoobucksdisplay.xml</gui>
+      </layout>
+      <children>
+        <ZTOverheadMode name="mode_overhead" camera="world/cameras/overheadcam.xml" cursor="game.cur">
+          <layout>
+            <gui>ui/layout/shell.xml</gui>
+            <gui>ui/layout/buyinfo.xml</gui>
+            <gui>ui/layout/sort.xml</gui>
+            <gui>ui/layout/cursormoneylayout.xml</gui>
+            <gui>ui/layout/animalfindbuttons.xml</gui>
+          </layout>
+          <children>
+            <ZTGestureCreationMode name="mode_gesture_creation" nodeDragSpeedScalar="0.075f" TrickBoundMinX="3.0f" TrickBoundMaxX="30.0f" TrickBoundMinY="3.0" TrickBoundMaxY="45.0f" TrickBoundMinZ="3.0" TrickBoundMaxZ="30.0">
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="gesturecreationmode" />
+              </UIHotKeys>
+              <layout>
+                <gui>ui/tool/gesturetool.xml</gui>
+              </layout>
+            </ZTGestureCreationMode>
+            <ZTPlacementMode name="mode_placement" defaultCursor="game.cur" pickupCursor="blank.cur" rotateCursor="rotateobj.cur" footprintplace_yes="ui/fx/footprint/footprint.tga" footprintplace_yes_small="ui/fx/footprint/footprint_tri.tga" footprintplace_no="ui/fx/footprint/footprint_no.tga" footprintplace_no_small="ui/fx/footprint/footprint_no_tri.tga" effect="ui/fx/Dustpuff_Medium.xml">
+              <colors>
+                <place_yes r="0" g="0" b="0" a="255" />
+                <place_no r="200" g="20" b="10" a="90" />
+                <footprintplace_yes r="0" g="250" b="0" />
+                <footprintplace_no r="250" g="10" b="20" />
+                <grid r="0" g="255" b="0" />
+              </colors>
+              <grid>
+                <large cardinalImage="ui/fx/footprint/cardinal_grid_large.tga" diagonalImage="ui/fx/footprint/diagonal_grid_large.tga" radius="7.5295" />
+                <medium cardinalImage="ui/fx/footprint/cardinal_grid_med.tga" diagonalImage="ui/fx/footprint/diagonal_grid_med.tga" radius="3.76475" />
+                <small cardinalImage="ui/fx/footprint/diag_card_grid_small.tga" diagonalImage="ui/fx/footprint/diagonal_grid_med.tga" radius="3.76475" />
+              </grid>
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW_CHILD_EX" data="BFString" string="Buy Object Panel" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="gender toggleset">
+                  <child msg="UI_REPRESS" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="Rock Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Rock Typelist Rec">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Tree Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Tree Typelist Rec">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Plant Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Plant Typelist Rec">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Staff Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Animal Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="ZTAdoptionPanel">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Enrichment Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Enrichment Typelist Rec">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Food Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Food Typelist Rec">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Shelters Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Shelters Typelist Rec">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Building Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Transportation Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Scenery Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Show Objects Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_HIDE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="building button">
+                  <child msg="UI_ENABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="foliage button">
+                  <child msg="UI_ENABLE" />
+                </event>
+              </off>
+              <noplacement OBJECT_COLLISION="messages:object_collision" FENCE_COLLISION="messages:fence_collision" OUT_OF_WORLD_BOUNDS="messages:out_of_zoo" OUT_OF_ZOO="messages:out_of_zoo" WATER_COLLISION="messages:water_collision" LAND_COLLISION="messages:land_collision" CANNOT_AFFORD="messages:cannot_afford" UNRESEARCHED="messages:unresearched" NO_CROSSINGGATE_ON_CURVES="messages:invalid_for_crossinggate" INVALID_FOR_CROSSINGGATE="messages:invalid_for_crossinggate" NO_PLACEMENT_ON_ELEVATED_TILES="messages:no_elevated_tile" NO_PLACEMENT_ON_EMPTY_ELEVATED_TILES="messages:no_empty_elevated_tile" NO_PLACEMENT_ON_RAMPS="messages:no_ramp" OUT_OF_ELEVATED_TILE_BOUNDS="messages:no_empty_elevated_tile" INSUFFICIENT_HEADROOM="messages:no_headroom" NO_PLACEMENT_IN_PROTECTED_AREA="messages:no_placement_in_protected_area" PLACEMENT_ON_SHORE_ONLY="messages:placement_on_shore_only" PLACEMENT_ADJACENT_TO_TANK_WALL="messages:placement_adjacent_to_tank_wall" NO_PLACEMENT_IN_TANK="messages:no_placement_in_tank" NO_PLACEMENT_IN_SHOW_TANK="messages:no_placement_in_show_tank" PLACEMENT_ADJACENT_TO_WATER="messages:placement_adjacent_to_water" OUT_OF_ANIMAL_TRAVERS_AREA="messages:out_of_animal_travers_area" WATER_TOO_SHALLOW="messages:water_too_shallow" WATER_TOO_DEEP="messages:water_too_deep" MUST_REMAIN_IN_SHOW_TANK="messages:must_remain_in_show_tank" ONE_SHOWPLATFORM_PER_TANK="messages:one_showplatform_per_tank" />
+              <wizard>
+                <show>
+                  <event msg="ZT_SETMODE" data="BFString" string="mode_fence_placement" />
+                  <event msg="ZT_SETFENCEPLACEMENTMODE" data="BFString" string="gate" />
+                  <event msg="ZT_SETPLACEMENTFENCE" data="BFString" string="tankseg_portal_mm" />
+                  <event msg="ZT_SETSINGLEOBJECTPLACEMENT" />
+                </show>
+              </wizard>
+            </ZTPlacementMode>
+            <ZTFenceMode name="mode_fence_placement" cursor="blank.cur" gateCursor="gate.cur" fenceCursor="blank.cur" minRectSize="3" minOctagonSize="3" defaultGate="staffgate" anchor="ui/fx/anchor.xml" lock="ui/fx/lock.xml" grid="ui/fx/fencegrid.xml" fenceSteepSlope="1.7" defaultTankWallHeight="6.0" minimumTankWallHeight="0" maximumTankWallHeight="18" defaultTankBaseDepth="3.0" minimumTankBaseDepth="0" maximumTankBaseDepth="18.0" hillThreshold="6.0" defaultPortal="tankseg_portal_mm">
+              <colors>
+                <place_yes r="0" g="250" b="0" />
+                <place_no r="250" g="10" b="20" />
+                <replace r="255" g="128" b="64" />
+                <fence_steep r="255" g="255" b="0" />
+              </colors>
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW_CHILD_EX" data="BFString" string="Buy Object Panel" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="fence button">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="fence button">
+                  <child msg="UI_DISABLE" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="Fence Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Tank Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Transportation Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Fence Typelist Rec">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_HIDE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="fence button">
+                  <child msg="UI_ENABLE" />
+                </event>
+              </off>
+              <wizard>
+                <!--data about the exhibit wizard-->
+                <gate>
+                  <event msg="ZT_SETMODE" data="BFString" string="mode_placement" />
+                  <event msg="ZT_SETPLACEMENTOBJECT" data="BFString" string="DonationBox_df" />
+                  <event msg="ZT_SETSINGLEOBJECTPLACEMENT" />
+                </gate>
+                <!--data about the show tank wizard-->
+                <show>
+                  <event msg="ZT_SETMODE" data="BFString" string="mode_placement" />
+                  <event msg="ZT_SETPLACEMENTOBJECT" data="BFString" string="ShowPlatform_mm" />
+                </show>
+              </wizard>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="fencemode" />
+              </UIHotKeys>
+            </ZTFenceMode>
+            <ZTPathMode name="mode_path_placement" pathSteepSlope="0.8" cursor="blank.cur">
+              <colors>
+                <path_steep r="255" g="255" b="0" />
+              </colors>
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW_CHILD_EX" data="BFString" string="Buy Object Panel" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="Path Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_HIDE" />
+                </event>
+              </off>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="pathmode" />
+              </UIHotKeys>
+            </ZTPathMode>
+            <ZTGroundTrackMode name="mode_ground_track_placement" colorAnimationCycle=".5">
+              <colors>
+                <place_yes r="0" g="255" b="0" a="255" />
+                <place_no r="200" g="20" b="10" a="90" />
+                <place_fence_overlap r="200" g="200" b="10" a="90" />
+                <too_steep r="255" g="255" b="0" a="255" />
+                <endpoint_highlight1 r="0" g="255" b="0" a="255" />
+                <endpoint_highlight2 r="0" g="0" b="255" a="255" />
+                <station_highlight1 r="0" g="0" b="255" a="128" />
+                <station_highlight2 r="0" g="255" b="0" a="128" />
+              </colors>
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW_CHILD_EX" data="BFString" string="Buy Object Panel" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="Transportation Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_HIDE" />
+                </event>
+              </off>
+            </ZTGroundTrackMode>
+            <ZTElevatedPathMode name="mode_elevated_path" minPathClearance="3.0" cursor="blank.cur">
+              <grid>
+                <gridData cardinalImage="ui/fx/footprint/cardinal_grid_med.tga" diagonalImage="ui/fx/footprint/diagonal_grid_med.tga" radius="3.76475" />
+              </grid>
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW_CHILD_EX" data="BFString" string="Buy Object Panel" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Elevated Path Placement Method">
+                  <child msg="UI_ACTIVATE_ON" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="Elevated Path Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_HIDE" />
+                </event>
+              </off>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="elevatedpathmode" />
+              </UIHotKeys>
+            </ZTElevatedPathMode>
+            <ZTElevatedCurbMode name="mode_elevated_curb" anchor="ui/fx/anchor.xml" lock="ui/fx/lock.xml">
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW_CHILD_EX" data="BFString" string="Buy Object Panel" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Elevated Path Placement Method">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="Elevated Curb Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_HIDE" />
+                </event>
+              </off>
+            </ZTElevatedCurbMode>
+            <ZTBiomeMode name="mode_biome" cursor="blank.cur" paintCursor="blank.cur" invalidCursor="game.cur">
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="biome">
+                  <child msg="UI_ACTIVATE_ON" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW_CHILD_EX" data="BFString" string="Terraform Brush Info Panel" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="BiomeFilterList">
+                  <child msg="UI_REPRESS" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_HIDE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Biome">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+              </off>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="biomemode" />
+              </UIHotKeys>
+            </ZTBiomeMode>
+            <ZTTerrainCommandReader name="mode_deformation" cursor="blank.cur">
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="Terrain Deformation Tab">
+                  <child msg="UI_ACTIVATE_ON" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW_CHILD_EX" data="BFString" string="Terraform Brush Info Panel" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_HIDE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Terrain Deformation Toggle Set">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+              </off>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="terraincommands" />
+              </UIHotKeys>
+            </ZTTerrainCommandReader>
+            <ZTTankCommandReader name="mode_tank_manipulation" cursor="blank.cur">
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="Tank Tools Tab">
+                  <child msg="UI_ACTIVATE_ON" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="Tank Tools Toggle Set">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+              </off>
+              <UIHotKeys>
+                <!--file name="UI/hotkeys/hotkeys.xml" node="tankcommands"/-->
+              </UIHotKeys>
+            </ZTTankCommandReader>
+            <ZTSelectionMode name="mode_selection" defaultCursor="game.cur" pickupCursor="pickup.cur" rotateCursor="rotateobj.cur" selectionTexture="ui/cursor/selected.tga" infoPanelUpdate="1." mouseOverCheck=".05" mouseStoppedDelay="10" enabledNeedAlpha="150" disabledNeedAlpha="150">
+              <layout>
+                <gui>ui/layout/entityinfo.xml</gui>
+              </layout>
+              <colors>
+                <mouseover r="255" g="255" b="50" />
+                <selection r="0" g="0" b="0" />
+              </colors>
+              <endangermentLocIDs>
+                <LowRisk locid="entityinfo:conservation_lowrisk" />
+                <Vulnerable locid="entityinfo:conservation_vulnerable" />
+                <Endangered locid="entityinfo:conservation_endangered" />
+                <Critical locid="entityinfo:conservation_critical" />
+                <Extinct locid="entityinfo:conservation_extinct" />
+              </endangermentLocIDs>
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="select">
+                  <child msg="UI_ACTIVATE_ON" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="select">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+              </off>
+              <rightmousedown>
+                <event msg="UI_CHILD" data="UIChildData" name="construction">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="animals">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="structures">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="terraform">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="staff">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+              </rightmousedown>
+              <thoughtItems>
+                <template priority="-1" file="ui/layout/guestthoughtitembad.xml" />
+                <template priority="0" file="ui/layout/guestthoughtitemnormal.xml" />
+                <template priority="1" file="ui/layout/guestthoughtitemgood.xml" />
+                <template priority="2" file="ui/layout/guestthoughtitemgreat.xml" />
+              </thoughtItems>
+              <children>
+                <ZTStaffAssignMode name="mode_staff_assign" keeper_cursor="blank.cur" trainer_cursor="train_selectanimal.cur" waiting_cursor="wait.cur" marker="ui/fx/staffAssignCursor.xml" effect="PlacementCloud" preventMultipleFlags="true">
+                  <layout>
+                    <gui>ui/layout/trainertraining/trainertraining.xml</gui>
+                  </layout>
+                  <on />
+                  <off>
+                    <event msg="UI_CHILD" data="UIChildData" name="Add Assignment">
+                      <child msg="UI_ACTIVATE_OFF" />
+                    </event>
+                    <event msg="UI_CHILD" data="UIChildData" name="Add Animal Assignment">
+                      <child msg="UI_ACTIVATE_OFF" />
+                    </event>
+                  </off>
+                  <rightmousedown>
+                    <event msg="UI_CHILD" data="UIChildData" name="Add Assignment">
+                      <child msg="UI_ACTIVATE_OFF" />
+                    </event>
+                    <event msg="UI_CHILD" data="UIChildData" name="Add Animal Assignment">
+                      <child msg="UI_ACTIVATE_OFF" />
+                    </event>
+                  </rightmousedown>
+                  <BFGCollisionTester noBinder="true" radius="1" height="1.7" motionClass="displayer" maxSlope=".75" canUseWaterFreely="true" />
+                </ZTStaffAssignMode>
+              </children>
+            </ZTSelectionMode>
+            <ZTDeleteMode name="mode_deletion" cursor="delete.cur" colorAnimationCycle=".5" groundCursorRotationCycle="-2.5" groundCursorGrowTime=".3" groundCursorRadius="2.5" groundCursorEffectRadius="2.65" cursorTexture="ui/cursor_texture/recycle.dds" defaultDeleteSound="recycle_rock" multiDeleteSound="recycle_multi">
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="delete">
+                  <child msg="UI_ACTIVATE_ON" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="delete">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+              </off>
+              <colors>
+                <alternate r="255" g="128" b="0" />
+                <mouseover r="255" g="0" b="0" />
+              </colors>
+              <deletegroups>
+                <elevatedpaths>
+                  <elevatedpath />
+                </elevatedpaths>
+                <fences>
+                  <fence />
+                </fences>
+                <paths>
+                  <path />
+                </paths>
+                <rubblepieces>
+                  <Rubble />
+                  <Hotdog_Rubble />
+                  <Rubble_Fragment_Concrete />
+                  <Rubble_Fragment_Wood />
+                </rubblepieces>
+                <manmade>
+                  <building />
+                  <scenery />
+                  <enrichment />
+                  <shelters />
+                  <food />
+                </manmade>
+                <natural>
+                  <foliage />
+                  <rock />
+                </natural>
+                <groundtracks>
+                  <groundtrack />
+                </groundtracks>
+                <skytracks>
+                  <skytower />
+                  <skystation />
+                </skytracks>
+              </deletegroups>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="deletemode" />
+              </UIHotKeys>
+            </ZTDeleteMode>
+            <ZTSaveMode name="mode_save" cursor="ui/edit/game.cur">
+              <layout>
+                <gui>ui/layout/save.xml</gui>
+              </layout>
+            </ZTSaveMode>
+            <ZTLoadMode name="mode_load">
+              <layout>
+                <gui>ui/layout/load.xml</gui>
+              </layout>
+            </ZTLoadMode>
+            <ZTCameraCommandReader name="mode_camera" edgeScroll="true">
+              <layout>
+                <gui>ui/layout/edgescroll.xml</gui>
+              </layout>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="overheadcamera" />
+              </UIHotKeys>
+            </ZTCameraCommandReader>
+            <ZTSkyTrackMode name="mode_sky_track_placement">
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW_CHILD_EX" data="BFString" string="Buy Object Panel" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_SHOW" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="Transportation Typelist">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Buy Info Panel">
+                  <child msg="UI_HIDE" />
+                </event>
+              </off>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="skytrackplacementmode" />
+              </UIHotKeys>
+            </ZTSkyTrackMode>
+            <ZTGuestViewMode name="mode_guest_view" tagFile="ui/fx/guestviewmarker.xml" groundCursor="ui/fx/guestviewcursor.xml" cursor="blank.cur">
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="guest view button">
+                  <child msg="UI_ACTIVATE_ON" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="guest view button">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+              </off>
+            </ZTGuestViewMode>
+          </children>
+          <on>
+            <event msg="UI_CHILD" data="UIChildData" name="overhead">
+              <child msg="UI_ACTIVATE_ON" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="overhead">
+              <child msg="UI_SHOW" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="Message bar layout">
+              <child msg="UI_SHOW" />
+            </event>
+          </on>
+          <rightmousedown>
+            <event msg="ZT_SETMODE" data="BFString" string="mode_selection" />
+          </rightmousedown>
+          <ingameoptions>
+            <event msg="ZT_SETMODE" data="BFString" string="mode_selection" />
+            <event msg="UI_CHILD" data="UIChildData" name="In Game Options">
+              <child msg="UI_SHOW" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="in game options layout">
+              <child msg="UI_SHOW" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="construction">
+              <child msg="UI_ACTIVATE_OFF" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="animals">
+              <child msg="UI_ACTIVATE_OFF" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="structures">
+              <child msg="UI_ACTIVATE_OFF" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="terraform">
+              <child msg="UI_ACTIVATE_OFF" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="staff">
+              <child msg="UI_ACTIVATE_OFF" />
+            </event>
+          </ingameoptions>
+          <ZTStarsDisplay animationDelay=".1" appear="starappear" disappear="stardisappear">
+            <star>
+              <BFPhysObj>
+                <BFSceneGraphComponent modelfile="UI\fx\zoofame\star_full.nif" scale="0.12" />
+                <BFForceUpdateWhenVisibleComponent controllersOnly="false" />
+                <BFAnimatedObjectControllerComponent autoStart="true" duration="5.0" loop="true" />
+              </BFPhysObj>
+            </star>
+            <halfstar>
+              <BFPhysObj>
+                <BFSceneGraphComponent modelfile="UI\fx\zoofame\star_half_full.nif" scale="0.12" />
+                <BFForceUpdateWhenVisibleComponent controllersOnly="false" />
+                <BFAnimatedObjectControllerComponent autoStart="true" duration="5.0" loop="true" />
+              </BFPhysObj>
+            </halfstar>
+            <appear>
+              <BFPhysObj>
+                <BFSceneGraphComponent modelfile="UI\fx\zoofame\star_appear.nif" scale="0.12" />
+                <BFForceUpdateWhenVisibleComponent controllersOnly="false" />
+                <BFAnimatedObjectControllerComponent autoStart="true" duration="3.16" loop="false" />
+              </BFPhysObj>
+            </appear>
+            <disappear>
+              <BFPhysObj>
+                <BFSceneGraphComponent modelfile="UI\fx\zoofame\star_disappear.nif" scale="0.12" />
+                <BFForceUpdateWhenVisibleComponent controllersOnly="false" />
+                <BFAnimatedObjectControllerComponent autoStart="true" duration="2.0" loop="false" />
+              </BFPhysObj>
+            </disappear>
+          </ZTStarsDisplay>
+          <UIHotKeys>
+            <file name="UI/hotkeys/hotkeys.xml" node="overheadmode" />
+          </UIHotKeys>
+          <off>
+            <event msg="UI_CHILD" data="UIChildData" name="multilist layout">
+              <child msg="UI_CHILD" data="UIChildData" name="close">
+                <child msg="UI_ACTIVATE" />
+              </child>
+            </event>
+          </off>
+        </ZTOverheadMode>
+        <ZTFirstPersonMode name="mode_first_person" camera="world/cameras/fpscam.xml" keyboardRotateSpeed="3.0f" moveSpeed="5.0" turnSpeed=".4" centerMouseOnHide="true" mousePromptDuration="7.0">
+          <layout>
+            <gui>ui/layout/fpmdither.xml</gui>
+            <gui>ui/layout/fpm.xml</gui>
+	        <gui>ui/layout/altcameraset.xml</gui>
+          </layout>
+          <on>
+            <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+              <child msg="UI_ACTIVATE_ON" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="overhead">
+              <child msg="UI_SHOW" />
+            </event>
+            <event msg="ZT_SETMODE" data="BFString" string="mode_super_staff" />
+            <event msg="UI_CHILD" data="UIChildData" name="mode_help_maximize">
+              <child msg="UI_SHOW" />
+            </event>
+          </on>
+          <off>
+            <event msg="UI_CHILD" data="UIChildData" name="mode_help_maximize">
+              <child msg="UI_HIDE" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="Mode help layout">
+              <child msg="UI_HIDE" />
+            </event>
+          </off>
+          <leftmousedown>
+            <event msg="ZT_CAMERA_PAN" data="BFString" string="north" />
+          </leftmousedown>
+          <leftmouseup>
+            <event msg="ZT_CAMERA_PAN" data="BFString" string="stop" />
+          </leftmouseup>
+          <children>
+            <ZTPhotoMode name="mode_photo_safari" zoomSpeed="0.03" moveSpeed="3.0" turnSpeedOut=".1" turnSpeedIn=".02" lastPicWaitTime="200" messageWaitTime="200">
+              <layout>
+                <gui>ui/layout/photom.xml</gui>
+              </layout>
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="photo">
+                  <child msg="UI_ACTIVATE_ON" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="cursor_mode_screen">
+                  <child msg="UI_SHOW" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Message bar layout">
+                  <child msg="UI_HIDE" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="cursor_mode_screen">
+                  <child msg="UI_HIDE" />
+                </event>
+              </off>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="photomode" />
+              </UIHotKeys>
+            </ZTPhotoMode>
+            <ZTSuperStaffMode name="mode_super_staff" userPrompt="Super Staff Message">
+              <layout>
+                <gui>ui/layout/fpuserprompt.xml</gui>
+                <gui>ui/layout/superstaff.xml</gui>
+              </layout>
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+                  <child msg="UI_ACTIVATE_ON" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="overhead">
+                  <child msg="UI_SHOW" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="Message bar layout">
+                  <child msg="UI_SHOW" />
+                </event>
+              </on>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="superstaffmode" />
+              </UIHotKeys>
+            </ZTSuperStaffMode>
+            <ZTFPTrainingMode name="mode_fp_training" timeToRewardAnimalInSecs="7.0f" reflectiveWaterCutoff="50" eventParticleCutoff="30" scoreBarAnimSpeed="0.35" minTransitionCamDist="3.0">
+              <layout>
+                <gui>ui/layout/counttimer.xml</gui>
+                <gui>ui/layout/trainingzoopedia.xml</gui>
+                <gui>ui/layout/animaltraining/score.xml</gui>
+                <gui>ui/layout/animaltraining/trickreward.xml</gui>
+                <gui>ui/layout/animaltraining/tricktraininginfo.xml</gui>
+                <gui>ui/layout/animaltraining/trainingmessage.xml</gui>
+                <gui>ui/layout/animaltraining/notraining.xml</gui>
+                <gui>ui/layout/animaltraining/newtrickmessage.xml</gui>
+                <gui>ui/layout/playertraining/playertraining.xml</gui>
+              </layout>
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="overviewmap">
+                  <child msg="UI_DISABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="photo">
+                  <child msg="UI_DISABLE" />
+                </event>
+		        <!--Extinct Peanut-->
+		        <event msg="UI_CHILD" data="UIChildData" name="Extinct Camera Set">
+		          <child msg="UI_HIDE" />
+		        </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="overviewmap">
+                  <child msg="UI_ENABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="photo">
+                  <child msg="UI_ENABLE" />
+                </event>
+              </off>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="fptrainingmode" />
+              </UIHotKeys>
+              <UIParticleEffects>
+                <skillincrease>
+                  <BFPhysObj>
+                    <BFSceneGraphComponent modelfile="UI\fx\traininggestures\animalSkill_Increase.nif" scale="3.0" />
+                    <BFForceUpdateWhenVisibleComponent controllersOnly="false" />
+                    <BFAnimatedObjectControllerComponent autoStart="true" duration="4.16" loop="false" />
+                  </BFPhysObj>
+                </skillincrease>
+              </UIParticleEffects>
+              <countdownSpeeds>
+                <easy delayInSecs="0.48" />
+                <intermediate delayInSecs="0.41" />
+                <hard delayInSecs="0.38" />
+              </countdownSpeeds>
+              <eventPercentValues>
+                <entry eventCount="0" percentOfScore="0.0f" />
+                <entry eventCount="1" percentOfScore="15.0f" />
+                <entry eventCount="2" percentOfScore="25.0f" />
+                <entry eventCount="3" percentOfScore="33.0f" />
+                <entry eventCount="4" percentOfScore="40.0f" />
+                <entry eventCount="5" percentOfScore="45.0f" />
+                <entry eventCount="6" percentOfScore="50.0f" />
+              </eventPercentValues>
+            </ZTFPTrainingMode>
+            <ZTFPClimbLadderMode name="mode_climb_ladder" timePerMeter="0.15">
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="overviewmap">
+                  <child msg="UI_DISABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+                  <child msg="UI_DISABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="overhead">
+                  <child msg="UI_DISABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="photo">
+                  <child msg="UI_DISABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="fossil">
+                  <child msg="UI_DISABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="tranquilize">
+                  <child msg="UI_DISABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="cure">
+                  <child msg="UI_DISABLE" />
+                </event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="overviewmap">
+                  <child msg="UI_ENABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+                  <child msg="UI_ENABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="overhead">
+                  <child msg="UI_ENABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="photo">
+                  <child msg="UI_ENABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="fossil">
+                  <child msg="UI_ENABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="tranquilize">
+                  <child msg="UI_ENABLE" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="cure">
+                  <child msg="UI_ENABLE" />
+                </event>
+              </off>
+            </ZTFPClimbLadderMode>
+            <ZTCureDiseaseMode name="mode_cure_disease" helpTextLocID="minigameHelp:minigameHelp_DiseaseResearch" analysisDuration="3.0" indicatorDuration="3.0" sampleDistance="3.0" ignoreSampleTypes="FossilSite people fence path avatar entrance ambient collision_proxy Crate tankwallsupport" userPrompt="Super Staff Message">
+              <layout>
+                <gui>ui/layout/fpuserprompt.xml</gui>
+                <gui>ui/layout/curedisease.xml</gui>
+              </layout>
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="photo">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="cure">
+                  <child msg="UI_ACTIVATE_ON" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="cure_mode_screen">
+                  <child msg="UI_SHOW" />
+                </event>
+				<event msg="UI_CHILD" data="UIChildData" name="Message bar layout">
+				  <child msg="UI_SHOW" />
+				</event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="cure">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="cure_mode_screen">
+                  <child msg="UI_HIDE" />
+                </event>
+              </off>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="diseasemode" />
+              </UIHotKeys>
+            </ZTCureDiseaseMode>
+            <ZTTranquilizeMode name="mode_tranquilize" helpTextLocID="minigameHelp:minigameHelp_Tranquilize" useDistance="3.0" gunChargePointsPerSec="5.0f" gunChargeDecreasePointsPerSec="5.0f" defaultTargetChargePoints="10.0f" gunMaxRangeInMeters="50.0f" gunParticleSystem="tranqgun_flash" gunParticleDistance="0.6" gunParticleXOffset="0.1" gunParticleZOffset="-0.1" userPrompt="Super Staff Message" maxRecoilPitch="5" maxRecoilYaw="2" recoilDuration="0.2" misfireDuration="2.0">
+              <layout>
+                <gui>ui/layout/fpuserprompt.xml</gui>
+                <gui>ui/layout/tranqm.xml</gui>
+              </layout>
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="photo">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="tranquilize">
+                  <child msg="UI_ACTIVATE_ON" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="tranq_gun_screen">
+                  <child msg="UI_SHOW" />
+                </event>
+				<event msg="UI_CHILD" data="UIChildData" name="Message bar layout">
+				  <child msg="UI_SHOW" />
+				</event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="tranquilize">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="tranq_gun_screen">
+                  <child msg="UI_HIDE" />
+                </event>
+              </off>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="tranquilizemode" />
+              </UIHotKeys>
+            </ZTTranquilizeMode>
+            <ZTFossilFindingMode name="mode_find_fossils" helpTextLocID="minigameHelp:minigameHelp_FossilFinding" artifactMarker="fossilmarker" digDistance="1.75" minDistance="6.0" maxDistance="24.0" sonarViewCone="90" batteryDrainTime="120" batteryRechargeTime="60" userPrompt="Super Staff Message" sonarBeepName="fossilfindergun_beep" minSonarBeepInterval="0.2" maxSonarBeepInterval="1.0">
+              <layout>
+                <gui>ui/layout/fpuserprompt.xml</gui>
+                <gui>ui/layout/findfossils.xml</gui>
+              </layout>
+              <on>
+                <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="photo">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="fossil">
+                  <child msg="UI_ACTIVATE_ON" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="find_fossils_screen">
+                  <child msg="UI_SHOW" />
+                </event>
+				<event msg="UI_CHILD" data="UIChildData" name="Message bar layout">
+				  <child msg="UI_SHOW" />
+				</event>
+              </on>
+              <off>
+                <event msg="UI_CHILD" data="UIChildData" name="fossil">
+                  <child msg="UI_ACTIVATE_OFF" />
+                </event>
+                <event msg="UI_CHILD" data="UIChildData" name="find_fossils_screen">
+                  <child msg="UI_HIDE" />
+                </event>
+              </off>
+              <UIHotKeys>
+                <file name="UI/hotkeys/hotkeys.xml" node="findfossilsmode" />
+              </UIHotKeys>
+            </ZTFossilFindingMode>
+          </children>
+          <UIHotKeys>
+            <file name="UI/hotkeys/hotkeys.xml" node="firstpersonmode" />
+          </UIHotKeys>
+        </ZTFirstPersonMode>
+        <ZTCloningGestureMode name="mode_cloning_gesture" helpTextLocID="minigameHelp:minigameHelp_Cloning" camera="world/cameras/clonecam.xml" failureThreshold="10" weakThreshold="50" superThreshold="90" animalRotation="-45" autoExitDelay="4" scoreBarAnimSpeed="0.5" memoryEventFactor="1.5" penguinChance="25" gestureSpeedPerfFactor="0.75">
+          <layout>
+            <gui>ui/layout/cloningfeedback.xml</gui>
+            <gui>ui/layout/cloningmessage.xml</gui>
+            <gui>ui/layout/cloningspecies.xml</gui>
+          </layout>
+          <on>
+            <event msg="UI_CHILD" data="UIChildData" name="overhead">
+              <child msg="UI_SHOW" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="overhead">
+              <child msg="UI_ACTIVATE_OFF" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+              <child msg="UI_DISABLE" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="overviewmap">
+              <child msg="UI_DISABLE" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="photo">
+              <child msg="UI_DISABLE" />
+            </event>
+          </on>
+          <off>
+            <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+              <child msg="UI_ENABLE" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="overviewmap">
+              <child msg="UI_ENABLE" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="photo">
+              <child msg="UI_ENABLE" />
+            </event>
+          </off>
+          <UIHotKeys>
+            <file name="UI/hotkeys/hotkeys.xml" node="cloningmode" />
+          </UIHotKeys>
+          <countdownSpeeds>
+            <easy delayInSecs="0.5" />
+            <intermediate delayInSecs="1.0" />
+            <hard delayInSecs="1.5" />
+          </countdownSpeeds>
+        </ZTCloningGestureMode>
+        <ZTPuzzleMode name="mode_puzzle" helpTextLocID="minigameHelp:minigameHelp_FossilBuilding" camera="world/cameras/puzzlecam.xml" snapDistance="0.45" pieceRotation="45" completionBurstSystem="puzzlecomplete_blast" autoExitDelay="2">
+          <layout>
+            <gui>ui/layout/puzzlefeedback.xml</gui>
+          </layout>
+          <colors>
+            <mouseover r="255" g="255" b="50" />
+            <selection r="255" g="255" b="50" />
+            <locked r="100" g="255" b="100" />
+          </colors>
+          <on>
+            <event msg="UI_CHILD" data="UIChildData" name="overhead">
+              <child msg="UI_SHOW" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="overhead">
+              <child msg="UI_ACTIVATE_OFF" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+              <child msg="UI_DISABLE" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="overviewmap">
+              <child msg="UI_DISABLE" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="photo">
+              <child msg="UI_DISABLE" />
+            </event>
+          </on>
+          <off>
+            <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+              <child msg="UI_ENABLE" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="overviewmap">
+              <child msg="UI_ENABLE" />
+            </event>
+            <event msg="UI_CHILD" data="UIChildData" name="photo">
+              <child msg="UI_ENABLE" />
+            </event>
+          </off>
+          <UIHotKeys>
+            <file name="UI/hotkeys/hotkeys.xml" node="puzzlemode" />
+          </UIHotKeys>
+        </ZTPuzzleMode>
+      </children>
+      <UIHotKeys>
+        <file name="UI/hotkeys/hotkeys.xml" node="gamemode" />
+      </UIHotKeys>
+      <on>
+        <!--Peanut-->
+        <event msg="UI_CHILD" data="UIChildData" name="Camera Set">
+          <child msg="UI_SHOW" />
+        </event>
+      </on>
+      <off>
+        <!--Hiding all panels that might have been leftover from a scenario or open ones from last game-->
+        <!--Show timer-->
+        <event msg="UI_CHILD" data="UIChildData" name="Timer Layout">
+          <child msg="UI_HIDE" />
+        </event>
+        <event msg="ZTSHOWTIMERMANAGER_SHUTDOWN_UI" />
+        <!--Show mixer-->
+        <event msg="ZT_SHOWMIXER_SHUTDOWN_UI" />
+        <!--Peanut-->
+        <event msg="UI_CHILD" data="UIChildData" name="Camera Set">
+          <child msg="UI_HIDE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Camera Set">
+          <child msg="UI_WIND_ANIMATION" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Extinct Camera Set">
+          <child msg="UI_HIDE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Extinct Camera Set">
+          <child msg="UI_WIND_ANIMATION" />
+        </event>
+        <!--Tutorial Layout (Set it to not be modal)-->
+        <event msg="UI_CHILD" data="UIChildData" name="tutorial layout">
+          <child msg="UI_SET_MODAL" data="bool" value="false" />
+        </event>
+        <!--Tutorial info-->
+        <event msg="UI_CHILD" data="UIChildData" name="tutorial info">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Tutorial Ring-->
+        <event msg="UI_CHILD" data="UIChildData" name="tutorial ring">
+          <child msg="UI_HIDE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="tutorial ring">
+          <child msg="UI_WIND_ANIMATION" />
+        </event>
+        <!--Tutorial Scroll Arrows-->
+        <event msg="UI_CHILD" data="UIChildData" name="Edge Arrow Layout">
+          <child msg="UI_HIDE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Edge Arrow Layout">
+          <child msg="UI_WIND_ANIMATION" />
+        </event>
+        <!--Release and Crate-->
+        <event msg="UI_CHILD" data="UIChildData" name="Animal Info">
+          <child msg="UI_CHILD" data="UIChildData" name="release to wild">
+            <child msg="UI_SHOW" />
+          </child>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Animal Info">
+          <child msg="UI_CHILD" data="UIChildData" name="crate">
+            <child msg="UI_SHOW" />
+          </child>
+        </event>
+        <!--Quick Stats-->
+        <event msg="UI_CHILD" data="UIChildData" name="multilist layout">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Keeper Recommendations-->
+        <event msg="UI_CHILD" data="UIChildData" name="in game sort button">
+          <child msg="UI_ACTIVATE_OFF" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="sort button">
+          <child msg="UI_ACTIVATE_OFF" />
+        </event>
+        <!--Photo Challenges Tab-->
+        <event msg="UI_CHILD" data="UIChildData" name="photo challenges tab">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Filter list-->
+        <event msg="UI_CHILD" data="UIChildData" name="Terrain Droplist Layout">
+          <child msg="UI_CHILD" data="UIChildData" name="opener">
+            <child msg="UI_ACTIVATE_OFF" />
+          </child>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Terrain Droplist Layout">
+          <child msg="UI_CHILD" data="UIChildData" name="all:all">
+            <child msg="UI_ACTIVATE_ON" />
+          </child>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Biome Droplist Layout">
+          <child msg="UI_CHILD" data="UIChildData" name="opener">
+            <child msg="UI_ACTIVATE_OFF" />
+          </child>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Animal Droplist Layout">
+          <child msg="UI_CHILD" data="UIChildData" name="opener">
+            <child msg="UI_ACTIVATE_OFF" />
+          </child>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Animal Droplist Layout">
+          <child msg="UI_CHILD" data="UIChildData" name="all:all">
+            <child msg="UI_ACTIVATE_ON" />
+          </child>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Construction Droplist Layout">
+          <child msg="UI_CHILD" data="UIChildData" name="opener">
+            <child msg="UI_ACTIVATE_OFF" />
+          </child>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Construction Droplist Layout">
+          <child msg="UI_CHILD" data="UIChildData" name="all:all">
+            <child msg="UI_ACTIVATE_ON" />
+          </child>
+        </event>
+        <!--Enable components which might have been disabled due to a tutorial-->
+        <!--Overview Map-->
+        <event msg="UI_CHILD" data="UIChildData" name="overviewmap">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Overhead View Button-->
+        <event msg="UI_CHILD" data="UIChildData" name="overhead">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--First person Button-->
+        <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Camera Button-->
+        <event msg="UI_CHILD" data="UIChildData" name="photo">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Zoom and Rotate-->
+        <event msg="UI_CHILD" data="UIChildData" name="Zoom and Rotate">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Minimize UI-->
+        <event msg="UI_CHILD" data="UIChildData" name="minimize">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Main Game Buttons-->
+        <event msg="UI_CHILD" data="UIChildData" name="Main Game Buttons">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Buy Area-->
+        <event msg="UI_CHILD" data="UIChildData" name="Buy Area Container">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Guest and Photo Mode-->
+        <event msg="UI_CHILD" data="UIChildData" name="Camera Set">
+          <child msg="UI_ENABLE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+          <child msg="UI_ENABLE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="photo">
+          <child msg="UI_ENABLE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="firstperson">
+          <child msg="UI_SHOW" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="photo">
+          <child msg="UI_SHOW" />
+        </event>
+        <!--Extinct Modes-->
+        <event msg="UI_CHILD" data="UIChildData" name="Extinct Camera Set">
+          <child msg="UI_ENABLE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="fossil">
+          <child msg="UI_ENABLE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="tranquilize">
+          <child msg="UI_ENABLE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="cure">
+          <child msg="UI_ENABLE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="fossil">
+          <child msg="UI_SHOW" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="tranquilize">
+          <child msg="UI_SHOW" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="cure">
+          <child msg="UI_SHOW" />
+        </event>
+        <!--View Filter Layout-->
+        <event msg="UI_CHILD" data="UIChildData" name=" filter_maximize">
+          <child msg="UI_ENABLE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="View filter layout">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Quick Stats-->
+        <event msg="UI_CHILD" data="UIChildData" name="multinfo button">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Zoo Panel Button-->
+        <event msg="UI_CHILD" data="UIChildData" name="Zoofinance">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Goal Panel-->
+        <event msg="UI_CHILD" data="UIChildData" name="scenariogoals">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Fame Panel-->
+        <event msg="UI_CHILD" data="UIChildData" name="awards">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Photo Album-->
+        <event msg="UI_CHILD" data="UIChildData" name="Photo Album">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Recycle Button-->
+        <event msg="UI_CHILD" data="UIChildData" name="delete">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Save Game Buttons-->
+        <event msg="UI_CHILD" data="UIChildData" name="TextButton Save">
+          <child msg="UI_ENABLE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="TextButton Save Hover">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Load Game Buttons-->
+        <event msg="UI_CHILD" data="UIChildData" name="TextButton Load">
+          <child msg="UI_ENABLE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="TextButton Load Hover">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Open Zoo Button-->
+        <event msg="UI_CHILD" data="UIChildData" name="open zoo toggle button">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Station Info-->
+        <event msg="UI_CHILD" data="UIChildData" name="Station Info ToggleSet">
+          <child msg="UI_ENABLE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Circuit Info ToggleSet">
+          <child msg="UI_ENABLE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Transportation Typelist">
+          <child msg="UI_ENABLE" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Backgrounds">
+          <event msg="UI_CHILD" data="UIChildData" name="close">
+            <child msg="UI_ENABLE" />
+          </event>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Station Info">
+          <event msg="UI_CHILD" data="UIChildData" name="zoopedia link">
+            <child msg="UI_ENABLE" />
+          </event>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Animal Info">
+          <event msg="UI_CHILD" data="UIChildData" name="zoopedia link">
+            <child msg="UI_ENABLE" />
+          </event>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Station Info">
+          <event msg="UI_CHILD" data="UIChildData" name="Sell">
+            <child msg="UI_ENABLE" />
+          </event>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Station Info">
+          <event msg="UI_CHILD" data="UIChildData" name="change direction">
+            <child msg="UI_ENABLE" />
+          </event>
+        </event>
+        <!--Put animal up for adoption-->
+        <event msg="UI_CHILD" data="UIChildData" name="put up for adoption">
+          <child msg="UI_ENABLE" />
+        </event>
+        <!--Object Filter Hide Panel-->
+        <event msg="UI_CHILD" data="UIChildData" name=" filter_minimize ">
+          <child msg="UI_ACTIVATE_ON" />
+        </event>
+        <!--Zoopedia Links-->
+        <event msg="UI_CHILD" data="UIChildData" name="Animal Info">
+          <event msg="UI_CHILD" data="UIChildData" name="zoopedia link">
+            <child msg="UI_SHOW" />
+          </event>
+        </event>
+        <!--Elevated Path Placement Methods-->
+        <event msg="UI_CHILD" data="UIChildData" name="Buy Area Tabs">
+          <event msg="UI_CHILD" data="UIChildData" name="Elevated Path Placement Method">
+            <child msg="UI_ENABLE" />
+          </event>
+        </event>
+        <!--Quick Stats Close Button-->
+        <event msg="UI_CHILD" data="UIChildData" name="multilist layout">
+          <event msg="UI_CHILD" data="UIChildData" name="close">
+            <child msg="UI_ENABLE" />
+          </event>
+        </event>
+        <!--Award Fame from the Fame Layout-->
+        <event msg="UI_CHILD" data="UIChildData" name="zoo fame tab layout">
+          <event msg="UI_CHILD" data="UIChildData" name="award bonus">
+            <child msg="UI_SHOW" />
+          </event>
+        </event>
+      </off>
+      <exit_prompt>
+        <!--challenge layout-->
+        <event msg="UI_CHILD" data="UIChildData" name="challenge layout">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--scenario win-->
+        <event msg="UI_CHILD" data="UIChildData" name="Scenario Win  Layout">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Scenario Failed Layout-->
+        <event msg="UI_CHILD" data="UIChildData" name="Scenario Failed Layout">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Challenge Failed Layout-->
+        <event msg="UI_CHILD" data="UIChildData" name="Challenge Failed Layout">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Challenge Won Layout-->
+        <event msg="UI_CHILD" data="UIChildData" name="Challenge Won Layout">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Grant Layout-->
+        <event msg="UI_CHILD" data="UIChildData" name="Grant Layout">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--return_mainmenu-->
+        <event msg="UI_CHILD" data="UIChildData" name="return_mainmenu">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--delete_object_confirmation-->
+        <event msg="UI_CHILD" data="UIChildData" name="delete_object_confirmation">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--fire_staff_confirmation-->
+        <event msg="UI_CHILD" data="UIChildData" name="fire_staff_confirmation">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--delete_savegame_confirmation-->
+        <event msg="UI_CHILD" data="UIChildData" name="delete_savegame_confirmation">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--decline_photochallenge_confirmation-->
+        <event msg="UI_CHILD" data="UIChildData" name="decline_photochallenge_confirmation">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Alert Box-->
+        <event msg="UI_CHILD" data="UIChildData" name="Alert Box">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--overwrite save-->
+        <event msg="UI_CHILD" data="UIChildData" name="overwrite save">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Save Game Shell-->
+        <event msg="UI_CHILD" data="UIChildData" name="Save Game Shell">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--save current game-->
+        <event msg="UI_CHILD" data="UIChildData" name="save current game">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Load Game Shell-->
+        <event msg="UI_CHILD" data="UIChildData" name="Load Game Shell">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--In Game Options-->
+        <event msg="UI_CHILD" data="UIChildData" name="In Game Options">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--delete_camera_pics-->
+        <event msg="UI_CHILD" data="UIChildData" name="delete_camera_pics">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--delete_pic-->
+        <event msg="UI_CHILD" data="UIChildData" name="delete_pic">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--add _new_album_confirmation-->
+        <event msg="UI_CHILD" data="UIChildData" name="add _new_album_confirmation">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--delete_album_confirmation-->
+        <event msg="UI_CHILD" data="UIChildData" name="delete_album_confirmation">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--photoalbum_manager_dialog-->
+        <event msg="UI_CHILD" data="UIChildData" name="photoalbum_manager_dialog">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--help2 screen text-->
+        <event msg="UI_CHILD" data="UIChildData" name="help2 screen text">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--help2 screen-->
+        <event msg="UI_CHILD" data="UIChildData" name="help2 screen">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--overview map-->
+        <event msg="UI_CHILD" data="UIChildData" name="overview_screen">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Goals and Challenges panel-->
+        <event msg="UI_CHILD" data="UIChildData" name="goals layout">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Photo Album-->
+        <event msg="UI_CHILD" data="UIChildData" name="photoalbum_layout">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Zoopedia-->
+        <event msg="UI_CHILD" data="UIChildData" name="ztzoopedia">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Zoo Status Panel-->
+        <event msg="UI_CHILD" data="UIChildData" name="zoo status layout">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Quick Stats-->
+        <event msg="UI_CHILD" data="UIChildData" name="multilist layout">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Keeper Recommendations-->
+        <event msg="UI_CHILD" data="UIChildData" name="in game sort button">
+          <child msg="UI_ACTIVATE_OFF" />
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="sort button">
+          <child msg="UI_ACTIVATE_OFF" />
+        </event>
+        <!--Photo Challenges Tab-->
+        <event msg="UI_CHILD" data="UIChildData" name="photo challenges tab">
+          <child msg="UI_HIDE" />
+        </event>
+        <!--Filter list-->
+        <event msg="UI_CHILD" data="UIChildData" name="Terrain Droplist Layout">
+          <child msg="UI_CHILD" data="UIChildData" name="opener">
+            <child msg="UI_ACTIVATE_OFF" />
+          </child>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Biome Droplist Layout">
+          <child msg="UI_CHILD" data="UIChildData" name="opener">
+            <child msg="UI_ACTIVATE_OFF" />
+          </child>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Animal Droplist Layout">
+          <child msg="UI_CHILD" data="UIChildData" name="opener">
+            <child msg="UI_ACTIVATE_OFF" />
+          </child>
+        </event>
+        <event msg="UI_CHILD" data="UIChildData" name="Construction Droplist Layout">
+          <child msg="UI_CHILD" data="UIChildData" name="opener">
+            <child msg="UI_ACTIVATE_OFF" />
+          </child>
+        </event>
+      </exit_prompt>
+      <uiobjectlights>
+        <tods>
+          <start t="0.0" ambient="1 1 1" />
+          <end t="1.0" ambient="1 1 1" />
+        </tods>
+      </uiobjectlights>
+    </ZTGameMode>
+    <ZTDownloadMode name="mode_download">
+      <layout>
+        <gui>ui/layout/downloads.xml</gui>
+      </layout>
+    </ZTDownloadMode>
+    <ZTGfxOptionsMode name="mode_options">
+      <layout>
+        <gui>ui/layout/options.xml</gui>
+      </layout>
+      <sliders file="ui/options/settings.xml" />
+    </ZTGfxOptionsMode>
+    <ZTUILayoutMode name="mode_ui_layout">
+      <layout>
+        <gui>ui/tool/commandconsole.xml</gui>
+      </layout>
+      <UIHotKeys>
+        <file name="UI/hotkeys/hotkeys.xml" node="layoutmode" />
+      </UIHotKeys>
+    </ZTUILayoutMode>
+    <ZTLoadMode name="mode_mainload">
+      <layout>
+        <gui>ui/layout/load.xml</gui>
+      </layout>
+    </ZTLoadMode>
+  </children>
+  <UIHotKeys>
+    <file name="UI/hotkeys/hotkeys.xml" node="mainmode" />
+  </UIHotKeys>
+</ZTMainMode>

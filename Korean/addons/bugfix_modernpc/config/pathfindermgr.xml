@@ -1,0 +1,1 @@
+<BFGPathFinderMgr itersPerSlice="4" shortPathIters="200" priorityPathIters="500" longPathIters="2000" spliceIndex="19" shortPathNodes="4000" longPathNodes="8000" />

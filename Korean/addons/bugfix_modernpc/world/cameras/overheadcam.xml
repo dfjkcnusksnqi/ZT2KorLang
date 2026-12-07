@@ -1,0 +1,15 @@
+<BFPhysObj>
+   <BFOverheadCameraComponent minZoom="8.0" maxZoom="90.0" currZoom="50.0" lookAtDist="12.0" parentingOffset="9.0" lookAtHeight="0.2" pitchRotate="1.25" groundBufferZone="5.0f" softFitSpeed="20.0f" softFitDistance="0.5f" noTiltOnFit="1" hasFramerate="1" framerateX="10" framerateY="50" drawSky="false" minMaxZoom="85.0" medMaxZoom="110.0" maxMaxZoom="140.0" subZeroZoomMultiplier="0.4">
+      <frustum left="-0.64" right="0.64" up="0.48" down="-0.48" near="0.3"/>
+   </BFOverheadCameraComponent>
+   <BFOverheadCameraUDVComponent moveSpeed="45.0" turnSpeed="0.7" startAccel=".40" stopAccel="-2.5">
+      <zoomSpeedMod>
+         <mod zoom="0.0" speed="0.5"/>
+         <mod zoom="0.1" speed="0.5"/>
+         <mod zoom="0.6" speed="1.0"/>
+         <mod zoom="1.0" speed="1.5"/>
+      </zoomSpeedMod>
+   </BFOverheadCameraUDVComponent>
+   <BFBoundedObjectComponent boundOffset="3"/>
+</BFPhysObj>
+

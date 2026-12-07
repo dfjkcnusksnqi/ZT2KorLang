@@ -1,0 +1,9 @@
+<BFPhysObj>
+   <BFFPSCameraComponent pitchRotate="0.0" hasFramerate="1" framerateX="10" framerateY="10" minPitch="-0.10" maxPitch="0.35" standHeight="1.7" crouchHeight="0.7" minMaxViewDist="250" medMaxViewDist="1000" maxMaxViewDist="1200">
+      <frustum near="0.11"/>
+   </BFFPSCameraComponent>
+   <ZTFPSUDVComponent moveSpeed="5.0" turnSpeed="0.3f" jumpVelocity="6.5f" gravitySpeed="20.0f" pushForce="2.5" minZoom=".1" maxZoom="1.0" noUnderwaterGravity="true" diveAngle="0.6"/>
+   <ZTFPSCameraGroundFitComponent heightOffset="1.7" fitRadius="1.0" floatOnWater="true" canGoUnderwater="true" waterOffset="0.5" underwaterOffset="0.1" waterMoveMod="0.75" underWaterMoveMod="0.5"
+		underWaterDampeningRate="-1.0" onWaterDampeningRate="-2.5" landDampeningRate="-50" underWaterMaxAccel="2" onWaterMaxAccel="17" landMaxAccel="150"/>
+   <BFBoundedObjectComponent/>
+</BFPhysObj>

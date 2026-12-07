@@ -1,0 +1,1076 @@
+﻿<#
+.SYNOPSIS
+    Windows 10/11 환경에서 주타이쿤 2(Zoo Tycoon 2)를 최신 PC에 맞게 최적화합니다.
+
+.DESCRIPTION
+    이 스크립트는 주타이쿤 2 실행 파일과 그래픽 설정을 최신 PC 환경에 맞게 자동 구성합니다.
+    - 4GB Large Address Aware PE 헤더 패치 (메모리 부족 크래시 완화)
+    - 16:9 / 21:9 네이티브 와이드스크린 비율 제한 해제 패치
+    - Windows High-DPI 스케일링 보정 (~ HIGHDPIAWARE)
+    - 모니터 물리 해상도 자동 감지 및 options.xml 최고 화질 설정
+    - 32비트 DXVK (x32\d3d9.dll) 및 dxvk.conf 설치
+    - 선택적 한국어 패치(Complete-Gulim / Complete-Pretendard 및 애드온) 자동 설치
+    - -Restore 스위치를 통한 원상 복구 지원
+
+.EXAMPLE
+    .\ZT2-ModernPC-Optimizer.ps1
+
+.EXAMPLE
+    .\ZT2-ModernPC-Optimizer.ps1 -GameDir "D:\Games\Zoo Tycoon 2" -MaxFps 144 -InstallKoreanPatch
+
+.EXAMPLE
+    .\ZT2-ModernPC-Optimizer.ps1 -Restore
+#>
+
+[CmdletBinding()]
+param(
+    [string]$GameDir = "",
+    [int]$Width = 0,
+    [int]$Height = 0,
+    [int]$MaxFps = 60,
+    [switch]$SkipDxvk,
+    [switch]$SkipWidescreenPatch,
+    [switch]$InstallKoreanPatch,
+    [switch]$Restore
+)
+
+$ErrorActionPreference = "Stop"
+$ScriptPath = $PSCommandPath
+$ScriptDir = $PSScriptRoot
+
+function Enable-Tls12 {
+    try {
+        [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+    }
+    catch {
+        [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+    }
+}
+
+function Test-IsAdministrator {
+    $identity = [Security.Principal.WindowsIdentity]::GetCurrent()
+    $principal = New-Object Security.Principal.WindowsPrincipal($identity)
+    return $principal.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
+}
+
+function Resolve-FullDirectoryPath {
+    param([string]$InputPath)
+
+    if ([string]::IsNullOrWhiteSpace($InputPath)) {
+        return $null
+    }
+
+    $trimmed = $InputPath.Trim().Trim('"').TrimEnd('\')
+    if ($trimmed -match '^[A-Za-z]:$') {
+        $trimmed += '\'
+    }
+
+    if (Test-Path -LiteralPath $trimmed -PathType Container) {
+        try {
+            return (Resolve-Path -LiteralPath $trimmed -ErrorAction Stop).ProviderPath
+        }
+        catch {
+            return $trimmed
+        }
+    }
+
+    return $trimmed
+}
+
+function Resolve-GameDirectory {
+    param(
+        [string]$ExplicitDir,
+        [string]$CurrentScriptDir
+    )
+
+    # 1. 명시적으로 전달된 -GameDir 우선 확인
+    if (-not [string]::IsNullOrWhiteSpace($ExplicitDir)) {
+        $candidate = Resolve-FullDirectoryPath -InputPath $ExplicitDir
+        if ($null -ne $candidate -and (Test-Path -LiteralPath $candidate -PathType Container)) {
+            $exeCandidate = Join-Path $candidate "zt.exe"
+            if (Test-Path -LiteralPath $exeCandidate -PathType Leaf) {
+                return $candidate
+            }
+        }
+        Write-Host "[오류] 지정한 -GameDir 경로에서 zt.exe를 찾지 못했습니다: $ExplicitDir" -ForegroundColor Red
+        return $null
+    }
+
+    # 2. 스크립트가 게임 폴더 안에 함께 있는 경우
+    if (-not [string]::IsNullOrWhiteSpace($CurrentScriptDir)) {
+        $exeCandidate = Join-Path $CurrentScriptDir "zt.exe"
+        if (Test-Path -LiteralPath $exeCandidate -PathType Leaf) {
+            return $CurrentScriptDir
+        }
+    }
+
+    # 3. Windows 레지스트리 조회
+    $registryKeys = @(
+        "HKLM:\SOFTWARE\WOW6432Node\Microsoft\Microsoft Games\Zoo Tycoon 2",
+        "HKLM:\SOFTWARE\Microsoft\Microsoft Games\Zoo Tycoon 2"
+    )
+    $propertyNames = @("InstallationDirectory", "EXE Path", "Path")
+
+    foreach ($regKey in $registryKeys) {
+        if (-not (Test-Path -LiteralPath $regKey)) {
+            continue
+        }
+        try {
+            $props = Get-ItemProperty -LiteralPath $regKey -ErrorAction Stop
+        }
+        catch {
+            continue
+        }
+
+        foreach ($propName in $propertyNames) {
+            $propObj = $props.PSObject.Properties[$propName]
+            if ($null -eq $propObj -or [string]::IsNullOrWhiteSpace([string]$propObj.Value)) {
+                continue
+            }
+
+            $rawValue = ([string]$propObj.Value).Trim().Trim('"')
+            if ($rawValue -match '(?i)zt\.exe$' -or (Test-Path -LiteralPath $rawValue -PathType Leaf)) {
+                $rawValue = Split-Path -Parent $rawValue
+            }
+
+            $candidate = Resolve-FullDirectoryPath -InputPath $rawValue
+            if ($null -ne $candidate -and (Test-Path -LiteralPath $candidate -PathType Container)) {
+                $exeCandidate = Join-Path $candidate "zt.exe"
+                if (Test-Path -LiteralPath $exeCandidate -PathType Leaf) {
+                    return $candidate
+                }
+            }
+        }
+    }
+
+    # 4. 기본 설치 경로 순차 탐색
+    $defaultPaths = @(
+        "C:\Program Files (x86)\Microsoft Games\Zoo Tycoon 2",
+        "C:\Program Files\Microsoft Games\Zoo Tycoon 2",
+        "D:\Program Files (x86)\Microsoft Games\Zoo Tycoon 2",
+        "D:\Games\Zoo Tycoon 2"
+    )
+
+    foreach ($defaultPath in $defaultPaths) {
+        if (Test-Path -LiteralPath $defaultPath -PathType Container) {
+            $exeCandidate = Join-Path $defaultPath "zt.exe"
+            if (Test-Path -LiteralPath $exeCandidate -PathType Leaf) {
+                return $defaultPath
+            }
+        }
+    }
+
+    Write-Host "[오류] 주타이쿤 2 설치 폴더(zt.exe)를 자동으로 찾지 못했습니다." -ForegroundColor Red
+    Write-Host "       -GameDir `"설치경로`" 인자를 지정하거나 스크립트를 zt.exe와 같은 폴더에 두고 실행해 주세요." -ForegroundColor Yellow
+    return $null
+}
+
+function Test-DirectoryWritable {
+    param([string]$TargetDir)
+
+    $probeName = ".zt2_write_test_" + [Guid]::NewGuid().ToString("N") + ".tmp"
+    $probePath = Join-Path $TargetDir $probeName
+
+    try {
+        $stream = [System.IO.File]::Open(
+            $probePath,
+            [System.IO.FileMode]::CreateNew,
+            [System.IO.FileAccess]::Write,
+            [System.IO.FileShare]::None
+        )
+        $stream.Close()
+        Remove-Item -LiteralPath $probePath -Force -ErrorAction SilentlyContinue
+        return $true
+    }
+    catch [System.UnauthorizedAccessException] {
+        return $false
+    }
+    catch {
+        if ($_.Exception -is [System.UnauthorizedAccessException] -or
+            ($null -ne $_.Exception.InnerException -and $_.Exception.InnerException -is [System.UnauthorizedAccessException])) {
+            return $false
+        }
+        throw
+    }
+}
+
+function Invoke-SelfElevate {
+    param(
+        [string]$TargetScriptPath,
+        [string]$ResolvedGameDir,
+        [System.Collections.IDictionary]$BoundParameters,
+        [int]$WidthValue,
+        [int]$HeightValue,
+        [int]$MaxFpsValue,
+        [bool]$SkipDxvkFlag,
+        [bool]$SkipWidescreenFlag,
+        [bool]$InstallKoreanFlag,
+        [bool]$RestoreFlag
+    )
+
+    if ([string]::IsNullOrWhiteSpace($TargetScriptPath)) {
+        throw "스크립트 경로를 확인할 수 없어 관리자 권한으로 재실행할 수 없습니다."
+    }
+
+    $argList = New-Object System.Collections.Generic.List[string]
+    $argList.Add("-NoProfile")
+    $argList.Add("-ExecutionPolicy")
+    $argList.Add("Bypass")
+    $argList.Add("-NoExit")
+    $argList.Add("-File")
+    $argList.Add('"' + $TargetScriptPath + '"')
+
+    $dirToPass = if ($BoundParameters.Contains("GameDir") -and -not [string]::IsNullOrWhiteSpace([string]$BoundParameters["GameDir"])) {
+        [string]$BoundParameters["GameDir"]
+    }
+    else {
+        $ResolvedGameDir
+    }
+
+    if (-not [string]::IsNullOrWhiteSpace($dirToPass)) {
+        $safeDir = $dirToPass.Trim().Trim('"').TrimEnd('\')
+        if ($safeDir -match '^[A-Za-z]:$') {
+            $safeDir += '\.'
+        }
+        $argList.Add("-GameDir")
+        $argList.Add('"' + $safeDir + '"')
+    }
+
+    if ($BoundParameters.Contains("Width")) {
+        $argList.Add("-Width")
+        $argList.Add([string]$WidthValue)
+    }
+    if ($BoundParameters.Contains("Height")) {
+        $argList.Add("-Height")
+        $argList.Add([string]$HeightValue)
+    }
+    if ($BoundParameters.Contains("MaxFps")) {
+        $argList.Add("-MaxFps")
+        $argList.Add([string]$MaxFpsValue)
+    }
+    if ($BoundParameters.Contains("SkipDxvk") -and $SkipDxvkFlag) {
+        $argList.Add("-SkipDxvk")
+    }
+    if ($BoundParameters.Contains("SkipWidescreenPatch") -and $SkipWidescreenFlag) {
+        $argList.Add("-SkipWidescreenPatch")
+    }
+    if ($BoundParameters.Contains("InstallKoreanPatch") -and $InstallKoreanFlag) {
+        $argList.Add("-InstallKoreanPatch")
+    }
+    if ($BoundParameters.Contains("Restore") -and $RestoreFlag) {
+        $argList.Add("-Restore")
+    }
+
+    Write-Host "[안내] 게임 폴더 쓰기 권한을 위해 관리자 권한으로 다시 실행합니다..." -ForegroundColor Cyan
+    Start-Process -FilePath "powershell.exe" -Verb RunAs -ArgumentList $argList.ToArray() | Out-Null
+}
+
+function Clear-ReadOnlyAttribute {
+    param([string]$FilePath)
+
+    if (Test-Path -LiteralPath $FilePath -PathType Leaf) {
+        $item = Get-Item -LiteralPath $FilePath -ErrorAction SilentlyContinue
+        if ($null -ne $item -and $item.IsReadOnly) {
+            $item.IsReadOnly = $false
+        }
+    }
+}
+
+function Invoke-RestoreMode {
+    param(
+        [string]$TargetGameDir,
+        [string]$ZtExePath
+    )
+
+    Write-Host ""
+    Write-Host "=== 주타이쿤 2 설정 및 패치 복원(-Restore) 시작 ===" -ForegroundColor Cyan
+
+    # 1. zt.exe.bak -> zt.exe 복원
+    $ztExeBak = Join-Path $TargetGameDir "zt.exe.bak"
+    if (Test-Path -LiteralPath $ztExeBak -PathType Leaf) {
+        Clear-ReadOnlyAttribute -FilePath $ZtExePath
+        Move-Item -LiteralPath $ztExeBak -Destination $ZtExePath -Force
+        Write-Host "[복원] zt.exe.bak 파일로 zt.exe를 복원했습니다." -ForegroundColor Green
+    }
+    else {
+        Write-Host "[건너뜀] zt.exe.bak 백업 파일이 없어 실행 파일 복원을 건너뜁니다." -ForegroundColor Yellow
+    }
+
+    # 2. %APPDATA%\Microsoft Games\Zoo Tycoon 2\*\options.xml.bak -> options.xml 복원
+    if (-not [string]::IsNullOrWhiteSpace($env:APPDATA)) {
+        $zt2ProfileRoot = Join-Path $env:APPDATA "Microsoft Games\Zoo Tycoon 2"
+        if (Test-Path -LiteralPath $zt2ProfileRoot -PathType Container) {
+            $profileDirs = @(Get-ChildItem -LiteralPath $zt2ProfileRoot -Directory -ErrorAction SilentlyContinue)
+            $restoredOptionsCount = 0
+            foreach ($profileDir in $profileDirs) {
+                $optBakMatches = @(Get-ChildItem -LiteralPath $profileDir.FullName -Filter "options.xml.bak" -File -ErrorAction SilentlyContinue)
+                foreach ($optBak in $optBakMatches) {
+                    $optDest = Join-Path $profileDir.FullName "options.xml"
+                    Clear-ReadOnlyAttribute -FilePath $optDest
+                    Move-Item -LiteralPath $optBak.FullName -Destination $optDest -Force
+                    $restoredOptionsCount++
+                    Write-Host "[복원] 프로필 '$($profileDir.Name)'의 options.xml을 복원했습니다." -ForegroundColor Green
+                }
+            }
+            if ($restoredOptionsCount -eq 0) {
+                Write-Host "[건너뜀] options.xml.bak 백업 파일을 찾지 못했습니다." -ForegroundColor Yellow
+            }
+        }
+        else {
+            Write-Host "[건너뜀] 프로필 폴더가 존재하지 않아 options.xml 복원을 건너뜁니다." -ForegroundColor Yellow
+        }
+    }
+
+    # 3. 관리 중인 dxvk.conf 및 d3d9.dll 정리
+    $dxvkConfPath = Join-Path $TargetGameDir "dxvk.conf"
+    $d3d9Path = Join-Path $TargetGameDir "d3d9.dll"
+    $d3d9BakPath = Join-Path $TargetGameDir "d3d9.dll.bak"
+
+    if (Test-Path -LiteralPath $dxvkConfPath -PathType Leaf) {
+        $confContent = [System.IO.File]::ReadAllText($dxvkConfPath, [System.Text.Encoding]::UTF8)
+        if ($null -ne $confContent -and $confContent.Contains("# Managed by ZT2-ModernPC-Optimizer")) {
+            Clear-ReadOnlyAttribute -FilePath $dxvkConfPath
+            Remove-Item -LiteralPath $dxvkConfPath -Force
+            Write-Host "[복원] dxvk.conf를 삭제했습니다." -ForegroundColor Green
+
+            if (Test-Path -LiteralPath $d3d9Path -PathType Leaf) {
+                Clear-ReadOnlyAttribute -FilePath $d3d9Path
+                Remove-Item -LiteralPath $d3d9Path -Force
+                Write-Host "[복원] DXVK d3d9.dll을 삭제했습니다." -ForegroundColor Green
+            }
+
+            if (Test-Path -LiteralPath $d3d9BakPath -PathType Leaf) {
+                Clear-ReadOnlyAttribute -FilePath $d3d9Path
+                Move-Item -LiteralPath $d3d9BakPath -Destination $d3d9Path -Force
+                Write-Host "[복원] 기존 d3d9.dll.bak을 d3d9.dll로 복원했습니다." -ForegroundColor Green
+            }
+        }
+        else {
+            Write-Host "[보존] dxvk.conf가 본 도구에서 생성된 파일이 아니므로 d3d9.dll과 함께 보존합니다." -ForegroundColor Yellow
+        }
+    }
+    else {
+        Write-Host "[건너뜀] dxvk.conf 파일이 없어 DXVK 제거를 건너뜁니다." -ForegroundColor Yellow
+    }
+
+    # 4. High-DPI 호환성 레지스트리 항목 제거
+    $layersPath = "HKCU:\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers"
+    if (Test-Path -LiteralPath $layersPath) {
+        $layersKey = Get-Item -LiteralPath $layersPath -ErrorAction SilentlyContinue
+        if ($null -ne $layersKey -and ($layersKey.Property -contains $ZtExePath)) {
+            Remove-ItemProperty -LiteralPath $layersPath -Name $ZtExePath -ErrorAction Stop
+            Write-Host "[복원] High-DPI 레지스트리 설정을 제거했습니다." -ForegroundColor Green
+        }
+        else {
+            Write-Host "[건너뜀] 등록된 High-DPI 레지스트리 항목이 없습니다." -ForegroundColor Yellow
+        }
+    }
+    else {
+        Write-Host "[건너뜀] AppCompatFlags\Layers 키가 없어 High-DPI 제거를 건너뜁니다." -ForegroundColor Yellow
+    }
+
+    Write-Host "=== 복원 작업이 완료되었습니다. ===" -ForegroundColor Cyan
+}
+
+function Update-ZtExePatches {
+    param(
+        [string]$ZtExePath,
+        [bool]$SkipWidescreen
+    )
+
+    $ztExeDir = Split-Path -Parent $ZtExePath
+    $ztExeBak = Join-Path $ztExeDir "zt.exe.bak"
+
+    if (-not (Test-Path -LiteralPath $ztExeBak -PathType Leaf)) {
+        Copy-Item -LiteralPath $ZtExePath -Destination $ztExeBak -Force
+        Write-Host "[백업] 원본 zt.exe를 zt.exe.bak으로 백업했습니다." -ForegroundColor Gray
+    }
+
+    Clear-ReadOnlyAttribute -FilePath $ZtExePath
+    [byte[]]$bytes = [System.IO.File]::ReadAllBytes($ZtExePath)
+    $exeModified = $false
+
+    # Step 4: 4GB Large Address Aware PE 헤더 패치
+    $peValid = $false
+    if ($bytes.Length -ge 0x40) {
+        $dosSig = [BitConverter]::ToUInt16($bytes, 0)
+        if ($dosSig -eq 0x5A4D) {
+            $eLfanew = [BitConverter]::ToInt32($bytes, 0x3C)
+            if ($eLfanew -gt 0 -and ($eLfanew + 24) -le $bytes.Length) {
+                $peSig = [BitConverter]::ToUInt32($bytes, $eLfanew)
+                if ($peSig -eq 0x00004550) {
+                    $peValid = $true
+                    $charOffset = $eLfanew + 22
+                    $characteristics = [BitConverter]::ToUInt16($bytes, $charOffset)
+                    if (($characteristics -band 0x0020) -ne 0) {
+                        Write-Host "[유지] 4GB Large Address Aware가 이미 적용되어 있습니다." -ForegroundColor Gray
+                    }
+                    else {
+                        $newCharacteristics = [uint16]($characteristics -bor 0x0020)
+                        $charBytes = [BitConverter]::GetBytes($newCharacteristics)
+                        $bytes[$charOffset] = $charBytes[0]
+                        $bytes[$charOffset + 1] = $charBytes[1]
+                        $exeModified = $true
+                        Write-Host ("[완료] 4GB Large Address Aware를 적용했습니다 (0x{0:X4} -> 0x{1:X4})." -f $characteristics, $newCharacteristics) -ForegroundColor Green
+                    }
+                }
+            }
+        }
+    }
+
+    if (-not $peValid) {
+        Write-Host "[경고] zt.exe의 PE 헤더 검증에 실패해 4GB 패치를 건너뜁니다." -ForegroundColor Yellow
+    }
+
+    # Step 5: 16:9 / 21:9 네이티브 와이드스크린 비율 제한 해제 패치
+    if ($SkipWidescreen) {
+        Write-Host "[건너뜀] -SkipWidescreenPatch 지정으로 와이드스크린 비율 패치를 건너뜁니다." -ForegroundColor Yellow
+    }
+    else {
+        $unpatchedOffsets = New-Object System.Collections.Generic.List[int]
+        $patchedOffsets = New-Object System.Collections.Generic.List[int]
+
+        if ($bytes.Length -ge 5) {
+            $searchStart = 3
+            $limit = $bytes.Length - 1
+            while ($searchStart -lt $limit) {
+                $idx = [Array]::IndexOf($bytes, [byte]0xFB, [int]$searchStart)
+                if ($idx -lt 0 -or $idx -ge $limit) {
+                    break
+                }
+                if ($idx -ge 3 -and
+                    $bytes[$idx - 3] -eq 0x40 -and
+                    $bytes[$idx - 2] -eq 0x33 -and
+                    $bytes[$idx - 1] -eq 0x33) {
+                    if ($bytes[$idx + 1] -eq 0x3F) {
+                        $unpatchedOffsets.Add($idx - 3)
+                    }
+                    elseif ($bytes[$idx + 1] -eq 0x4F) {
+                        $patchedOffsets.Add($idx - 3)
+                    }
+                }
+                $searchStart = $idx + 1
+            }
+        }
+
+        if ($unpatchedOffsets.Count -eq 1) {
+            $patchOffset = $unpatchedOffsets[0]
+            $bytes[$patchOffset + 4] = 0x4F
+            $exeModified = $true
+            Write-Host ("[완료] 16:9 / 21:9 와이드스크린 비율 제한 해제 패치를 적용했습니다 (오프셋: 0x{0:X})." -f $patchOffset) -ForegroundColor Green
+        }
+        elseif ($unpatchedOffsets.Count -eq 0 -and $patchedOffsets.Count -ge 1) {
+            Write-Host ("[유지] 와이드스크린 비율 제한 해제 패치가 이미 적용되어 있습니다 (오프셋: 0x{0:X})." -f $patchedOffsets[0]) -ForegroundColor Gray
+        }
+        else {
+            Write-Host ("[경고] 와이드스크린 비율 시퀀스 매치 수({0}곳)가 안전 기준(정확히 1곳)과 달라 건너뜁니다." -f $unpatchedOffsets.Count) -ForegroundColor Yellow
+        }
+    }
+
+    if ($exeModified) {
+        $ztExeTmp = Join-Path $ztExeDir "zt.exe.tmp"
+        try {
+            [System.IO.File]::WriteAllBytes($ztExeTmp, $bytes)
+            Move-Item -LiteralPath $ztExeTmp -Destination $ZtExePath -Force
+        }
+        finally {
+            if (Test-Path -LiteralPath $ztExeTmp -PathType Leaf) {
+                Remove-Item -LiteralPath $ztExeTmp -Force -ErrorAction SilentlyContinue
+            }
+        }
+    }
+}
+
+function Set-HighDpiCompatibility {
+    param([string]$ZtExePath)
+
+    $layersPath = "HKCU:\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers"
+    if (-not (Test-Path -LiteralPath $layersPath)) {
+        New-Item -Path $layersPath | Out-Null
+    }
+
+    Set-ItemProperty -LiteralPath $layersPath -Name $ZtExePath -Value "~ HIGHDPIAWARE" -Type String -ErrorAction Stop
+    Write-Host "[완료] Windows High-DPI 스케일링 보정(~ HIGHDPIAWARE)을 등록했습니다." -ForegroundColor Green
+}
+
+function Get-MonitorResolution {
+    # 1순위: C# P/Invoke GetDC(0) + GetDeviceCaps(DESKTOPHORZRES / DESKTOPVERTRES)
+    try {
+        if (-not ([System.Management.Automation.PSTypeName]"ZT2DisplayHelper").Type) {
+            $csharpSource = @'
+using System;
+using System.Runtime.InteropServices;
+
+public static class ZT2DisplayHelper {
+    [DllImport("user32.dll")]
+    private static extern IntPtr GetDC(IntPtr hWnd);
+
+    [DllImport("user32.dll")]
+    private static extern int ReleaseDC(IntPtr hWnd, IntPtr hDC);
+
+    [DllImport("gdi32.dll")]
+    private static extern int GetDeviceCaps(IntPtr hdc, int nIndex);
+
+    public static int[] GetPrimaryPhysicalResolution() {
+        IntPtr hdc = GetDC(IntPtr.Zero);
+        if (hdc == IntPtr.Zero) {
+            return new int[] { 0, 0 };
+        }
+        try {
+            int width = GetDeviceCaps(hdc, 118);
+            int height = GetDeviceCaps(hdc, 117);
+            return new int[] { width, height };
+        }
+        finally {
+            ReleaseDC(IntPtr.Zero, hdc);
+        }
+    }
+}
+'@
+            Add-Type -TypeDefinition $csharpSource -Language CSharp -ErrorAction Stop
+        }
+
+        $res = [ZT2DisplayHelper]::GetPrimaryPhysicalResolution()
+        if ($null -ne $res -and $res.Length -ge 2 -and $res[0] -gt 0 -and $res[1] -gt 0) {
+            return @{
+                Width = [int]$res[0]
+                Height = [int]$res[1]
+                Source = "Win32 GetDeviceCaps"
+            }
+        }
+    }
+    catch {
+        Write-Host "[참고] P/Invoke 해상도 감지에 실패해 WMI/CIM 조회로 전환합니다." -ForegroundColor Gray
+    }
+
+    # 2순위: Win32_VideoController
+    try {
+        $controllers = @(Get-CimInstance -ClassName Win32_VideoController -ErrorAction Stop |
+            Where-Object {
+                $null -ne $_.CurrentHorizontalResolution -and
+                $null -ne $_.CurrentVerticalResolution -and
+                [int]$_.CurrentHorizontalResolution -gt 0 -and
+                [int]$_.CurrentVerticalResolution -gt 0
+            })
+
+        if ($controllers.Count -gt 0) {
+            $primary = $controllers[0]
+            return @{
+                Width = [int]$primary.CurrentHorizontalResolution
+                Height = [int]$primary.CurrentVerticalResolution
+                Source = "Win32_VideoController"
+            }
+        }
+    }
+    catch {
+        Write-Host "[참고] Win32_VideoController 조회에 실패해 기본 해상도로 대체합니다." -ForegroundColor Gray
+    }
+
+    # 3순위: 기본값 1920x1080
+    return @{
+        Width = 1920
+        Height = 1080
+        Source = "기본값"
+    }
+}
+
+function Update-OptionsXmlProfiles {
+    param(
+        [int]$ScreenWidth,
+        [int]$ScreenHeight
+    )
+
+    if ([string]::IsNullOrWhiteSpace($env:APPDATA)) {
+        Write-Host "[경고] APPDATA 환경 변수를 찾을 수 없어 options.xml 설정을 건너뜁니다." -ForegroundColor Yellow
+        return
+    }
+
+    $zt2ProfileRoot = Join-Path $env:APPDATA "Microsoft Games\Zoo Tycoon 2"
+    if (-not (Test-Path -LiteralPath $zt2ProfileRoot -PathType Container)) {
+        Write-Host "[안내] 프로필 폴더($zt2ProfileRoot)가 아직 없습니다. 게임을 1회 실행한 뒤 다시 실행하면 options.xml이 자동 설정됩니다." -ForegroundColor Yellow
+        return
+    }
+
+    $profileDirs = @(Get-ChildItem -LiteralPath $zt2ProfileRoot -Directory -ErrorAction SilentlyContinue)
+    $updatedCount = 0
+
+    $graphicsAttributes = [ordered]@{
+        "screenWidth" = [string]$ScreenWidth
+        "screenHeight" = [string]$ScreenHeight
+        "environmentDetail" = "2"
+        "lightingDetail" = "2"
+        "shadowDetail" = "3"
+        "specularEffects" = "1"
+        "terrainResolution" = "2"
+        "terrainTextureSize" = "2"
+        "waterDetail" = "3"
+        "detailObjects" = "2"
+        "objectDetail" = "2"
+        "objectTextureDetail" = "2"
+        "animationDetail" = "2"
+        "viewDistance" = "2"
+        "maxOverheadZoom" = "2"
+        "screenDetail" = "1"
+        "uiTextShadows" = "1"
+        "uiTextTextures" = "1"
+        "shaderDetail" = "2"
+    }
+
+    foreach ($profileDir in $profileDirs) {
+        $optionFiles = @(Get-ChildItem -LiteralPath $profileDir.FullName -Filter "options.xml" -File -ErrorAction SilentlyContinue)
+        foreach ($optionFile in $optionFiles) {
+            $optPath = $optionFile.FullName
+            $optBakPath = $optPath + ".bak"
+
+            if (-not (Test-Path -LiteralPath $optBakPath -PathType Leaf)) {
+                Copy-Item -LiteralPath $optPath -Destination $optBakPath -Force
+            }
+
+            Clear-ReadOnlyAttribute -FilePath $optPath
+
+            try {
+                $xmlDoc = New-Object System.Xml.XmlDocument
+                $xmlDoc.PreserveWhitespace = $false
+                $readStream = [System.IO.File]::OpenRead($optPath)
+                try {
+                    $xmlDoc.Load($readStream)
+                }
+                finally {
+                    $readStream.Dispose()
+                }
+
+                if ($null -eq $xmlDoc.DocumentElement) {
+                    Write-Host "[경고] 프로필 '$($profileDir.Name)'의 options.xml 루트 노드가 비어 있어 건너뜁니다." -ForegroundColor Yellow
+                    continue
+                }
+
+                $graphicsNode = $xmlDoc.DocumentElement.SelectSingleNode("Graphics")
+                if ($null -eq $graphicsNode) {
+                    $graphicsNode = $xmlDoc.CreateElement("Graphics")
+                    $xmlDoc.DocumentElement.AppendChild($graphicsNode) | Out-Null
+                }
+
+                foreach ($key in $graphicsAttributes.Keys) {
+                    $graphicsNode.SetAttribute($key, $graphicsAttributes[$key])
+                }
+
+                $attributesNode = $xmlDoc.DocumentElement.SelectSingleNode("Attributes")
+                if ($null -eq $attributesNode) {
+                    $attributesNode = $xmlDoc.CreateElement("Attributes")
+                    $xmlDoc.DocumentElement.AppendChild($attributesNode) | Out-Null
+                }
+
+                $attributesNode.SetAttribute("shadowsOn", "true")
+                $attributesNode.SetAttribute("terrainDetail", "true")
+
+                $writerSettings = New-Object System.Xml.XmlWriterSettings
+                $writerSettings.Encoding = New-Object System.Text.UTF8Encoding($false)
+                $writerSettings.Indent = $true
+                $writerSettings.IndentChars = "   "
+                $writerSettings.NewLineChars = "`r`n"
+                $hasDecl = ($null -ne $xmlDoc.FirstChild -and $xmlDoc.FirstChild.NodeType -eq [System.Xml.XmlNodeType]::XmlDeclaration)
+                $writerSettings.OmitXmlDeclaration = (-not $hasDecl)
+
+                $optTmpPath = $optPath + ".tmp"
+                try {
+                    $writer = [System.Xml.XmlWriter]::Create($optTmpPath, $writerSettings)
+                    try {
+                        $xmlDoc.Save($writer)
+                    }
+                    finally {
+                        $writer.Dispose()
+                    }
+                    Move-Item -LiteralPath $optTmpPath -Destination $optPath -Force
+                    $updatedCount++
+                    Write-Host "[완료] 프로필 '$($profileDir.Name)'의 options.xml을 ${ScreenWidth}x${ScreenHeight} 최고 화질로 설정했습니다." -ForegroundColor Green
+                }
+                finally {
+                    if (Test-Path -LiteralPath $optTmpPath -PathType Leaf) {
+                        Remove-Item -LiteralPath $optTmpPath -Force -ErrorAction SilentlyContinue
+                    }
+                }
+            }
+            catch {
+                Write-Host "[경고] 프로필 '$($profileDir.Name)'의 options.xml 처리 중 오류가 발생했습니다: $($_.Exception.Message)" -ForegroundColor Yellow
+            }
+        }
+    }
+
+    if ($updatedCount -eq 0) {
+        Write-Host "[안내] 수정할 options.xml 프로필 파일을 찾지 못했습니다. 게임을 1회 실행 후 다시 시도해 주세요." -ForegroundColor Yellow
+    }
+}
+
+function Install-Dxvk {
+    param(
+        [string]$TargetGameDir,
+        [int]$TargetMaxFps
+    )
+
+    $tempDir = Join-Path ([System.IO.Path]::GetTempPath()) ("zt2_dxvk_" + [Guid]::NewGuid().ToString("N"))
+    $prevProgress = $ProgressPreference
+
+    try {
+        $ProgressPreference = "SilentlyContinue"
+        $headers = @{
+            "User-Agent" = "ZT2-ModernPC-Optimizer"
+            "Accept" = "application/vnd.github+json"
+        }
+
+        Write-Host "[진행] 최신 DXVK 릴리즈 정보를 조회하고 있습니다..." -ForegroundColor Cyan
+        $release = Invoke-RestMethod -Uri "https://api.github.com/repos/doitsujin/dxvk/releases/latest" -Headers $headers -TimeoutSec 30 -ErrorAction Stop
+
+        if ($null -eq $release -or $null -eq $release.assets) {
+            throw "DXVK 릴리즈 자산 목록을 가져오지 못했습니다."
+        }
+
+        $asset = $release.assets |
+            Where-Object { $_.name -match '^dxvk-[0-9].*\.tar\.gz$' } |
+            Select-Object -First 1
+
+        if ($null -eq $asset) {
+            $asset = $release.assets |
+                Where-Object { $_.name -like "dxvk-*.tar.gz" -and $_.name -notlike "*native*" } |
+                Select-Object -First 1
+        }
+
+        if ($null -eq $asset) {
+            throw "DXVK 릴리즈에서 dxvk-*.tar.gz 파일을 찾지 못했습니다."
+        }
+
+        $tarCmd = Get-Command "tar.exe" -ErrorAction SilentlyContinue
+        if ($null -eq $tarCmd) {
+            $fallbackTar = Join-Path $env:SystemRoot "System32\tar.exe"
+            if (Test-Path -LiteralPath $fallbackTar -PathType Leaf) {
+                $tarExe = $fallbackTar
+            }
+            else {
+                throw "Windows 내장 tar.exe를 찾을 수 없어 압축을 해제할 수 없습니다."
+            }
+        }
+        else {
+            $tarExe = $tarCmd.Source
+        }
+
+        New-Item -ItemType Directory -Path $tempDir -Force | Out-Null
+        $tarPath = Join-Path $tempDir $asset.name
+        $extractDir = Join-Path $tempDir "extracted"
+        New-Item -ItemType Directory -Path $extractDir -Force | Out-Null
+
+        Write-Host "[진행] DXVK 다운로드 중: $($asset.name)" -ForegroundColor Cyan
+        Invoke-WebRequest -Uri $asset.browser_download_url -OutFile $tarPath -Headers @{ "User-Agent" = "ZT2-ModernPC-Optimizer" } -TimeoutSec 120 -UseBasicParsing -ErrorAction Stop
+
+        & $tarExe -xzf $tarPath -C $extractDir
+        if ($LASTEXITCODE -ne 0) {
+            throw "tar.exe 압축 해제 실패 (종료 코드: $LASTEXITCODE)"
+        }
+
+        $x32Dll = Get-ChildItem -LiteralPath $extractDir -Recurse -Filter "d3d9.dll" -File -ErrorAction Stop |
+            Where-Object { $_.Directory.Name -eq "x32" } |
+            Select-Object -First 1
+
+        if ($null -eq $x32Dll) {
+            throw "DXVK 압축 해제 결과에서 32비트(x32\d3d9.dll) 파일을 찾지 못했습니다."
+        }
+
+        $d3d9Dest = Join-Path $TargetGameDir "d3d9.dll"
+        $d3d9Bak = Join-Path $TargetGameDir "d3d9.dll.bak"
+        $dxvkConfPath = Join-Path $TargetGameDir "dxvk.conf"
+
+        $managedByOptimizer = $false
+        if (Test-Path -LiteralPath $dxvkConfPath -PathType Leaf) {
+            $existingConf = [System.IO.File]::ReadAllText($dxvkConfPath, [System.Text.Encoding]::UTF8)
+            if ($null -ne $existingConf -and $existingConf.Contains("# Managed by ZT2-ModernPC-Optimizer")) {
+                $managedByOptimizer = $true
+            }
+        }
+
+        if ((Test-Path -LiteralPath $d3d9Dest -PathType Leaf) -and (-not $managedByOptimizer)) {
+            $isExistingDxvk = $false
+            try {
+                $verInfo = [System.Diagnostics.FileVersionInfo]::GetVersionInfo($d3d9Dest)
+                if (($null -ne $verInfo.ProductName -and $verInfo.ProductName -match '(?i)DXVK') -or
+                    ($null -ne $verInfo.FileDescription -and $verInfo.FileDescription -match '(?i)DXVK')) {
+                    $isExistingDxvk = $true
+                }
+            }
+            catch {
+                $isExistingDxvk = $false
+            }
+
+            if ((-not $isExistingDxvk) -and (-not (Test-Path -LiteralPath $d3d9Bak -PathType Leaf))) {
+                Copy-Item -LiteralPath $d3d9Dest -Destination $d3d9Bak -Force
+                Write-Host "[백업] 기존 non-DXVK d3d9.dll을 d3d9.dll.bak으로 백업했습니다." -ForegroundColor Gray
+            }
+        }
+
+        Clear-ReadOnlyAttribute -FilePath $d3d9Dest
+        Copy-Item -LiteralPath $x32Dll.FullName -Destination $d3d9Dest -Force
+
+        $dxvkConfLines = @(
+            "# Managed by ZT2-ModernPC-Optimizer",
+            "d3d9.maxAvailableMemory = 2048",
+            "d3d9.memoryTrackTest = True",
+            "d3d9.maxFrameRate = $TargetMaxFps",
+            "d3d9.presentInterval = 1",
+            "d3d9.numBackBuffers = 3"
+        )
+        $dxvkConfContent = ($dxvkConfLines -join "`r`n") + "`r`n"
+
+        Clear-ReadOnlyAttribute -FilePath $dxvkConfPath
+        [System.IO.File]::WriteAllText($dxvkConfPath, $dxvkConfContent, (New-Object System.Text.UTF8Encoding($false)))
+
+        Write-Host "[완료] DXVK ($($release.tag_name), x32\d3d9.dll) 및 dxvk.conf(최대 ${TargetMaxFps} FPS)를 설치했습니다." -ForegroundColor Green
+    }
+    catch {
+        Write-Host "[경고] DXVK 자동 설치에 실패했습니다(오프라인이거나 GitHub API 응답 오류일 수 있습니다): $($_.Exception.Message)" -ForegroundColor Yellow
+        Write-Host "       DXVK 설치만 건너뛰고 나머지 최적화 작업을 계속 진행합니다." -ForegroundColor Yellow
+    }
+    finally {
+        $ProgressPreference = $prevProgress
+        if (Test-Path -LiteralPath $tempDir -PathType Container) {
+            Remove-Item -LiteralPath $tempDir -Recurse -Force -ErrorAction SilentlyContinue
+        }
+    }
+}
+
+function Install-KoreanPatchFiles {
+    param([string]$TargetGameDir)
+
+    $tempDir = Join-Path ([System.IO.Path]::GetTempPath()) ("zt2_korlang_" + [Guid]::NewGuid().ToString("N"))
+    $prevProgress = $ProgressPreference
+
+    try {
+        $ProgressPreference = "SilentlyContinue"
+        $allZ2f = @(Get-ChildItem -LiteralPath $TargetGameDir -Filter "*.z2f" -File -ErrorAction SilentlyContinue)
+        $existingKorlang = @($allZ2f | Where-Object { $_.Name -like "*Korlang*" })
+
+        $usePretendard = $false
+        foreach ($item in $existingKorlang) {
+            if ($item.Name -like "*Pretendard*") {
+                $usePretendard = $true
+                break
+            }
+        }
+
+        $hasRadicalRemake = $false
+        $hasBluePlanet = $false
+        foreach ($z2f in $allZ2f) {
+            $fname = $z2f.Name
+            if (($fname -like "*Radical*Remake*") -or ($fname -clike "*RR*.z2f") -or ($fname -match '(?i)(?:^|[^a-z])rr(?:[^a-z]|\.z2f$)')) {
+                $hasRadicalRemake = $true
+            }
+            if (($fname -like "*Blue*Planet*") -or ($fname -like "*Bleu*Planet*") -or ($fname -clike "*BP*.z2f") -or ($fname -match '(?i)(?:^|[^a-z])bp(?:[^a-z]|\.z2f$)')) {
+                $hasBluePlanet = $true
+            }
+        }
+
+        $completeKind = if ($usePretendard) { "Complete-Pretendard" } else { "Complete-Gulim" }
+        $completePattern = "*$completeKind*.z2f"
+
+        $headers = @{
+            "User-Agent" = "ZT2-ModernPC-Optimizer"
+            "Accept" = "application/vnd.github+json"
+        }
+
+        Write-Host "[진행] 최신 한국어 패치 릴리즈 정보를 조회하고 있습니다..." -ForegroundColor Cyan
+        $release = Invoke-RestMethod -Uri "https://api.github.com/repos/dfjkcnusksnqi/ZT2KorLang/releases/latest" -Headers $headers -TimeoutSec 30 -ErrorAction Stop
+
+        if ($null -eq $release -or $null -eq $release.assets) {
+            throw "한국어 패치 릴리즈 자산 목록을 가져오지 못했습니다."
+        }
+
+        $assetsToDownload = New-Object System.Collections.Generic.List[object]
+
+        $completeAsset = $release.assets | Where-Object { $_.name -like $completePattern } | Select-Object -First 1
+        if ($null -eq $completeAsset) {
+            throw "최신 릴리즈($($release.tag_name))에서 '$completeKind' 자산을 찾지 못했습니다."
+        }
+        $assetsToDownload.Add($completeAsset)
+
+        $bugfixAsset = $release.assets | Where-Object { $_.name -like "*Addon-Bugfix-ModernPC*.z2f" } | Select-Object -First 1
+        if ($null -ne $bugfixAsset) {
+            $assetsToDownload.Add($bugfixAsset)
+        }
+        else {
+            Write-Host "[참고] 최신 릴리즈에 Addon-Bugfix-ModernPC.z2f가 아직 없어 생략합니다." -ForegroundColor Yellow
+        }
+
+        if ($hasRadicalRemake) {
+            $rrAsset = $release.assets | Where-Object { $_.name -like "*Addon-RR-Zoopedia*.z2f" } | Select-Object -First 1
+            if ($null -ne $rrAsset) {
+                $assetsToDownload.Add($rrAsset)
+            }
+            else {
+                Write-Host "[참고] Radical Remake 감지됨 - 릴리즈에서 Addon-RR-Zoopedia.z2f를 찾지 못했습니다." -ForegroundColor Yellow
+            }
+        }
+
+        if ($hasBluePlanet) {
+            $bpAsset = $release.assets | Where-Object { $_.name -like "*Addon-BluePlanet-Zoopedia*.z2f" } | Select-Object -First 1
+            if ($null -ne $bpAsset) {
+                $assetsToDownload.Add($bpAsset)
+            }
+            else {
+                Write-Host "[참고] Blue Planet 감지됨 - 릴리즈에서 Addon-BluePlanet-Zoopedia.z2f를 찾지 못했습니다." -ForegroundColor Yellow
+            }
+        }
+
+        New-Item -ItemType Directory -Path $tempDir -Force | Out-Null
+        $downloadedFiles = New-Object System.Collections.Generic.List[string]
+
+        foreach ($asset in $assetsToDownload) {
+            $destTemp = Join-Path $tempDir $asset.name
+            Write-Host "[진행] 다운로드 중: $($asset.name)" -ForegroundColor Cyan
+            Invoke-WebRequest -Uri $asset.browser_download_url -OutFile $destTemp -Headers @{ "User-Agent" = "ZT2-ModernPC-Optimizer" } -TimeoutSec 180 -UseBasicParsing -ErrorAction Stop
+            if (-not (Test-Path -LiteralPath $destTemp -PathType Leaf) -or (Get-Item -LiteralPath $destTemp).Length -le 0) {
+                throw "다운로드한 파일이 비어 있습니다: $($asset.name)"
+            }
+            $downloadedFiles.Add($destTemp)
+        }
+
+        $backupDir = Join-Path $TargetGameDir "_backup_korlang"
+        $oldFilesToBackup = @($allZ2f | Where-Object {
+            ($_.Name -like "*Korlang*") -or ($_.Name -like "*Addon-Bugfix-ModernPC*.z2f")
+        })
+
+        if ($oldFilesToBackup.Count -gt 0) {
+            if (-not (Test-Path -LiteralPath $backupDir -PathType Container)) {
+                New-Item -ItemType Directory -Path $backupDir -Force | Out-Null
+            }
+            foreach ($oldFile in $oldFilesToBackup) {
+                $backupTarget = Join-Path $backupDir $oldFile.Name
+                Clear-ReadOnlyAttribute -FilePath $oldFile.FullName
+                Move-Item -LiteralPath $oldFile.FullName -Destination $backupTarget -Force
+            }
+            Write-Host "[백업] 기존 한국어 패치 $($oldFilesToBackup.Count)개를 '_backup_korlang' 폴더로 이동했습니다." -ForegroundColor Gray
+        }
+
+        foreach ($stagedPath in $downloadedFiles) {
+            $fileName = Split-Path -Leaf $stagedPath
+            $finalPath = Join-Path $TargetGameDir $fileName
+            Clear-ReadOnlyAttribute -FilePath $finalPath
+            Move-Item -LiteralPath $stagedPath -Destination $finalPath -Force
+            Write-Host "[완료] 설치됨: $fileName" -ForegroundColor Green
+        }
+    }
+    catch {
+        Write-Host "[경고] 한국어 패치 자동 설치 중 오류가 발생했습니다: $($_.Exception.Message)" -ForegroundColor Yellow
+        Write-Host "       기존 한국어 패치 파일은 변경하지 않고 유지합니다." -ForegroundColor Yellow
+    }
+    finally {
+        $ProgressPreference = $prevProgress
+        if (Test-Path -LiteralPath $tempDir -PathType Container) {
+            Remove-Item -LiteralPath $tempDir -Recurse -Force -ErrorAction SilentlyContinue
+        }
+    }
+}
+
+# === 메인 실행 흐름 ===
+Write-Host "=====================================================" -ForegroundColor Cyan
+Write-Host "  주타이쿤 2 (Zoo Tycoon 2) 최신 PC 최적화 도구" -ForegroundColor Cyan
+Write-Host "=====================================================" -ForegroundColor Cyan
+
+if ($MaxFps -lt 0) {
+    Write-Host "[경고] -MaxFps 값이 0보다 작아 기본값 60으로 조정합니다." -ForegroundColor Yellow
+    $MaxFps = 60
+}
+
+Enable-Tls12
+
+$resolvedGameDir = Resolve-GameDirectory -ExplicitDir $GameDir -CurrentScriptDir $ScriptDir
+if ($null -eq $resolvedGameDir) {
+    exit 1
+}
+
+$ztExePath = Join-Path $resolvedGameDir "zt.exe"
+Write-Host "[확인] 게임 폴더: $resolvedGameDir" -ForegroundColor White
+
+$runningGame = Get-Process -Name "zt" -ErrorAction SilentlyContinue
+if ($null -ne $runningGame) {
+    Write-Host "[오류] 주타이쿤 2(zt.exe)가 현재 실행 중입니다." -ForegroundColor Red
+    Write-Host "       게임을 완전히 종료한 뒤 스크립트를 다시 실행해 주세요." -ForegroundColor Yellow
+    exit 1
+}
+
+$canWrite = Test-DirectoryWritable -TargetDir $resolvedGameDir
+if (-not $canWrite) {
+    if (-not (Test-IsAdministrator)) {
+        try {
+            Invoke-SelfElevate `
+                -TargetScriptPath $ScriptPath `
+                -ResolvedGameDir $resolvedGameDir `
+                -BoundParameters $PSBoundParameters `
+                -WidthValue $Width `
+                -HeightValue $Height `
+                -MaxFpsValue $MaxFps `
+                -SkipDxvkFlag $SkipDxvk.IsPresent `
+                -SkipWidescreenFlag $SkipWidescreenPatch.IsPresent `
+                -InstallKoreanFlag $InstallKoreanPatch.IsPresent `
+                -RestoreFlag $Restore.IsPresent
+            exit 0
+        }
+        catch {
+            Write-Host "[오류] 관리자 권한으로 다시 실행하지 못했습니다: $($_.Exception.Message)" -ForegroundColor Red
+            exit 1
+        }
+    }
+    else {
+        Write-Host "[오류] 관리자 권한 상태에서도 게임 폴더에 쓸 수 없습니다: $resolvedGameDir" -ForegroundColor Red
+        exit 1
+    }
+}
+
+if ($Restore.IsPresent) {
+    Invoke-RestoreMode -TargetGameDir $resolvedGameDir -ZtExePath $ztExePath
+    exit 0
+}
+
+Write-Host ""
+Write-Host "--- 1. 실행 파일 패치 (4GB LAA / 와이드스크린) ---" -ForegroundColor Cyan
+Update-ZtExePatches -ZtExePath $ztExePath -SkipWidescreen $SkipWidescreenPatch.IsPresent
+
+Write-Host ""
+Write-Host "--- 2. Windows High-DPI 스케일링 보정 ---" -ForegroundColor Cyan
+Set-HighDpiCompatibility -ZtExePath $ztExePath
+
+Write-Host ""
+Write-Host "--- 3. 모니터 해상도 및 options.xml 화질 설정 ---" -ForegroundColor Cyan
+$targetWidth = $Width
+$targetHeight = $Height
+if ($targetWidth -le 0 -or $targetHeight -le 0) {
+    $detected = Get-MonitorResolution
+    if ($targetWidth -le 0) {
+        $targetWidth = $detected.Width
+    }
+    if ($targetHeight -le 0) {
+        $targetHeight = $detected.Height
+    }
+    Write-Host "[감지] 대상 해상도: ${targetWidth}x${targetHeight} (방식: $($detected.Source))" -ForegroundColor White
+}
+else {
+    Write-Host "[지정] 사용자 지정 해상도: ${targetWidth}x${targetHeight}" -ForegroundColor White
+}
+Update-OptionsXmlProfiles -ScreenWidth $targetWidth -ScreenHeight $targetHeight
+
+Write-Host ""
+Write-Host "--- 4. DXVK (DirectX 9 -> Vulkan) 설치 ---" -ForegroundColor Cyan
+if ($SkipDxvk.IsPresent) {
+    Write-Host "[건너뜀] -SkipDxvk 지정으로 DXVK 설치를 건너뜁니다." -ForegroundColor Yellow
+}
+else {
+    Install-Dxvk -TargetGameDir $resolvedGameDir -TargetMaxFps $MaxFps
+}
+
+if ($InstallKoreanPatch.IsPresent) {
+    Write-Host ""
+    Write-Host "--- 5. 한국어 패치 및 애드온 설치 ---" -ForegroundColor Cyan
+    Install-KoreanPatchFiles -TargetGameDir $resolvedGameDir
+}
+
+Write-Host ""
+Write-Host "=====================================================" -ForegroundColor Cyan
+Write-Host "  최적화가 완료되었습니다. 주타이쿤 2를 실행해 보세요." -ForegroundColor Green
+Write-Host "  문제가 생기면 -Restore 옵션을 붙여 실행해 복원할 수 있습니다." -ForegroundColor Gray
+Write-Host "=====================================================" -ForegroundColor Cyan
+exit 0
