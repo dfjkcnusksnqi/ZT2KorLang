@@ -36,7 +36,7 @@
 	해야 합니다. 
       </LOC_STRING>
       <LOC_STRING _locID="Pandas:PandasSuccessPart2overview">
-	자이언트 팬더가 새끼를 낳았습니다. 이제 %s을(를) 우리 동물원에게 계속 기를 수 있습니다. 자이언트 팬더의 새끼가 태어난 것을 기념하여 
+	자이언트 팬더가 새끼를 낳았습니다. 이제 %s을(를) 우리 동물원에서 계속 기를 수 있습니다. 자이언트 팬더의 새끼가 태어난 것을 기념하여 
 	황금 팬더 동상을 선물로 받았습니다.
       </LOC_STRING>
       <LOC_STRING _locID="Pandas:Pandasresult">새끼 팬더가 태어났습니다!</LOC_STRING>

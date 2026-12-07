@@ -96,8 +96,8 @@
       </LOC_STRING>
       <LOC_STRING _locID="buyinfo:gender_male_stt">수컷</LOC_STRING>
       <LOC_STRING _locID="buyinfo:gender_female_stt">암컷</LOC_STRING>
-      <LOC_STRING _locID="buyinfo:gender_male_people_stt">수컷</LOC_STRING>
-      <LOC_STRING _locID="buyinfo:gender_female_people_stt">암컷</LOC_STRING>
+      <LOC_STRING _locID="buyinfo:gender_male_people_stt">남성</LOC_STRING>
+      <LOC_STRING _locID="buyinfo:gender_female_people_stt">여성</LOC_STRING>
       <LOC_STRING _locID="buyinfo:posformat">
          <font name="Gulim" size="11" shadowx="-1" shadowy="1" shadowa="255">
             <color r="0" g="255" b="0">%text%</color>
@@ -233,7 +233,7 @@
             <color r="255" g="197" b="78">
                <text>
                   <br />
-                  Zoo Tycoon 2를 끝내시겠습니까?
+                  주타이쿤 2를 끝내시겠습니까?
                </text>
             </color>
          </font>
@@ -512,16 +512,16 @@
             <color r="255" g="197" b="78">
                <text>
                   <br />
-                    Zoo Tycoon 2를 다시 시작해야 합니다.
+                    주타이쿤 2를 다시 시작해야 합니다.
                </text>
             </color>
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="confirm:restart_game_ok_ltt">
          <color r="255" g="248" b="178">
-            Zoo Tycoon 2 다시 시작
+            주타이쿤 2 다시 시작
          </color>
-         <br>Zoo Tycoon 2를 다시 시작하려면 클릭하세요.</br>
+         <br>주타이쿤 2를 다시 시작하려면 클릭하세요.</br>
       </LOC_STRING>
       <LOC_STRING _locID="confirm:exit_game_label">
          <font name="Gulim" size="18" image="ui\font\color_mainmenu.tga">
@@ -675,7 +675,7 @@
          </color>
          <br>선택한 사진 삭제를 취소합니다.</br>
       </LOC_STRING>
-      <LOC_STRING _locID="confirm:restart_game_ok_stt">Zoo Tycoon 2 다시 시작</LOC_STRING>
+      <LOC_STRING _locID="confirm:restart_game_ok_stt">주타이쿤 2 다시 시작</LOC_STRING>
       <LOC_STRING _locID="confirm:tank_delete_confirmation_label">
          <font name="Gulim" size="18" image="ui\font\color_mainmenu.tga">
             <color r="255" g="197" b="78">
@@ -1234,7 +1234,7 @@
          <color r="255" g="248" b="178">
             지난달 수입
          </color>
-         <br>지난달에 벌이들인 수입을 표시합니다.</br>
+         <br>지난달에 벌어들인 수입을 표시합니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:building_upkeep_last_stt">지난달 유지비</LOC_STRING>
       <LOC_STRING _locID="entityinfo:building_upkeep_last_ltt">
@@ -1248,7 +1248,7 @@
          <color r="255" g="248" b="178">
             지난달 수입
          </color>
-         <br>지난달에 벌이들인 수입을 표시합니다.</br>
+         <br>지난달에 벌어들인 수입을 표시합니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="entityinfo:building_income_current_stt">이번 달 수입</LOC_STRING>
       <LOC_STRING _locID="entityinfo:building_income_current_ltt">
@@ -2190,7 +2190,7 @@
             <br>이 조련사에게 훈련 받을 동물을 선택하세요.</br>
          </font>
       </LOC_STRING>
-      <LOC_STRING _locID="entityinfo:add_animal_training_stt">동물 추가</LOC_STRING>
+      <LOC_STRING _locID="entityinfo:add_animal_training_stt">훈련 배정</LOC_STRING>
       <LOC_STRING _locID="entityinfo:add_animal_training_ltt">
          <font name="Gulim" size="9" shadowx="-1" shadowy="1" shadowa="128">
             <color r="255" g="248" b="178">
@@ -2651,7 +2651,7 @@
          <color r="255" g="248" b="178">
             게임 끝내기
          </color>
-         <br>Zoo Tycoon 2를 끝냅니다.</br>
+         <br>주타이쿤 2를 끝냅니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="mainmenu:gameexit_help">zoopedia:zoopedia_exitgame:entry</LOC_STRING>
       <LOC_STRING _locID="mainmenu:continue_button_stt">프로필 불러오기</LOC_STRING>
@@ -2755,7 +2755,7 @@
          <color r="255" g="248" b="178">
             연습 게임하기
          </color>
-         <br>Zoo Tycoon 2 연습 게임을 합니다.</br>
+         <br>주타이쿤 2 연습 게임을 합니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="mainmenu:tutorial_panel_dont_play_stt">연습 게임 건너뛰기</LOC_STRING>
       <LOC_STRING _locID="mainmenu:tutorial_panel_dont_play_ltt">
@@ -2774,21 +2774,21 @@
       <LOC_STRING _locID="mainmenu:tutorial_intro_text">
          <font name="Gulim" size="20" image="ui\font\color_mainmenu.tga">
             <color r="255" g="197" b="78">
-               Zoo Tycoon 2 게임 방법을 배우시겠습니까?
+               주타이쿤 2 게임 방법을 배우시겠습니까?
             </color>
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="mainmenu:tutorial_intro_text_endangered">
          <font name="Gulim" size="20" image="ui\font\color_mainmenu.tga">
             <color r="255" g="197" b="78">
-               Zoo Tycoon 2: Endangered Species 게임 방법을 배우시겠습니까?
+               주타이쿤 2: Endangered Species 게임 방법을 배우시겠습니까?
             </color>
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="mainmenu:tutorial_intro_text_marine">
          <font name="Gulim" size="20" image="ui\font\color_mainmenu.tga">
             <color r="255" g="197" b="78">
-               Zoo Tycoon 2: Marine Mania 게임 방법을 배우시겠습니까?
+               주타이쿤 2: Marine Mania 게임 방법을 배우시겠습니까?
             </color>
          </font>
       </LOC_STRING>
@@ -3349,7 +3349,7 @@
          <color r="255" g="248" b="178">
             전체 화면 모드
          </color>
-         <br>Zoo Tycoon 2를 전체 화면 모드로 즐깁니다.</br>
+         <br>주타이쿤 2를 전체 화면 모드로 즐깁니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="options:windowed">
          <font name="Gulim" size="10">
@@ -3360,7 +3360,7 @@
          <color r="255" g="248" b="178">
             창 모드
          </color>
-         <br>Zoo Tycoon 2를 창 모드로 실행하면 게임을 실행하는 중에도 바탕 화면을 볼 수 있습니다.</br>
+         <br>주타이쿤 2를 창 모드로 실행하면 게임을 실행하는 중에도 바탕 화면을 볼 수 있습니다.</br>
       </LOC_STRING>
       <LOC_STRING _locID="options:windowed_screen_button_stt">창 모드</LOC_STRING>
       <LOC_STRING _locID="options:audio_rez_display_font">
@@ -4519,10 +4519,10 @@
             </color>
          </font>
       </LOC_STRING>
-      <LOC_STRING _locID="shell:construction_fenceplacement_clickdrag_mode_stt">Zoo Tycoon 1 울타리 건설 모드</LOC_STRING>
+      <LOC_STRING _locID="shell:construction_fenceplacement_clickdrag_mode_stt">주타이쿤 1 울타리 건설 모드</LOC_STRING>
       <LOC_STRING _locID="shell:construction_fenceplacement_clickdrag_mode_ltt">
          <color r="255" g="248" b="178">
-            Zoo Tycoon 1 울타리 모드
+            주타이쿤 1 울타리 모드
          </color>
          <br>클릭하면 울타리가 한 구역만 배치됩니다.</br>
          <br>클릭하고 마우스를 끌어 여러 울타리 영역을 건설하세요. 다시 클릭하면 울타리가 완성됩니다.</br>
@@ -4537,7 +4537,7 @@
       <LOC_STRING _locID="shell:construction_fenceplacement_rubberband_mode_display_label">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="32">
             <color r="59" g="84" b="65">
-               자유 게임 모드
+               자유 울타리 모드
             </color>
          </font>
       </LOC_STRING>
@@ -4560,7 +4560,7 @@
          <color r="255" g="248" b="178">
             동물
          </color>
-         <br>동물 패널을 엽니다. 동물 패널에는 입양할 수 있는 동물과 사용 가능한 장난감, 우리, 먹이가 표시됩니다.</br>
+         <br>동물 패널을 엽니다. 동물 패널에는 입양할 수 있는 동물과 사용 가능한 장난감, 은신처, 먹이가 표시됩니다.</br>
          <br />
          <color r="255" g="248" b="178">(바로 가기 키: Ctrl+M)</color>
       </LOC_STRING>
@@ -4633,17 +4633,17 @@
             </color>
          </font>
       </LOC_STRING>
-      <LOC_STRING _locID="shell:animal_shelter_tab_stt">우리</LOC_STRING>
+      <LOC_STRING _locID="shell:animal_shelter_tab_stt">은신처</LOC_STRING>
       <LOC_STRING _locID="shell:animal_shelter_tab_ltt">
          <color r="255" g="248" b="178">
-            우리
+            은신처
          </color>
-         <br>동물의 보금자리가 될 여러 종류의 우리를 봅니다. </br>
+         <br>동물의 보금자리가 될 여러 종류의 은신처를 봅니다. </br>
       </LOC_STRING>
       <LOC_STRING _locID="shell:animal_shelter_buy_area_label">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="32">
             <color r="59" g="84" b="65">
-               우리
+               은신처
             </color>
          </font>
       </LOC_STRING>
@@ -5427,14 +5427,14 @@
       <LOC_STRING _locID="shell:terrain_tank_area_label">
          <font name="Gulim" size="10" shadowx="1" shadowy="1" shadowa="32">
             <color r="59" g="84" b="65">
-               수조 건물
+               수조 건설
             </color>
          </font>
       </LOC_STRING>
-      <LOC_STRING _locID="shell:terrain_tank_tab_stt">수조 건물</LOC_STRING>
+      <LOC_STRING _locID="shell:terrain_tank_tab_stt">수조 건설</LOC_STRING>
       <LOC_STRING _locID="shell:terrain_tank_tab_ltt">
          <color r="255" g="248" b="178">
-            수조 건물
+            수조 건설
          </color>
          <br>새로 수조 벽을 건설하거나 수조 도구를 선택해 이미 설치한 수조의 특성을 변경합니다.</br>
       </LOC_STRING>
@@ -6100,7 +6100,7 @@
          </color>
          <br>그래프를 꺾은선 형식으로 변경합니다.</br>
       </LOC_STRING>
-      <LOC_STRING _locID="zoostatus:econ_category_admissions">입장객 수</LOC_STRING>
+      <LOC_STRING _locID="zoostatus:econ_category_admissions">입장료</LOC_STRING>
       <LOC_STRING _locID="zoostatus:econ_category_admissions_income">입장 수입</LOC_STRING>
       <LOC_STRING _locID="zoostatus:econ_category_construction">건설 비용</LOC_STRING>
       <LOC_STRING _locID="zoostatus:econ_category_animal">동물 입양</LOC_STRING>
@@ -6532,7 +6532,7 @@
       <LOC_STRING _locID="devpanel:smallformat">
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
-      <LOC_STRING _locID="window:windowtitle">Zoo Tycoon 2</LOC_STRING>
+      <LOC_STRING _locID="window:windowtitle">주타이쿤 2</LOC_STRING>
       <LOC_STRING _locID="timer:sttformat">
          <font name="Gulim" size="10">%text%</font>
       </LOC_STRING>
@@ -7126,7 +7126,7 @@
       <LOC_STRING _locID="entityinfo:cure_disease_tab_stt">질병 치료</LOC_STRING>
       <LOC_STRING _locID="entityinfo:cure_disease_tab_ltt">
       <color r="255" g="248" b="178">
-        질병 치로
+        질병 치료
       </color>
       <br>동물 질병 치료법을 연구하려면 클릭하세요.</br>
     </LOC_STRING>
@@ -7255,7 +7255,7 @@
       <color r="255" g="248" b="178">
         새로운 연구 결과 얻기
       </color>
-      <br>질병에 대한 다음 연구 보고소를 보려면 클릭하세요. 더 많은 연구를 요청하면 치료법을 찾는데에 대한 보상이 줄어들지만, 더 빨리 찾을 수 있습니다.</br>
+      <br>질병에 대한 다음 연구 보고서를 보려면 클릭하세요. 더 많은 연구를 요청하면 치료법을 찾는 데 대한 보상이 줄어들지만, 더 빨리 찾을 수 있습니다.</br>
     </LOC_STRING>
       <LOC_STRING _locID="puzzlemode:feedback_text">이 퍼즐을 완성하면 멸종 동물 연구소에서 %s을(를) 만들 수 있습니다! 연구소에서 나가려면 확인 표시를 클릭하세요.</LOC_STRING>
 </ZT2Strings>

@@ -1433,7 +1433,7 @@
       <LOC_STRING _locID="entityname:Branch_lower"  >나뭇가지</LOC_STRING>
       <LOC_STRING _locID="entityname:Branch_ltt"  >
          <color r="255" g="248" b="178">
-            나뭇잎
+            나뭇가지
          </color>
          <br/>
          
@@ -3646,7 +3646,7 @@
       
       
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:TermiteMound_Honey"  >꿀이 든 개미핥기 먹이통</LOC_STRING>
+      <LOC_STRING _locID="entityname:TermiteMound_Honey"  >꿀을 넣은 흰개미집</LOC_STRING>
       <LOC_STRING _locID="entityname:TermiteMound_Honey_stt"  >꿀을 넣은 흰개미집</LOC_STRING>
       <LOC_STRING _locID="entityname:TermiteMound_Honey_lower"  >꿀을 넣은 흰개미집</LOC_STRING>
       <LOC_STRING _locID="entityname:TermiteMound_Honey_ltt"  >

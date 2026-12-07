@@ -1043,7 +1043,7 @@
          <br/>
          
          
-          검치호 엔터테이너를 고용하세요. a clever performer who entertains guests with small shows at stages.
+          검치호 엔터테이너를 고용하세요. 무대에서 작은 공연을 펼쳐 관람객들을 즐겁게 하는 재능 있는 공연자입니다.
       
       
       </LOC_STRING>
@@ -1057,7 +1057,7 @@
          <br/>
          
          
-          공룡 엔터테이너를 고용하세요. Entertainers perform small shows at stages to entertain guests.
+          공룡 엔터테이너를 고용하세요. 엔터테이너들은 무대에서 작은 공연을 펼쳐 관람객들을 즐겁게 합니다.
       
       
       </LOC_STRING>
@@ -1071,12 +1071,12 @@
          <br/>
          
          
-          고생물학자를 고용하세요. who will help your zoo by finding fossils and educating your guests about extinct animal fossils.
+          고생물학자를 고용하세요. 화석을 찾고 관람객에게 멸종 동물 화석에 대해 설명하여 동물원을 돕습니다.
       
       
       </LOC_STRING>
       <LOC_STRING _locID="entityname:DinoRecoveryTeam"  >공룡 생포 팀 요원</LOC_STRING>
-      <LOC_STRING _locID="entityname:DinoRecoveryTeam_stt"  >공룡 생포 팀 요원t</LOC_STRING>
+      <LOC_STRING _locID="entityname:DinoRecoveryTeam_stt"  >공룡 생포 팀 요원</LOC_STRING>
       <LOC_STRING _locID="entityname:DinoRecoveryTeam_lower"  >공룡 생포 팀 요원</LOC_STRING>
       <LOC_STRING _locID="entityname:DinoRecoveryTeam_ltt"  >
          <color r="255" g="248" b="178">
@@ -1085,7 +1085,7 @@
          <br/>
          
          
-          공룡 생포 팀 요원을 고용하세요. who will work as a group with other agents to recover dinosaurs that have escaped their exhibits.
+          공룡 생포 팀 요원을 고용하세요. 다른 요원들과 팀을 이루어 우리에서 탈출한 공룡을 생포합니다.
       
       
       </LOC_STRING>
@@ -1099,7 +1099,7 @@
          <br/>
          
          
-          공룡 생포 팀 로봇을 고용하세요. used by dino capture team agents as a decoy when dealing with dangerous dinosaurs.  Made from organic materials safe for dinosaur consumption.
+          공룡 생포 팀 로봇을 고용하세요. 공룡 생포 팀 요원들이 위험한 공룡을 상대할 때 미끼로 사용하는 로봇입니다. 공룡이 먹어도 안전한 유기물로 만들어졌습니다.
       
       
       </LOC_STRING>
@@ -1268,7 +1268,7 @@
       <LOC_STRING _locID="entityname:snackcart_popcorn_xt_lower"  >팝콘 가판대</LOC_STRING>
       <LOC_STRING _locID="entityname:snackcart_popcorn_xt_ltt"  >
          <color r="255" g="248" b="178">
-            Popcorn Cart
+            팝콘 가판대
          </color>
          <br/>
          
@@ -1706,7 +1706,7 @@
       </LOC_STRING>
       <LOC_STRING _locID="entityname:trashcan_xt"  >멸종 동물 쓰레기통</LOC_STRING>
       <LOC_STRING _locID="entityname:trashcan_xt_stt"  >멸종 동물 쓰레기통</LOC_STRING>
-      <LOC_STRING _locID="entityname:trashcan_xt_lower"  >멸종 동물 쓰레기통 can</LOC_STRING>
+      <LOC_STRING _locID="entityname:trashcan_xt_lower"  >멸종 동물 쓰레기통</LOC_STRING>
       <LOC_STRING _locID="entityname:trashcan_xt_ltt"  >
          <color r="255" g="248" b="178">
             멸종 동물 쓰레기통
@@ -1742,14 +1742,14 @@
             장식용 타르 웅덩이
          </color>
          <br/>
-         장식용 타르 웅덩이를 설치합니다.관람객들은 주변 환경과 잘 어울리는 시설물을 좋아합니다.
+         장식용 타르 웅덩이를 설치합니다. 관람객들은 주변 환경과 잘 어울리는 시설물을 좋아합니다.
       </LOC_STRING>
       <LOC_STRING _locID="entityname:MusicalRock_xt"  >멸종 동물 소리 바위</LOC_STRING>
       <LOC_STRING _locID="entityname:MusicalRock_xt_stt"  >멸종 동물 소리 바위</LOC_STRING>
       <LOC_STRING _locID="entityname:MusicalRock_xt_lower"  >멸종 동물 소리 바위</LOC_STRING>
       <LOC_STRING _locID="entityname:MusicalRock_xt_ltt"  >
          <color r="255" g="248" b="178">
-            멸종 테마 소리 바위
+            멸종 동물 소리 바위
          </color>
          <br/>
          멸종 동물 소리 바위를 설치합니다. 소리 바위는 스피커가 들어 있어서 음악이 나오는 바위입니다.
@@ -1916,7 +1916,7 @@
       </LOC_STRING>
       <LOC_STRING _locID="entityname:rubble_tt"  >툰드라 스타일 잔해</LOC_STRING>
       <LOC_STRING _locID="entityname:rubble_tt_stt"  >툰드라 스타일 잔해</LOC_STRING>
-      <LOC_STRING _locID="entityname:rubble_tt_lower"  >툰드라 스타일 잔해 rubble</LOC_STRING>
+      <LOC_STRING _locID="entityname:rubble_tt_lower"  >툰드라 스타일 잔해</LOC_STRING>
       <LOC_STRING _locID="entityname:rubble_tt_ltt"  >
          <color r="255" g="248" b="178">
             툰드라 스타일 잔해
@@ -1972,7 +1972,7 @@
             파괴된 파충류 전시관
          </color>
          <br/>
-         파괴된 곤충 전시장의 조각들입니다.
+         파괴된 파충류 전시관의 조각들입니다.
       </LOC_STRING>
       <LOC_STRING _locID="entityname:rubble_SizeMural"  >파괴된 크기 비교 벽화</LOC_STRING>
       <LOC_STRING _locID="entityname:rubble_SizeMural_stt"  >파괴된 크기 비교 벽화</LOC_STRING>

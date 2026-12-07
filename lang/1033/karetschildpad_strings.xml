@@ -23,12 +23,12 @@
          Click on this icon to place the Hawksbill Turtle Egg
        </karetschildpad_Egg_ltt>
       <!--gift names-->
-      <karetschildpad_Gift>매부리바다거북 알</karetschildpad_Gift>
-      <karetschildpad_Gift_stt>매부리바다거북 알</karetschildpad_Gift_stt>
-      <karetschildpad_Gift_lower>매부리바다거북 알</karetschildpad_Gift_lower>
+      <karetschildpad_Gift>매부리바다거북 기념품</karetschildpad_Gift>
+      <karetschildpad_Gift_stt>매부리바다거북 기념품</karetschildpad_Gift_stt>
+      <karetschildpad_Gift_lower>매부리바다거북 기념품</karetschildpad_Gift_lower>
       <karetschildpad_Gift_ltt>
          <color r="255" g="248" b="178">
-            <b>매부리바다거북 알</b>
+            <b>매부리바다거북 기념품</b>
          </color>
          <br/>Guests who enjoy watching the Hawksbill Turtle will enjoy buying this souvenir.
       </karetschildpad_Gift_ltt>

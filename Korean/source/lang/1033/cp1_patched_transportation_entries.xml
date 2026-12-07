@@ -28,7 +28,7 @@
      <color r="60" g="54" b="38">
       <img src="entities\transportation\stations\GroundStation\GroundStation_icon.dds" sx="0" sy="0" sw="64" sh="64" />
       <p /><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">
-관람객이 </font><a href="zoopedia:zoopedia_groundvehicle:entry"><u><color r="60" g="54" b="38"><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">지프</font></color></u></a><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0"> 를 타고 내리는 곳입니다. </font><a href="zoopedia:zoopedia_groundtrack:entry"><u><color r="60" g="54" b="38"><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">도로</font></color></u></a><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0"> 노선이 끊김 없이 순환하도록 완성하면 지프 탑승장이 개장되어 차량을 구입할 수 있습니다.
+관람객이 </font><a href="zoopedia:zoopedia_groundvehicle:entry"><u><color r="60" g="54" b="38"><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">지프</font></color></u></a><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">를 타고 내리는 곳입니다. </font><a href="zoopedia:zoopedia_groundtrack:entry"><u><color r="60" g="54" b="38"><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">도로</font></color></u></a><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0"> 노선이 끊김 없이 순환하도록 완성하면 지프 탑승장이 개장되어 차량을 구입할 수 있습니다.
      </font></color>
     </cell>
    </cell>
@@ -44,7 +44,7 @@
      <color r="60" g="54" b="38">
       <img src="entities\transportation\track\ground\ground_icon.dds" sx="0" sy="0" sw="64" sh="64" />
       <p /><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">
-투어를 위해 </font><a href="zoopedia:zoopedia_groundstation:entry"><u><color r="60" g="54" b="38"><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">지프 탑승장</font></color></u></a><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0"> 을 출발한 </font><a href="zoopedia:zoopedia_groundvehicle:entry"><u><color r="60" g="54" b="38"><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">지프</font></color></u></a><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0"> 가 달리는 길입니다. 도로를 건설해 끊김 없이 순환하는 지프 투어 노선을 완성하면 탑승장이 개장됩니다. 모든 도로는 일방통행로임을 잊지 마세요!
+투어를 위해 </font><a href="zoopedia:zoopedia_groundstation:entry"><u><color r="60" g="54" b="38"><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">지프 탑승장</font></color></u></a><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">을 출발한 </font><a href="zoopedia:zoopedia_groundvehicle:entry"><u><color r="60" g="54" b="38"><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">지프</font></color></u></a><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">가 달리는 길입니다. 도로를 건설해 끊김 없이 순환하는 지프 투어 노선을 완성하면 탑승장이 개장됩니다. 모든 도로는 일방통행로임을 잊지 마세요!
      </font></color>
     </cell>
    </cell>

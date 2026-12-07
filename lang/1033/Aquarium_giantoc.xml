@@ -2,12 +2,12 @@
    <!--entity names-->
    <entityname>
       <!--scenery object names-->
-      <Aquarium_giantoc>대왕문어 </Aquarium_giantoc>
-      <Aquarium_giantoc_stt>대왕문어 </Aquarium_giantoc_stt>
-      <Aquarium_giantoc_lower>대왕문어 </Aquarium_giantoc_lower>
+      <Aquarium_giantoc>대왕문어</Aquarium_giantoc>
+      <Aquarium_giantoc_stt>대왕문어</Aquarium_giantoc_stt>
+      <Aquarium_giantoc_lower>대왕문어</Aquarium_giantoc_lower>
       <Aquarium_giantoc_ltt>
          <color r="255" g="248" b="178">
-            <b>대왕문어 </b>
+            <b>대왕문어</b>
          </color>
          <br/>
          Click to select and place the Pacific Giant Octopus .

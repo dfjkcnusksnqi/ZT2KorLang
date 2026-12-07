@@ -4,7 +4,7 @@
       <LOC_STRING _locID="staffactions:FeedAnimal"  >먹이를 줍니다.</LOC_STRING>
       <LOC_STRING _locID="staffactions:FillDish"  >그릇을 채웁니다.</LOC_STRING>
       <LOC_STRING _locID="staffactions:GoWaterAnimal"  >동물에게 물을 주러 갑니다.</LOC_STRING>
-      <LOC_STRING _locID="staffactions:WaterAnimal"  >먹이를 줍니다.</LOC_STRING>
+      <LOC_STRING _locID="staffactions:WaterAnimal"  >물을 줍니다.</LOC_STRING>
       <LOC_STRING _locID="staffactions:RakePoo"  >배설물을 치웁니다.</LOC_STRING>
       <LOC_STRING _locID="staffactions:GoRakePoo"  >배설물을 치우러 갑니다.</LOC_STRING>
       <LOC_STRING _locID="staffactions:GotoSweepTrash"  >쓰레기를 치우러 갑니다.</LOC_STRING>

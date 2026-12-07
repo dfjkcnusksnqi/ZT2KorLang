@@ -3,7 +3,7 @@
   "package_name": "주타이쿤 2 한국어 번역 보충 패키지",
   "version": "2026-10-11",
   "output_name": "ZZZZZZKorlang2026-10-11-Complete-Gulim.z2f",
-  "reviewed_candidate_sha256": "c1ffab07acbfd6c166a39388634c90a6d3f500f4f92e19369162dd3098b98c26",
+  "reviewed_candidate_sha256": "053636a15b7bc236425dab59c6a29d6c0fdadcc5068187f1f40e95c34d858ae9",
   "upstream": "https://github.com/hijae/ZT2KorLang/releases/tag/ver-2024-12-22",
   "language_xml_files": 332,
   "ui_xml_files": 97,
@@ -206,8 +206,8 @@
     {
       "path": "lang/1033/CP2_animal_entries.xml",
       "source_path": "lang/1033/CP2_animal_entries.xml",
-      "bytes": 521896,
-      "sha256": "693abb07c4ab9660004e96144c501cdc510b816105d57572116cba74d7b2708d",
+      "bytes": 521829,
+      "sha256": "961620236c9ef1e2fecd2763f51ba1d202baedbf943ff7ec2f5092db8a487bbf",
       "node_count": 6487,
       "loc_string_count": 126,
       "id_signature_sha256": "593a4af14fba17e319ece1a7afa5defadad545aee6c586561d51f1e254072f38",
@@ -242,8 +242,8 @@
     {
       "path": "lang/1033/CP2_building_entries.xml",
       "source_path": "lang/1033/CP2_building_entries.xml",
-      "bytes": 16668,
-      "sha256": "5da0a0d6b4950fc950887c5b4310a93eaa6d26d5f865a5deaff8d6fcce4fa306",
+      "bytes": 16667,
+      "sha256": "80eabf8e2dc5d64f77a835e708d78da6dc15c64e57aed875041f203bc97d29a5",
       "node_count": 199,
       "loc_string_count": 20,
       "id_signature_sha256": "7de8ee071e41353c529f76f62ebea5f1f33790c5ebc309b481a5c8c0b1defdd9",
@@ -326,8 +326,8 @@
     {
       "path": "lang/1033/CP2_foliage_entries.xml",
       "source_path": "lang/1033/CP2_foliage_entries.xml",
-      "bytes": 19136,
-      "sha256": "6da34171cf3928c570a17178b30e4f91ad5939a159a0984776332c5570a215c5",
+      "bytes": 19131,
+      "sha256": "5aa50bb21b57a29ee791df37ce1628c60ec3baf21200795178ec2d4b934613b7",
       "node_count": 219,
       "loc_string_count": 20,
       "id_signature_sha256": "4f981cfbeee939402c76c753b784338f8b7ab2f2b5df8d23b61c6ea951c81a01",
@@ -350,14 +350,14 @@
     {
       "path": "lang/1033/CP2_gameplay_entries.xml",
       "source_path": "lang/1033/CP2_gameplay_entries.xml",
-      "bytes": 14770,
-      "sha256": "501d35ac305e075563f094ed953ace0a54a13206e12c0820f10e8972b934286e",
+      "bytes": 14757,
+      "sha256": "397f16989cee0d08395147042001428e34b604688eab9af94fe62cc58c071ac9",
       "node_count": 167,
       "loc_string_count": 10,
       "id_signature_sha256": "849c6e1005b710a74da5645750c81888b31542b5017ec56528da03e45c8936dd",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "a47f1e42768f6f8dc33afffb5d4c5c602518b107b7900bc5bc3dc58311d4e81a",
-      "structure_attribute_signature_sha256": "bc64707437aa512054a5bf136ac351dcf51b27bb4c0653b17ce0e55179f2fb64"
+      "reference_signature_sha256": "d834b95968c05874d30d914f81992529c2b41ec10941777c7da6948909b238f3",
+      "structure_attribute_signature_sha256": "40ad0a94a16d9d4b33c80399e68fd0478c130ef93f2fed51702ae5eb2247e317"
     },
     {
       "path": "lang/1033/CP2_guest_actions.xml",
@@ -470,14 +470,14 @@
     {
       "path": "lang/1033/CP2_staff_entries.xml",
       "source_path": "lang/1033/CP2_staff_entries.xml",
-      "bytes": 8674,
-      "sha256": "2734f5b91e0530b9552b8240677d4c35e551d82e68425383c717863aa4ae642e",
-      "node_count": 102,
+      "bytes": 8737,
+      "sha256": "c7d7c3e2f2e00a53bba81de53f876c561ed4db92f79efde835e5619ef75d4ee8",
+      "node_count": 103,
       "loc_string_count": 10,
-      "id_signature_sha256": "95c2713bc8880fd211424a9dd55212abf4df30fec39f39188b18cdf5eca0bba9",
+      "id_signature_sha256": "dfa731eff2c87fdcade383a784bd413c59e4ce6dda9e3571ebd3943dac0be3ff",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "6de364688608ff8ab7f825a8dcf5206cef445e95ec9e72d1b9fdc77cccec5c89",
-      "structure_attribute_signature_sha256": "812296d8f5cfffa4455ce697e53d5b85928338c3e5106ed0b6bf711fab24f269"
+      "reference_signature_sha256": "7b72ce82097917c44f275301b0a20b567b5e5143a2d9f02d63e33ec635522dbb",
+      "structure_attribute_signature_sha256": "9fc91690d9242cf2140802154501fe1351da5b06865a9ddd626b7ca26ada6cbe"
     },
     {
       "path": "lang/1033/CP2_staff_thoughts.xml",
@@ -686,8 +686,8 @@
     {
       "path": "lang/1033/aa_ui.xml",
       "source_path": "lang/1033/aa_ui.xml",
-      "bytes": 327479,
-      "sha256": "340d2ff4109f3c190e00e908e7c15b423c0eb9a66b297bbba67ffdaeb3dfa18b",
+      "bytes": 327521,
+      "sha256": "f639bd3829afc06a868fff8ab751c1937753babdc5a046f9202725fd65cc6e88",
       "node_count": 3803,
       "loc_string_count": 1671,
       "id_signature_sha256": "e6ade6bbc8bc1b6b8290be1aa3dd0af7610335e22bcdaa281997fa948097e392",
@@ -698,8 +698,8 @@
     {
       "path": "lang/1033/amerikaans_strings.xml",
       "source_path": "lang/1033/amerikaans_strings.xml",
-      "bytes": 7849,
-      "sha256": "9b504f3f4cc25e6f7eb02fe72ca756afa1379ca82262dc23aef6155713972de7",
+      "bytes": 7848,
+      "sha256": "a6fb27fb292f7bea62d2d8849828116ba2df7ccf24413128cfa97dcc6d5b1b83",
       "node_count": 112,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -843,7 +843,7 @@
       "path": "lang/1033/atlanticwhitemar_strings.xml",
       "source_path": "lang/1033/atlanticwhitemar_strings.xml",
       "bytes": 6852,
-      "sha256": "9472b7c0b37275e1ac743d5f8f5ca4958178d01a50f3f184fd9a911cf4355441",
+      "sha256": "08354d6b2d149842ac73f694d29e6cb3a82e976a693549a7e5820e5d48d2259c",
       "node_count": 121,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -1130,8 +1130,8 @@
     {
       "path": "lang/1033/cp1_patched_gameplay_entries.xml",
       "source_path": "lang/1033/cp1_patched_gameplay_entries.xml",
-      "bytes": 4276,
-      "sha256": "0976f0f7e1dd5875636c604a4467c0a29670e9733e284fd77e9acf202284d1b3",
+      "bytes": 4275,
+      "sha256": "f8f502616ac2d7b570e71aa472b787c343709db03f13215abbf61b7ceeaf2592",
       "node_count": 53,
       "loc_string_count": 9,
       "id_signature_sha256": "b932556c039599c448261d8507e1872e06cd4498e7f1257fe122513f028e5964",
@@ -1178,8 +1178,8 @@
     {
       "path": "lang/1033/cp1_patched_transportation_entries.xml",
       "source_path": "lang/1033/cp1_patched_transportation_entries.xml",
-      "bytes": 10323,
-      "sha256": "e691e57a20e5ebe88239a11f95591ad415cf2b4252b306ea3782bd7eaa0406b0",
+      "bytes": 10320,
+      "sha256": "81b9d2bff6d938045ee7dc5c714250ebfad7242173ee26257f7a2c976b246ecb",
       "node_count": 142,
       "loc_string_count": 23,
       "id_signature_sha256": "b006d711da664bfab078caae9f7ac71c701dcdfec1342a4e0636f8b78d82c86d",
@@ -1274,8 +1274,8 @@
     {
       "path": "lang/1033/devilray_strings.xml",
       "source_path": "lang/1033/devilray_strings.xml",
-      "bytes": 8080,
-      "sha256": "5378230a6850fe0aef72c63f4fd8b8b5ba9d4771d6bbb57982ee1b51738bfa62",
+      "bytes": 8076,
+      "sha256": "1e0a519dfd53ee67febad764f0d20c7afe6864e601badb69439c89b24419c317",
       "node_count": 127,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -1370,8 +1370,8 @@
     {
       "path": "lang/1033/foliage_entries.xml",
       "source_path": "lang/1033/foliage_entries.xml",
-      "bytes": 225674,
-      "sha256": "6b98da5e972d5b8046dfb33499b2ec4e4d4de3fd949198e610c74e65fd3fb138",
+      "bytes": 225673,
+      "sha256": "d7a630bfe799937ce749049b6d2ce1db10a144a05da28b620781de4faec0e561",
       "node_count": 1180,
       "loc_string_count": 108,
       "id_signature_sha256": "bef4d880148a57787d59a367102b0796d4632fd8d6cd267a522c13eda364dadc",
@@ -1514,12 +1514,12 @@
     {
       "path": "lang/1033/guest_animalthoughts.xml",
       "source_path": "lang/1033/guest_animalthoughts.xml",
-      "bytes": 17914,
-      "sha256": "8e5508c5b90cedbe7ed9ae43153f72fed1690fb60d625fa48181b093b08f25a5",
+      "bytes": 17916,
+      "sha256": "fec17796ef0d06d363729026f912974e6069570dcd26e6dcdc6ad5b0ab28ad3b",
       "node_count": 146,
       "loc_string_count": 145,
       "id_signature_sha256": "96be0930b0cc9448849f61887ce474292bc1a33d2468aebb58006752b79d82d7",
-      "format_token_signature_sha256": "ae10e93d82b9f450bfa908bfbe9b2b24ce75c5f3b44b4682378881a5296e236b",
+      "format_token_signature_sha256": "8e2eab40bd5b57f246eab5b160e719712b9d2bd921aafae3c71630f77e54fb0d",
       "reference_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "structure_attribute_signature_sha256": "8aaebdc96c090f364d3c614663139f0cd4d8d0c2e921732ba37fe0ebdeb8f85c"
     },
@@ -1539,7 +1539,7 @@
       "path": "lang/1033/haringhaai_strings.xml",
       "source_path": "lang/1033/haringhaai_strings.xml",
       "bytes": 7490,
-      "sha256": "bec5ec73b97aa1d63d598b33026a2a024d9ff2af6f77e0e159af2db54cbec327",
+      "sha256": "577e5a33efef3fb985e63857d555443cac27978e1dc00b7e1cc84254b48f6c96",
       "node_count": 129,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -1574,8 +1574,8 @@
     {
       "path": "lang/1033/hourglassdolphin_strings.xml",
       "source_path": "lang/1033/hourglassdolphin_strings.xml",
-      "bytes": 7923,
-      "sha256": "10f3b7108d99e665638e4ae1b81f31c66eb3fb41f72618d748c9ae0e1f27fea5",
+      "bytes": 7927,
+      "sha256": "e53606f11ecbd5d0bb721464facb150262ecc323e54a7f55010fa8d784d46848",
       "node_count": 126,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -1622,8 +1622,8 @@
     {
       "path": "lang/1033/karetschildpad_strings.xml",
       "source_path": "lang/1033/karetschildpad_strings.xml",
-      "bytes": 8919,
-      "sha256": "a9f844c17991e941605981707e06d1ceffcf5783528c0a1c884675621d9f0e2f",
+      "bytes": 8943,
+      "sha256": "7245a7eccba82a6127e95b70a60a510b85480fbb6960f6cb3f1a05dffbfdb6bd",
       "node_count": 126,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -1851,7 +1851,7 @@
       "path": "lang/1033/p2_patched_legal_entries.xml",
       "source_path": "lang/1033/p2_patched_legal_entries.xml",
       "bytes": 3958,
-      "sha256": "9c30fe6aa66f54a6a50b90b0213f4a1b940c89a032339249ded8f7070760c568",
+      "sha256": "6ab74650f9ec1c45a7356da8e8c6d6403b24bf3fc8d712322a0bee180c925242",
       "node_count": 36,
       "loc_string_count": 3,
       "id_signature_sha256": "ea5c95271af6d6c5813d50c39a8289085fd1e0dfbf4858f7ffd72491aa7a33f7",
@@ -2522,8 +2522,8 @@
     {
       "path": "lang/1033/southernrightdode_strings.xml",
       "source_path": "lang/1033/southernrightdode_strings.xml",
-      "bytes": 8211,
-      "sha256": "b081bad20b632356e6525b45ac75eea700449bb15d03230b0f573aac7d43c192",
+      "bytes": 8205,
+      "sha256": "75bb38eb36471dbeaf7f8423f780934f9db5c7db5794fb9fcc4acccf996b86b1",
       "node_count": 125,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -2535,7 +2535,7 @@
       "path": "lang/1033/speciessurvival_entries.xml",
       "source_path": "lang/1033/speciessurvival_entries.xml",
       "bytes": 15520,
-      "sha256": "71ce58c685ee6210ee731aafd88f2aec1146878d63f044bb673eef5fb8580aa1",
+      "sha256": "5feae7b34d0300a806c98c72866b08ea4f6bd23d0bd63573a15a7e24238bfcdb",
       "node_count": 64,
       "loc_string_count": 59,
       "id_signature_sha256": "4f422e1b522060e98d759eec4c873123ba40154580f4887bb5c02c148e80750b",
@@ -2738,14 +2738,14 @@
     {
       "path": "lang/1033/ui.xml",
       "source_path": "lang/1033/ui.xml",
-      "bytes": 333905,
-      "sha256": "e7403422194d1e0d281fa5a4a6a16d101657ef5adb4b57b13a7090d7a1d2aa3f",
+      "bytes": 333900,
+      "sha256": "31b217b6dd133843a718dfe50200b2581045748b24488a988b19223e9e669e3f",
       "node_count": 3969,
       "loc_string_count": 1693,
       "id_signature_sha256": "6167a179a5fef2f2052cdc61e45cd214da7ad5ebe52a219a08fc305fa15ad275",
       "format_token_signature_sha256": "20194d27340a39d2c6ace3e10109208e6c5822868a631a8831e8dd738971e1af",
       "reference_signature_sha256": "6893a8f12629c24bbdd255c7c86283076885bf213c6787fb9ff83441c5cf9f93",
-      "structure_attribute_signature_sha256": "9f8df452d4040ea91df03e015cca76e989c43cbfd4a42a334bc966d7890031bc"
+      "structure_attribute_signature_sha256": "c9e7b64824fb1eece0a13f9de1b7f8fac00e45d774db15efebac8af7551f72f1"
     },
     {
       "path": "lang/1033/ui2.xml",
@@ -2919,7 +2919,7 @@
       "path": "lang/1033/xp1_campaign1_endangered.xml",
       "source_path": "lang/1033/xp1_campaign1_endangered.xml",
       "bytes": 17834,
-      "sha256": "15b36ede0c4911fd18734650d9fe971edf8024e2928b8a320706c3f2d01587e1",
+      "sha256": "0ace5ce51b9b0e1e55fac404d8709621f18ac5583d7eff7eb9a45462bf19f4fc",
       "node_count": 80,
       "loc_string_count": 70,
       "id_signature_sha256": "cf642f1f369b81d7d945b042dd8d2ae2884df543f58af88a2beed94e4f1d166d",
@@ -3542,8 +3542,8 @@
     {
       "path": "lang/1033/xp2_gameplay_entries.xml",
       "source_path": "lang/1033/xp2_gameplay_entries.xml",
-      "bytes": 10287,
-      "sha256": "ab5a773789da3e44957b4914caa0498d9cd33f771f6d83e3e407f0b600fe14a2",
+      "bytes": 10284,
+      "sha256": "246e0f45ca1a6f1ec0d6384d031d1c6d0761f0918291e28fa0e082d108c4c0a2",
       "node_count": 110,
       "loc_string_count": 7,
       "id_signature_sha256": "b7b617bb92507111beb10d8a5a89fe2eb48a917b38adba057279291e92ecf4a6",
@@ -4814,14 +4814,14 @@
     {
       "path": "ui/zoopedia/korean_entries/038_xp1_foliage.xml",
       "source_path": "ui/zoopedia/korean_entries/038_xp1_foliage.xml",
-      "bytes": 2040,
-      "sha256": "c90209ec450fc76d54fced5765d874b5dee86a25c2ad25662f996665269c1942",
-      "node_count": 26,
+      "bytes": 1963,
+      "sha256": "670742daeefaed02f4d6ee69055d8f75ee1afb9c1623f81115f9c2c9f19273e9",
+      "node_count": 25,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "reference_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "structure_attribute_signature_sha256": "1c1249c02fa1ea30b36528283e026f7de600e4db745a066dff07e0b9c1bb2263"
+      "structure_attribute_signature_sha256": "f11b914bd57fc807fc0ed549d40b4b63ddc96cc88d2962240352ae8ee68224f9"
     },
     {
       "path": "ui/zoopedia/korean_entries/039_xp1_food.xml",
@@ -4922,14 +4922,14 @@
     {
       "path": "ui/zoopedia/korean_entries/047_xp2_buildings.xml",
       "source_path": "ui/zoopedia/korean_entries/047_xp2_buildings.xml",
-      "bytes": 667,
-      "sha256": "846a121648e239da55fff8941054ce80ff204850b255b291ff41e1dd551d47d7",
-      "node_count": 9,
+      "bytes": 582,
+      "sha256": "29832ec9eb3fc7d8b0169a6b22967ad793c9046cc0b990395a15c98941ca97d5",
+      "node_count": 8,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "reference_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "structure_attribute_signature_sha256": "cd328bd9a267920c6cc43952386a86422fdc453455d015bf8975f7a5545e8029"
+      "structure_attribute_signature_sha256": "ff56f963f558b99c4ceb845f9f4afa51229d3ad4469398e88be9f2c655e1a782"
     },
     {
       "path": "ui/zoopedia/korean_entries/048_xp2_fences.xml",
@@ -5186,7 +5186,7 @@
   ],
   "font_family": "Gulim",
   "optional_font_family": "Pretendard",
-  "optional_pretendard_sha256": "080098da68b02dc086de4364ecb0f1c6fabd39fcc228c4db6874bb1f3b5713bc",
+  "optional_pretendard_sha256": "28a46f2fac00e0d9c4191083a6eb5be2a9d3ead064ab55d370b43d1f6bdc1250",
   "base_files": [
     {
       "path": "config/locale.xml",
@@ -5202,19 +5202,19 @@
     },
     {
       "path": "lang/1033/aa_entity_foliage_rr.xml",
-      "sha256": "053f8b67fca654819ecce4c128339b7560ec8b8ec071149b9605ad41f1f8631e"
+      "sha256": "216e22f4be19c5550900a019ef8522a9e0347a2e29a29f63f8bc6267e195b281"
     },
     {
       "path": "lang/1033/aa_ui.xml",
-      "sha256": "ea5d56c52bc411417c4fb554b0cb9fa33b5043861ba8a7ef6fc7915d10e07371"
+      "sha256": "9430168a10e9a0b9cef84e62e993e6faae99a0523042da80fa6f3204d4ddb7ba"
     },
     {
       "path": "lang/1033/aa_xp1_entity_foliage_rr.xml",
-      "sha256": "10d23cf566067b5876be86aeaab065e42c88ec0b5aa716c29a055c09f92c96e4"
+      "sha256": "4429fb2756d06d21be36b0a008ab587884d8de8d675a40236b49f96cb56cf81c"
     },
     {
       "path": "lang/1033/amerikaans_strings.xml",
-      "sha256": "2c4545d6ff75059641dd1ced169d9f02e69ec64a2ddb26f8e438209123abf731"
+      "sha256": "ad30441ff0572bd8e58c1688bb5e412e5f0faaca75699bc368d2789cd2ed88a1"
     },
     {
       "path": "lang/1033/animal_actions.xml",
@@ -5222,7 +5222,7 @@
     },
     {
       "path": "lang/1033/animal_entries.xml",
-      "sha256": "9a724026db12189aa9bd9d215ff6d385f3101fd661570e60fd735739cc37c4a1"
+      "sha256": "25e4f079108dcebc3daa66d7284b92b19f22ca1db954fc2012b18ac28161e7d4"
     },
     {
       "path": "lang/1033/animal_entries_CP2_edits.xml",
@@ -5258,7 +5258,7 @@
     },
     {
       "path": "lang/1033/Aquarium_giantoc.xml",
-      "sha256": "5162476c9d353b02afec43fefad7d2f94b147acb30e5bb4597da0f872ee9ac90"
+      "sha256": "34903e49805c9cfa2a8c4cb7f49297fbe2fdb229009a9874ce623ab7a0d4c03a"
     },
     {
       "path": "lang/1033/Aquarium_horsesea.xml",
@@ -5270,15 +5270,15 @@
     },
     {
       "path": "lang/1033/Aquarium_pusocto.xml",
-      "sha256": "776881789d3db5c685ad313e6cc1ab77a5fdf0928b6da84a37b797c534a6c011"
+      "sha256": "4b3734d8462fb802a473dfa4b9e9dac6f1a238c027b5340f48309d5890a521ec"
     },
     {
       "path": "lang/1033/atlanticwhitemar_strings.xml",
-      "sha256": "10143d6d1ca21e846b2eb00ec63131b102622bf5be3d3ab4848215d0976cc7a1"
+      "sha256": "d8de1f7b82fddedc4cd532e4c890413c13c73dce326c72616262a7328622d3f6"
     },
     {
       "path": "lang/1033/awards.xml",
-      "sha256": "8df290df77190fff1b3f70755f7a88dbdf5ac7397fcc025c98b5c3eb80da828c"
+      "sha256": "10de2aa53c658e6cb54aef49ee91e9fbfe45f96fc054bd7940eedb9c32047b76"
     },
     {
       "path": "lang/1033/awards_xp2_edits.xml",
@@ -5298,7 +5298,7 @@
     },
     {
       "path": "lang/1033/bfuserprofile.xml",
-      "sha256": "0e20eb0960ecd1127e4ff79ead280dddb3a9f556311f9ba23c6d6f8ec0eed018"
+      "sha256": "ae3950da6b25b6369336b405e1284dd899b4493cc8bbff1b9732befcb4d5c203"
     },
     {
       "path": "lang/1033/biome_entries.xml",
@@ -5310,7 +5310,7 @@
     },
     {
       "path": "lang/1033/biomes_rr_biomes.xml",
-      "sha256": "bd2bbc3b5b71b5f04492765329abafec7b9f4e51c49d993e1dd815b1c1c848db"
+      "sha256": "40780343ab6aafbdb950fbf94999242cd1da35368d1830070e5d116999719346"
     },
     {
       "path": "lang/1033/blauwehaarkwalblue_strings.xml",
@@ -5342,7 +5342,7 @@
     },
     {
       "path": "lang/1033/campaign1_entries.xml",
-      "sha256": "657e368acdba52405c9be05286dd1dce366acb2eb6a7b73ade80f8c8aee4e7f1"
+      "sha256": "e2d15bc94455e5ec5bee47b5e6b126583ab242faef64c7218f75312cc40edc3e"
     },
     {
       "path": "lang/1033/campaign1_entries_cp2_edits.xml",
@@ -5358,7 +5358,7 @@
     },
     {
       "path": "lang/1033/chevrontangned_Koi.xml",
-      "sha256": "d17860858cbaaa5be0e5bf645739939effea5cb645c4ed4e5a20843b9aca8d52"
+      "sha256": "9920985d438ea95b6618a0e9ddcc692429dbaccdd61a02211301b95db490ace4"
     },
     {
       "path": "lang/1033/clearfin_Koi.xml",
@@ -5422,7 +5422,7 @@
     },
     {
       "path": "lang/1033/cp1_patched_gameplay_entries.xml",
-      "sha256": "7b3b9e104f1a725d3799a58b2dac6cdd76d83857fc0d44ab30424951dda861c5"
+      "sha256": "0852469b1b99ff022eaa59e58b955f46d2a2b1a30481f40c233ad8f487a74492"
     },
     {
       "path": "lang/1033/cp1_patched_glossary_entries.xml",
@@ -5446,7 +5446,7 @@
     },
     {
       "path": "lang/1033/CP1_strings.xml",
-      "sha256": "b60f67b27267c8b3a806c2bf071cdef23635966e802daf54073f70a974864150"
+      "sha256": "42903871784c5e8861e6e5ec9452c4b8ce20ee73259d1e68b3677358e010cb78"
     },
     {
       "path": "lang/1033/cp1_tutorial_text.xml",
@@ -5502,7 +5502,7 @@
     },
     {
       "path": "lang/1033/cp2_entity.xml",
-      "sha256": "41c0945042a78c670c88461e83adf8447ce1ac492d0caaafdf48c253d9bdac85"
+      "sha256": "1a74591ed2fd8357cbb33e4ff5a30ff8452b631d8ab40cd1789d548d905acc60"
     },
     {
       "path": "lang/1033/CP2_fence_entries.xml",
@@ -5518,7 +5518,7 @@
     },
     {
       "path": "lang/1033/CP2_gameplay_entries.xml",
-      "sha256": "fdf914b9b13d3fc6e47071012f9817160d3f004dac6d47956cccfd53563d54aa"
+      "sha256": "663ae9eb922e0b688ce84b09e49af80fa6a28b6bc61b8271ca94386b0ebee8de"
     },
     {
       "path": "lang/1033/CP2_guest_actions.xml",
@@ -5602,7 +5602,7 @@
     },
     {
       "path": "lang/1033/devilray_strings.xml",
-      "sha256": "77263baf0285df503e90477710c3e0571878b23cfe727f2643edc3c6b94ffa7f"
+      "sha256": "5fff956fd5fc8e7da160795aab7215dc8c2053543192cc7c6a21aab7e8755388"
     },
     {
       "path": "lang/1033/diamantsteurdenni_strings.xml",
@@ -5618,7 +5618,7 @@
     },
     {
       "path": "lang/1033/entity.xml",
-      "sha256": "26d53e6bec293cd75d3dfe8ee859c66da3dfc1e5cb5082e7c5b18d4447b85104"
+      "sha256": "68e305f63230392b66c8e541f933473e64304ed822f54751ac1d9357ffb67e16"
     },
     {
       "path": "lang/1033/entity_cp2_edits.xml",
@@ -5650,7 +5650,7 @@
     },
     {
       "path": "lang/1033/foliage_entries.xml",
-      "sha256": "238a0e64285aa484046296785bb9b89f2d2eb788a206234791b3c865f16608b7"
+      "sha256": "26e1f87a72c011dd1b9d8f9efb7802755aadcfd247f797db2ffa8847d244ef65"
     },
     {
       "path": "lang/1033/foodcontainer_entries.xml",
@@ -5706,7 +5706,7 @@
     },
     {
       "path": "lang/1033/guest_animalthoughts.xml",
-      "sha256": "fb784d363486193e865a26cede1d97ec894ba245acae8ffb4e888fc10cb2476d"
+      "sha256": "af2804340e9ee57014b4662aae0427b04aa83aa64d6bc5803b343a323b98c0b7"
     },
     {
       "path": "lang/1033/guest_thoughts.xml",
@@ -5714,7 +5714,7 @@
     },
     {
       "path": "lang/1033/haringhaai_strings.xml",
-      "sha256": "7db1bc2968b2792d788c83c556b928adb86ae70fe117e8dd16545609fb39ec19"
+      "sha256": "804fcc9f0fe25f52d7768e94194cea10dec7bccc79ee54946686a4983b3a61e9"
     },
     {
       "path": "lang/1033/help_entries.xml",
@@ -5726,7 +5726,7 @@
     },
     {
       "path": "lang/1033/hourglassdolphin_strings.xml",
-      "sha256": "724880ce58930179bda893d1e9bd8a5471b273db65f1cb1113b16b30fabc2433"
+      "sha256": "a8f71c35c4f9e39bcf6130821bf9a8fd999c288cb7632881c2b4d09314b1edc9"
     },
     {
       "path": "lang/1033/humpba_strings.xml",
@@ -5746,7 +5746,7 @@
     },
     {
       "path": "lang/1033/karetschildpad_strings.xml",
-      "sha256": "c9b24ab496df9fb7aacbad57468a8ba16f21e251dcd6132eaa20a20c65562794"
+      "sha256": "c28e1a07dba841e0d50915c51b79745aeaec79b8d4cd118f91b7d6db574da949"
     },
     {
       "path": "lang/1033/kempridleyseaturtle_strings.xml",
@@ -5834,7 +5834,7 @@
     },
     {
       "path": "lang/1033/pandascampaign_entries.xml",
-      "sha256": "293692ac1448e76c559f1fe90fda9fc463ff415a5671c628ad7b0fb13e2bc42c"
+      "sha256": "a82c12d05d5e274261975043609e54efb8f193fb4e96ffb6be48abdaa96159f1"
     },
     {
       "path": "lang/1033/patched2_challenge_text.xml",
@@ -5886,7 +5886,7 @@
     },
     {
       "path": "lang/1033/patched_guest_animalthoughts.xml",
-      "sha256": "c6a0e0f86329069b5bd67da4f6aeb349c8e0dbcbace6547756552b17ebadfddf"
+      "sha256": "41b333724096cc8ebf54506a616d802c83fb522978606a472ef9978375ec172a"
     },
     {
       "path": "lang/1033/patched_help_entries.xml",
@@ -5978,7 +5978,7 @@
     },
     {
       "path": "lang/1033/PDLC1_strings.xml",
-      "sha256": "d3ec4e7892eb22a2b98ca6d860f0bdeb30a7bf6fb0f7869c0c293451fcd3cb46"
+      "sha256": "897b90318a7e00e1e793d548cc82b9872c8b408b1333a0ed89ef54617a6104ba"
     },
     {
       "path": "lang/1033/pdlc1_ui.xml",
@@ -6046,7 +6046,7 @@
     },
     {
       "path": "lang/1033/RR_part1_zoomessages.xml",
-      "sha256": "ffb532e03df61260572ea163ba1cf381fc0037193f2a385c623392e499e88d33"
+      "sha256": "d4d4140c5036059f59bc5f1b3b055659577dc45a884cdfef0fc7189245e55ba9"
     },
     {
       "path": "lang/1033/ruisvoorndenni_Koi.xml",
@@ -6110,7 +6110,7 @@
     },
     {
       "path": "lang/1033/southernrightdode_strings.xml",
-      "sha256": "a98e5a9b220d46a22e8b94f3bb7200c31e8c483d9e54a6afeb8f5b04a1635fcd"
+      "sha256": "fa15575fb897c897ea9e88787ef5c38feee38de52e2ee466661bd728664d0f1d"
     },
     {
       "path": "lang/1033/speciessurvival_entries.xml",
@@ -6118,7 +6118,7 @@
     },
     {
       "path": "lang/1033/speciessurvival_entries_cp2_edits.xml",
-      "sha256": "9ec4a83d415523024c35d3d138837f134ea3a0edc72053887a5055bff461588b"
+      "sha256": "3a9ab804e5ab54aaef096a624d1663f717239cc465c36f2fa0b4adb7f488e10f"
     },
     {
       "path": "lang/1033/spinnerdolfijnden_strings.xml",
@@ -6126,7 +6126,7 @@
     },
     {
       "path": "lang/1033/staff_actions.xml",
-      "sha256": "ea56f3c28338dd915ca5b2b5d93394e70dc4c776f4ad6e4eddc5ba17363c057d"
+      "sha256": "2fe6b69aec59ff0322379291d4ccb25cefc6abab438da10aa7ad565177d7016e"
     },
     {
       "path": "lang/1033/staff_actions_cp2_additions.xml",
@@ -6174,7 +6174,7 @@
     },
     {
       "path": "lang/1033/tools.xml",
-      "sha256": "fba496e533977b784a3e64e9f40694622066053ec312bee8471b6cfdbf24b18f"
+      "sha256": "a72c75701ea2d5bc6e75082be9604d2aa55713ca836ed604f15fe2eda3f6a717"
     },
     {
       "path": "lang/1033/trashcan_BP.xml",
@@ -6194,7 +6194,7 @@
     },
     {
       "path": "lang/1033/ui.xml",
-      "sha256": "ea5d56c52bc411417c4fb554b0cb9fa33b5043861ba8a7ef6fc7915d10e07371"
+      "sha256": "9430168a10e9a0b9cef84e62e993e6faae99a0523042da80fa6f3204d4ddb7ba"
     },
     {
       "path": "lang/1033/ui2.xml",
@@ -6294,7 +6294,7 @@
     },
     {
       "path": "lang/1033/xp1_entity.xml",
-      "sha256": "10d23cf566067b5876be86aeaab065e42c88ec0b5aa716c29a055c09f92c96e4"
+      "sha256": "4429fb2756d06d21be36b0a008ab587884d8de8d675a40236b49f96cb56cf81c"
     },
     {
       "path": "lang/1033/xp1_entity_xp2_edits.xml",
@@ -6306,7 +6306,7 @@
     },
     {
       "path": "lang/1033/xp1_foliage_entries.xml",
-      "sha256": "74153c91d7ecf93381f96d33f95e9a0e63b13c38da5ab750449efe8073a24fb8"
+      "sha256": "881fd37b75c453432a95d28a69e8e14e571ea75bc2f3eed58565f86f7a928200"
     },
     {
       "path": "lang/1033/xp1_food_entries.xml",
@@ -6354,7 +6354,7 @@
     },
     {
       "path": "lang/1033/xp1_photo_text_xp2_edits.xml",
-      "sha256": "0593f3757ed32f1619ee55437d8fad46afb46fb4c1255458b416aab030fc4855"
+      "sha256": "c1eb6599cb722703d37731849ec01109790dfec9928b379cb152a00fe0a82988"
     },
     {
       "path": "lang/1033/xp1_sceneryobjects_entries.xml",
@@ -6426,7 +6426,7 @@
     },
     {
       "path": "lang/1033/xp2_campaign2_shows.xml",
-      "sha256": "8be0a346002f05800bb5350a76147efdc6168f55b33c0c4be986aa8a7eb06d77"
+      "sha256": "43798be1bc1e8b6130fa09ecee2ab0bdb541ef91c31786f8a3adf939c3867245"
     },
     {
       "path": "lang/1033/xp2_challenge_text.xml",
@@ -6534,11 +6534,11 @@
     },
     {
       "path": "lang/1033/xp2_tricknames.xml",
-      "sha256": "d1ed78622696f615103c3326b096493753b04589bec0897fc1bc55b231feb114"
+      "sha256": "704176537d8382c66c81ad3a26b4a09ea82c8eddb351826005637acdfd9756c2"
     },
     {
       "path": "lang/1033/xp2_tutorial_text.xml",
-      "sha256": "f2afb3befbac4437d8df7c5385e8a40b843809a2c0a8ea49eb09c9f538b13812"
+      "sha256": "bed56cca386e80d12c7035b77dd3880ed9ac4802e291b21021ac2d6b6e2d553f"
     },
     {
       "path": "lang/1033/xp2_zoo_messages.xml",
@@ -6566,7 +6566,7 @@
     },
     {
       "path": "lang/1033/zoo_messages.xml",
-      "sha256": "6006aecaf119e975206ad9ad13201948a95baff0b718654bac1103a97ca813e7"
+      "sha256": "b0de4b0beb1f294b16fa89c53e2d309bf033702e289253800a2470b8908c607c"
     },
     {
       "path": "lang/1033/zoo_messages_cp2_edits.xml",

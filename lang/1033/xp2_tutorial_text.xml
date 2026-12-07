@@ -5,9 +5,9 @@
       <LOC_STRING _locID="xp2_tutorial1:openConstructionPanelCompleted"  >null</LOC_STRING>
       <LOC_STRING _locID="xp2_tutorial1:openTankBuildingTabHeading"  >수조 건물</LOC_STRING>
       <LOC_STRING _locID="xp2_tutorial1:openTankBuildingTab"  >수조 건물 탭을 클릭하세요.</LOC_STRING>
-      <LOC_STRING _locID="xp2_tutorial1:openTankBuildingTabCompleted"  >수조 벽을 만드는 작업은 울타리 건설과 비슷합니다. 기본적인 수조 벽 모드에는 자유 수조 모드, 직사각형 수조 모드, 8각형 수조 모드가 있습니다. 울타리와는 달리 수조 벽 모드는 8각형 수조 모드가 기본으로 설정되어 있습니다. 다음 단계로 넘어가려면 계속하기 단추를 클릭하세요.</LOC_STRING>
+      <LOC_STRING _locID="xp2_tutorial1:openTankBuildingTabCompleted"  >수조 벽을 만드는 작업은 울타리 건설과 비슷합니다. 기본적인 수조 벽 모드에는 자유 수조 모드, 직사각형 수조 모드, 8각형 수조 모드가 있습니다. 울타리와는 달리 수조 벽 모드는 직사각형 수조 모드가 기본으로 설정되어 있습니다. 다음 단계로 넘어가려면 계속하기 단추를 클릭하세요.</LOC_STRING>
       <LOC_STRING _locID="xp2_tutorial1:selectAcrylicTankWallHeading"  >아크릴 수조 벽</LOC_STRING>
-      <LOC_STRING _locID="xp2_tutorial1:selectAcrylicTankWall"  >아크릴 수족 벽 아이콘을 클릭하세요.</LOC_STRING>
+      <LOC_STRING _locID="xp2_tutorial1:selectAcrylicTankWall"  >아크릴 수조 벽 아이콘을 클릭하세요.</LOC_STRING>
       <LOC_STRING _locID="xp2_tutorial1:selectAcrylicTankWallCompleted"  >null</LOC_STRING>
       <LOC_STRING _locID="xp2_tutorial1:placeTankWallsHeading"  >수조 건물</LOC_STRING>
       <LOC_STRING _locID="xp2_tutorial1:placeTankWalls"  >길 끝에 커다란 직사각형 모양의 땅이 보이시죠? 바로 이곳에 수조를 건설하겠습니다. 우선 수조 건물 패널에서 아크릴 수조 벽 아이콘을 클릭하세요. 그 상태에서 분수대 부근에서 직사각형의 왼쪽 위 모서리를 클릭해서 수조의 한쪽 모서리 지점을 지정합니다. 그런 다음 아래쪽에 있는 화단 근처 모서리까지 오른쪽으로 마우스를 끄세요. 아크릴 수조가 땅의 직사각형에 겹쳐지면 다시 클릭해서 설치를 마칩니다.</LOC_STRING>
@@ -39,7 +39,7 @@
       <LOC_STRING _locID="xp2_tutorial1:selectPlants"  >이제 수조를 쥐가오리가 살기 좋도록 만들어 보겠습니다! 식물 탭을 클릭하세요.</LOC_STRING>
       <LOC_STRING _locID="xp2_tutorial1:selectPlantsCompleted"  >null</LOC_STRING>
       <LOC_STRING _locID="xp2_tutorial1:selectCoralHeading"  >청록색 산호 선택하기</LOC_STRING>
-      <LOC_STRING _locID="xp2_tutorial1:selectCoral"  >수조에 청록색 산호를 놓아 보겠습니다! 청록색 산호 아이콘을 클릭하고 수조에 청록색 산호를 배치하세요.</LOC_STRING>
+      <LOC_STRING _locID="xp2_tutorial1:selectCoral"  >수조에 청록색 산호를 놓아 보겠습니다! 청록색 산호 아이콘을 클릭하고 수조에 청록색 산호 3개를 배치하세요.</LOC_STRING>
       <LOC_STRING _locID="xp2_tutorial1:selectCoralCompleted"  >잘했습니다! 산호는 식물이 아니라 동물이라는 사실을 아시나요? 산호는 해파리나 말미잘의 사촌뻘입니다. 다음 단계로 넘어가려면 계속하기 단추를 클릭하세요.</LOC_STRING>
       <LOC_STRING _locID="xp2_tutorial1:selectAnimalsButtonHeading"  >동물 단추</LOC_STRING>
       <LOC_STRING _locID="xp2_tutorial1:selectAnimalsButton"  >산호, 암초 등으로 수조를 꾸미는 건 나중에 하기로 하고, 일단은 쥐가오리를 수조에 넣도록 하겠습니다! 동물 단추를 클릭하세요.</LOC_STRING>

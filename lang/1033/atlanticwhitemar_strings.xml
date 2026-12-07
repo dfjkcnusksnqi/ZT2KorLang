@@ -23,14 +23,14 @@
          Click on this icon to select the atlantic white marlin egg. Move the cursor over the world and click to place the atlantic white marlin egg.
        </atlanticwhitemar_Egg_ltt>
       <!--gift names-->
-      <atlanticwhitemar_Gift>백세치 셔츠</atlanticwhitemar_Gift>
-      <atlanticwhitemar_Gift_stt>백세치 셔츠</atlanticwhitemar_Gift_stt>
-      <atlanticwhitemar_Gift_lower>백세치 셔츠</atlanticwhitemar_Gift_lower>
+      <atlanticwhitemar_Gift>백새치 셔츠</atlanticwhitemar_Gift>
+      <atlanticwhitemar_Gift_stt>백새치 셔츠</atlanticwhitemar_Gift_stt>
+      <atlanticwhitemar_Gift_lower>백새치 셔츠</atlanticwhitemar_Gift_lower>
       <atlanticwhitemar_Gift_ltt>
          <color r="255" g="248" b="178">
-            <b>백세치 셔츠</b>
+            <b>백새치 셔츠</b>
          </color>
-         <br/>백세치를 좋아하는 관람객들이 많이 찾는 상품입니다.
+         <br/>백새치를 좋아하는 관람객들이 많이 찾는 상품입니다.
       </atlanticwhitemar_Gift_ltt>
 </entityname>
 <zoopedia_atlanticwhitemar>

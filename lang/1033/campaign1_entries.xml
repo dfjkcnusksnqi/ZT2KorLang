@@ -49,7 +49,7 @@
       <LOC_STRING _locID="C1scenariogoals:S2meetprivacy"  >공원에 있는 모든 동물의 은신처 요구를 만족시켜줘야 합니다.</LOC_STRING>
       <LOC_STRING _locID="C1scenariogoals:S2meetprivacydone"  >동물들의 은신처 요구를 만족시켰습니다.</LOC_STRING>
       <LOC_STRING _locID="C1scenariogoals:C1youwin"  >
-      	동물 보호 협회는 동물 복지가 제대로 이루진 것에 대해 만족했습니다. 이제 월샘 동물 공원에 대한 
+      	동물 보호 협회는 동물 복지가 제대로 이루어진 것에 대해 만족했습니다. 이제 월샘 동물 공원에 대한 
       	모든 제한이 풀렸습니다. 잘했습니다!
       </LOC_STRING>
       <LOC_STRING _locID="C1scenariogoals:C1failanimaldeathoverview"  >

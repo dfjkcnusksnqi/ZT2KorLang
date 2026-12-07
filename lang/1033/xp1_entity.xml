@@ -627,7 +627,7 @@
             대형 사막 동굴
          </color>
          <br/>
-         대형 사막 동굴을 설치합니다. 사막 동굴은 페넥여우 등의 안식처입니다.다. 
+         대형 사막 동굴을 설치합니다. 사막 동굴은 페넥여우 등의 안식처입니다. 
       </LOC_STRING>
       <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Small"  >소형 관목림 동굴</LOC_STRING>
       <LOC_STRING _locID="entityname:AnimalBurrows_Scrub_Small_stt"  >소형 관목림 동굴</LOC_STRING>

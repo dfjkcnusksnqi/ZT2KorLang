@@ -529,7 +529,6 @@
          <br/>
          5인승 아프리카 지프를 구입합니다.
       </LOC_STRING>
-      <LOC_STRING _locID="entityname:FourSeater_Africa"  >4인승 아프리카 지프</LOC_STRING>
       <LOC_STRING _locID="zoopedia_TermiteMound_Insects_Broken:entry"  >부서진 흰개미집</LOC_STRING>
       <LOC_STRING _locID="zoopedia_TermiteMound_Insects_Broken:text"  >
    <cell pady="0" width="1000"/>

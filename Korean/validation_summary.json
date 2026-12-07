@@ -3,9 +3,9 @@
   "version": "2026-10-11",
   "status": "static_checks_passed_user_accepted_local_layout_pending_upstream_release",
   "artifacts": {
-    "ZZZZZZKorlang2026-10-11.z2f": "8a253521d45bed3229c211fb6ec0b00139223cf4f6529b4d914688b46569f051",
-    "ZZZZZZKorlang2026-10-11-Complete-Gulim.z2f": "c1ffab07acbfd6c166a39388634c90a6d3f500f4f92e19369162dd3098b98c26",
-    "ZZZZZZKorlang2026-10-11-Complete-Pretendard.z2f": "6df90edad8ab2fca280b50b8f7173ba55037384f5071a52c7030caf754e1f751"
+    "ZZZZZZKorlang2026-10-11.z2f": "2c731608f99f003c2ab0bb8ab2f1ad12100cb32b597e001d969ad4f529c57b68",
+    "ZZZZZZKorlang2026-10-11-Complete-Gulim.z2f": "053636a15b7bc236425dab59c6a29d6c0fdadcc5068187f1f40e95c34d858ae9",
+    "ZZZZZZKorlang2026-10-11-Complete-Pretendard.z2f": "28a46f2fac00e0d9c4191083a6eb5be2a9d3ead064ab55d370b43d1f6bdc1250"
   },
   "total_xml_files": 431,
   "language_xml_files": 332,
@@ -86,7 +86,6 @@
   },
   "limitations": [
     "Custom mod Zoopedia TOC additions outside the bundled 69 entry files are not automatically included.",
-    "Inherited malformed lang/1033/aa_entity_foliage_rr.xml is unchanged.",
     "No executable, DLL, TTF, save files, or private settings are distributed.",
     "No claim of all pages, campaigns, save/load, or separate-PC runtime validation.",
     "Gulim weight change only covers packaged BFFont and eligible ui.xml/*_ui.xml rich fonts. Existing emphasis and dynamic substitutions are preserved. Other game UI and Zoopedia body coverage is not claimed."
@@ -98,18 +97,7 @@
       "static_nested_b": 0,
       "repeat_build_identical": true,
       "crc_and_bytes_match": true,
-      "inherited_invalid_xml": [
-        {
-          "file": "lang/1033/aa_entity_foliage_rr.xml",
-          "error": "mismatched tag: line 2, column 8",
-          "unchanged_original": true
-        },
-        {
-          "file": "lang/1033/speciessurvival_entries_cp2_edits.xml",
-          "error": "duplicate attribute: line 3, column 88",
-          "unchanged_original": true
-        }
-      ],
+      "inherited_invalid_xml": [],
       "content_policy": "All current regular files under lang/config, raw bytes; path safety only; no manifest or XML validation."
     },
     "ZZZZZZKorlang2026-10-11-Complete-Gulim.z2f": {
@@ -117,26 +105,14 @@
       "static_nested_b": 0,
       "repeat_build_identical": true,
       "crc_and_bytes_match": true,
-      "inherited_invalid_xml": [
-        {
-          "file": "lang/1033/aa_entity_foliage_rr.xml",
-          "error": "mismatched tag: line 2, column 8",
-          "unchanged_original": true
-        }
-      ]
+      "inherited_invalid_xml": []
     },
     "ZZZZZZKorlang2026-10-11-Complete-Pretendard.z2f": {
       "entries": 485,
       "static_nested_b": 0,
       "repeat_build_identical": true,
       "crc_and_bytes_match": true,
-      "inherited_invalid_xml": [
-        {
-          "file": "lang/1033/aa_entity_foliage_rr.xml",
-          "error": "mismatched tag: line 2, column 8",
-          "unchanged_original": true
-        }
-      ]
+      "inherited_invalid_xml": []
     }
   }
 }

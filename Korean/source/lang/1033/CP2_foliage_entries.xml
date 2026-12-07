@@ -11,7 +11,7 @@
       <img src="entities/objects/foliage/AgaveCactus/AgaveCactus_icon.dds" sx="0" sy="0" sw="64" sh="64" height="128" width="128" />
      </cell>
      <cell pady="15" width="400"><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">
-용설란속인 </font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">Agave</font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0"> 는 서반구의 사막 지역이 원산지인 식물의 한 속입니다. 가장 잘 알려진 종은 미국용설란 또는 센추리플랜트이며, 다음 알로에속과 가까운 관계가 있는 것은 아닙니다: </font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">Aloe</font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0"> . 보통 10~25년 사이에 단 한 번 꽃을 피웁니다. 꽃이 피기 직전에 긴 꽃줄기가 빠르게 위로 자라 최고 8 m (25 ft)에 이릅니다. 크고 녹색을 띤 꽃은 꽃줄기 위쪽 절반에서 뻗어 나온 짧은 수평 가지를 덮습니다. 두껍고 늘 푸른 잎은 상당한 양의 물을 저장할 수 있습니다. 커다란 잎은 끝에 가시가 있으며 길이가 약 2 m (6 ft)까지 자라 식물의 밑부분 주위에 모여 납니다.
+용설란속인 </font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">Agave</font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">는 서반구의 사막 지역이 원산지인 식물의 한 속입니다. 가장 잘 알려진 종은 미국용설란 또는 센추리플랜트이며, 다음 알로에속과 가까운 관계가 있는 것은 아닙니다: </font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">Aloe</font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">. 보통 10~25년 사이에 단 한 번 꽃을 피웁니다. 꽃이 피기 직전에 긴 꽃줄기가 빠르게 위로 자라 최고 8 m (25 ft)에 이릅니다. 크고 녹색을 띤 꽃은 꽃줄기 위쪽 절반에서 뻗어 나온 짧은 수평 가지를 덮습니다. 두껍고 늘 푸른 잎은 상당한 양의 물을 저장할 수 있습니다. 커다란 잎은 끝에 가시가 있으며 길이가 약 2 m (6 ft)까지 자라 식물의 밑부분 주위에 모여 납니다.
 </font><p /><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">
 여러 용설란 종은 경제적으로 중요합니다. 서인도제도가 원산지이지만 현재 멕시코와 유라시아의 여러 열대 국가에서도 재배하는 사이잘삼에서는 밧줄을 만드는 사이잘 섬유를 얻습니다. 일부 종의 뿌리에서는 젖으면 거품이 나는 물질을 얻어 비누로 사용합니다.
 
@@ -34,7 +34,7 @@
       <img src="entities/objects/foliage/aloevera/aloevera_icon.dds" sx="0" sy="0" sw="64" sh="64" height="128" width="128" />
      </cell>
      <cell pady="15" width="400">
-     <font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">Aloe</font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0"> 는 150종 이상을 포함하는 식물의 한 속으로, 대부분 남아프리카가 원산지입니다. 대개 살이 많고 뾰족한 잎이 짧은 줄기 주위에 빽빽하게 모여 장미 모양을 이룹니다. 빨간색이나 노란색의 관 모양 꽃은 </font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">Aloe</font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0"> 에 빽빽하게 모여 핍니다. 종에 따라 높이가 몇 cm에서 9 m (30 ft) 이상까지 다양하며, 많은 품종은 의약품의 원료로 상업적 가치가 높습니다.
+     <font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">Aloe</font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">는 150종 이상을 포함하는 식물의 한 속으로, 대부분 남아프리카가 원산지입니다. 대개 살이 많고 뾰족한 잎이 짧은 줄기 주위에 빽빽하게 모여 장미 모양을 이룹니다. 빨간색이나 노란색의 관 모양 꽃은 </font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">Aloe</font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">에 빽빽하게 모여 핍니다. 종에 따라 높이가 몇 cm에서 9 m (30 ft) 이상까지 다양하며, 많은 품종은 의약품의 원료로 상업적 가치가 높습니다.
      </font></cell>
     </cell>
     <p />
@@ -136,7 +136,7 @@
       <img src="entities/objects/foliage/monkeypuzzletree/monkeypuzzletree_icon.dds" sx="0" sy="0" sw="64" sh="64" height="128" width="128" />
      </cell>
      <cell pady="15" width="400">
-     <font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">Araucaria</font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0"> 는 남아메리카와 오스트랄라시아가 원산지인 상록수의 한 속입니다. 칠레소나무를 비롯한 여러 종이 상업적으로 중요합니다. 칠레의 안데스산맥이 원산지인 칠레소나무는 높이가 45 m (150 ft)까지 자라며 목재로 가치가 높습니다. 줄기는 곧고 옹이가 없으며, 무늬가 아름다운 황백색의 단단한 목재와 풍부한 수지를 제공합니다. 많은 소나무처럼 어린 나무는 줄기 밑부분부터 가지가 나지만, 오래된 나무는 가지가 없는 높은 줄기 꼭대기에 가지가 모여 납니다.
+     <font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">Araucaria</font><font name="Gulim" size="10" shadowx="0" shadowy="0" shadowa="0">는 남아메리카와 오스트랄라시아가 원산지인 상록수의 한 속입니다. 칠레소나무를 비롯한 여러 종이 상업적으로 중요합니다. 칠레의 안데스산맥이 원산지인 칠레소나무는 높이가 45 m (150 ft)까지 자라며 목재로 가치가 높습니다. 줄기는 곧고 옹이가 없으며, 무늬가 아름다운 황백색의 단단한 목재와 풍부한 수지를 제공합니다. 많은 소나무처럼 어린 나무는 줄기 밑부분부터 가지가 나지만, 오래된 나무는 가지가 없는 높은 줄기 꼭대기에 가지가 모여 납니다.
      </font><p />
      </cell>
     </cell>

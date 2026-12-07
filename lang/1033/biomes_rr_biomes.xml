@@ -76,14 +76,14 @@
          <br/>
          얕은 물로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 얕은 물로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
-      <LOC_STRING _locID="montane:ground"  >풀</LOC_STRING>
-      <LOC_STRING _locID="montane:ground_stt"  >풀</LOC_STRING>
+      <LOC_STRING _locID="montane:ground"  >흙</LOC_STRING>
+      <LOC_STRING _locID="montane:ground_stt"  >흙</LOC_STRING>
       <LOC_STRING _locID="montane:ground_ltt"  >
          <color r="255" g="255" b="255">
-            풀
+            흙
          </color>
          <br/>
-         풀로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 풀로 이루어진 환경을 만들 수 있습니다.
+         흙으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 흙으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
       <LOC_STRING _locID="montane:ground-cover"  >풀</LOC_STRING>
       <LOC_STRING _locID="montane:ground-cover_stt"  >풀</LOC_STRING>
@@ -123,7 +123,7 @@
       </LOC_STRING>
 	  
 	  
-      <LOC_STRING _locID="temperaterainforest:icon_stt"  >r="255" g="255" b="255"</LOC_STRING>
+      <LOC_STRING _locID="temperaterainforest:icon_stt"  >온대강우림</LOC_STRING>
       <LOC_STRING _locID="temperaterainforest:deepwater"  >깊은 물</LOC_STRING>
       <LOC_STRING _locID="temperaterainforest:deepwater_stt"  >깊은 물</LOC_STRING>
       <LOC_STRING _locID="temperaterainforest:deepwater_ltt"  >
@@ -149,7 +149,7 @@
             흙
          </color>
          <br/>
-         암석으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 암석으로 이루어진 환경을 만들 수 있습니다.
+         흙으로 이루어진 환경입니다. 땅 위에 커서를 놓고 클릭하면 흙으로 이루어진 환경을 만들 수 있습니다.
       </LOC_STRING>
       <LOC_STRING _locID="temperaterainforest:ground-cover"  >이끼</LOC_STRING>
       <LOC_STRING _locID="temperaterainforest:ground-cover_stt"  >이끼</LOC_STRING>
@@ -253,14 +253,6 @@
          <br/>
          Click to select outback bush. Place the cursor over the world, and then click to create a red red area of rocks, plants, trees, and tall soil.
       </LOC_STRING>
-      <LOC_STRING _locID="biometype:colddesert"  >Cold Desert</LOC_STRING>
-      <LOC_STRING _locID="biometype:colddesert_ltt"  >
-         <color r="255" g="255" b="255">
-            Cold Desert
-         </color>
-         <br/>
-	  </LOC_STRING>
-	  
       <LOC_STRING _locID="colddesert:icon_stt"  >Cold desert</LOC_STRING>
       <LOC_STRING _locID="colddesert:deepwater"  >Deep Water</LOC_STRING>
       <LOC_STRING _locID="colddesert:deepwater_stt"  >Deep Water</LOC_STRING>

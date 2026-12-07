@@ -131,7 +131,7 @@
       <LOC_STRING _locID="guestthoughts:AnimalEduGood">와! 이 우리는 %s에게 딱이야!</LOC_STRING>
       <LOC_STRING _locID="guestthoughts:AnimalBiomeBad">불쌍한 %s, 좋지 못한 환경에서 살고 있구나.</LOC_STRING>
       <LOC_STRING _locID="guestthoughts:AnimalSpaceBad">%s에게 여긴 너무 좁은 것 같아!</LOC_STRING>
-      <LOC_STRING _locID="guestthoughts:AnimalSubmissiveGood">재미있다. %2이(가) %1을(를) 잘 따르네.</LOC_STRING>
+      <LOC_STRING _locID="guestthoughts:AnimalSubmissiveGood">재미있다. %2s이(가) %1s을(를) 잘 따르네.</LOC_STRING>
       <LOC_STRING _locID="guestthoughts:AnimalBlowBubblesGood">와! %s이(가) 거품을 내뿜고 있어! 대단해!</LOC_STRING>
       <LOC_STRING _locID="guestthoughts:AnimalJumpGood">%s이(가) 높이 뛰어다니는 걸 보는 게 좋아!</LOC_STRING>
       <LOC_STRING _locID="guestthoughts:AnimalKickBad">%s이(가) 짜증나서 발차기를 하는 것 같아.</LOC_STRING>

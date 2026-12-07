@@ -48,7 +48,7 @@
             티라노사우루스 렉스 모자
          </color>
          <br/>   
-         티라노사우루스를 관람하는 손님들은 이 선물을 구매할것입니다.
+         티라노사우루스를 관람하는 손님들은 이 선물을 구매할 것입니다.
       </LOC_STRING>
       <LOC_STRING _locID="entityname:Carnotaurus_Gift"  >카르노타우루스 인형</LOC_STRING>
       <LOC_STRING _locID="entityname:Carnotaurus_Gift_stt"  >카르노타우루스 인형</LOC_STRING>
@@ -68,7 +68,7 @@
             스티라코사우루스 셔츠
          </color>
          <br/>   
-         스티라코사우르스를 좋아하는 관람객들이 많이 찾는 상품입니다.
+         스티라코사우루스를 좋아하는 관람객들이 많이 찾는 상품입니다.
       </LOC_STRING>
       <LOC_STRING _locID="entityname:Triceratops_Gift"  >트리케라톱스 인형</LOC_STRING>
       <LOC_STRING _locID="entityname:Triceratops_Gift_stt"  >트리케라톱스 인형</LOC_STRING>
@@ -88,7 +88,7 @@
             소철
          </color>
          <br/>
-         소철을 적당한 위치에 심으세요. a cycad plant that has survived from the age of dinosaurs to the present day.
+         소철을 적당한 위치에 심으세요. 공룡 시대부터 오늘날까지 살아남은 소철 식물입니다.
       </LOC_STRING>
       <LOC_STRING _locID="entityname:dinofence"  >공룡 울타리</LOC_STRING>
       <LOC_STRING _locID="entityname:dinofence_stt"  >공룡 울타리</LOC_STRING>
@@ -168,7 +168,7 @@
             티라노사우루스 렉스 둥지
          </color>
          <br/>
-         Click to select and then place a 티라노사우루스 렉스 nest, where T. rexes lay their eggs.
+         Click to select and then place a Tyrannosaurus rex nest, where T. rexes lay their eggs.
       </LOC_STRING>
       <LOC_STRING _locID="entityname:CarnotaurusNest"  >카르노타우루스 둥지</LOC_STRING>
       <LOC_STRING _locID="entityname:CarnotaurusNest_stt"  >카르노타우루스 둥지</LOC_STRING>
@@ -199,7 +199,7 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities/objects/food/Terrain/Terrain_DinoMeat_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-                  <p/>These giant chunks of meat have been formed into fun dinosaur shapes. They make the perfect food for carnivorous dinosaurs, such as 티라노사우루스 렉스 and Carnotaurus.
+                  <p/>These giant chunks of meat have been formed into fun dinosaur shapes. They make the perfect food for carnivorous dinosaurs, such as Tyrannosaurus rex and Carnotaurus.
                </color>
             </cell>
          </cell>
@@ -228,7 +228,7 @@
             <cell width="600" padx="20" pady="20">
                <color r="255" g="255" b="255">
                   <img src="entities\objects\fences\dino_fence\dinofence_icon.dds" sx="0" sy="0" sw="64" sh="64"/>
-               <p/>Made from reinforced steel, dinosaur fence is strong enough to prevent even mighty prehistoric beasts from breaking out of their exhibits. The upper portion of the fence is also electrified to discourage large dinosaurs, such as 티라노사우루스 렉스, from climbing over.
+               <p/>Made from reinforced steel, dinosaur fence is strong enough to prevent even mighty prehistoric beasts from breaking out of their exhibits. The upper portion of the fence is also electrified to discourage large dinosaurs, such as Tyrannosaurus rex, from climbing over.
                </color>
             </cell>
          </cell>
