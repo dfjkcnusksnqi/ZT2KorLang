@@ -567,5 +567,185 @@ class ReleaseSeparationTests(unittest.TestCase):
             font_probe.probe('Gulim', 400, '')
 
 
+class Wave3IntegrationTests(unittest.TestCase):
+    def test_bugfix_modernpc_addon_build_and_no_overlap(self):
+        self.assertEqual(
+            builder.release_filename('2026-10-11', 'system', 'bugfix-modernpc'),
+            'ZZZZZZZKorlang2026-10-11-Addon-Bugfix-ModernPC.z2f',
+        )
+        with self.assertRaises(ValueError):
+            builder.release_filename('2026-10-11', 'pretendard', 'bugfix-modernpc')
+
+        addon_files = builder.load_addon_sources('bugfix-modernpc')
+        self.assertEqual(len(addon_files), 12)
+        for name, data in addon_files:
+            with self.subTest(file=name):
+                ET.fromstring(data)
+
+        manifest = json.loads((builder.PACKAGE / 'manifest.json').read_text(encoding='utf-8'))
+        manifest_paths = {r['path'].casefold() for r in manifest['files']}
+        manifest_paths.update(r.get('source_path', r['path']).casefold() for r in manifest['files'])
+        manifest_paths.update(r['path'].casefold() for r in manifest['base_files'])
+        addon_paths = {name.casefold() for name, _ in addon_files}
+        self.assertEqual(addon_paths & manifest_paths, set())
+
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            dir1 = Path(tmp_dir) / 'run1'
+            dir2 = Path(tmp_dir) / 'run2'
+            for out_dir in (dir1, dir2):
+                with patch('sys.argv', [
+                    'build_patch.py', '--edition', 'bugfix-modernpc',
+                    '--date', '2026-10-11', '--output-dir', str(out_dir),
+                ]), redirect_stdout(io.StringIO()):
+                    self.assertEqual(builder.main(), 0)
+            zname = builder.release_filename('2026-10-11', 'system', 'bugfix-modernpc')
+            z1, z2 = dir1 / zname, dir2 / zname
+            self.assertTrue(z1.exists())
+            self.assertFalse((builder.PACKAGE / zname).exists())
+            self.assertEqual(builder.sha256(z1.read_bytes()), builder.sha256(z2.read_bytes()))
+            with zipfile.ZipFile(z1) as zf:
+                self.assertIsNone(zf.testzip())
+                self.assertEqual(zf.namelist(), [name for name, _ in addon_files])
+                for name, data in addon_files:
+                    self.assertEqual(zf.read(name), data)
+
+    def test_bugfix_modernpc_fossil_and_gameplay_invariants(self):
+        files = dict(builder.load_addon_sources('bugfix-modernpc'))
+        for mode_cfg in (
+            'config/freeform_mode.xml',
+            'config/challenge_mode.xml',
+            'config/campaign_mode.xml',
+        ):
+            root = ET.fromstring(files[mode_cfg])
+            puzzle_mgr = root.find('ZTPuzzleMgr')
+            self.assertIsNotNone(puzzle_mgr, mode_cfg)
+            self.assertEqual(puzzle_mgr.get('saveable'), 'true', mode_cfg)
+            self.assertEqual(puzzle_mgr.get('configData'), 'config/puzzlemgr.xml', mode_cfg)
+
+        modes_root = ET.fromstring(files['ui/modes/modes.xml'])
+        puzzle_mode = next(modes_root.iter('ZTPuzzleMode'))
+        self.assertGreaterEqual(float(puzzle_mode.get('snapDistance')), 0.4)
+        self.assertLessEqual(int(puzzle_mode.get('autoExitDelay')), 3)
+        cloning_mode = next(modes_root.iter('ZTCloningGestureMode'))
+        self.assertLessEqual(int(cloning_mode.get('autoExitDelay')), 5)
+
+        hotkeys_root = ET.fromstring(files['ui/hotkeys/hotkeys.xml'])
+        puzzle_hotkeys = hotkeys_root.find('puzzlemode')
+        self.assertIsNotNone(puzzle_hotkeys)
+        self.assertFalse(
+            any(node.get('msg') == 'ZT_RESET_PUZZLE' for node in puzzle_hotkeys.iter())
+        )
+
+        bin_root = ET.fromstring(files['entities/objects/scenery/ai/RecyclingBin_df.xml'])
+        recycle_tx = [n for n in bin_root.iter('ZTTransaction') if n.get('name') == 'recycle']
+        self.assertEqual(len(recycle_tx), 1)
+        self.assertEqual(recycle_tx[0].get('type'), 'credit')
+        self.assertTrue(
+            any(n.get('tokenKey') == 't_EmptyRecyclingBin' for n in bin_root.iter('ZTStaffRequestData'))
+        )
+
+        settings_root = ET.fromstring(files['ui/options/settings.xml'])
+        for tag, attr, expected in (
+            ('terrainTextureSize', 'lowmem', '2'),
+            ('objectTextureDetail', 'lowmem', '2'),
+            ('detailObjects', 'high', '2'),
+            ('specularEffects', 'high', '1'),
+            ('screenDetail', 'high', '1'),
+        ):
+            node = settings_root.find('.//' + tag)
+            self.assertIsNotNone(node, tag)
+            self.assertEqual(node.get(attr), expected, f'{tag}@{attr}')
+
+    def test_validate_addon_path_rejects_disallowed_paths(self):
+        for bad_path in (
+            'config/locale.xml',
+            'config/imeui.xml',
+            'lang/1033/ui.xml',
+            'ui/zoopedia/config.xml',
+            '../escape.xml',
+            'bin/d3d9.dll',
+        ):
+            with self.subTest(path=bad_path), self.assertRaises(ValueError):
+                builder.validate_addon_path(bad_path, 'bugfix-modernpc')
+
+    def test_write_release_notes_cli(self):
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            notes_path = Path(tmp_dir) / 'notes' / 'release_notes.md'
+            out_dir = Path(tmp_dir) / 'out'
+            with patch('sys.argv', [
+                'build_patch.py', '--edition', 'legacy', '--check',
+                '--date', '2026-12-08', '--output-dir', str(out_dir),
+                '--write-release-notes', str(notes_path),
+            ]), redirect_stdout(io.StringIO()):
+                self.assertEqual(builder.main(), 0)
+            self.assertTrue(notes_path.exists())
+            self.assertFalse(out_dir.exists())
+            content = notes_path.read_text(encoding='utf-8')
+            expected_files = (
+                'ZZZZZZKorlang2026-12-08-Complete-Gulim.z2f',
+                'ZZZZZZKorlang2026-12-08-Complete-Pretendard.z2f',
+                'ZZZZZZKorlang2026-12-08.z2f',
+                'ZZZZZZZKorlang2026-12-08-Addon-Bugfix-ModernPC.z2f',
+                'ZZZZZZZKorlang2026-12-08-Addon-RR-Zoopedia.z2f',
+                'ZZZZZZZKorlang2026-12-08-Addon-BluePlanet-Zoopedia.z2f',
+                'ZT2-ModernPC-Optimizer.ps1',
+            )
+            for fname in expected_files:
+                self.assertIn(fname, content)
+            self.assertIn('화석', content)
+            self.assertIn('최신 PC', content)
+            self.assertIn('-Restore', content)
+
+    def test_modern_pc_optimizer_ps1_integrity(self):
+        ps1_path = builder.PACKAGE / 'ZT2-ModernPC-Optimizer.ps1'
+        raw = ps1_path.read_bytes()
+        self.assertTrue(raw.startswith(b'\xef\xbb\xbf'))
+        self.assertIn(b'\r\n', raw)
+        self.assertNotIn(b'\n', raw.replace(b'\r\n', b''))
+        text = raw.decode('utf-8-sig')
+        self.assertNotIn('\ufffd', text)
+        for token in (
+            '0x0020',
+            '0x40',
+            '0x33',
+            '0xFB',
+            '0x3F',
+            '0x4F',
+            'HIGHDPIAWARE',
+            'd3d9.maxAvailableMemory = 2048',
+            '-Restore',
+            '-InstallKoreanPatch',
+        ):
+            self.assertIn(token, text)
+        self.assertRegex(text, r'(?s)0xFB.*0x40.*0x33.*0x33.*0x3F.*0x4F')
+        self.assertFalse(any(
+            0x1F300 <= ord(ch) <= 0x1FAFF or 0x2600 <= ord(ch) <= 0x27BF or ord(ch) == 0xFE0F
+            for ch in text
+        ))
+        banned_words = (
+            '\uc2dc\ubc1c', '\uc528\ubc1c', '\ubcd1\uc2e0',
+            '\uac1c\uc0c8\ub07c', '\uc874\ub098', '\uc9c0\ub784',
+        )
+        for bad_word in banned_words:
+            self.assertNotIn(bad_word, text)
+
+    def test_legacy_backport_korean_coverage(self):
+        lang_dir = builder.REPOSITORY / 'lang' / '1033'
+        for fname in (
+            'CP2_animal_entries.xml',
+            'CP2_disease_messages.xml',
+            'pdlc1_animal_entries.xml',
+            'credits.xml',
+        ):
+            xml_bytes = (lang_dir / fname).read_bytes()
+            text = ''.join(ET.fromstring(xml_bytes).itertext())
+            self.assertRegex(text, r'[가-힣]', fname)
+        xml_paths = sorted(lang_dir.glob('*.xml'))
+        self.assertGreater(len(xml_paths), 300)
+        for xml_path in xml_paths:
+            with self.subTest(file=xml_path.name):
+                ET.fromstring(xml_path.read_bytes())
+
+
 if __name__ == '__main__':
     unittest.main()

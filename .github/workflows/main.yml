@@ -42,6 +42,9 @@ jobs:
       - name: Build original patch (no complete-edition validation)
         id: build
         run: python3 Korean/build_patch.py --edition legacy --date "${{ needs.release_date.outputs.date }}"
+      - name: Generate release notes
+        id: notes
+        run: python3 Korean/build_patch.py --edition legacy --check --date "${{ needs.release_date.outputs.date }}" --write-release-notes Korean/release_notes.md
       - name: Publish original patch
         id: publish
         uses: ncipollo/release-action@v1
@@ -51,7 +54,8 @@ jobs:
           allowUpdates: true
           removeArtifacts: true
           replacesArtifacts: true
-          omitBodyDuringUpdate: true
+          bodyFile: Korean/release_notes.md
+          omitBodyDuringUpdate: false
           token: ${{ secrets.GITHUB_TOKEN }}
           commit: ${{ github.sha }}
           tag: ver-${{ needs.release_date.outputs.date }}
@@ -65,6 +69,8 @@ jobs:
               echo '- 단계: 원격 태그 갱신(`ver-${{ needs.release_date.outputs.date }}`) 실패'
             elif [ "${{ steps.build.outcome }}" = "failure" ]; then
               echo '- 단계: 기존판 아카이브 빌드(`--edition legacy`) 실패'
+            elif [ "${{ steps.notes.outcome }}" = "failure" ]; then
+              echo '- 단계: 릴리즈 노트 생성(`--write-release-notes`) 실패'
             elif [ "${{ steps.publish.outcome }}" = "failure" ]; then
               echo '- 단계: 기존판 릴리즈 자산 초기화 및 업로드 실패'
             else
@@ -90,11 +96,15 @@ jobs:
       - name: Build complete Korean patch (Pretendard)
         id: build_pretendard
         run: python3 Korean/build_patch.py --font pretendard --date "${{ needs.release_date.outputs.date }}"
-      - name: Build modular Zoopedia addons
+      - name: Build modular addons
         id: build_addons
         run: |
+          python3 Korean/build_patch.py --edition bugfix-modernpc --date "${{ needs.release_date.outputs.date }}"
           python3 Korean/build_patch.py --edition rr-zoopedia --date "${{ needs.release_date.outputs.date }}"
           python3 Korean/build_patch.py --edition bp-zoopedia --date "${{ needs.release_date.outputs.date }}"
+      - name: Generate release notes
+        id: notes
+        run: python3 Korean/build_patch.py --check --date "${{ needs.release_date.outputs.date }}" --write-release-notes Korean/release_notes.md
       - name: Stage complete and addon artifacts
         id: stage
         uses: actions/upload-artifact@v4
@@ -104,8 +114,11 @@ jobs:
           path: |
             Korean/ZZZZZZKorlang${{ needs.release_date.outputs.date }}-Complete-Gulim.z2f
             Korean/ZZZZZZKorlang${{ needs.release_date.outputs.date }}-Complete-Pretendard.z2f
+            Korean/ZZZZZZZKorlang${{ needs.release_date.outputs.date }}-Addon-Bugfix-ModernPC.z2f
             Korean/ZZZZZZZKorlang${{ needs.release_date.outputs.date }}-Addon-RR-Zoopedia.z2f
             Korean/ZZZZZZZKorlang${{ needs.release_date.outputs.date }}-Addon-BluePlanet-Zoopedia.z2f
+            Korean/ZT2-ModernPC-Optimizer.ps1
+            Korean/release_notes.md
       - name: Explain complete-edition failure
         if: ${{ failure() }}
         run: |
@@ -120,7 +133,9 @@ jobs:
             elif [ "${{ steps.build_gulim.outcome }}" = "failure" ] || [ "${{ steps.build_pretendard.outcome }}" = "failure" ]; then
               echo '- 단계: 보완판(Gulim/Pretendard) `.z2f` 아카이브 생성 실패'
             elif [ "${{ steps.build_addons.outcome }}" = "failure" ]; then
-              echo '- 단계: 모듈형 주피디아 애드온(`.z2f`) 생성 실패'
+              echo '- 단계: 모듈형 애드온(`.z2f`) 생성 실패'
+            elif [ "${{ steps.notes.outcome }}" = "failure" ]; then
+              echo '- 단계: 릴리즈 노트 생성(`--write-release-notes`) 실패'
             elif [ "${{ steps.stage.outcome }}" = "failure" ]; then
               echo '- 단계: GitHub Actions 아티팩트 스테이징(`actions/upload-artifact`) 실패'
             else
@@ -147,12 +162,13 @@ jobs:
         id: publish
         uses: ncipollo/release-action@v1
         with:
-          artifacts: complete-artifacts/*.z2f
+          artifacts: "complete-artifacts/*.z2f,complete-artifacts/ZT2-ModernPC-Optimizer.ps1"
           artifactErrorsFailBuild: true
           allowUpdates: true
           removeArtifacts: false
           replacesArtifacts: true
-          omitBodyDuringUpdate: true
+          bodyFile: complete-artifacts/release_notes.md
+          omitBodyDuringUpdate: false
           token: ${{ secrets.GITHUB_TOKEN }}
           commit: ${{ github.sha }}
           tag: ver-${{ needs.release_date.outputs.date }}
