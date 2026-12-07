@@ -3,7 +3,7 @@
   "package_name": "주타이쿤 2 한국어 번역 보충 패키지",
   "version": "2026-10-11",
   "output_name": "ZZZZZZKorlang2026-10-11-Complete-Gulim.z2f",
-  "reviewed_candidate_sha256": "053636a15b7bc236425dab59c6a29d6c0fdadcc5068187f1f40e95c34d858ae9",
+  "reviewed_candidate_sha256": "d48eef0d00bcab5ed01c1d4a5f5642045ac2670716ce2403370cab41166e8463",
   "upstream": "https://github.com/hijae/ZT2KorLang/releases/tag/ver-2024-12-22",
   "language_xml_files": 332,
   "ui_xml_files": 97,
@@ -650,14 +650,14 @@
     {
       "path": "lang/1033/SealMonk_strings.xml",
       "source_path": "lang/1033/SealMonk_strings.xml",
-      "bytes": 10311,
-      "sha256": "4b21e0b4780c90bae450b19be1234ff28d556a9f607b14c9dd07a98f36a10b08",
-      "node_count": 135,
+      "bytes": 10749,
+      "sha256": "c67eb0c6c4ac03183780186270738201cde61f891788ae220be310f2e2003578",
+      "node_count": 136,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "a0b5c017a3fcd504c0a2b21417c6d7154e417a256e7c18a3c63063f4beac025f",
-      "structure_attribute_signature_sha256": "a0be051d3a3bef19fe39b1e665fdb88e21f15df8bdd22ac186736328b0ebf769"
+      "reference_signature_sha256": "821d7443cf12085890fd0441efbe25c382d0dd5c056cb6180ea3db8cdfba0cde",
+      "structure_attribute_signature_sha256": "6a9119e8a8158768864d888c80893ec414201e6987cacf62389646c3685458c5"
     },
     {
       "path": "lang/1033/StuffedPrey_strings.xml",
@@ -686,26 +686,26 @@
     {
       "path": "lang/1033/aa_ui.xml",
       "source_path": "lang/1033/aa_ui.xml",
-      "bytes": 327521,
-      "sha256": "f639bd3829afc06a868fff8ab751c1937753babdc5a046f9202725fd65cc6e88",
-      "node_count": 3803,
+      "bytes": 330153,
+      "sha256": "98109e89a53b98457db89efe3aa2d004c24a66d576474b4601c1d0365b30b09d",
+      "node_count": 3914,
       "loc_string_count": 1671,
-      "id_signature_sha256": "e6ade6bbc8bc1b6b8290be1aa3dd0af7610335e22bcdaa281997fa948097e392",
-      "format_token_signature_sha256": "a5bf3efa95f93d685237ac09f35762bb369f00938753310143c17cbc9b93a03c",
-      "reference_signature_sha256": "e67e05afbb18263d51a634b35f18bb739273a9289a373a2e77acf38348fccccf",
-      "structure_attribute_signature_sha256": "2623cc6b6c894927abfe9ea7e4371be87ef262d17e4a28edadb4eeefcb1b2436"
+      "id_signature_sha256": "65f1e17343baf0d8346213a4840ccc91f236f37adcd3ec48df1459003b065ca7",
+      "format_token_signature_sha256": "593ec66a9d31166b3e7c0e93b742c9a41143a0766a2bea063cbf98ad2e0a3cf3",
+      "reference_signature_sha256": "1b6ac8d83b099f0d4078247190f81fe91191a791e897653f72b5d46a92eef64e",
+      "structure_attribute_signature_sha256": "115858e31cad48ebd609f07ad65366113a7a1575c85813604c56f06b45163024"
     },
     {
       "path": "lang/1033/amerikaans_strings.xml",
       "source_path": "lang/1033/amerikaans_strings.xml",
-      "bytes": 7848,
-      "sha256": "a6fb27fb292f7bea62d2d8849828116ba2df7ccf24413128cfa97dcc6d5b1b83",
-      "node_count": 112,
+      "bytes": 8023,
+      "sha256": "096c5637419eabe465c1ac6abff2d024671737b59bf712c0ff313991bb56ff14",
+      "node_count": 113,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "50c035aee19c79c4dba4ed8c3fd753b3fc1a824db57eae878b6acfb6e6b62077",
-      "structure_attribute_signature_sha256": "9cbea60625d0fc36598b673a2ff0b3eb2ad7ddef0bce3c33a3fd3805e778fc46"
+      "reference_signature_sha256": "001358497a02efe1b50451ab892e68f58e3659a243da315086b57492b16c7c6e",
+      "structure_attribute_signature_sha256": "4131948cb3d1ed783362863345be5b4f43a39a7dce456baf88f779d0c19246d0"
     },
     {
       "path": "lang/1033/animal_actions.xml",
@@ -842,14 +842,14 @@
     {
       "path": "lang/1033/atlanticwhitemar_strings.xml",
       "source_path": "lang/1033/atlanticwhitemar_strings.xml",
-      "bytes": 6852,
-      "sha256": "08354d6b2d149842ac73f694d29e6cb3a82e976a693549a7e5820e5d48d2259c",
-      "node_count": 121,
+      "bytes": 6836,
+      "sha256": "277d4aa62599047e12385a4ae30928aeb96c3bc06a892bdfd855f38b851a401c",
+      "node_count": 122,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "fc364c1645673bb6993a4ac23665b4470f820e9d0d4f7350c3c793699913521e",
-      "structure_attribute_signature_sha256": "844b67a8e28d027115e71fcb64292188c4ed64246b9727e03d67b48cab404926"
+      "reference_signature_sha256": "6fe322f03039e1f889b04740066d000c31c6566083130fb8a92cf0c04c0ce351",
+      "structure_attribute_signature_sha256": "6c1dfc915340c2d39aede2c985a4c7eb8b02b423f8ea331ae5154698966e9b6d"
     },
     {
       "path": "lang/1033/awards.xml",
@@ -878,14 +878,14 @@
     {
       "path": "lang/1033/bandrobribbonseal_strings.xml",
       "source_path": "lang/1033/bandrobribbonseal_strings.xml",
-      "bytes": 7182,
-      "sha256": "82ae80aca97298fbb873044f88ceaeb8cf2a07bde54684d2a34ddd7d15cc6110",
-      "node_count": 121,
+      "bytes": 7601,
+      "sha256": "4ee0a7d4ce7aeeb8b10ed84dead82d583fba9e589b7461c49bc6605a6487e689",
+      "node_count": 122,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "1962e817f6668caf64697fc77cff684afac6d85fb4f91a907c0289415ca54bae",
-      "structure_attribute_signature_sha256": "2dad1a80d1e6ca8931887113bf2ac94c1406068d63688de133b7c45bcad84cf2"
+      "reference_signature_sha256": "633d2886831a621051abb2930ae265d5fac0e04a8882acb5ecd14568c0bcbfac",
+      "structure_attribute_signature_sha256": "e2059b009674fbf18cad785034e583a2b1bfa14ef7c86918142724442228f63f"
     },
     {
       "path": "lang/1033/bfrenderer.xml",
@@ -938,26 +938,26 @@
     {
       "path": "lang/1033/blauwehaarkwalblue_strings.xml",
       "source_path": "lang/1033/blauwehaarkwalblue_strings.xml",
-      "bytes": 7550,
-      "sha256": "a12c59248e157db5bf6b9d992365fc9e2b18b4dddaf22401d8b1431925fb120e",
-      "node_count": 123,
+      "bytes": 8076,
+      "sha256": "49c4c9047145588efa72309048071681bc2d6efe5f6f929fc9f57922cd054a47",
+      "node_count": 124,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "335bdafc859a05bf88657128b7eb3a379beeb16d3faefaaa152de605073a3c12",
-      "structure_attribute_signature_sha256": "1acdfc1cea0b4dbe81bbc2a6c1b6666900d07d0ee2fa4f0066c7dca6bda9b3d3"
+      "reference_signature_sha256": "99241277c516f430d4f4772e5e666417acd9b13796bbfb904e3d282f1d4fefba",
+      "structure_attribute_signature_sha256": "fa4d3dcab0d3f23535ef3f7d970577c36b33a7d14a7166c2967771f2592c114e"
     },
     {
       "path": "lang/1033/bpsealde_strings.xml",
       "source_path": "lang/1033/bpsealde_strings.xml",
-      "bytes": 8224,
-      "sha256": "f6048b29f65aebd8cc98cb596ff3681b0e9bb1e909717e4e9cc7450e57b2c5ad",
-      "node_count": 126,
+      "bytes": 8628,
+      "sha256": "7a917c5584d7ceab7cd4e812da65261ea34ae8446c1534a891282188de57a5a0",
+      "node_count": 127,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "edb59343a5b7b08b50494bdb2384ca93ce10effd694300b097c10cf72b1f6345",
-      "structure_attribute_signature_sha256": "2bb601e59765bf19a27ba527fc421e4e74cfbd7a95b31d220a721a7bc4aed0d2"
+      "reference_signature_sha256": "3ce7021209dc42235d7899b98c7f6e88e04f5dc59abbbe38350ac6f9a8e2644d",
+      "structure_attribute_signature_sha256": "0b664df3bcd8eaaa4a545af114ae61e6b020a3e000059891aa3165f168c40411"
     },
     {
       "path": "lang/1033/building_entries.xml",
@@ -1250,50 +1250,50 @@
     {
       "path": "lang/1033/cubanfishb_strings.xml",
       "source_path": "lang/1033/cubanfishb_strings.xml",
-      "bytes": 6867,
-      "sha256": "2650df267e3cd67333307e539dad10c75ed23fe58db9fba3432a9c35ca0e5d43",
-      "node_count": 120,
+      "bytes": 7228,
+      "sha256": "bd5e3a4f5b7a5cac3bccda946fc6707324b350fd96aef1eb8db6ca6c67f09eb9",
+      "node_count": 121,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "b0c9841a1b99510c388a2197331aa57d01b7ef0a88aadeefc6ab7db9d9993220",
-      "structure_attribute_signature_sha256": "49b1db37114c74052ea8f9747b504b9a3d6a9cfdbd83e21d511edccd344ba763"
+      "reference_signature_sha256": "44f67db946f7af29809939ec6655472edc0927b68dd251236473daee99e0d6d7",
+      "structure_attribute_signature_sha256": "d980d969e07a97026648b07a313a63efa5dbd9b6123f38ea9aac3e76aaaf96ef"
     },
     {
       "path": "lang/1033/cymbospondylu_strings.xml",
       "source_path": "lang/1033/cymbospondylu_strings.xml",
-      "bytes": 8441,
-      "sha256": "c3e1d3cfbfe0655619064a79988228659f22d24fb8d61c90591aaae2309b1232",
-      "node_count": 126,
+      "bytes": 8815,
+      "sha256": "5c512a9a31b3b343c8f47fb97700c409f12459bca71ee151210edbb8d53f454c",
+      "node_count": 127,
       "loc_string_count": 0,
       "id_signature_sha256": "0d918fc750ccb955e7bff6b17e73a402a6b05776d4e5b328330fbc9dddd87c53",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "1ce7ac4a60bf754f2fbe048ca491ac10fa1f72238587b16ed0656f77f8e30e21",
-      "structure_attribute_signature_sha256": "eea07b30db507725802d9b6df71da36408585a72d2408d0367fbdb2b5fbedabe"
+      "reference_signature_sha256": "3804663a637c27441ebace0849b0402802ae274ead3ffbb914592c3d62e2f6b7",
+      "structure_attribute_signature_sha256": "1cf3706eb3a8761a8fe9d6ebb95b3a5df3f5e7ca250704d168659085ddc5d53b"
     },
     {
       "path": "lang/1033/devilray_strings.xml",
       "source_path": "lang/1033/devilray_strings.xml",
-      "bytes": 8076,
-      "sha256": "1e0a519dfd53ee67febad764f0d20c7afe6864e601badb69439c89b24419c317",
-      "node_count": 127,
+      "bytes": 8416,
+      "sha256": "ba54cf35fd170ee2bc31ab576727a3e8f76143d4a46d0bd0f667c0e8f5256391",
+      "node_count": 128,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "1d5a4b142313ed151da1b3a5f9267262487000d33c79c8ba7623e7b849812875",
-      "structure_attribute_signature_sha256": "526a7e73b5f9c1d780c18cb2c1c5c69d83cc696a8d91c6b6d56f6a7de65376e2"
+      "reference_signature_sha256": "3c72b6bdf7f6f9be976eb6076ff08537a5fb9226479d29dc851f4d8d5efaf6b6",
+      "structure_attribute_signature_sha256": "f493e39426452bd6921f6416b002d76558ae6509779dae41c4cd677cb7cfcce4"
     },
     {
       "path": "lang/1033/diamantsteurdenni_strings.xml",
       "source_path": "lang/1033/diamantsteurdenni_strings.xml",
-      "bytes": 7538,
-      "sha256": "104c36b1c18c91c60d4c8d5093de967fdd08c3af527483ef1ba8dede6e416169",
-      "node_count": 123,
+      "bytes": 7638,
+      "sha256": "6b760afe91292fda7e5223d86fd28c15a8c8a77c94a1a6744d48de7be7da5656",
+      "node_count": 124,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "2ea3eae1187e0df191c5080257bb0b12def953a19477d1139471ee01bc114aa2",
-      "structure_attribute_signature_sha256": "8c78004ab21a951121a065017d2cf2c57a5cf5cc49be0ff70b611b5a34d28153"
+      "reference_signature_sha256": "5f34e106f7f1e61a9851ee6ba32b8b9478e6e70b062994765c7e605574172018",
+      "structure_attribute_signature_sha256": "b7d35e0625837aee024d400f38ffa6483e349328b261292d95e23aa992bc1fb0"
     },
     {
       "path": "lang/1033/entity.xml",
@@ -1430,14 +1430,14 @@
     {
       "path": "lang/1033/gangeshark_strings.xml",
       "source_path": "lang/1033/gangeshark_strings.xml",
-      "bytes": 7590,
-      "sha256": "f0ba5fbf74390c5076ef198217a52fa692a2c47b40c7fc8c738068fcdfdfad73",
-      "node_count": 122,
+      "bytes": 8010,
+      "sha256": "328f6bec3ac386aadec85c9d0898951ebeb4b13d836115ff13b9753ac0055654",
+      "node_count": 123,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "8afe68f108453ff41d110b5c1b58c1388f8bc10b66239e1557d08fb063496b54",
-      "structure_attribute_signature_sha256": "404ee5df8f991a33c4865508fde83eb67ce90e525e6582f8f73a227fc688fea0"
+      "reference_signature_sha256": "47abdbc6be7d0b766d0237ef436c537642974694fa6edc1151f29be96c1bc227",
+      "structure_attribute_signature_sha256": "681c17357eb2dc4abd1497f8a48c6a0d18c91e76a21339e6fd90b4a210b471f9"
     },
     {
       "path": "lang/1033/glossary_entries.xml",
@@ -1478,26 +1478,26 @@
     {
       "path": "lang/1033/grampersrissosdolphin_strings.xml",
       "source_path": "lang/1033/grampersrissosdolphin_strings.xml",
-      "bytes": 9474,
-      "sha256": "1343c2ddd648c5c93151f1d18580b13e70121f48c1ca6f6e44e83eb5d9ed08d9",
-      "node_count": 130,
+      "bytes": 9992,
+      "sha256": "7361cee4639327db2815d9b8274009773a61f8a3f34539875ccaa3c7c7b1985f",
+      "node_count": 131,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "6de60afdd9c50b07bdf381e0a75a89a53c12b7f6fb6f07e760e5752677df21b7",
-      "structure_attribute_signature_sha256": "289351d2db6bf17fd22790fe480375939910acd344c8c964084f7ce55eb8979b"
+      "reference_signature_sha256": "6f965dd4e2798c408c6e66d45e9d3cabe32fefc969c86ebb28b5f55fd125d6a2",
+      "structure_attribute_signature_sha256": "583ea032c69d008ebb0129011a3267f7995cfb0617293d75664333cc8172b6e7"
     },
     {
       "path": "lang/1033/greenlandsharkden_strings.xml",
       "source_path": "lang/1033/greenlandsharkden_strings.xml",
-      "bytes": 7155,
-      "sha256": "c9d7bbf7fa377760e13f88267230ff5121bb1890fc31efe6b38b6e361fe5b29d",
-      "node_count": 121,
+      "bytes": 7334,
+      "sha256": "3c3f8a6ecfdee8f3217d3d50c29f13edd611a91f6f0365e8bd40dfc10e8e65fa",
+      "node_count": 122,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "cb50802d74a3a7442f83a0f47a3822d778f132dc6eecebb15ad8bc680d1ded0f",
-      "structure_attribute_signature_sha256": "eb0cebb0a59f02c23fed13f9ad0eb7b6625df254fe745c67bf3d72576272187a"
+      "reference_signature_sha256": "6c4c7a7a009d5135d410d93e899425b68ea90c8c652e4ae2355f7acaca6db973",
+      "structure_attribute_signature_sha256": "587381769c09e79ad9a85f3053b42cc8bc8d5fbe965c0aedb9496d852d56c96b"
     },
     {
       "path": "lang/1033/guest_actions.xml",
@@ -1538,14 +1538,14 @@
     {
       "path": "lang/1033/haringhaai_strings.xml",
       "source_path": "lang/1033/haringhaai_strings.xml",
-      "bytes": 7490,
-      "sha256": "577e5a33efef3fb985e63857d555443cac27978e1dc00b7e1cc84254b48f6c96",
-      "node_count": 129,
+      "bytes": 7867,
+      "sha256": "14f976f78333a48daadfd0e81b56767109ab0392dc5113effa05903aafc4985e",
+      "node_count": 130,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "8356e51a2d7aa3d977bc632a98f67cbc2bc14de65cd12f1659e8887b35632125",
-      "structure_attribute_signature_sha256": "2871a028e494c5c639485900e0489b9db75fd856eb3f3c20262e2830a3c61161"
+      "reference_signature_sha256": "f2abe6d6c0fef1398bb616ae8b72d6ca505f8ce2d27a060b0b4ad79038513065",
+      "structure_attribute_signature_sha256": "2af74166597c58d3ee16c0b49091d3bfcdea5622cda8a05e77825d51eb322139"
     },
     {
       "path": "lang/1033/help_entries.xml",
@@ -1574,86 +1574,86 @@
     {
       "path": "lang/1033/hourglassdolphin_strings.xml",
       "source_path": "lang/1033/hourglassdolphin_strings.xml",
-      "bytes": 7927,
-      "sha256": "e53606f11ecbd5d0bb721464facb150262ecc323e54a7f55010fa8d784d46848",
-      "node_count": 126,
-      "loc_string_count": 0,
-      "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "0833f022620810f7b35e62401034ab491735fb1d189945a4e56f4c46a769895b",
-      "structure_attribute_signature_sha256": "2b73026618e0f0c35bc247b3e50d42c18311daabcb32e989edd038073e076cf6"
-    },
-    {
-      "path": "lang/1033/humpba_strings.xml",
-      "source_path": "lang/1033/humpba_strings.xml",
-      "bytes": 9214,
-      "sha256": "c3fb6239850b174cca4b56953fabc2988113ace1c23f3ec54d98424660129a1f",
+      "bytes": 8371,
+      "sha256": "8a028132492522bdbfe3c7594c173090f4e47f46cd481fe50b10e240fe79c1f2",
       "node_count": 130,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "447652092c1823cd666b1be3849b3f696fa84dd2013639d06cc409533cc29d66",
-      "structure_attribute_signature_sha256": "7c17e0e92556f7106a124cba88744c1f792d5e6792ada0b92ddd4d43bab67a30"
+      "reference_signature_sha256": "1596f3c6ef956a7365e12674dad67e47523d0440aad6108c2de449b69449bc0e",
+      "structure_attribute_signature_sha256": "aab8760713556b03b166d627da005a0228f25a86d39c9a81a0a2b2e04b55ee5d"
+    },
+    {
+      "path": "lang/1033/humpba_strings.xml",
+      "source_path": "lang/1033/humpba_strings.xml",
+      "bytes": 9594,
+      "sha256": "7f78baf5765c58077d8488e9fb15ede6fc423866f6c4746d3e641aa2e16963fb",
+      "node_count": 131,
+      "loc_string_count": 0,
+      "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reference_signature_sha256": "d8239de90b168230d717ee2962440df134d94d47daaad065f5a66740cdd1ea0c",
+      "structure_attribute_signature_sha256": "eefb14afacabfebf35a427499ddf5894824d3de7d5e64747a1213822c113d09d"
     },
     {
       "path": "lang/1033/kaapsepelsrobseal_strings.xml",
       "source_path": "lang/1033/kaapsepelsrobseal_strings.xml",
-      "bytes": 9089,
-      "sha256": "314a9cbc3bf7d0ec4aefb1e2456e1d33e950e0a617d5aced32a1853d4c279178",
-      "node_count": 125,
-      "loc_string_count": 0,
-      "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "a9cc2806fdc70251f2165210055263b438bf0209d83b9d882381739c714ed7e1",
-      "structure_attribute_signature_sha256": "f2d84e0cf4cfe95a1dc880233a5d526b88d2c5747280472743e199371cf9216f"
-    },
-    {
-      "path": "lang/1033/kaphamerhaaibonnetsharks_strings.xml",
-      "source_path": "lang/1033/kaphamerhaaibonnetsharks_strings.xml",
-      "bytes": 6976,
-      "sha256": "1287c799ba34b2f42576a6d2518370a4ad070b672db2d70e79b8f0e4c176d456",
-      "node_count": 125,
-      "loc_string_count": 0,
-      "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "3ee5194271e1206fd931ed645cfa744e727da1d02937c789c797d76aac7c7d89",
-      "structure_attribute_signature_sha256": "2b5c9189fb605d51bc5ef3ee4130ce4681dc935e9b6662ecbc45411fca1e1e8a"
-    },
-    {
-      "path": "lang/1033/karetschildpad_strings.xml",
-      "source_path": "lang/1033/karetschildpad_strings.xml",
-      "bytes": 8943,
-      "sha256": "7245a7eccba82a6127e95b70a60a510b85480fbb6960f6cb3f1a05dffbfdb6bd",
+      "bytes": 9295,
+      "sha256": "21eefff6623f18e38391d32094130acc2fe651992e0a6fdaab07f473c02ffeba",
       "node_count": 126,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "0922353b5c92efada8d1b8094d8f64b7922d47cd3c28ddcdc2749e1a7c57a050",
-      "structure_attribute_signature_sha256": "bb9bb3e7f41c05b353c99e0aedb8b9301f443374abfe43350878ca875eb50061"
+      "reference_signature_sha256": "877e0fc4b012f7017c1bbc4c0ddf2c64d1265cea232266a3388058a63411935f",
+      "structure_attribute_signature_sha256": "ae194790025d32431530276f343bb0388e3c3e645f66e11c682e4accb28053e7"
+    },
+    {
+      "path": "lang/1033/kaphamerhaaibonnetsharks_strings.xml",
+      "source_path": "lang/1033/kaphamerhaaibonnetsharks_strings.xml",
+      "bytes": 7058,
+      "sha256": "68761a4952e3f2d8a9c687cff5a33c54d8ebe9cf9e17ae38b570708e3f62fc5b",
+      "node_count": 126,
+      "loc_string_count": 0,
+      "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reference_signature_sha256": "853981e58d4b691914485b45ccde5dd2500e320c7e6400f91578b05359bf1ff7",
+      "structure_attribute_signature_sha256": "8d1c4aec948257be76bdb7c22159a55d44c384a744f8ee32558b4a3ba0c3262a"
+    },
+    {
+      "path": "lang/1033/karetschildpad_strings.xml",
+      "source_path": "lang/1033/karetschildpad_strings.xml",
+      "bytes": 9105,
+      "sha256": "8f143b530d91f8faa6448e8efbb79ac07bf32205ba2475e40a40a79e05a6bc4a",
+      "node_count": 127,
+      "loc_string_count": 0,
+      "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reference_signature_sha256": "d46c5579a443a7d7cf98f6b152fe1989d22a4226d9ecc6ae2a179f3dc3f6d62a",
+      "structure_attribute_signature_sha256": "32c6e0535cd67f946b8a4a08937f70066405cba36c3a6d0cac064655a5ebb8e9"
     },
     {
       "path": "lang/1033/kempridleyseaturtle_strings.xml",
       "source_path": "lang/1033/kempridleyseaturtle_strings.xml",
-      "bytes": 11021,
-      "sha256": "4e60d7ea7232b578bd6f69bb340355edb715609407fd7007459bb4c946811ae9",
-      "node_count": 149,
+      "bytes": 11381,
+      "sha256": "d1f3a923973f0574f7d4b928a93c0081e637f9bb0be10f963613c9822c0eec62",
+      "node_count": 150,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "bb32c101589dbcc75465d0fa30c4af40826cc8cfa87ffca77377b5bd60f3ff37",
-      "structure_attribute_signature_sha256": "980c039f21665cddb3f9fe009913b598ca015a02c765fe72d5b14170620779a8"
+      "reference_signature_sha256": "4a119543f81d731866b5edfa7573c162b1b9a6bb6910ff03d88db02be6c7fa09",
+      "structure_attribute_signature_sha256": "e211b7e7ef5a63ba2e7cb7636c832d32206b00e0a7c53ebdfedd867198ce4af6"
     },
     {
       "path": "lang/1033/koperhaaibluep_strings.xml",
       "source_path": "lang/1033/koperhaaibluep_strings.xml",
-      "bytes": 7375,
-      "sha256": "80bc79dafcb62c4ec79db9912e2ba3e9dd3551ac183ad7218926b94c772284bc",
-      "node_count": 120,
+      "bytes": 7711,
+      "sha256": "1da769e05921a9f43ae324703d4237ff9c93b78eed9fe49facbea4a99e00521b",
+      "node_count": 121,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "d5cdf2f9515d44d135babaeb675278d745f33c6a5348f7bb30cbce7e2f34e187",
-      "structure_attribute_signature_sha256": "0f028a31d7947256db235c369013d5072cbf8053ecd562c1af05b2474f242921"
+      "reference_signature_sha256": "35303fd74181f608905dcaa1221fd7b090fe45ee81bf10c954f2ab48910792c0",
+      "structure_attribute_signature_sha256": "daf6560d0608410db680b88b7c2af4a0004cb6028980e0f93e84317d54950b96"
     },
     {
       "path": "lang/1033/legal_entries.xml",
@@ -1670,14 +1670,14 @@
     {
       "path": "lang/1033/leopardsharkdenis_strings.xml",
       "source_path": "lang/1033/leopardsharkdenis_strings.xml",
-      "bytes": 6744,
-      "sha256": "5e2127f405b7b7e67ae59559c0e7e174f67867b8a5f05ceaaafcf7cc9ae1c2db",
-      "node_count": 119,
+      "bytes": 7096,
+      "sha256": "9c796422b851a06a1079808d3295e020c7e07560e07bcbb0ba46ea98b04d8d01",
+      "node_count": 120,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "7a7130f7da929a63a62e5ee85cf9105cd91d4bd2cdbd66b85d789d2c2ad65750",
-      "structure_attribute_signature_sha256": "b260b80ac76fb517cfeb73773e948a730fc5270d50985276acb5f408d57ada21"
+      "reference_signature_sha256": "6413522d69818541a6504f0396a7fe7a88432c2739f07176ec0fe6bd1eaa70ec",
+      "structure_attribute_signature_sha256": "e4ab3acf4ed3ad38298f98f555c7874a68851431a5a60deda6b43c666bb42aae"
     },
     {
       "path": "lang/1033/loadstatus.xml",
@@ -1730,14 +1730,14 @@
     {
       "path": "lang/1033/mexicansewolf_strings.xml",
       "source_path": "lang/1033/mexicansewolf_strings.xml",
-      "bytes": 9048,
-      "sha256": "1d028a0130508e1dd746f856263fb420bf65f1aa6413f91861c7b573ca7fe1bf",
-      "node_count": 132,
+      "bytes": 9411,
+      "sha256": "7ac34b9d1a2d6ed7aae64390cc3efe2f1fd4e4ad8065b0a798d039ae7f695e65",
+      "node_count": 133,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "3e5e3e2ebca69f3dd2ebeb664281a4f0d3437cd2f38c906d844e77267c8a9d17",
-      "structure_attribute_signature_sha256": "7db923a13a8fd8514ddc3834d98999fa388815e2f808588da2601f26733b0768"
+      "reference_signature_sha256": "8c6aec0b1e767f86deb89bdb0587643b357eeb421e59cbf06f360994ccd4e26c",
+      "structure_attribute_signature_sha256": "7d59a5bd936d13449b02c2126a8c972c07a7df1989ee139beb5ac353dc29bece"
     },
     {
       "path": "lang/1033/motd_default.xml",
@@ -1790,38 +1790,38 @@
     {
       "path": "lang/1033/nightshark_strings.xml",
       "source_path": "lang/1033/nightshark_strings.xml",
-      "bytes": 7792,
-      "sha256": "b2c88d5de442c74853f90269186af67497a38c6b9ddd3567e0ed840650211ed6",
-      "node_count": 126,
+      "bytes": 7972,
+      "sha256": "084a4d5a64d2a039b40a57c777e97d8c040521527ddc93a5559f1d989d7f94f4",
+      "node_count": 127,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "419ab1f4def8a94e40f8fce3f935b3b7122f786657ff404eb5d13af36a851f5b",
-      "structure_attribute_signature_sha256": "6ab5c5c55ded9529b74320c0dcc00a189683e5f0f63970660b8f19c68837fe59"
+      "reference_signature_sha256": "96b6a93e8f690c1ac9b5a4ba2fe52ec2ef781ffc0483bd5491650fb8a8a13a28",
+      "structure_attribute_signature_sha256": "f60f6f40670794a48e18d7bbdfaae1e985614a3f05ffa1f34c6aac12c43ce6de"
     },
     {
       "path": "lang/1033/northernrightdode_strings.xml",
       "source_path": "lang/1033/northernrightdode_strings.xml",
-      "bytes": 8657,
-      "sha256": "aeeb87d18e044d045e0689826f643c8f46b4bb397054ff36e614d9435d9fa858",
-      "node_count": 135,
+      "bytes": 8865,
+      "sha256": "e52f3ed97557ee10901770a6a6411c39d6e40f9c721b0350f63595047c938f1c",
+      "node_count": 136,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "64769ba1c739642d7ebb2b211b12ef632fc5acf2cfcb37485944fb4eedb5879e",
-      "structure_attribute_signature_sha256": "bcf78bf8b842bdbe743fa14fe6bdef0010410632162c42f1ee4ac1884ed93bca"
+      "reference_signature_sha256": "d9f9d2bb2d759eace7021ea73a47ba9196fc299985fe7498fdc17259e5a9bca3",
+      "structure_attribute_signature_sha256": "ee154a60fe0bde87e5a278d693133cb12ae15467ce1c95c011e0fe6e8c4eb533"
     },
     {
       "path": "lang/1033/oorkwalcommonjelly_strings.xml",
       "source_path": "lang/1033/oorkwalcommonjelly_strings.xml",
-      "bytes": 9277,
-      "sha256": "51f277af3a90339f8b8dae642a93f1721160d5f305ddcb7b1e75699dbe24ff24",
-      "node_count": 132,
+      "bytes": 9918,
+      "sha256": "b7843b19f0d00a6000ec95a70e79f2a71621dc4b6113f6a32741810ab03419ce",
+      "node_count": 133,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "a491bd247134bb63799ac087ff707b8d7a5369402ab0b562c3abe97a5dc9c444",
-      "structure_attribute_signature_sha256": "fdfb7f5fd76bbc2c0d39ef924f266a85422a632f3f0c15ae2145f329e7d308e1"
+      "reference_signature_sha256": "a91ebedd983910cff777a435ecd3308e65c46b274f4c76f389ddf4efc163edf3",
+      "structure_attribute_signature_sha256": "185eeb11243373da77ea974debe4143786d12f4061280ff37dce2255fc721d05"
     },
     {
       "path": "lang/1033/optionshelp.xml",
@@ -2402,26 +2402,26 @@
     {
       "path": "lang/1033/pignosedturtle_strings.xml",
       "source_path": "lang/1033/pignosedturtle_strings.xml",
-      "bytes": 7776,
-      "sha256": "6466b0ac195554d7eb1f67a7a6ed55365419dd87af70cd5383cadc45725d25be",
-      "node_count": 126,
+      "bytes": 8064,
+      "sha256": "bf1fd1c54ed683197e1fd52f6806b7a2a9628dc31ef41950a1724946acb8a7b4",
+      "node_count": 127,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "e0c0ee86b42aff0866b9ff2078498e9f9d94a8078969af28916ad0356b3b25f5",
-      "structure_attribute_signature_sha256": "c77c6eca86446323b66ef198f5057fa6fb0f5d564cb722816707c033c44a1e1c"
+      "reference_signature_sha256": "67ecd6e7741e735395d73411912d6de6baaffadac93f0101fc0285a5bf9dbc31",
+      "structure_attribute_signature_sha256": "0198e9a69fcf866deb6ff91e8b411e584a63df8c15afdb2b08d155b32d06eae3"
     },
     {
       "path": "lang/1033/potvis_entries.xml",
       "source_path": "lang/1033/potvis_entries.xml",
-      "bytes": 8430,
-      "sha256": "3951c013141ada5d67467c6a6f1b7cb4e535441c722494db1b8a03b013bcc164",
-      "node_count": 93,
+      "bytes": 9102,
+      "sha256": "9b12d5dcb27b8344bc39ad9ad94865e656aa339e585dc5184eaf6d5fad222cd5",
+      "node_count": 98,
       "loc_string_count": 2,
       "id_signature_sha256": "6eb6b5b4163bdcedebfcd9d6cd455b6ddca5e4e6459ff16c09c0c2303a1a67d9",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "bd088030c5f70083ac51d40f87a57f369e362d9b6e8a3f6d44b8b034d49733a9",
-      "structure_attribute_signature_sha256": "0614c5acbd667302388e5c127e4148b466a939f9e382ae7e61e55b14604285d1"
+      "reference_signature_sha256": "260b8a6d21c3c9bb7472e08557971f31177c8dd7a5dcc2dc237d0000a02acd18",
+      "structure_attribute_signature_sha256": "65f531f4c52850fb6f2461a59f1a875a1aefb25b50607eb7e25c8be72c788d1a"
     },
     {
       "path": "lang/1033/rocks_entries.xml",
@@ -2486,14 +2486,14 @@
     {
       "path": "lang/1033/sharkreefwhitetip_strings.xml",
       "source_path": "lang/1033/sharkreefwhitetip_strings.xml",
-      "bytes": 7503,
-      "sha256": "4cf74de4dc60e987f78182d8394f8ad873dc353ff1b9c7d2145dac8c8118097e",
-      "node_count": 123,
+      "bytes": 7942,
+      "sha256": "458643ac6aed2d7f4633c8b20ff5b610480461bda7f6e0443344417b12d3c5fa",
+      "node_count": 133,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "2bdd843d3e7aec38c8446d72146ea4d6d9365246a2de151f78d15fe8a239e9ea",
-      "structure_attribute_signature_sha256": "69f44487e36dea65c78dee0e9b61037da83c55346d47e2d249ec606dda106a4b"
+      "reference_signature_sha256": "0213ad8276f9d77689dbfaa86747b3fa3301b53e965bf7df88c579fa40d7b8d7",
+      "structure_attribute_signature_sha256": "cc752e64669bad71913fbad3c69076e58e04756f7085e0f181f3cfc3cb2cca6b"
     },
     {
       "path": "lang/1033/shelter_entries.xml",
@@ -2510,26 +2510,26 @@
     {
       "path": "lang/1033/silkysharkblpl_strings.xml",
       "source_path": "lang/1033/silkysharkblpl_strings.xml",
-      "bytes": 7715,
-      "sha256": "8d1839f95783e8613a595f26ea665fd2ee50efbcd54aecfe0ef4e2c7fec9f31c",
-      "node_count": 123,
+      "bytes": 8162,
+      "sha256": "af17a9ed7486ae83c3fb59797e2de1aabe97eb94c1ca63f4f2033609c8a086e1",
+      "node_count": 127,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "0ceccaedcf0542a64852bbd6bb80278ff139765a3c2bab7ceab2576319bf2633",
-      "structure_attribute_signature_sha256": "6416e52f9d7e6efc4d6ea69f77d94f778f9199a4aea12dfebf90de600a604a76"
+      "reference_signature_sha256": "32a1040ee9bab2c2e6c5360a9e471fffbefdc3563a83303087df88dbbd194046",
+      "structure_attribute_signature_sha256": "e514ee1a0813c2214fb6e61ee8c2bbd83bd32f0f39ec18372c13326e958dd0bc"
     },
     {
       "path": "lang/1033/southernrightdode_strings.xml",
       "source_path": "lang/1033/southernrightdode_strings.xml",
-      "bytes": 8205,
-      "sha256": "75bb38eb36471dbeaf7f8423f780934f9db5c7db5794fb9fcc4acccf996b86b1",
-      "node_count": 125,
+      "bytes": 8498,
+      "sha256": "7ac9ee9666e2ff18ab78f038829d1a3bf46e8e1c8fecf12f9e28cf40e228fdac",
+      "node_count": 129,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "b8463a86261b161880b2f12d050b871e6cc16a81b5a7cda9c285bd625d7a152c",
-      "structure_attribute_signature_sha256": "89261b589e52c2f8f510e4d6f4b854cbd49054d28d43f127d607dc1dc6eada09"
+      "reference_signature_sha256": "6788c390532b87b7ee20a0bdde9628ed7ab46ec6b35cb920346df500efbc5039",
+      "structure_attribute_signature_sha256": "bf9f38ec694f521c31b2dba0d4a785828d9add700d3e05b8ec7f63e6ab0bd943"
     },
     {
       "path": "lang/1033/speciessurvival_entries.xml",
@@ -2558,14 +2558,14 @@
     {
       "path": "lang/1033/spinnerdolfijnden_strings.xml",
       "source_path": "lang/1033/spinnerdolfijnden_strings.xml",
-      "bytes": 12040,
-      "sha256": "8ee492c76bf3ec3667a293ae416c032b1617d1c007751cb9ecdd357a204d086b",
-      "node_count": 144,
+      "bytes": 12989,
+      "sha256": "7cdb70aa3a24b309358e1449eb7bf3cccbda3c54ed7a13f7e156c94f7bfa91e6",
+      "node_count": 148,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "3358df21acb8c9415b07a941d34d7723890bbfda0bf3b1b4cc989949403a4f2b",
-      "structure_attribute_signature_sha256": "9360a7e47d787831b9da507f6bbd5c728b00cb2578dcaba923b5052742911bfd"
+      "reference_signature_sha256": "93339fca2492fd3f1d952f2bca76e6a02068a7b8c0ff84ed24e0dc3f66702ffb",
+      "structure_attribute_signature_sha256": "68097bd4f1ebf04eaaa0eea516191229e0d8cca5ea7ae9b67ed7320059b4bcaf"
     },
     {
       "path": "lang/1033/staff_actions.xml",
@@ -2642,38 +2642,38 @@
     {
       "path": "lang/1033/stellerzeekoedeni_strings.xml",
       "source_path": "lang/1033/stellerzeekoedeni_strings.xml",
-      "bytes": 9349,
-      "sha256": "2077df144b088b94f39db9341a8d3de709b8fca1d59ed5cbf9d325bbf5ce03ed",
-      "node_count": 128,
+      "bytes": 10119,
+      "sha256": "8a912c086428a2e954fd2ae6bd49d635fc74bf6ae0f71bbd1ae83bf8d206aae9",
+      "node_count": 132,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "b2e83143702f61f0f946ebe519fcad39b2656e282179b8eaacdde3527b5c9328",
-      "structure_attribute_signature_sha256": "465bef6df8cf23158268f5704dd8f75f17f5f0fb3184f52f34d57fdce59f0cc3"
+      "reference_signature_sha256": "0894ae2676a85d15c0e1adc6ddbf469d2460c4747dd4b1c046325ae69c14789e",
+      "structure_attribute_signature_sha256": "16fb6402a01e4e46f021f79cd325ebbbcce0ae1da5fffa1af2a51a5e0d7cfae9"
     },
     {
       "path": "lang/1033/stormbandpinguinb_strings.xml",
       "source_path": "lang/1033/stormbandpinguinb_strings.xml",
-      "bytes": 9609,
-      "sha256": "8169d3b185987359c7783c57d2e7188edc0eb769ed4dbddb77e1bb73b4bb0198",
-      "node_count": 131,
+      "bytes": 10683,
+      "sha256": "5f018f0237509ea85dac0e0d046da7468e4318d9825d4de9a5cedcf7d07c19a8",
+      "node_count": 153,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "93d5c299adf567f8b810451a073b62f1d67eef05d111725f4fcea900f6d46571",
-      "structure_attribute_signature_sha256": "c2a96c420a879d3b3938249e85972f1dfc254ca17f80a34ba228bb4aaaa8c8d5"
+      "reference_signature_sha256": "3419d248e873e46fbeea76966d52dd1822c340d9fed62166d962d767c1446ae7",
+      "structure_attribute_signature_sha256": "22d944accbf450c88ea3b45540a36d658b35343df261464edfb4322ef00e4754"
     },
     {
       "path": "lang/1033/strdol_strings.xml",
       "source_path": "lang/1033/strdol_strings.xml",
-      "bytes": 10991,
-      "sha256": "f1f0b6f1d36b8c2188a6386d149fb39d1a514110a73797933c2ff1b8cd50ffc9",
-      "node_count": 134,
+      "bytes": 11838,
+      "sha256": "476ded2c83200ed1d8d968bdd5520cf3bc219ddc9951b6913a3ef537d0396fa8",
+      "node_count": 156,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "4bb166a37cd9ead3a0f0179940e6998d068224dd100d47df3136bc70e75ebd9c",
-      "structure_attribute_signature_sha256": "87e14d5d2f2d1273649cc96523adc56205ab2e6926ca8e9b10941de508255082"
+      "reference_signature_sha256": "445bbc7f0af7673cff972fa438558f53cec62e23b6c56858a8abe207f9eab386",
+      "structure_attribute_signature_sha256": "34c28763c251c687128eb701d92fbf79bd4ebed35558d8797db6d9a97a861f09"
     },
     {
       "path": "lang/1033/tasks.xml",
@@ -2774,26 +2774,26 @@
     {
       "path": "lang/1033/watervaraande_strings.xml",
       "source_path": "lang/1033/watervaraande_strings.xml",
-      "bytes": 7976,
-      "sha256": "e4655c667177e653b438b80a161e79723900e360f36abc9b4808a24fb955146d",
-      "node_count": 128,
+      "bytes": 8764,
+      "sha256": "166e50ce5ccef11307b4235dc5056c0ea8199e8f2bc69d2311267c8d6cfbe118",
+      "node_count": 137,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "476c93d1c2e45041d335cba4b08c0d2124d40e62b1eb98efec96107cc4a39151",
-      "structure_attribute_signature_sha256": "5b8e8cd1c616b2e43cc17cc65793b29f177cc3b9eace909e3026cda364279d28"
+      "reference_signature_sha256": "095e6cb161948c9696a75e62a1c94571eccc887aaa0960ecb779406d2756d274",
+      "structure_attribute_signature_sha256": "a4cf16ffe695b1e6b9fab4d2b5d4cbf19438b4ebe78fe18f39cc36088d7f6376"
     },
     {
       "path": "lang/1033/whitebeakeddolph_strings.xml",
       "source_path": "lang/1033/whitebeakeddolph_strings.xml",
-      "bytes": 9547,
-      "sha256": "19f08a22d146e2662b71f6061b5312fd0806ffecd75c530f76be7c840b317dbf",
-      "node_count": 132,
+      "bytes": 10060,
+      "sha256": "7162899f53481a354a5471524b7d23e21a587268a254c0bbf6604a674d0ccf26",
+      "node_count": 139,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "bcce7dbd5c959e28e1c0080d6979e11f286944f3ff616419d4829817e958572b",
-      "structure_attribute_signature_sha256": "135c1c8cd1dd592581a7450385650fea9976e1ae85a92803557a63d1df2de617"
+      "reference_signature_sha256": "6e0580ce1bf5db97dfe92e63c92b0b81133328b3830ae30b444e2d88f469e5cd",
+      "structure_attribute_signature_sha256": "2257b793fa8ce169a3d8317239d4b9e7262237e6c1d3d2405c379209a6ca695e"
     },
     {
       "path": "lang/1033/wildlifemagphoto_text.xml",
@@ -3842,26 +3842,26 @@
     {
       "path": "lang/1033/zalmhaaibp_strings.xml",
       "source_path": "lang/1033/zalmhaaibp_strings.xml",
-      "bytes": 10810,
-      "sha256": "59c2733966fddcb9ea43e45a88f3391b2f1658de63b87ef15008513a96830d83",
-      "node_count": 141,
+      "bytes": 11493,
+      "sha256": "068682c78e2409800e5b0a3e5cdbbd63a1f544993a5c5a83a408d45aaee7519a",
+      "node_count": 153,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "f43848f77c1aa3cce461d9f12097b693b7820c62dbc12355b27b08c8faab55d8",
-      "structure_attribute_signature_sha256": "ced1808ccd74cb88d6f1b208ddd9593859f48c2e80a1746fd869ec67e5846681"
+      "reference_signature_sha256": "e7e2b27dacea883e6ecee3faf2a27d6882fd1f03cef2a7a369a8c892e2a0c6ab",
+      "structure_attribute_signature_sha256": "df98b91c2f6f6f8763c3e630a7372f81191d11dc2732ad699027918a253d6c4c"
     },
     {
       "path": "lang/1033/zandhagedis_strings.xml",
       "source_path": "lang/1033/zandhagedis_strings.xml",
-      "bytes": 12631,
-      "sha256": "5935691bd376b4d336a7e281c7eb4a38a93c39aa750aacdcf1b5fbf07a461384",
-      "node_count": 142,
+      "bytes": 13720,
+      "sha256": "658b922418580818bed1f85fae152010f41e158829e4ec6e5aa4e743dbdcbf11",
+      "node_count": 152,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "3c5b006f24090d9243c8d5fed772c70a95acf817b69b532faaf9f39e407336e8",
-      "structure_attribute_signature_sha256": "ecd6635182478e2ec8042017413726534f6f109ca5a1a167aa36d2eecd2bac9e"
+      "reference_signature_sha256": "4cf92d3bd1e5330cdcb13a14f7a5649b702b13806719ee99b5e0558738e49b41",
+      "structure_attribute_signature_sha256": "caaccbba71e1cb1a23410d20a570963367c9ebd8306138cc8a4d4b5a97fba3ce"
     },
     {
       "path": "lang/1033/zoo_messages.xml",
@@ -3950,14 +3950,14 @@
     {
       "path": "lang/1033/zoutwaterkrokod_strings.xml",
       "source_path": "lang/1033/zoutwaterkrokod_strings.xml",
-      "bytes": 10028,
-      "sha256": "a3ec063fe126c2442d8b879ea611efc655099fa2b5a280043739969830dce8ad",
-      "node_count": 130,
+      "bytes": 10115,
+      "sha256": "f5f36c501428908999b7b06aac5660c7d0140666583c7afdad7fadf6d96d7952",
+      "node_count": 134,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "cd9262bc8c3e5763850a5b5dff43b0d53271b266f752e11de12fb31fa17dc69a",
-      "structure_attribute_signature_sha256": "807a43e577583989d9ea7f68f1d36d5a2b47b280f26221885882bc3613d08d96"
+      "reference_signature_sha256": "b76eef733aca3f67349ad860d06cc97ce7d176fc0614758bb5bfb24a0a2997a9",
+      "structure_attribute_signature_sha256": "91ad077e9d3cfdf9143c7bd09a88ee977b060689c04a4f869fa352ccf8ef7ce9"
     },
     {
       "path": "lang/1033/ztappstrings.xml",
@@ -4022,14 +4022,14 @@
     {
       "path": "lang/1033/zwaardvisd_strings.xml",
       "source_path": "lang/1033/zwaardvisd_strings.xml",
-      "bytes": 8431,
-      "sha256": "083083d3d3340438f5158a64a1b49218d9bff5d115284a7b0f5877382a33490d",
-      "node_count": 125,
+      "bytes": 9139,
+      "sha256": "9d128baa301b41add7957cd5fed8ad9b18a848f1192727fcbb0f1b4d795e5361",
+      "node_count": 135,
       "loc_string_count": 0,
       "id_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "reference_signature_sha256": "3b57a10eb6af9ab2197e81ba02098c0ff7090ec0ac9e180e6cd45f3b8bc38661",
-      "structure_attribute_signature_sha256": "51d3f0e30a386b6af9c35f23e08cc20bc98d9e755fece4288ec8f7c207f144dc"
+      "reference_signature_sha256": "2c3bec60ed967be1f1d34b4d98179b91831c960a8b533511dc771d5312e5157a",
+      "structure_attribute_signature_sha256": "16bb7a6f01ffae532f8070fd50b19419a8920581cc8ed54e03f7690cdc0269f9"
     },
     {
       "path": "lang/1033/zzz_ui_patched_rr.xml",
@@ -5186,7 +5186,7 @@
   ],
   "font_family": "Gulim",
   "optional_font_family": "Pretendard",
-  "optional_pretendard_sha256": "28a46f2fac00e0d9c4191083a6eb5be2a9d3ead064ab55d370b43d1f6bdc1250",
+  "optional_pretendard_sha256": "8d3eb9ebe4beccdaf62c280deeacba33c51237ebfcbb16ba1dd449172f52f2f7",
   "base_files": [
     {
       "path": "config/locale.xml",
@@ -5198,7 +5198,7 @@
     },
     {
       "path": "lang/1033/aa_CP2_tutorial_text.xml",
-      "sha256": "b5dbfde146d9c7fa670f40c1d9f6b86ca577f6a71735bf3eb613c3198c76bcbb"
+      "sha256": "51cf28c11d1b08048f6fe7b138fa60f158ba6f0084a3766acb5f8e7b0f96a5c7"
     },
     {
       "path": "lang/1033/aa_entity_foliage_rr.xml",
@@ -5206,7 +5206,7 @@
     },
     {
       "path": "lang/1033/aa_ui.xml",
-      "sha256": "9430168a10e9a0b9cef84e62e993e6faae99a0523042da80fa6f3204d4ddb7ba"
+      "sha256": "d0621a7d077091b6c5f9f757d107c1dd54d67cebdbb99934c2cdb4622ebf07e3"
     },
     {
       "path": "lang/1033/aa_xp1_entity_foliage_rr.xml",
@@ -5214,7 +5214,7 @@
     },
     {
       "path": "lang/1033/amerikaans_strings.xml",
-      "sha256": "ad30441ff0572bd8e58c1688bb5e412e5f0faaca75699bc368d2789cd2ed88a1"
+      "sha256": "3d249520a7730c1d345d67c0e180a1956bcbc72c29e72291d7ab8a47b67379c2"
     },
     {
       "path": "lang/1033/animal_actions.xml",
@@ -5258,23 +5258,23 @@
     },
     {
       "path": "lang/1033/Aquarium_giantoc.xml",
-      "sha256": "34903e49805c9cfa2a8c4cb7f49297fbe2fdb229009a9874ce623ab7a0d4c03a"
+      "sha256": "3e6855dc27aafed4b571f1ddff7b59b2373896d66d95c8d147dd4669340693aa"
     },
     {
       "path": "lang/1033/Aquarium_horsesea.xml",
-      "sha256": "aba9d5560d077d41a669efb54342fb303ac39d130f1eae016a110d45dae015d2"
+      "sha256": "406c13a58f5ece2631879bfc5143e719f292feed47f1aa572d8349e4adc76dcf"
     },
     {
       "path": "lang/1033/Aquarium_paardsea.xml",
-      "sha256": "b62facd00a55cd9182740693cd3f79e5d08250ba26ff02431bc131385d789248"
+      "sha256": "85907afb2373ae4c5cf8dceee602630a6c826063f1405f5eea6980f8120906d7"
     },
     {
       "path": "lang/1033/Aquarium_pusocto.xml",
-      "sha256": "4b3734d8462fb802a473dfa4b9e9dac6f1a238c027b5340f48309d5890a521ec"
+      "sha256": "39f2c362cea6488f0effa8dece06fbd6e6f4e7630a38027bc15bce650bf321ca"
     },
     {
       "path": "lang/1033/atlanticwhitemar_strings.xml",
-      "sha256": "d8de1f7b82fddedc4cd532e4c890413c13c73dce326c72616262a7328622d3f6"
+      "sha256": "c75ff57b182632bd2a74f033f3778e105c8c847e8850114b652859c708a9d857"
     },
     {
       "path": "lang/1033/awards.xml",
@@ -5286,11 +5286,11 @@
     },
     {
       "path": "lang/1033/bandrobribbonseal_strings.xml",
-      "sha256": "98fbf3cbcc63a9be371cf94a960c2fc929014f506d6ba2136e62d7d722b048fd"
+      "sha256": "902d84ce2b8d52d0dfb1b643e472999d979f58da13cb338cfbc24d0405603e57"
     },
     {
       "path": "lang/1033/barracu_Koi.xml",
-      "sha256": "60fee634bf0a0b0d05c0ad46ea371db0190d195689c4cbd73e2a16c04685faec"
+      "sha256": "ab8353e20fb8cb40d152fb63f98712493b5810322ef4bbba3d5fc2b1093f4a68"
     },
     {
       "path": "lang/1033/bfrenderer.xml",
@@ -5310,11 +5310,11 @@
     },
     {
       "path": "lang/1033/biomes_rr_biomes.xml",
-      "sha256": "40780343ab6aafbdb950fbf94999242cd1da35368d1830070e5d116999719346"
+      "sha256": "d46a09930e3bbe60a029fffa789813a6ddef1aebba96d36127a22c7545ec6ca7"
     },
     {
       "path": "lang/1033/blauwehaarkwalblue_strings.xml",
-      "sha256": "6cea063029fbc71d563c4859e1aad08e800687b1fe2417f48644b64949ef0d84"
+      "sha256": "5ab26bff2f9b53ffd4ba9934448f13543ebf1ac51276150c57286fa8bdf6edfb"
     },
     {
       "path": "lang/1033/BleuPlanet_filter.xml",
@@ -5322,15 +5322,15 @@
     },
     {
       "path": "lang/1033/bloedk.xml",
-      "sha256": "fe57aeb0b3f1938e544fc013588bdaa7122737aee2ccb7688c063160836bf69b"
+      "sha256": "9bd08a0f4113d02aa88031a82187336c891c5ff51b935d686fb6d9b7b43c3f30"
     },
     {
       "path": "lang/1033/blueplanetd_arch.xml",
-      "sha256": "a7e150d28895ce3754cdfda7ae4584cc35664fb8c881cb2a3abeec2912f126df"
+      "sha256": "f96b8a20cc0a3ea821c7d47f057ec86dd2bb892ef435ab6cd0d80dd320285be8"
     },
     {
       "path": "lang/1033/bpsealde_strings.xml",
-      "sha256": "208ab1ac2522a1de0bdabd4afa9710ab96e848fff996a4920caf803c58007530"
+      "sha256": "adbbe30f7a6b389f86a88d3365224366455bf390f9c58c6d6e3b5d8dd60a7d4d"
     },
     {
       "path": "lang/1033/building_entries.xml",
@@ -5338,7 +5338,7 @@
     },
     {
       "path": "lang/1033/bythograeatherm.xml",
-      "sha256": "1f4b2d8d59874c796162a1cf75e8dc7f4f75e149af1cc9fdd7e7e28d0bd9632e"
+      "sha256": "9644882c8c06614a3c433bb75ddf56bf8e9df21ec5de442ca8937d274cbf8810"
     },
     {
       "path": "lang/1033/campaign1_entries.xml",
@@ -5358,11 +5358,11 @@
     },
     {
       "path": "lang/1033/chevrontangned_Koi.xml",
-      "sha256": "9920985d438ea95b6618a0e9ddcc692429dbaccdd61a02211301b95db490ace4"
+      "sha256": "e9528f80f6a52e96bcf2d7037a05d6ac061ba4bffa7f08e65947193b8c8fb517"
     },
     {
       "path": "lang/1033/clearfin_Koi.xml",
-      "sha256": "08188717310822c5988018ce9fa808f0b1cbfd2a74c20cb02b8f365f227fb513"
+      "sha256": "666aaa0979e6e923ff8dfd5d5a48a74f26f2551b180d1445b270790362739fa9"
     },
     {
       "path": "lang/1033/common_challenge_text.xml",
@@ -5586,15 +5586,15 @@
     },
     {
       "path": "lang/1033/cubanfishb_strings.xml",
-      "sha256": "795967d23f823d274b31e7081d70c8a0e149d1636940a60fcda7966605ecbb46"
+      "sha256": "d20d90f0db549037c37512a19a9d954cd8581109425c6068c1240ea562242770"
     },
     {
       "path": "lang/1033/cymbospondylu_strings.xml",
-      "sha256": "ecb93791185a7c6666c531f31712d92f9744a79769b747a3967d04790c9d8b8c"
+      "sha256": "215c8044f972028f0c62646802f6a61ad7419f70170393a4c5037b0f3f38a75e"
     },
     {
       "path": "lang/1033/demaniacftoxica.xml",
-      "sha256": "c39d73cead5612ba0a4bb0c13292b4dd623b13144866f454d60e1d8becdc2f9e"
+      "sha256": "35b4426422b286a31db8e66bec49284a7d9b1a55c3e9005ae804529cf54d5188"
     },
     {
       "path": "lang/1033/DesertTheme_strings.xml",
@@ -5602,19 +5602,19 @@
     },
     {
       "path": "lang/1033/devilray_strings.xml",
-      "sha256": "5fff956fd5fc8e7da160795aab7215dc8c2053543192cc7c6a21aab7e8755388"
+      "sha256": "df656b6e851d942b3131caf5d2a0e4f17cd805a143e7a9e9b29f232fa3e8db34"
     },
     {
       "path": "lang/1033/diamantsteurdenni_strings.xml",
-      "sha256": "fe2835b278644c7de02f8677f79d04aefac74ffc4e5e853a6c438e9374b80c5d"
+      "sha256": "c5cce349b035d5fe02adad751d914b54985741a85212c7a1338227b18d81e13f"
     },
     {
       "path": "lang/1033/Diepzeebijlvis_Koi.xml",
-      "sha256": "7557afe3ab88ac23c0410270fc0664f46244070274a316e73cb3d15d9a30d4b1"
+      "sha256": "3f608eb67bd58d803fa0d9da6dd78aa5d1f96e584d5979ad9c7de8b6ba14ff39"
     },
     {
       "path": "lang/1033/dodema.xml",
-      "sha256": "a1ce3018f0efc072f41ba8e2321b6e9f46a0019722ee45929a54d58dc615ec9f"
+      "sha256": "a0fd26344c5c37386ef85fff0631713cb6223945877e4eec68a624c46c8224fa"
     },
     {
       "path": "lang/1033/entity.xml",
@@ -5630,7 +5630,7 @@
     },
     {
       "path": "lang/1033/eriphiasebanabp.xml",
-      "sha256": "777026e2d5de59c2d1011f79047c279d2b77d31e886c2a996d49f0e82d2d1df8"
+      "sha256": "9fd86860ee59c35d3513e8706e6250ed014186bc93eab9dda81cb6e0066bb59a"
     },
     {
       "path": "lang/1033/error_messages.xml",
@@ -5670,11 +5670,11 @@
     },
     {
       "path": "lang/1033/gangeshark_strings.xml",
-      "sha256": "fbc255b6438079a19d537e091e04371b365e2feddcb0923ff87184416e3c92bf"
+      "sha256": "cfd467f42ac45683da608e3b0d5deae29c2db6d90429b6c50c7dc87243bbb394"
     },
     {
       "path": "lang/1033/gianttable_Reef.xml",
-      "sha256": "9227e3f6f6b061851b0eeca60ed0fc5c6dc79b027ef0537792a1c9c0099dc8f9"
+      "sha256": "16c7b0cb5803fe113243c1fc144fdbb6d47866124dc24d103eb64c2be7e7d179"
     },
     {
       "path": "lang/1033/glossary_entries.xml",
@@ -5690,15 +5690,15 @@
     },
     {
       "path": "lang/1033/grampersrissosdolphin_strings.xml",
-      "sha256": "e6b39ea07f80bffa221c02fc0d372da33cb9113515744aa8198ab10334a0311d"
+      "sha256": "1b29a1e4fc3cb46fa74463da09b02d3587b7b31c995e5f04372e689b1edfaa72"
     },
     {
       "path": "lang/1033/greeneggcrabden.xml",
-      "sha256": "ded44780eed6c164688ae158fee54cf212db5848e1ee609720d488d331a57385"
+      "sha256": "5502de5862bc7491eb691565d3b89952580b83640eda5bbd5aa28663551ff3e6"
     },
     {
       "path": "lang/1033/greenlandsharkden_strings.xml",
-      "sha256": "551bdc0f1e1543b40d42fd81e0d2fb8fdd776b37f5a8718d008692f6a8ac6f35"
+      "sha256": "9fe94adf6a4faa490a0d52feff36c83d91ddd0e9140ab8e88da09deb52522ddd"
     },
     {
       "path": "lang/1033/guest_actions.xml",
@@ -5714,7 +5714,7 @@
     },
     {
       "path": "lang/1033/haringhaai_strings.xml",
-      "sha256": "804fcc9f0fe25f52d7768e94194cea10dec7bccc79ee54946686a4983b3a61e9"
+      "sha256": "4501054323b559961af0ffacf916a2008d4576c15dbb546476503facd4e301e8"
     },
     {
       "path": "lang/1033/help_entries.xml",
@@ -5726,47 +5726,47 @@
     },
     {
       "path": "lang/1033/hourglassdolphin_strings.xml",
-      "sha256": "a8f71c35c4f9e39bcf6130821bf9a8fd999c288cb7632881c2b4d09314b1edc9"
+      "sha256": "8b244df4252044aa560c6865b2ab9760333149f2359dcc6721c4e8cfb8c8ee61"
     },
     {
       "path": "lang/1033/humpba_strings.xml",
-      "sha256": "96eaa7e0754d31dffc685256b26e7802182ce2ca186eb9daceee913a840a16bb"
+      "sha256": "ca7f05738aab69a918c9d51b37b083bceeaeb2652cf9489ec23e3d89fccad642"
     },
     {
       "path": "lang/1033/kaapsepelsrobseal_strings.xml",
-      "sha256": "fa365b66b83b112e1dca2574405729e568f6c9fdaea8c6d83faa5ebfd10fbee2"
+      "sha256": "4a33dc728060c218ee9f1a985c2235c2cbe39ffe3cbd25ca764b551e630ae62c"
     },
     {
       "path": "lang/1033/kaphamerhaaibonnetsharks_strings.xml",
-      "sha256": "c1e365b6c40346a3ef1ebcba1c8136f80049fbcd5eb903bdbca401c1e55c6f77"
+      "sha256": "8efe00b337920da8834ec9858d2b2f8a3dff601a2e8f25664d17f506f57eac0a"
     },
     {
       "path": "lang/1033/kar.xml",
-      "sha256": "2f2c9c901943a876d40cf4084873bfa8d063e21828b9a0e2bf0e009f8796e71c"
+      "sha256": "dc14c4740b27a330846327fabb702a11ceed7f830dd2f9a9352578ade7d1c189"
     },
     {
       "path": "lang/1033/karetschildpad_strings.xml",
-      "sha256": "c28e1a07dba841e0d50915c51b79745aeaec79b8d4cd118f91b7d6db574da949"
+      "sha256": "b2c84aa85883eeb92dbd5402f802b08284d9d6aa43c3db061865d8ee51cb3495"
     },
     {
       "path": "lang/1033/kempridleyseaturtle_strings.xml",
-      "sha256": "1c9a1c5c9fd0cf7da566cce82670590124f9860d5da49686f86355160ce0c500"
+      "sha256": "cec57fb9971cec932bb93420684e6e854838cd5ba82a913c9bf3952a1b3371c4"
     },
     {
       "path": "lang/1033/knolwierbp.xml",
-      "sha256": "cb609b73f35565923b8ff25dfce82682d86af26abbbcdffef44113a1a2838701"
+      "sha256": "0e82b365019d95af7d7f42a147d73ce0709311df5c1b1229fcc84677862bd222"
     },
     {
       "path": "lang/1033/koloniezak.xml",
-      "sha256": "ee5023d46fdc137843f92cd21338a3635de279091fda8dab88bdf77bd600d6eb"
+      "sha256": "67419f2226379b9c955d49ef78ecd270fde8f9bc0b4b699b02006a81bbe51919"
     },
     {
       "path": "lang/1033/koperhaaibluep_strings.xml",
-      "sha256": "92adf02f084aa1d481abba40dc4bff5de2c1e09b00bc5f94a065b7694f8a4372"
+      "sha256": "d3761bad97f1da3aa1476ffadf2743bfffc9fa5475a1694594abb421a3427a23"
     },
     {
       "path": "lang/1033/lantaarnvis_Koi.xml",
-      "sha256": "39266bca72c18ec2698784c2d1d944d9038ff4d7017c1f2dcb99b791116a6cdc"
+      "sha256": "0e0cedbfd4f44228c851fd8c03cac4829d6275a6e1932999aad5da894015443c"
     },
     {
       "path": "lang/1033/legal_entries.xml",
@@ -5774,7 +5774,7 @@
     },
     {
       "path": "lang/1033/leopardsharkdenis_strings.xml",
-      "sha256": "dffcdf9a7310d4c828226aa643c5715978bcee2753bcab9c0f37e4db3c99a108"
+      "sha256": "84847e50378ba36c4929511656129637ebdf3aeabb72485129242ef65ac863d8"
     },
     {
       "path": "lang/1033/loadstatus.xml",
@@ -5794,7 +5794,7 @@
     },
     {
       "path": "lang/1033/mexicansewolf_strings.xml",
-      "sha256": "36330c6741887504652338439a071e2f2bdd85c005015101407e3663848f2a68"
+      "sha256": "5980f51d126f4dfc67115100ef498b826b041eab1a9385357c20814a59235072"
     },
     {
       "path": "lang/1033/motd_default.xml",
@@ -5814,19 +5814,19 @@
     },
     {
       "path": "lang/1033/nightshark_strings.xml",
-      "sha256": "3f7dfcfe04679432a6bcb9f0b36ac0cb725824388f6501c03733dfcd52f3e000"
+      "sha256": "95066e7e7b3f6196dca295e61ecdc835b7addae33d4e06424b437e72f8eaf707"
     },
     {
       "path": "lang/1033/noordzeekrabden.xml",
-      "sha256": "a7bc3b4789fe95aa3dc4db6dcdf633b75582c4ac76fe72c2ea8bfdd03317ad10"
+      "sha256": "3860236feba627bf75300d3397d1e1f48c726814f5421173f355096fa46d83e0"
     },
     {
       "path": "lang/1033/northernrightdode_strings.xml",
-      "sha256": "ed3396a63480144957629e7e0e2468feca531737dff22ad1117317ec45e2ed9a"
+      "sha256": "207def928334a9a75651cb2c8eb5b3b2293195c9f12c90ec89175473de215d4b"
     },
     {
       "path": "lang/1033/oorkwalcommonjelly_strings.xml",
-      "sha256": "edcdeafc9d6cf96c278eb938d416547956539f46a5fc047c71cbd4a5f9b07f0f"
+      "sha256": "fa27f39450c29c033b3e0583dbf39217c031eb667f45cf8437fe7693365359d1"
     },
     {
       "path": "lang/1033/optionshelp.xml",
@@ -6010,27 +6010,27 @@
     },
     {
       "path": "lang/1033/pignosedturtle_strings.xml",
-      "sha256": "62f72faae65333032a3c628b7782936f25301f9c3bbf1febd2333e803cb0d2fc"
+      "sha256": "f53e7ef84bd79993054c1b1f84f2ddd54d5c350d8471274bc8709166976645d0"
     },
     {
       "path": "lang/1033/potvis_entity.xml",
-      "sha256": "c64ec53d0fb30c8dba96a7c1782f0e7e84de3dcd430afc29184d0f3fabe50eef"
+      "sha256": "bb2b50d5ebcad27e873d48ddd914cadcc3726ba72a2267878cf23229eb462e88"
     },
     {
       "path": "lang/1033/potvis_entries.xml",
-      "sha256": "8fc16f8b0a8801a108ce93e7c0a703770c1649d951a02da5f6ad29612c791c73"
+      "sha256": "9a1a722eeb7bdc0d00f56c93b9ca1e08bb7a751ee6d66344b0f4c007ec6ca56d"
     },
     {
       "path": "lang/1033/potvisdennisb_mm_entries.xml",
-      "sha256": "98fece95e2d0e73b1e8c94c90074546302500e632126265ea386f655f370c7a7"
+      "sha256": "931c916c4600ae05c0ab9c62d09f67e6b31c4cc49458b7a410f6ea6b05de3e81"
     },
     {
       "path": "lang/1033/Purpletangreef_Koi.xml",
-      "sha256": "9321272d5218e3e905aa8f859aad48dea0cc63e42c5f67b83e5371afa086d72e"
+      "sha256": "8c2ae5a3c26e8628727ef12d1dd6c618d806ac51792166015fe6241aeaa2afac"
     },
     {
       "path": "lang/1033/reuzenvallis.xml",
-      "sha256": "dba9afa51663f85cf8bba7f956e3d4cffc7b075f53043236f423ad6d269983c5"
+      "sha256": "1b40dd8cfa3e5e988c7ad149e325c990edf771eec97837fee5674098182c6176"
     },
     {
       "path": "lang/1033/rocks_entries.xml",
@@ -6038,11 +6038,11 @@
     },
     {
       "path": "lang/1033/rocks_rr_strings.xml",
-      "sha256": "38079d8c48e4d8649a3270e2a01a2730956e6a65b9d9e6bf99230a987f1a93de"
+      "sha256": "3c00f680c32b8c5a31ef7392b4aa0d9e17cd79cc40e01118616fae60a77617a9"
     },
     {
       "path": "lang/1033/rodekoraalkrabb.xml",
-      "sha256": "c030e1e1c8c74b09fdeb0b90f0c45736b87b49f334ccaf175fd7054f1314a509"
+      "sha256": "c043d4749e5830535d8ffe4161d390b69d1a76c6a685b8de58f35b0c641408f2"
     },
     {
       "path": "lang/1033/RR_part1_zoomessages.xml",
@@ -6050,23 +6050,23 @@
     },
     {
       "path": "lang/1033/ruisvoorndenni_Koi.xml",
-      "sha256": "833bb78defb24d1ba1d6f7d1aaae34bf64153a362d41dfd2690e1864beaf5514"
+      "sha256": "60a03b7b41bb818138efa609adec941ba1e1627a22ade0e84f0a0b06379e4438"
     },
     {
       "path": "lang/1033/sailfintangned_Koi.xml",
-      "sha256": "e0b730414abf5d732b957bf54fa82d0ab836545db55134175bf152a72c3b11de"
+      "sha256": "bc038f62f4f8fcb04dc5bce6a2a1fba4e3a77166d137746bb9c78702e8cb5f5c"
     },
     {
       "path": "lang/1033/Scenery_carsq.xml",
-      "sha256": "4ffcb596858b4c5fabce4e09a40237ccdcaa6b1e539f0a06571594a6263c7f97"
+      "sha256": "103d7a4a8203260e49da275c8786be6e78ff2c27e1acf143e5a7b8021d2da8c0"
     },
     {
       "path": "lang/1033/Scenery_depse.xml",
-      "sha256": "e465c4f400abc0e61211497167f78f694369992ed897798a20875403687a3464"
+      "sha256": "027b7d9139583723d627cd3fbaa14df20dc9fcdbc62182ae5115f27abe64d890"
     },
     {
       "path": "lang/1033/Scenery_stira.xml",
-      "sha256": "bdd45906a944bef6d8d5e82964f13518f1d5e3963cfa7ad2e82942453657a434"
+      "sha256": "ae85d6804dec81cd042cf7fdc6a76990d7dfcfff4f6795907356e1a85317a316"
     },
     {
       "path": "lang/1033/sceneryobjects_entries.xml",
@@ -6086,19 +6086,19 @@
     },
     {
       "path": "lang/1033/seadragonb.xml",
-      "sha256": "96ee1496f8a320136c6b761ba48d0bb608f97c423834ae0eea4a6b3bdb30aea2"
+      "sha256": "4442786e61cb46f510482525a4c8fffba37f578244ea2c993f4585cee0f0afa8"
     },
     {
       "path": "lang/1033/SealMonk_strings.xml",
-      "sha256": "12bc59681b2efb1354e15e790fbb45f0992754cafd455e8196216606ffc5c597"
+      "sha256": "c073186bd4ea5505c13c2b8cd3069ff7524ef3a959404606af6ba16337e12486"
     },
     {
       "path": "lang/1033/seapin_coastal.xml",
-      "sha256": "5d356232f460441e5c750b10824385abdca26b283eb922f0d728d052a57ccc64"
+      "sha256": "990630472f24e88d72393712378358cff2c49c6dba841f640d543178e9661200"
     },
     {
       "path": "lang/1033/sharkreefwhitetip_strings.xml",
-      "sha256": "5a691cc2b1a3e47c10ce91fb18f7dc05fb74532eb3063a16aafba566afad33e3"
+      "sha256": "5c204cb41607fe7f94f58ac0fcb8effd7217b1313fe3fe32ed28b71f6f72d629"
     },
     {
       "path": "lang/1033/shelter_entries.xml",
@@ -6106,11 +6106,11 @@
     },
     {
       "path": "lang/1033/silkysharkblpl_strings.xml",
-      "sha256": "d73579eb748d187439bb3832bef60ee82ff322c34091780c471e4563fa86cc0b"
+      "sha256": "6941416e4f7b748cc29eb367583c50e0867564aee1cc4261ebc2084f221de231"
     },
     {
       "path": "lang/1033/southernrightdode_strings.xml",
-      "sha256": "fa15575fb897c897ea9e88787ef5c38feee38de52e2ee466661bd728664d0f1d"
+      "sha256": "b81e36eaf9502b62b1f6e6d9e92d3668100e4cbfad9b58ae4d5579a1706e78dd"
     },
     {
       "path": "lang/1033/speciessurvival_entries.xml",
@@ -6122,7 +6122,7 @@
     },
     {
       "path": "lang/1033/spinnerdolfijnden_strings.xml",
-      "sha256": "5515e4fa0deb1e6c3471dc1a0601e7cae4bfd414c3dddce660e8e1c885d02be5"
+      "sha256": "7a0c16f389791707fc3a3c2ee524b8547b143ec990bfe37b79d8e13139be3409"
     },
     {
       "path": "lang/1033/staff_actions.xml",
@@ -6150,19 +6150,19 @@
     },
     {
       "path": "lang/1033/stellerzeekoedeni_strings.xml",
-      "sha256": "f3c00ad9c93472df20883f0030855af3a0fe74521c7df7e4707ef982994b15c9"
+      "sha256": "39e823870940e8e64b173328939cd34e5fc6232139ad6a9f5641d24fbb820cf0"
     },
     {
       "path": "lang/1033/stormbandpinguinb_strings.xml",
-      "sha256": "ba9df99d69ff6ebc1be94bf3ff2cdf09d310d0f589925062f89aa16743d0bbc9"
+      "sha256": "76888e668efd1d4e81854607546668c53e296d053bdacbdf0ab30917710567ec"
     },
     {
       "path": "lang/1033/strdol_strings.xml",
-      "sha256": "8346db9f37cbf3a240bc82905fa21f32af4857e1e91d46dd5a164bc5988d8bfe"
+      "sha256": "3fb352a6b56ddd027ca728cc016fbab987e5e97146a9739cb1c0f37cf68c2cd9"
     },
     {
       "path": "lang/1033/TangPowderBlue_Koi.xml",
-      "sha256": "d7f125f1411fd457dbffd2ec0c9e8a75d7994deb9d7b8ee8d9c19ec72e0a1972"
+      "sha256": "889dbe73a32b80876062b93ea97c569c9b6476f16d9935dceada6a71c8866762"
     },
     {
       "path": "lang/1033/tasks.xml",
@@ -6178,7 +6178,7 @@
     },
     {
       "path": "lang/1033/trashcan_BP.xml",
-      "sha256": "18b5196e53c9d34f5501ff986ba93f5619b6c7529052170b712b964681a53a97"
+      "sha256": "12999a153094bc0e76baa32529d7f2b744de8854c995381e93e3fba1448b5bc5"
     },
     {
       "path": "lang/1033/tutorial_text.xml",
@@ -6190,7 +6190,7 @@
     },
     {
       "path": "lang/1033/twospotk_Koi.xml",
-      "sha256": "4381c0aa37ae83320e65928689f09c50232ad5d1eda235ec299408e99cee57a6"
+      "sha256": "2fdc28edd9d02d0837ac636037090b534d9bff4eba055f1588d53f8b02bf5dc0"
     },
     {
       "path": "lang/1033/ui.xml",
@@ -6206,27 +6206,27 @@
     },
     {
       "path": "lang/1033/warningkro_df.xml",
-      "sha256": "33ece93de3659fb3c0d5014e25f1cc521f956afddb61dcbc201b0804496317cb"
+      "sha256": "63f04b6d3e7aaf13ff4fda42cebfda037b1c12c700a01707cda049d8f93e0197"
     },
     {
       "path": "lang/1033/warningmbp_df.xml",
-      "sha256": "3faf5bc631733e52cb93b5b10b898325ce3a4b2d3c157b4fd826ca4ed1140962"
+      "sha256": "8a0cb73933ddcfb6099aace7af618eb1a10499933eab2b2561eb72163352b64c"
     },
     {
       "path": "lang/1033/warningnof_df.xml",
-      "sha256": "4e52dc689932e0cef7bfca4edc015528dac5ae4649a9773b85d8574122184c6b"
+      "sha256": "af908244b88a1577757bb8166b82739f95c24136e356ccc41bbd1654e4b254f0"
     },
     {
       "path": "lang/1033/warningvol_df.xml",
-      "sha256": "ff0645a07f15e2599129bd38ac85fed6167211199b53c46ba7992dcda6b10465"
+      "sha256": "abd5403a8c5a970dd5867168b3169c4f76cf0ad16fc4d0d999be8c353efe859f"
     },
     {
       "path": "lang/1033/watervaraande_strings.xml",
-      "sha256": "5423f5d05627879372bc4f734be36aaa22739dd3e925868c49f127b6180050e5"
+      "sha256": "6b31aa02f0ded467d7353ec3661983bf4cbeaebd1b1451fd7cf33b11c801050d"
     },
     {
       "path": "lang/1033/whitebeakeddolph_strings.xml",
-      "sha256": "2e19ef0d004b3ddf02a4ecad358ec3f1cc3cf908c7d7d96c90f86f58c3a9fee1"
+      "sha256": "d5081606fc5742a7d9aaf73ecb72c7e91d02788ee4a9810057a6085126e60b7d"
     },
     {
       "path": "lang/1033/wildlifemagphoto_text.xml",
@@ -6554,15 +6554,15 @@
     },
     {
       "path": "lang/1033/zalmhaaibp_strings.xml",
-      "sha256": "3e355c1901b11f3234851a699fb6604bd6f7deada33827cc5fa2fd7eb165a9f2"
+      "sha256": "f6a80100c13e491727cc152c94a4c6687ce21db5e3fb1bbf3bf70856209d482c"
     },
     {
       "path": "lang/1033/zandhagedis_strings.xml",
-      "sha256": "6590c5cf3909cff693f39805401a80942b0c716285f531517e35642d2a2adec3"
+      "sha256": "347b2dc0eee926c0e8e9789603c9d8c1135136200606750c206254bd47a30433"
     },
     {
       "path": "lang/1033/zonnebaarsblue_Koi.xml",
-      "sha256": "93fd8d30cd0ccd9dedae21e39a50dc9cdfe089f25ad5d05a43a915412e98db18"
+      "sha256": "e7e4d7e6ede1a439fae46d609e34bace825bbeddf95056f10559d428e46505b2"
     },
     {
       "path": "lang/1033/zoo_messages.xml",
@@ -6594,7 +6594,7 @@
     },
     {
       "path": "lang/1033/zoutwaterkrokod_strings.xml",
-      "sha256": "907ee16477d30667f46d0c3ad1a066d4a31934a4093bfc7699054d35ceee45e2"
+      "sha256": "c26bdcd376b8d176a8bb3d6976484d71354aab29f70a4bc2353dab0cf18441f6"
     },
     {
       "path": "lang/1033/ztappstrings.xml",
@@ -6618,23 +6618,23 @@
     },
     {
       "path": "lang/1033/zwaardvisd_strings.xml",
-      "sha256": "2b10b782e06ffe7d9a85857b1bc9440f941f70c7a11bb0b284324e69b950e529"
+      "sha256": "82a088ad0f750c80ccfdd1630a7ed8e706938d5840ed95f8b6c54ed48783c11b"
     },
     {
       "path": "lang/1033/zz_cp2_entity_foliage_rr.xml",
-      "sha256": "94615941888bb8396608e712a27d376d5da0c2601b3cf21199cd77a1ee5705e2"
+      "sha256": "172adb9b92e1861f2cb35ea250860801d4b828eef67c2ca81a069824bab299e0"
     },
     {
       "path": "lang/1033/zz_entity_foliage_rr.xml",
-      "sha256": "058d2e2dd166e59f635ef7682e6a23d75b42c36aac9835b9c1b5af4024afd87a"
+      "sha256": "8bf73bbde879e4fc8004c4ab1f8824cbe78d504803efae623ee9720a4d02dc35"
     },
     {
       "path": "lang/1033/zz_xp1_entity_foliage_rr.xml",
-      "sha256": "5851893c5f44aaa65224818dd0824b22c57bfafb771b05592252c278d704f834"
+      "sha256": "b38cfa42c4d40051f16655a8ae367245fc7bb3c1d93ff23c859d1e85a7b6e814"
     },
     {
       "path": "lang/1033/zzz_biomes_patched_rr.xml",
-      "sha256": "76e16c4d695ce2c2a67934f1b8d6a30f315a5ef616e9f0139ca4abcd1101419c"
+      "sha256": "5d95012fa5f918289b0f382b648cf92d44e207346450bbeb3dc88be1435e3b62"
     },
     {
       "path": "lang/1033/zzz_filtertext_patched_rr.xml",

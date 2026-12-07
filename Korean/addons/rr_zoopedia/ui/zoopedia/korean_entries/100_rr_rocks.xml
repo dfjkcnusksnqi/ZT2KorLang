@@ -1,0 +1,14 @@
+<entries>
+   <BFHelpEntry entry="zoopedia_home">
+      <BFHelpEntry order="zoopedia_ko_000225" entry="zoopedia_rocks">
+         <BFHelpEntry order="zoopedia_ko_000119_01" entry="zoopedia_freshwaterrocks"/>
+         <BFHelpEntry order="zoopedia_ko_000265_01" entry="zoopedia_desertredrocks"/>
+         <BFHelpEntry order="zoopedia_ko_000272_02" entry="zoopedia_polaricerocks"/>
+         <BFHelpEntry order="zoopedia_ko_000298_01" entry="zoopedia_montanerocks"/>
+         <BFHelpEntry order="zoopedia_ko_000436_01" entry="zoopedia_tropicaldryforestrocks"/>
+         <BFHelpEntry order="zoopedia_ko_000444_01" entry="zoopedia_temperaterainforestrocks"/>
+         <BFHelpEntry order="zoopedia_ko_000497_01" entry="zoopedia_mediterraneanrocks"/>
+         <BFHelpEntry order="zoopedia_ko_000611_01" entry="zoopedia_colddesertrocks"/>
+      </BFHelpEntry>
+   </BFHelpEntry>
+</entries>

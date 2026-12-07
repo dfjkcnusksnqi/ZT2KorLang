@@ -3,9 +3,11 @@
   "version": "2026-10-11",
   "status": "static_checks_passed_user_accepted_local_layout_pending_upstream_release",
   "artifacts": {
-    "ZZZZZZKorlang2026-10-11.z2f": "2c731608f99f003c2ab0bb8ab2f1ad12100cb32b597e001d969ad4f529c57b68",
-    "ZZZZZZKorlang2026-10-11-Complete-Gulim.z2f": "053636a15b7bc236425dab59c6a29d6c0fdadcc5068187f1f40e95c34d858ae9",
-    "ZZZZZZKorlang2026-10-11-Complete-Pretendard.z2f": "28a46f2fac00e0d9c4191083a6eb5be2a9d3ead064ab55d370b43d1f6bdc1250"
+    "ZZZZZZKorlang2026-10-11.z2f": "ca1336d062575e1f8a1fba75001d86ab41db08b3cb25aee141fa94cab0237ec4",
+    "ZZZZZZKorlang2026-10-11-Complete-Gulim.z2f": "d48eef0d00bcab5ed01c1d4a5f5642045ac2670716ce2403370cab41166e8463",
+    "ZZZZZZKorlang2026-10-11-Complete-Pretendard.z2f": "8d3eb9ebe4beccdaf62c280deeacba33c51237ebfcbb16ba1dd449172f52f2f7",
+    "ZZZZZZZKorlang2026-10-11-Addon-RR-Zoopedia.z2f": "907b13be0f9c5581c7471c0ca4fb71d277c0495ee057fe92cd9b58a28bce88bd",
+    "ZZZZZZZKorlang2026-10-11-Addon-BluePlanet-Zoopedia.z2f": "d9bafcc40b67c0fbeb3f7f2c851cf1ac86dc3983652972b614eebe76bd9d6d4e"
   },
   "total_xml_files": 431,
   "language_xml_files": 332,
@@ -21,7 +23,11 @@
     "toc_files": 69,
     "official_download_toc_files": 9,
     "unique_toc_entry_ids": 668,
-    "fact_headings_with_name_and_explicit_line_break": 177,
+    "addon_zoopedia_topics": {
+      "rr-zoopedia": 8,
+      "bp-zoopedia": 80
+    },
+    "fact_headings_with_name_and_explicit_line_break": 218,
     "zoopedia_title_region": {
       "x": 12,
       "y": 16,
@@ -38,12 +44,12 @@
     }
   },
   "static_validation": {
-    "unit_tests_passed": 22,
+    "unit_tests_passed": 30,
     "repeat_build_byte_identical": true,
     "archive_crc_and_bytes": "passed",
     "existing_base_xml_preserved": true,
     "new_static_nested_bold_tags": 0,
-    "gulim_weight_changed_files": 25,
+    "gulim_weight_changed_files": 28,
     "weight_changed_paths": [
       "UI/layout/freeformselection.xml",
       "UI/tool/gesturetool.xml",
@@ -53,6 +59,9 @@
       "lang/1033/p2_ui.xml",
       "lang/1033/pdlc1_ui.xml",
       "lang/1033/ui.xml",
+      "lang/1033/ui2.xml",
+      "lang/1033/ui_rr.xml",
+      "lang/1033/zzz_ui_patched_rr.xml",
       "ui/layout/animaltraining/newtrickmessageitem.xml",
       "ui/layout/counttimer.xml",
       "ui/layout/debugstring.xml",
@@ -74,7 +83,7 @@
     "legacy_raw_bytes_match_current_lang_config": true,
     "legacy_build_independent_of_manifest": true,
     "legacy_no_fixed_file_count_or_content_hash": true,
-    "workflow_dependency_checks": "YAML parsed; legacy independent of complete build; complete publication waits for legacy and complete success; failure notices checked. Live Actions execution pending merge."
+    "workflow_dependency_checks": "YAML parsed; pull_request runs unittest and legacy/complete/addon build checks; push to main refreshes tag and clears stale release artifacts in legacy_release, then complete_release appends Complete-Gulim, Complete-Pretendard, Addon-RR-Zoopedia, and Addon-BluePlanet-Zoopedia."
   },
   "runtime_validation": {
     "pretendard_scaling_fix": "user_confirmed_sharp",
@@ -85,10 +94,10 @@
     "aspect_ratio_trial": "User accepted local common-layout trial. Exhaustive per-page 4:3 and 16:9 validation is not claimed. Original welcome wording restored afterward."
   },
   "limitations": [
-    "Custom mod Zoopedia TOC additions outside the bundled 69 entry files are not automatically included.",
+    "Custom mod Zoopedia TOC additions outside the bundled 69 entry files and the 2 optional addons (RR-Zoopedia 8 topics, BluePlanet-Zoopedia 80 topics) are not automatically included.",
     "No executable, DLL, TTF, save files, or private settings are distributed.",
     "No claim of all pages, campaigns, save/load, or separate-PC runtime validation.",
-    "Gulim weight change only covers packaged BFFont and eligible ui.xml/*_ui.xml rich fonts. Existing emphasis and dynamic substitutions are preserved. Other game UI and Zoopedia body coverage is not claimed."
+    "Gulim weight change only covers packaged BFFont and eligible ui.xml/*_ui.xml/ui2.xml/ui_rr.xml/zzz_ui_patched_rr.xml rich fonts. Existing emphasis and dynamic substitutions are preserved. Other game UI and Zoopedia body coverage is not claimed."
   ],
   "ai_assistance": "Codex assisted XML edits, terminology review, build and automated verification; user checked stated game screens.",
   "artifact_validation": {
@@ -98,7 +107,7 @@
       "repeat_build_identical": true,
       "crc_and_bytes_match": true,
       "inherited_invalid_xml": [],
-      "content_policy": "All current regular files under lang/config, raw bytes; path safety only; no manifest or XML validation."
+      "content_policy": "All current regular files under lang/config excluding .DS_Store, raw bytes; path safety only; no manifest or XML validation."
     },
     "ZZZZZZKorlang2026-10-11-Complete-Gulim.z2f": {
       "entries": 485,
@@ -113,6 +122,20 @@
       "repeat_build_identical": true,
       "crc_and_bytes_match": true,
       "inherited_invalid_xml": []
+    },
+    "ZZZZZZZKorlang2026-10-11-Addon-RR-Zoopedia.z2f": {
+      "entries": 1,
+      "topics": 8,
+      "static_nested_b": 0,
+      "repeat_build_identical": true,
+      "crc_and_bytes_match": true
+    },
+    "ZZZZZZZKorlang2026-10-11-Addon-BluePlanet-Zoopedia.z2f": {
+      "entries": 1,
+      "topics": 80,
+      "static_nested_b": 0,
+      "repeat_build_identical": true,
+      "crc_and_bytes_match": true
     }
   }
 }

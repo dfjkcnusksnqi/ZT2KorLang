@@ -3,6 +3,9 @@ on:
   push:
     branches:
       - main
+  pull_request:
+    branches:
+      - main
 
 permissions:
   contents: read
@@ -24,39 +27,76 @@ jobs:
 
   legacy_release:
     needs: release_date
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      - name: Refresh release tag for current commit
+        id: tag
+        run: |
+          TAG="ver-${{ needs.release_date.outputs.date }}"
+          git tag -f "$TAG" "${{ github.sha }}"
+          git push origin "refs/tags/$TAG" --force
       - name: Build original patch (no complete-edition validation)
+        id: build
         run: python3 Korean/build_patch.py --edition legacy --date "${{ needs.release_date.outputs.date }}"
       - name: Publish original patch
+        id: publish
         uses: ncipollo/release-action@v1
         with:
           artifacts: Korean/ZZZZZZKorlang${{ needs.release_date.outputs.date }}.z2f
           artifactErrorsFailBuild: true
           allowUpdates: true
-          removeArtifacts: false
+          removeArtifacts: true
           replacesArtifacts: true
           omitBodyDuringUpdate: true
           token: ${{ secrets.GITHUB_TOKEN }}
           commit: ${{ github.sha }}
           tag: ver-${{ needs.release_date.outputs.date }}
           name: ZT2 Korean Patch ${{ needs.release_date.outputs.date }}
+      - name: Explain legacy release failure
+        if: ${{ failure() }}
+        run: |
+          {
+            echo '## 기존판 릴리즈 실패'
+            if [ "${{ steps.tag.outcome }}" = "failure" ]; then
+              echo '- 단계: 원격 태그 갱신(`ver-${{ needs.release_date.outputs.date }}`) 실패'
+            elif [ "${{ steps.build.outcome }}" = "failure" ]; then
+              echo '- 단계: 기존판 아카이브 빌드(`--edition legacy`) 실패'
+            elif [ "${{ steps.publish.outcome }}" = "failure" ]; then
+              echo '- 단계: 기존판 릴리즈 자산 초기화 및 업로드 실패'
+            else
+              echo '- 단계: 체크아웃 또는 준비 단계 실패'
+            fi
+            echo '자세한 원인은 실패한 단계의 실행 로그를 확인하세요.'
+          } >> "$GITHUB_STEP_SUMMARY"
 
   complete_build:
     needs: release_date
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate complete Korean patch
+      - name: Validate complete Korean patch and unit tests
+        id: test
         run: python3 -m unittest discover -s Korean -v
+      - name: Check legacy build compatibility
+        id: check_legacy
+        run: python3 Korean/build_patch.py --edition legacy --check --date "${{ needs.release_date.outputs.date }}"
       - name: Build complete Korean patch (Gulim)
+        id: build_gulim
         run: python3 Korean/build_patch.py --date "${{ needs.release_date.outputs.date }}"
       - name: Build complete Korean patch (Pretendard)
+        id: build_pretendard
         run: python3 Korean/build_patch.py --font pretendard --date "${{ needs.release_date.outputs.date }}"
-      - name: Stage complete artifacts
+      - name: Build modular Zoopedia addons
+        id: build_addons
+        run: |
+          python3 Korean/build_patch.py --edition rr-zoopedia --date "${{ needs.release_date.outputs.date }}"
+          python3 Korean/build_patch.py --edition bp-zoopedia --date "${{ needs.release_date.outputs.date }}"
+      - name: Stage complete and addon artifacts
+        id: stage
         uses: actions/upload-artifact@v4
         with:
           name: complete-patches
@@ -64,29 +104,47 @@ jobs:
           path: |
             Korean/ZZZZZZKorlang${{ needs.release_date.outputs.date }}-Complete-Gulim.z2f
             Korean/ZZZZZZKorlang${{ needs.release_date.outputs.date }}-Complete-Pretendard.z2f
+            Korean/ZZZZZZZKorlang${{ needs.release_date.outputs.date }}-Addon-RR-Zoopedia.z2f
+            Korean/ZZZZZZZKorlang${{ needs.release_date.outputs.date }}-Addon-BluePlanet-Zoopedia.z2f
       - name: Explain complete-edition failure
         if: ${{ failure() }}
         run: |
-          echo '::warning::lang 변경됨, 매니페스트 갱신 필요'
           {
-            echo '## 보완판 빌드 실패'
-            echo 'lang 변경됨, 매니페스트 갱신 필요'
-            echo '위 문구는 점검 안내입니다. 정확한 실패 원인은 앞선 테스트·빌드·업로드 로그를 확인하세요.'
-            echo '기존판 빌드·릴리즈는 legacy_release job에서 독립적으로 진행됩니다.'
+            echo '## 보완판·애드온 빌드 실패'
+            if [ "${{ steps.test.outcome }}" = "failure" ]; then
+              echo '::warning::단위 테스트 또는 매니페스트 검증 실패 (lang/source 변경 시 manifest.json 동기화 필요)'
+              echo '- 단계: 단위 테스트 및 매니페스트 검증(`unittest discover -s Korean`) 실패'
+              echo '- 점검: `lang/`, `Korean/source/`, `Korean/addons/` 변경 후 `Korean/manifest.json` 및 테스트 동기화 여부를 확인하세요.'
+            elif [ "${{ steps.check_legacy.outcome }}" = "failure" ]; then
+              echo '- 단계: 기존판 경로 호환성 검사(`--edition legacy --check`) 실패'
+            elif [ "${{ steps.build_gulim.outcome }}" = "failure" ] || [ "${{ steps.build_pretendard.outcome }}" = "failure" ]; then
+              echo '- 단계: 보완판(Gulim/Pretendard) `.z2f` 아카이브 생성 실패'
+            elif [ "${{ steps.build_addons.outcome }}" = "failure" ]; then
+              echo '- 단계: 모듈형 주피디아 애드온(`.z2f`) 생성 실패'
+            elif [ "${{ steps.stage.outcome }}" = "failure" ]; then
+              echo '- 단계: GitHub Actions 아티팩트 스테이징(`actions/upload-artifact`) 실패'
+            else
+              echo '- 단계: 체크아웃 또는 준비 단계 실패'
+            fi
+            echo '푸시 이벤트에서는 기존판 빌드·릴리즈가 legacy_release job에서 독립적으로 진행됩니다.'
           } >> "$GITHUB_STEP_SUMMARY"
 
   complete_release:
     # Only the upload waits for the original release, avoiding release-creation races.
     needs: [release_date, legacy_release, complete_build]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v4
+      - name: Download complete and addon artifacts
+        id: download
+        uses: actions/download-artifact@v4
         with:
           name: complete-patches
           path: complete-artifacts
-      - name: Add complete editions to the original release
+      - name: Add complete editions and addons to the original release
+        id: publish
         uses: ncipollo/release-action@v1
         with:
           artifacts: complete-artifacts/*.z2f
@@ -102,6 +160,16 @@ jobs:
       - name: Explain complete-edition upload failure
         if: ${{ failure() }}
         run: |
-          echo '::warning::lang 변경됨, 매니페스트 갱신 필요'
-          echo 'lang 변경됨, 매니페스트 갱신 필요 (점검 안내; 업로드 오류의 실제 원인은 로그를 확인하세요.)' >> "$GITHUB_STEP_SUMMARY"
-          echo '보완판 업로드가 실패했습니다. 기존판 릴리즈는 유지됩니다. 다운로드·업로드 로그를 확인하세요.' >> "$GITHUB_STEP_SUMMARY"
+          {
+            echo '## 보완판·애드온 릴리즈 업로드 실패'
+            if [ "${{ steps.download.outcome }}" = "failure" ]; then
+              echo '::warning::보완판·애드온 아티팩트 다운로드 실패'
+              echo '- 단계: `complete-patches` 아티팩트 다운로드 실패'
+            elif [ "${{ steps.publish.outcome }}" = "failure" ]; then
+              echo '::warning::보완판·애드온 GitHub Release 업로드 실패'
+              echo '- 단계: `ncipollo/release-action` 릴리즈 자산 업로드 실패'
+            else
+              echo '- 단계: 예기치 않은 업로드 준비 오류'
+            fi
+            echo '기존판 릴리즈는 유지됩니다. 자세한 원인은 각 단계 로그를 확인하세요.'
+          } >> "$GITHUB_STEP_SUMMARY"

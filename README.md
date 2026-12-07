@@ -25,9 +25,11 @@ https://cafe.naver.com/newzootycooncafe/187
 | 기존 패치 | `ZZZZZZKorlang2026-10-11.z2f` | 현재 lang/config를 경로 안전 검사만 하고 그대로 묶음. 보완판 UI 미포함 |
 | 공식 콘텐츠 보완판·굴림 | `ZZZZZZKorlang2026-10-11-Complete-Gulim.z2f` | 기존 번역 + 공식 콘텐츠 보완 + 제한된 메뉴 굵기 보정 |
 | 공식 콘텐츠 보완판·프리텐다드 | `ZZZZZZKorlang2026-10-11-Complete-Pretendard.z2f` | 같은 보완 콘텐츠, Pretendard 글꼴 사용 |
+| 주피디아 애드온·RR 바위 | `ZZZZZZZKorlang2026-10-11-Addon-RR-Zoopedia.z2f` | 선택 설치: 보완판과 함께 넣어 RR 바위 8토픽 목차 추가 |
+| 주피디아 애드온·Blue Planet 등 | `ZZZZZZZKorlang2026-10-11-Addon-BluePlanet-Zoopedia.z2f` | 선택 설치: 보완판과 함께 넣어 비공식 모드 80토픽 목차 추가 |
 
-게임을 종료하고 이전 한글패치·보충 파일을 백업 후 빼 둔 다음, **세 파일 중 하나만** 설치 폴더에 넣습니다. 보완판에는 기존 번역이 이미 포함되어 있어 기존판과 함께 설치할 필요가 없습니다. 함께 넣었을 때 로드 순서에 의존하는 설치는 지원하지 않습니다.
+게임을 종료하고 이전 한글패치·보충 파일을 백업 후 빼 둔 다음, **기존 패치와 두 보완판 중 하나만** 설치 폴더에 넣습니다. 보완판에는 기존 번역이 이미 포함되어 있어 기존판과 함께 설치할 필요가 없습니다. 함께 넣었을 때 로드 순서에 의존하는 설치는 지원하지 않습니다.
 
-Pretendard판은 [정적 TTF Regular·Bold](https://github.com/orioncactus/pretendard)를 별도로 설치해야 합니다. 굴림판은 Windows 굴림을 사용합니다. 보완판의 목차는 포함된 공식 팩 기준으로 구성되므로, 외부 모드의 추가 목차나 UI와 자동으로 호환되는 것은 아닙니다. 기존 패치도 모든 모드와의 호환성을 보장하지 않습니다.
+보완판을 선택한 경우에만 필요에 따라 주피디아 호환 애드온(`ZZZZZZZKorlang*-Addon-*.z2f`)을 함께 설치할 수 있으며, 이 애드온들은 보완판의 단일 목차 경로(`ui/zoopedia/korean_entries/`)에 각 토픽을 가나다순으로 병합합니다. Pretendard판은 [정적 TTF Regular·Bold](https://github.com/orioncactus/pretendard)를 별도로 설치해야 합니다. 굴림판은 Windows 굴림을 사용합니다. 애드온에 포함되지 않은 외부 모드의 추가 목차나 UI와 자동으로 호환되는 것은 아니며, 기존 패치도 모든 모드와의 호환성을 보장하지 않습니다.
 
 수정 범위와 검증 한계는 [패치 안내](Korean/README.md), 용어 기준은 [용어표](Korean/TERMINOLOGY.md)를 확인하십시오. 로컬 검증용 산출물은 아직 새 릴리즈로 게시하지 않았습니다.

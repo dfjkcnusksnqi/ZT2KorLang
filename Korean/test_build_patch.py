@@ -5,13 +5,21 @@ from contextlib import redirect_stdout
 import io
 import json
 from pathlib import Path
+import re
 import shutil
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
 import xml.etree.ElementTree as ET
+import zipfile
+
+PACKAGE_DIR = Path(__file__).resolve().parent
+if str(PACKAGE_DIR) not in sys.path:
+    sys.path.insert(0, str(PACKAGE_DIR))
 
 import build_patch as builder
+import font_probe
 
 
 FONT_KEYS = {'font': {'name'}, 'BFFont': {'name', 'font'},
@@ -30,6 +38,27 @@ def font_independent_tree(data):
             if key in node.attrib:
                 node.set(key, 'FONT_FAMILY')
     return ET.tostring(root, encoding='utf-8')
+
+
+def extract_zoopedia_titles(files):
+    titles = {}
+    for name, data in files:
+        if not name.lower().startswith('lang/'):
+            continue
+        root = ET.fromstring(data)
+        for node in root.iter():
+            loc = node.get('_locID')
+            if loc and loc.startswith('zoopedia_') and loc.endswith(':entry'):
+                titles[loc[:-6]] = (node.text or '').strip()
+            if node.tag.startswith('zoopedia_'):
+                entry = node.find('entry')
+                if entry is not None:
+                    titles[node.tag] = (entry.text or '').strip()
+    return titles
+
+
+def normalize_korean_title(title):
+    return re.sub(r'[\s\W_]+', '', title).casefold()
 
 
 class FontBuildTests(unittest.TestCase):
@@ -54,14 +83,8 @@ class FontBuildTests(unittest.TestCase):
         names = {n.casefold() for n, _ in self.verified}
         root = builder.PACKAGE.parent
         for path in (root / 'lang').rglob('*.xml'):
-            try:
-                original = path.read_bytes()
-                faces = font_faces(original)
-            except ET.ParseError:
-                # Two pre-existing invalid files have no font tags. They are
-                # outside this font update; do not silently approve new errors.
-                self.assertNotIn(b'<font', original)
-                continue
+            original = path.read_bytes()
+            faces = font_faces(original)
             if faces:
                 self.assertIn(path.relative_to(root).as_posix().casefold(), names)
 
@@ -88,6 +111,12 @@ class FontBuildTests(unittest.TestCase):
                          'ZZZZZZKorlang2026-10-08-Complete-Gulim.z2f')
         self.assertEqual(builder.release_filename('2026-10-08', 'pretendard'),
                          'ZZZZZZKorlang2026-10-08-Complete-Pretendard.z2f')
+        self.assertEqual(builder.release_filename('2026-10-08', 'system', 'rr-zoopedia'),
+                         'ZZZZZZZKorlang2026-10-08-Addon-RR-Zoopedia.z2f')
+        self.assertEqual(builder.release_filename('2026-10-08', 'system', 'bp-zoopedia'),
+                         'ZZZZZZZKorlang2026-10-08-Addon-BluePlanet-Zoopedia.z2f')
+        with self.assertRaises(ValueError):
+            builder.release_filename('2026-10-08', 'pretendard', 'rr-zoopedia')
         with self.assertRaises(ValueError):
             builder.release_filename('../2026-10-08', 'system')
 
@@ -124,6 +153,24 @@ class FontBuildTests(unittest.TestCase):
                       'zoopedia_muskox'):
             self.assertTrue(orders[entry].startswith('zoopedia_ko_'))
 
+    def test_toc_has_no_same_file_duplicates(self):
+        toc = [(n, b) for n, b in self.verified if '/korean_entries/' in n]
+        toc.extend(builder.load_addon_sources('rr-zoopedia'))
+        toc.extend(builder.load_addon_sources('bp-zoopedia'))
+        for name, data in toc:
+            root = ET.fromstring(data)
+            def walk(node, parent_key):
+                seen = set()
+                for child in node:
+                    if child.tag == 'BFHelpEntry':
+                        entry_id = child.get('entry')
+                        self.assertNotIn(entry_id, seen, f'{name} under {parent_key}: duplicate {entry_id}')
+                        seen.add(entry_id)
+                        walk(child, entry_id or parent_key)
+                    else:
+                        walk(child, parent_key)
+            walk(root, '<root>')
+
     def test_heading_breaks_title_position_and_tooltip_terms(self):
         files = dict(self.verified)
         headings = []
@@ -135,8 +182,9 @@ class FontBuildTests(unittest.TestCase):
                 if br is not None and br.tail == '재밌는 사실':
                     self.assertTrue(font.text.endswith('에 대한'))
                     headings.append(font.text)
-        self.assertEqual(len(headings), 177)
+        self.assertEqual(len(headings), 218)
         self.assertIn('흰코뿔소에 대한', headings)
+        cell_headings = 0
         for name, data in self.verified:
             if not name.startswith('lang/'):
                 continue
@@ -145,6 +193,8 @@ class FontBuildTests(unittest.TestCase):
                 font = cell.find('./color/font')
                 if font is not None and font.find('br') is not None and font.find('br').tail == '재밌는 사실':
                     self.assertEqual(cell.get('width'), '236')
+                    cell_headings += 1
+        self.assertEqual(cell_headings, 218)
         toc_layout = ET.fromstring(files['ui/layout/zoopedia.xml'])
         heading = next(n for n in toc_layout.iter('UILayout') if n.get('name') == 'heading')
         self.assertEqual(heading.find('UIRegion').get('h'), '16')
@@ -159,6 +209,115 @@ class FontBuildTests(unittest.TestCase):
                      if n.get('name') == 'zoopedia_label')
         self.assertEqual(label.find('UIRegion').get('y'), '16')
         self.assertEqual(label.find('./UIAspect/default/BFFont').get('align'), 'center')
+
+    def test_modular_zoopedia_addons_build_sort_and_language_mapping(self):
+        combined = builder.merge_base_sources(self.verified, self.manifest)
+        titles = extract_zoopedia_titles(combined)
+        official_toc = [(n, b) for n, b in self.verified if '/korean_entries/' in n]
+        official_orders = {}
+        official_ids = set()
+        for _, data in official_toc:
+            for node in ET.fromstring(data).iter('BFHelpEntry'):
+                entry = node.get('entry')
+                official_ids.add(entry)
+                if node.get('order'):
+                    official_orders[entry] = node.get('order')
+
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            out_dir = Path(tmp_dir)
+            addon_entries = {}
+            for edition, expected_count in (('rr-zoopedia', 8), ('bp-zoopedia', 80)):
+                addon_files = builder.load_addon_sources(edition)
+                self.assertEqual(len(addon_files), 1)
+                with patch('sys.argv', ['build_patch.py', '--edition', edition,
+                                        '--date', '2026-10-11', '--output-dir', str(out_dir)]), \
+                     redirect_stdout(io.StringIO()):
+                    self.assertEqual(builder.main(), 0)
+                zpath = out_dir / builder.release_filename('2026-10-11', 'system', edition)
+                self.assertTrue(zpath.exists())
+                self.assertFalse((builder.PACKAGE / zpath.name).exists())
+                with zipfile.ZipFile(zpath) as zf:
+                    self.assertIsNone(zf.testzip())
+                    self.assertEqual(zf.namelist(), [name for name, _ in addon_files])
+                    for name, data in addon_files:
+                        self.assertEqual(zf.read(name), data)
+                root = ET.fromstring(addon_files[0][1])
+                leaves = []
+                def walk(node, depth):
+                    for child in node:
+                        self.assertEqual(child.tag, 'BFHelpEntry')
+                        eid = child.get('entry')
+                        order = child.get('order')
+                        if list(child):
+                            if depth == 0:
+                                self.assertEqual(eid, 'zoopedia_home')
+                            else:
+                                self.assertIn(eid, official_orders)
+                                self.assertEqual(order, official_orders[eid])
+                            walk(child, depth + 1)
+                        else:
+                            self.assertIsNotNone(order)
+                            self.assertRegex(order, r'^zoopedia_ko_\d{6}_\d{2}$')
+                            self.assertIn(eid, titles)
+                            self.assertTrue(re.search(r'[가-힣]', titles[eid]), eid)
+                            self.assertNotIn(eid, official_ids)
+                            leaves.append((eid, order))
+                walk(root, 0)
+                self.assertEqual(len(leaves), expected_count)
+                addon_entries[edition] = leaves
+
+            self.assertEqual(
+                set(e for e, _ in addon_entries['rr-zoopedia'])
+                & set(e for e, _ in addon_entries['bp-zoopedia']),
+                set(),
+            )
+            merged_ordered = [
+                (order, eid, titles[eid])
+                for eid, order in official_orders.items()
+                if 'zoopedia_ko_000002' <= order <= 'zoopedia_ko_000664'
+            ]
+            for edition in ('rr-zoopedia', 'bp-zoopedia'):
+                for eid, order in addon_entries[edition]:
+                    merged_ordered.append((order, eid, titles[eid]))
+            order_keys = [o for o, _, _ in merged_ordered]
+            self.assertEqual(len(order_keys), len(set(order_keys)))
+            merged_ordered.sort(key=lambda item: item[0])
+            for prev_item, next_item in zip(merged_ordered, merged_ordered[1:]):
+                self.assertLessEqual(
+                    normalize_korean_title(prev_item[2]),
+                    normalize_korean_title(next_item[2]),
+                    f'{prev_item} > {next_item}',
+                )
+
+    def test_integrated_language_xmls_have_no_aa_zz_conflicts(self):
+        combined = dict(builder.merge_base_sources(self.verified, self.manifest))
+        language_files = [n for n in combined if n.lower().startswith('lang/')]
+        self.assertEqual(len(language_files), 386)
+
+        def locs(path):
+            root = ET.fromstring(combined[path])
+            return {n.get('_locID'): ''.join(n.itertext()).strip()
+                    for n in root.iter('LOC_STRING') if n.get('_locID')}
+
+        for aa_path, zz_path in (
+            ('lang/1033/aa_entity_foliage_rr.xml', 'lang/1033/zz_entity_foliage_rr.xml'),
+            ('lang/1033/aa_xp1_entity_foliage_rr.xml', 'lang/1033/zz_xp1_entity_foliage_rr.xml'),
+            ('lang/1033/aa_cp2_entity_foliage_rr.xml', 'lang/1033/zz_cp2_entity_foliage_rr.xml'),
+        ):
+            aa_map, zz_map = locs(aa_path), locs(zz_path)
+            self.assertTrue(set(aa_map) & set(zz_map))
+            for key in set(aa_map) & set(zz_map):
+                self.assertRegex(zz_map[key], r'[가-힣]', f'{zz_path} {key}')
+
+        aa_tut, cp2_tut = locs('lang/1033/aa_CP2_tutorial_text.xml'), locs('lang/1033/CP2_tutorial_text.xml')
+        self.assertEqual(len(set(aa_tut) & set(cp2_tut)), 161)
+        for key in set(aa_tut) & set(cp2_tut):
+            self.assertEqual(aa_tut[key], cp2_tut[key], key)
+
+        aa_ui, main_ui = locs('lang/1033/aa_ui.xml'), locs('lang/1033/ui.xml')
+        self.assertEqual(len(set(aa_ui) & set(main_ui)), 1671)
+        for key in set(aa_ui) & set(main_ui):
+            self.assertEqual(aa_ui[key], main_ui[key], key)
 
 
 class ManifestRejectionTests(unittest.TestCase):
@@ -234,7 +393,22 @@ class ManifestRejectionTests(unittest.TestCase):
         self.edit_record(None, needs_reference=True)
         self.reject()
 
+    def test_crlf_source_is_normalized_and_casefold_duplicate_rejected(self):
+        self.save_manifest()
+        target = self.package / 'source' / self.manifest['files'][0]['source_path']
+        target.write_bytes(target.read_bytes().replace(b'\n', b'\r\n'))
+        _, verified = builder.validate_sources()
+        self.assertEqual(len(verified), builder.EXPECTED_FILES)
 
+        self.manifest['files'][1]['source_path'] = self.manifest['files'][0]['source_path'].upper()
+        self.reject()
+
+    def test_source_directory_symlink_is_rejected_without_traversal(self):
+        self.save_manifest()
+        link_dir = self.package / 'source' / 'lang' / 'linked'
+        link_dir.symlink_to(self.package)
+        with self.assertRaises(ValueError):
+            builder.validate_sources()
 
 
 class ReleaseSeparationTests(unittest.TestCase):
@@ -242,7 +416,8 @@ class ReleaseSeparationTests(unittest.TestCase):
         files = builder.load_legacy_sources()
         expected = {p.relative_to(builder.REPOSITORY).as_posix()
                     for folder in ('lang', 'config')
-                    for p in (builder.REPOSITORY / folder).rglob('*') if p.is_file()}
+                    for p in (builder.REPOSITORY / folder).rglob('*')
+                    if p.is_file() and p.name != '.DS_Store'}
         self.assertEqual({name for name, _ in files}, expected)
         for name, data in files:
             self.assertIn(name.split('/')[0], ('lang', 'config'))
@@ -263,11 +438,32 @@ class ReleaseSeparationTests(unittest.TestCase):
                  patch.object(builder, 'load_base_sources', side_effect=AssertionError('must not hash')), \
                  patch('sys.argv', ['build_patch.py', '--edition', 'legacy']), redirect_stdout(io.StringIO()):
                 self.assertEqual(builder.main(), 0)
-                import zipfile
                 with zipfile.ZipFile(root / builder.release_filename(builder.RELEASE_DATE, 'system', 'legacy')) as z:
                     self.assertEqual(set(z.namelist()), {'lang/new.xml', 'config/raw.bin'})
                     self.assertEqual(z.read('lang/new.xml'), b'<invalid>\r\n')
                     self.assertEqual(z.read('config/raw.bin'), b'\x00\xff\r\n')
+
+    def test_output_dir_and_legacy_excludes_ds_store(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            repo = root / 'repo'
+            pkg = root / 'pkg'
+            out = root / 'out'
+            (repo / 'lang/1033').mkdir(parents=True)
+            (repo / 'config').mkdir(parents=True)
+            pkg.mkdir()
+            (repo / 'lang/.DS_Store').write_bytes(b'ignored')
+            (repo / 'lang/1033/.DS_Store').write_bytes(b'ignored')
+            (repo / 'lang/1033/item.xml').write_bytes(b'<ZT2Strings/>')
+            (repo / 'config/locale.xml').write_bytes(b'<BFLocaleMgr/>')
+            with patch.object(builder, 'REPOSITORY', repo), patch.object(builder, 'PACKAGE', pkg), \
+                 patch('sys.argv', ['build_patch.py', '--edition', 'legacy', '--output-dir', str(out)]), \
+                 redirect_stdout(io.StringIO()):
+                self.assertEqual(builder.main(), 0)
+            zname = builder.release_filename(builder.RELEASE_DATE, 'system', 'legacy')
+            self.assertFalse((pkg / zname).exists())
+            with zipfile.ZipFile(out / zname) as zf:
+                self.assertEqual(set(zf.namelist()), {'lang/1033/item.xml', 'config/locale.xml'})
 
     def test_legacy_accepts_added_removed_and_modified_files(self):
         with tempfile.TemporaryDirectory(dir=builder.PACKAGE) as directory:
@@ -296,11 +492,31 @@ class ReleaseSeparationTests(unittest.TestCase):
         self.assertEqual(result, b'<r><font><b>plain</b></font><font>a<b>part</b>z</font><font>%text%</font></r>')
         self.assertEqual(builder.apply_ui_weight([('lang/1033/ui.xml', xml)], 'pretendard')[0][1], xml)
 
+    def test_weight_covers_ui2_rr_self_closing_font_and_single_quote_bold(self):
+        lang_xml = b'<ZT2Strings><font name="Gulim"/><font name="Gulim">text</font></ZT2Strings>'
+        for path in ('lang/1033/ui2.xml', 'lang/1033/ui_rr.xml', 'lang/1033/zzz_ui_patched_rr.xml'):
+            weighted = builder.apply_ui_weight([(path, lang_xml)], 'system')[0][1]
+            self.assertEqual(
+                weighted,
+                b'<ZT2Strings><font name="Gulim"/><font name="Gulim"><b>text</b></font></ZT2Strings>',
+                path,
+            )
+            ET.fromstring(weighted)
+            self.assertEqual(builder.apply_ui_weight([(path, lang_xml)], 'pretendard')[0][1], lang_xml)
+
+        ui_xml = b"<UIAspect><BFFont bold='0' name=\"Gulim\"/></UIAspect>"
+        ui_weighted = builder.apply_ui_weight([('ui/layout/sample.xml', ui_xml)], 'system')[0][1]
+        self.assertEqual(ui_weighted, b'<UIAspect><BFFont bold="1" name="Gulim"/></UIAspect>')
+        ET.fromstring(ui_weighted)
+
     def test_weight_scope_and_idempotence(self):
         manifest, files = builder.validate_sources()
         files = builder.merge_base_sources(files, manifest)
         weighted = builder.apply_ui_weight(files, 'system')
         self.assertEqual(builder.apply_ui_weight(weighted, 'system'), weighted)
+        weighted_names = {n for (n, old), (_, new) in zip(files, weighted) if old != new}
+        for required in ('lang/1033/ui2.xml', 'lang/1033/ui_rr.xml', 'lang/1033/zzz_ui_patched_rr.xml'):
+            self.assertIn(required, weighted_names)
         for (name, old), (_, new) in zip(files, weighted):
             if old == new:
                 continue
@@ -330,6 +546,25 @@ class ReleaseSeparationTests(unittest.TestCase):
                         else: node.text = (node.text or '') + (child.tail or '')
                 strip_b(a); strip_b(b)
                 self.assertEqual(ET.tostring(a), ET.tostring(b), name)
+
+    def test_select_font_guard_and_font_probe_character_collection(self):
+        with self.assertRaises(ValueError):
+            builder.select_font([('lang/1033/t.xml', b'<r>name="Gulim"</r>')], 'pretendard')
+        collected = font_probe.collect_probe_characters()
+        for sym in ('®', '©', '–', '℗', '‘', '’', '™', '·', '°', '《', '》'):
+            self.assertIn(sym, collected)
+        for bad in ('\x96', '\t', '\n', ' '):
+            self.assertNotIn(bad, collected)
+        latin = font_probe.collect_probe_characters(
+            [('lang/1033/latin.xml', '<r>é ü â \x96</r>'.encode('utf-8'))]
+        )
+        for ch in ('é', 'ü', 'â'):
+            self.assertIn(ch, latin)
+        self.assertNotIn('\x96', latin)
+        self.assertFalse(font_probe.is_probe_character('\ud800'))
+        self.assertFalse(font_probe.is_probe_character('\ue000'))
+        with self.assertRaises(ValueError):
+            font_probe.probe('Gulim', 400, '')
 
 
 if __name__ == '__main__':

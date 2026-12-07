@@ -21,6 +21,17 @@ RELEASE_DATE = "2026-10-11"
 OUTPUT_NAME = "ZZZZZZKorlang" + RELEASE_DATE + "-Complete-Gulim.z2f"
 PRETENDARD_OUTPUT_NAME = "ZZZZZZKorlang" + RELEASE_DATE + "-Complete-Pretendard.z2f"
 FONT_FAMILIES = {"system": "Gulim", "pretendard": "Pretendard"}
+ADDON_EDITIONS = {
+    "rr-zoopedia": ("rr_zoopedia", "-Addon-RR-Zoopedia"),
+    "bp-zoopedia": ("bp_zoopedia", "-Addon-BluePlanet-Zoopedia"),
+}
+LANGUAGE_UI_SUFFIXES = (
+    "/ui.xml",
+    "_ui.xml",
+    "/ui2.xml",
+    "/ui_rr.xml",
+    "/zzz_ui_patched_rr.xml",
+)
 EXPECTED_FILES = 431
 EXPECTED_LANGUAGE_FILES = 332
 EXPECTED_UI_FILES = 97
@@ -101,6 +112,10 @@ def validate_path(name):
     return path
 
 
+def _is_link(entry):
+    return entry.is_symlink() or getattr(entry, "is_junction", lambda: False)()
+
+
 def validate_sources():
     manifest = json.loads((PACKAGE / "manifest.json").read_text(encoding="utf-8"))
     if manifest.get("schema_version") != 1 or manifest.get("output_name") != OUTPUT_NAME:
@@ -112,7 +127,8 @@ def validate_sources():
     source_names = [record.get("source_path", record["path"]) for record in records]
     if len(set(names)) != len(names) or len(set(name.casefold() for name in names)) != len(names):
         raise ValueError("매니페스트에 중복 경로가 있습니다.")
-    if len(set(source_names)) != len(source_names):
+    if (len(set(source_names)) != len(source_names)
+            or len(set(name.casefold() for name in source_names)) != len(source_names)):
         raise ValueError("매니페스트에 중복 소스 경로가 있습니다.")
     for name in names + source_names:
         validate_path(name)
@@ -130,15 +146,23 @@ def validate_sources():
     if not re.fullmatch(r"[a-f0-9]{64}", manifest.get("reviewed_candidate_sha256", "")):
         raise ValueError("검토한 후보의 SHA256이 없습니다.")
     source = PACKAGE / "source"
-    if source.is_symlink() or not source.is_dir():
+    if _is_link(source) or not source.is_dir():
         raise ValueError("source 폴더가 없거나 심볼릭 링크입니다.")
     source = source.resolve()
     actual_files = set()
-    for path in source.rglob("*"):
-        if path.is_symlink():
+
+    def visit_source(entry):
+        if _is_link(entry) or not entry.resolve().is_relative_to(source):
             raise ValueError("source의 심볼릭 링크는 허용하지 않습니다.")
-        if path.is_file():
-            actual_files.add(path.relative_to(source).as_posix())
+        if entry.is_dir():
+            for child in sorted(entry.iterdir()):
+                visit_source(child)
+        elif entry.is_file():
+            actual_files.add(entry.relative_to(source).as_posix())
+        else:
+            raise ValueError("source의 일반 파일/폴더가 아닙니다: " + str(entry))
+
+    visit_source(source)
     if actual_files != set(source_names):
         missing = sorted(set(source_names) - actual_files)
         extra = sorted(actual_files - set(source_names))
@@ -151,7 +175,7 @@ def validate_sources():
         path = source.joinpath(*PurePosixPath(source_name).parts)
         if not path.resolve().is_relative_to(source):
             raise ValueError("source 밖의 경로입니다: " + name)
-        data = path.read_bytes()
+        data = path.read_bytes().replace(b"\r\n", b"\n")
         facts = xml_facts(data)
         for key, value in facts.items():
             if record.get(key) != value:
@@ -174,7 +198,13 @@ def select_font(verified, font):
         changed = re.sub(rb'\b(name|font|fontName)="Gulim"',
                          lambda match: match[1] + b'="' + family.encode('ascii') + b'"', data)
         before, after = ET.fromstring(data), ET.fromstring(changed)
-        for old, new in zip(before.iter(), after.iter()):
+        before_nodes = list(before.iter())
+        after_nodes = list(after.iter())
+        if len(before_nodes) != len(after_nodes):
+            raise ValueError("글꼴 변환 후 XML 노드 수가 변경되었습니다: " + name)
+        for old, new in zip(before_nodes, after_nodes):
+            if old.tag != new.tag or old.text != new.text or old.tail != new.tail:
+                raise ValueError("글꼴 외의 XML 본문이 변경되었습니다: " + name)
             allowed = {"font": {"name"}, "BFFont": {"name", "font"},
                        "appearance": {"fontName"}, "textEdit": {"fontName"}}.get(old.tag, set())
             for key in set(old.attrib) | set(new.attrib):
@@ -197,8 +227,7 @@ def load_legacy_sources():
     seen = set()
 
     def visit(source):
-        if (source.is_symlink() or getattr(source, 'is_junction', lambda: False)()
-                or not source.resolve().is_relative_to(repository)):
+        if _is_link(source) or not source.resolve().is_relative_to(repository):
             raise ValueError('기존판 경로가 링크이거나 저장소 밖입니다: ' + str(source))
         name = source.relative_to(REPOSITORY).as_posix()
         path = PurePosixPath(name)
@@ -209,6 +238,8 @@ def load_legacy_sources():
             for child in sorted(source.iterdir()):
                 visit(child)
         elif source.is_file():
+            if source.name == '.DS_Store':
+                return
             if name.casefold() in seen:
                 raise ValueError('기존판에 중복 경로가 있습니다: ' + name)
             seen.add(name.casefold())
@@ -226,9 +257,20 @@ def load_base_sources(manifest):
     records = manifest.get('base_files', [])
     if len(records) != EXPECTED_BASE_FILES:
         raise ValueError('기존 XML 기준은 정확히 364개이어야 합니다.')
-    actual = {path.relative_to(REPOSITORY).as_posix()
-              for folder in ('lang', 'config')
-              for path in (REPOSITORY / folder).rglob('*.xml')}
+    repository = REPOSITORY.resolve()
+    actual = set()
+
+    def collect(entry):
+        if _is_link(entry) or not entry.resolve().is_relative_to(repository):
+            raise ValueError('기존 XML 경로가 링크이거나 저장소 밖으로 나갑니다: ' + str(entry))
+        if entry.is_dir():
+            for child in sorted(entry.iterdir()):
+                collect(child)
+        elif entry.is_file() and entry.suffix.lower() == '.xml':
+            actual.add(entry.relative_to(REPOSITORY).as_posix())
+
+    for folder in ('lang', 'config'):
+        collect(REPOSITORY / folder)
     names = [r['path'] for r in records]
     if actual != set(names) or len({n.casefold() for n in names}) != len(names):
         raise ValueError('기존 XML 파일 목록이 기준과 다릅니다.')
@@ -241,7 +283,7 @@ def load_base_sources(manifest):
                 or path.parts[0] not in ('lang', 'config')):
             raise ValueError('기존 XML 경로가 허용되지 않습니다: ' + name)
         source = REPOSITORY.joinpath(*path.parts)
-        if source.is_symlink() or not source.resolve().is_relative_to(REPOSITORY.resolve()):
+        if _is_link(source) or not source.resolve().is_relative_to(repository):
             raise ValueError('기존 XML 경로가 저장소 밖으로 나갑니다: ' + name)
         # Git checkout line endings differ between Windows and Linux.
         # Normalize only CRLF; original XML text and attributes are preserved.
@@ -261,6 +303,63 @@ def merge_base_sources(verified, manifest):
     return sorted(merged.values())
 
 
+def load_addon_sources(edition):
+    """선택형 주피디아 애드온 XML을 경로·구문 검증 후 읽습니다."""
+    if edition not in ADDON_EDITIONS:
+        raise ValueError('지원하지 않는 애드온 배포판입니다: ' + edition)
+    addon_dir_name, _ = ADDON_EDITIONS[edition]
+    addons_root = PACKAGE / 'addons'
+    if _is_link(addons_root) or not addons_root.is_dir():
+        raise ValueError('addons 폴더가 없거나 심볼릭 링크입니다.')
+    addon_root = addons_root / addon_dir_name
+    if _is_link(addon_root) or not addon_root.is_dir():
+        raise ValueError('애드온 폴더가 없거나 심볼릭 링크입니다: ' + addon_dir_name)
+    resolved_root = addon_root.resolve()
+    if not resolved_root.is_relative_to(PACKAGE.resolve()):
+        raise ValueError('애드온 폴더가 패키지 밖으로 나갑니다: ' + addon_dir_name)
+    files = []
+    seen = set()
+
+    def check_toc_duplicates(node, parent_key, rel):
+        seen_children = set()
+        for child in node:
+            if child.tag == 'BFHelpEntry':
+                entry_id = child.get('entry')
+                if entry_id in seen_children:
+                    raise ValueError('동일 부모(%s) 아래 중복 BFHelpEntry가 있습니다: %s (%s)' % (parent_key, rel, entry_id))
+                seen_children.add(entry_id)
+                check_toc_duplicates(child, entry_id or parent_key, rel)
+            else:
+                check_toc_duplicates(child, parent_key, rel)
+
+    def visit(entry):
+        if _is_link(entry) or not entry.resolve().is_relative_to(resolved_root):
+            raise ValueError('애드온 경로가 링크이거나 범위 밖입니다: ' + str(entry))
+        if entry.is_dir():
+            for child in sorted(entry.iterdir()):
+                visit(child)
+        elif entry.is_file():
+            if entry.name == '.DS_Store':
+                return
+            rel = entry.relative_to(resolved_root).as_posix()
+            validate_path(rel)
+            if rel.casefold() in seen:
+                raise ValueError('애드온에 중복 경로가 있습니다: ' + rel)
+            seen.add(rel.casefold())
+            data = entry.read_bytes().replace(b'\r\n', b'\n')
+            root = ET.fromstring(data)
+            if root.tag == 'entries':
+                check_toc_duplicates(root, '<root>', rel)
+            files.append((rel, data))
+        else:
+            raise ValueError('애드온 경로가 일반 파일/폴더가 아닙니다: ' + str(entry))
+
+    visit(resolved_root)
+    if not files:
+        raise ValueError('애드온에 XML 파일이 없습니다: ' + addon_dir_name)
+    return sorted(files)
+
+
 def apply_ui_weight(files, font):
     """굴림 메뉴 UI만 보정합니다. 기존 강조를 유지하고 동적 서식의 중첩을 피합니다.
 
@@ -271,8 +370,8 @@ def apply_ui_weight(files, font):
         return files
     def bf(match):
         tag = match.group()
-        if re.search(rb'\bbold="[^"]*"', tag):
-            return re.sub(rb'\bbold="[^"]*"', b'bold="1"', tag)
+        if re.search(rb"""\bbold\s*=\s*(?:"[^"]*"|'[^']*')""", tag):
+            return re.sub(rb"""\bbold\s*=\s*(?:"[^"]*"|'[^']*')""", b'bold="1"', tag)
         return tag.replace(b'<BFFont', b'<BFFont bold="1"', 1)
     def rich(match):
         body = match.group(1)
@@ -287,8 +386,8 @@ def apply_ui_weight(files, font):
         lower = name.replace('\\', '/').lower()
         if lower.startswith('ui/') and lower.endswith('.xml'):
             data = re.sub(rb'<BFFont\b[^>]*>', bf, data)
-        elif lower.startswith('lang/') and (lower.endswith('/ui.xml') or lower.endswith('_ui.xml')):
-            data = re.sub(rb'<font\b[^>]*>(.*?)</font>', rich, data, flags=re.S)
+        elif lower.startswith('lang/') and lower.endswith(LANGUAGE_UI_SUFFIXES):
+            data = re.sub(rb'<font\b(?![^>]*/>)[^>]*>(.*?)</font>', rich, data, flags=re.S)
         result.append((name, data))
     return result
 
@@ -296,21 +395,28 @@ def apply_ui_weight(files, font):
 def release_filename(release_date, font, edition='complete'):
     if date.fromisoformat(release_date).isoformat() != release_date:
         raise ValueError('릴리스 날짜는 YYYY-MM-DD 형식이어야 합니다.')
-    if edition not in ('legacy', 'complete') or font not in FONT_FAMILIES:
+    valid_editions = ('legacy', 'complete') + tuple(ADDON_EDITIONS)
+    if edition not in valid_editions or font not in FONT_FAMILIES:
         raise ValueError('지원하지 않는 배포판 또는 글꼴입니다.')
     if edition == 'legacy':
         if font != 'system':
             raise ValueError('기존판에는 글꼴 변환을 적용하지 않습니다.')
-        suffix = ''
-    else:
-        suffix = '-Complete-Gulim' if font == 'system' else '-Complete-Pretendard'
+        return 'ZZZZZZKorlang' + release_date + '.z2f'
+    if edition in ADDON_EDITIONS:
+        if font != 'system':
+            raise ValueError('주피디아 애드온에는 글꼴 변환을 적용하지 않습니다.')
+        _, suffix = ADDON_EDITIONS[edition]
+        return 'ZZZZZZZKorlang' + release_date + suffix + '.z2f'
+    suffix = '-Complete-Gulim' if font == 'system' else '-Complete-Pretendard'
     return 'ZZZZZZKorlang' + release_date + suffix + '.z2f'
 
 
-def build_patch(verified, font="system", release_date=RELEASE_DATE, edition="complete"):
+def build_patch(verified, font="system", release_date=RELEASE_DATE, edition="complete", output_dir=None):
     output_name = release_filename(release_date, font, edition)
-    destination = PACKAGE / output_name
-    temporary = PACKAGE / (output_name + ".tmp")
+    target_dir = PACKAGE if output_dir is None else Path(output_dir)
+    target_dir.mkdir(parents=True, exist_ok=True)
+    destination = target_dir / output_name
+    temporary = target_dir / (output_name + ".tmp")
     try:
         with zipfile.ZipFile(temporary, "w", compression=zipfile.ZIP_DEFLATED,
                              compresslevel=9) as archive:
@@ -341,13 +447,18 @@ def main():
     parser.add_argument("--font", choices=tuple(FONT_FAMILIES), default="system",
                         help="기본값 system: 기존 한국어 패치의 굴림. pretendard: 별도 설치 필요.")
     parser.add_argument('--date', default=RELEASE_DATE, help='릴리스 파일명 날짜: YYYY-MM-DD')
-    parser.add_argument("--edition", choices=("legacy", "complete"), default="complete",
-                        help="legacy: 원본 lang/config, complete: 공식 콘텐츠 보완 통합판")
+    parser.add_argument("--edition", choices=("legacy", "complete") + tuple(ADDON_EDITIONS),
+                        default="complete",
+                        help="legacy: 원본 lang/config, complete: 공식 콘텐츠 보완 통합판, rr-zoopedia/bp-zoopedia: 주피디아 호환 애드온")
+    parser.add_argument("--output-dir", type=Path, default=None,
+                        help="생성할 .z2f 파일을 저장할 디렉터리 (기본값: Korean 패키지 폴더)")
     args = parser.parse_args()
     try:
         release_filename(args.date, args.font, args.edition)
         if args.edition == 'legacy':
             verified = load_legacy_sources()
+        elif args.edition in ADDON_EDITIONS:
+            verified = load_addon_sources(args.edition)
         else:
             manifest, verified = validate_sources()
             print("검증 완료: XML %d개, LOC_STRING %d개" % (len(verified), manifest["loc_string_count"]))
@@ -356,7 +467,8 @@ def main():
             verified = apply_ui_weight(verified, args.font)
         print("배포판: %s, 파일 %d개" % (args.edition, len(verified)))
         if not args.check:
-            destination = build_patch(verified, args.font, args.date, args.edition)
+            destination = build_patch(verified, args.font, args.date, args.edition,
+                                      output_dir=args.output_dir)
             print("생성 완료: " + destination.name)
             print("SHA256: " + sha256(destination.read_bytes()))
     except (OSError, ValueError, KeyError, ET.ParseError, zipfile.BadZipFile) as error:
