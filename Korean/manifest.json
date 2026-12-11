@@ -686,14 +686,14 @@
     {
       "path": "lang/1033/aa_ui.xml",
       "source_path": "lang/1033/aa_ui.xml",
-      "bytes": 330153,
-      "sha256": "98109e89a53b98457db89efe3aa2d004c24a66d576474b4601c1d0365b30b09d",
+      "bytes": 330159,
+      "sha256": "a08f4bdd868792434939a17e5b2e4787ed7592faf3aa2a24f519c8cabb962616",
       "node_count": 3914,
       "loc_string_count": 1671,
       "id_signature_sha256": "65f1e17343baf0d8346213a4840ccc91f236f37adcd3ec48df1459003b065ca7",
       "format_token_signature_sha256": "593ec66a9d31166b3e7c0e93b742c9a41143a0766a2bea063cbf98ad2e0a3cf3",
       "reference_signature_sha256": "1b6ac8d83b099f0d4078247190f81fe91191a791e897653f72b5d46a92eef64e",
-      "structure_attribute_signature_sha256": "115858e31cad48ebd609f07ad65366113a7a1575c85813604c56f06b45163024"
+      "structure_attribute_signature_sha256": "a222828d921e6ec16ee0a3f05e6de5482c3d812ad45d07616eac2215038b2d7e"
     },
     {
       "path": "lang/1033/amerikaans_strings.xml",
@@ -2738,14 +2738,14 @@
     {
       "path": "lang/1033/ui.xml",
       "source_path": "lang/1033/ui.xml",
-      "bytes": 333900,
-      "sha256": "31b217b6dd133843a718dfe50200b2581045748b24488a988b19223e9e669e3f",
+      "bytes": 333906,
+      "sha256": "5e0fff5415d7f79684c030b5eb57e9153612d9d204639f6986d146003d99dfe0",
       "node_count": 3969,
       "loc_string_count": 1693,
       "id_signature_sha256": "6167a179a5fef2f2052cdc61e45cd214da7ad5ebe52a219a08fc305fa15ad275",
       "format_token_signature_sha256": "20194d27340a39d2c6ace3e10109208e6c5822868a631a8831e8dd738971e1af",
       "reference_signature_sha256": "6893a8f12629c24bbdd255c7c86283076885bf213c6787fb9ff83441c5cf9f93",
-      "structure_attribute_signature_sha256": "c9e7b64824fb1eece0a13f9de1b7f8fac00e45d774db15efebac8af7551f72f1"
+      "structure_attribute_signature_sha256": "a6b181fa46bff24531db8af15232bf38b5656d11a3c81af4e40b8e566609177b"
     },
     {
       "path": "lang/1033/ui2.xml",
@@ -4119,13 +4119,13 @@
       "path": "ui/layout/ingameoptions.xml",
       "source_path": "ui/layout/ingameoptions.xml",
       "bytes": 39213,
-      "sha256": "ae542b7c02df65ea0a78080ce08399f52d77fc489b7011d0963688690351e939",
+      "sha256": "79c5dee15063d246644aa30371ed1f34a832f930ecd28c240497fc6d4d0f065e",
       "node_count": 477,
       "loc_string_count": 0,
       "id_signature_sha256": "bc8470b72790c4cef0c3041b20de42aaf2a089f8fbf625cb254aad8bad4f62b0",
       "format_token_signature_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "reference_signature_sha256": "3d0842292219f94ee7a64faae553322607bc7e5ae4833f3c024b0062d06cf0d2",
-      "structure_attribute_signature_sha256": "aaf4723bd18425ab01b6e1fa98d9a2d79b1463691f5337fe47e39238da7bcc6e"
+      "structure_attribute_signature_sha256": "a54af77f256df93e5fbc86810afa1e8395f60f4e433fbcaa97fbe4c7a00fa17f"
     },
     {
       "path": "ui/layout/options.xml",

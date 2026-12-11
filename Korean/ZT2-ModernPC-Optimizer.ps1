@@ -8,8 +8,8 @@
     - 16:9 / 21:9 네이티브 와이드스크린 비율 제한 해제 패치
     - Windows High-DPI 스케일링 보정 (~ HIGHDPIAWARE)
     - Windows 고성능 외장 GPU 강제 지정 (내장 그래픽 탑재 CPU 환경에서 외장 GPU 우선)
-    - 모니터 해상도 감지 및 4K/고해상도 UI 축소 방지(1920x1080 자동 권장) + options.xml 최고 화질 설정
-    - 32비트 DXVK (x32\d3d9.dll) 및 dxvk.conf 설치 (기본 최대 120 FPS, 2048MB VRAM)
+    - 4K(3840x2160) 포함 모니터 원본 네이티브 해상도 자동 적용 + options.xml 최고 화질·안티앨리어싱 설정(기존 uiTextShadows 유지)
+    - 32비트 DXVK (x32\d3d9.dll) 및 dxvk.conf 설치 (기본 최대 120 FPS, 2048MB VRAM, AF 16x, SampleRateShading)
     - zWidescreen.z2f 공존 시 카메라 16:9 frustum 자동 호환 병합
     - -Pretendard 스위치 지정 시 Pretendard 정적 TTF(Regular/Bold) 자동 설치 및 프리텐다드판 선택
     - 선택적 한국어 패치(Complete-Gulim / Complete-Pretendard 및 애드온) 자동 설치
@@ -610,11 +610,11 @@ public static class ZT2DisplayHelper {
         Write-Host "[참고] Win32_VideoController 조회에 실패해 기본 해상도로 대체합니다." -ForegroundColor Gray
     }
 
-    # 3순위: 기본값 1920x1080
+    # 3순위: 기본값 3840x2160 (4K)
     return @{
-        Width = 1920
-        Height = 1080
-        Source = "기본값"
+        Width = 3840
+        Height = 2160
+        Source = "기본값(4K)"
     }
 }
 
@@ -624,35 +624,13 @@ function Get-RecommendedGameResolution {
         [int]$PhysicalHeight
     )
 
-    if ($PhysicalWidth -le 1920 -and $PhysicalHeight -le 1080) {
-        return @{
-            Width = $PhysicalWidth
-            Height = $PhysicalHeight
-            Adjusted = $false
-        }
-    }
-
-    $ratio = [double]$PhysicalWidth / [double]([math]::Max($PhysicalHeight, 1))
-    if ($ratio -ge 1.70 -and $ratio -le 1.85) {
-        $recWidth = 1920
-        $recHeight = 1080
-    }
-    elseif ($ratio -ge 1.55 -and $ratio -lt 1.70) {
-        $recWidth = 1920
-        $recHeight = 1200
-    }
-    else {
-        $recHeight = 1080
-        $recWidth = [int]([math]::Round((1080.0 * $ratio) / 8.0) * 8)
-        if ($recWidth -lt 1024) {
-            $recWidth = 1024
-        }
-    }
+    $safeWidth = if ($PhysicalWidth -gt 0) { $PhysicalWidth } else { 3840 }
+    $safeHeight = if ($PhysicalHeight -gt 0) { $PhysicalHeight } else { 2160 }
 
     return @{
-        Width = $recWidth
-        Height = $recHeight
-        Adjusted = $true
+        Width = $safeWidth
+        Height = $safeHeight
+        Adjusted = $false
     }
 }
 
@@ -706,7 +684,6 @@ function Update-OptionsXmlProfiles {
         "viewDistance" = "2"
         "maxOverheadZoom" = "2"
         "screenDetail" = "1"
-        "uiTextShadows" = "1"
         "uiTextTextures" = "1"
         "shaderDetail" = "2"
     }
@@ -746,7 +723,7 @@ function Update-OptionsXmlProfiles {
                 }
 
                 # 이전 버전이 <Graphics>에 잘못 기록한 세부 슬라이더 속성 정리
-                foreach ($detailKey in $detailAttributes.Keys) {
+                foreach ($detailKey in (@($detailAttributes.Keys) + @("uiTextShadows"))) {
                     if ($graphicsNode.HasAttribute($detailKey)) {
                         $graphicsNode.RemoveAttribute($detailKey)
                     }
@@ -763,6 +740,9 @@ function Update-OptionsXmlProfiles {
 
                 foreach ($detailKey in $detailAttributes.Keys) {
                     $attributesNode.SetAttribute($detailKey, $detailAttributes[$detailKey])
+                }
+                if (-not $attributesNode.HasAttribute("uiTextShadows")) {
+                    $attributesNode.SetAttribute("uiTextShadows", "0")
                 }
 
                 $writerSettings = New-Object System.Xml.XmlWriterSettings

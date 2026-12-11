@@ -5387,32 +5387,32 @@
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="shell:ingameoptions_cancel">
-         <font name="Gulim" size="14" image="ui\font\color_mainmenu.tga" shadowx="0" shadowy="0">
+         <font name="Gulim" size="14" image="ui\font\color_mainmenu.tga" shadowx="-1" shadowy="1">
             게임으로 돌아가기
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="shell:ingameoptions_exit">
-         <font name="Gulim" size="14" image="ui\font\color_mainmenu.tga" shadowx="0" shadowy="0">
+         <font name="Gulim" size="14" image="ui\font\color_mainmenu.tga" shadowx="-1" shadowy="1">
             게임 끝내기
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="shell:ingameoptions_load">
-         <font name="Gulim" size="14" image="ui\font\color_mainmenu.tga" shadowx="0" shadowy="0">
+         <font name="Gulim" size="14" image="ui\font\color_mainmenu.tga" shadowx="-1" shadowy="1">
             게임 불러오기
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="shell:ingameoptions_save">
-         <font name="Gulim" size="14" image="ui\font\color_mainmenu.tga" shadowx="0" shadowy="0">
+         <font name="Gulim" size="14" image="ui\font\color_mainmenu.tga" shadowx="-1" shadowy="1">
             게임 저장하기
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="shell:ingameoptions_options">
-         <font name="Gulim" size="14" image="ui\font\color_mainmenu.tga" shadowx="0" shadowy="0">
+         <font name="Gulim" size="14" image="ui\font\color_mainmenu.tga" shadowx="-1" shadowy="1">
             게임 설정
          </font>
       </LOC_STRING>
       <LOC_STRING _locID="shell:ingameoptions_mainmenu">
-         <font name="Gulim" size="14" image="ui\font\color_mainmenu.tga" shadowx="0" shadowy="0">
+         <font name="Gulim" size="14" image="ui\font\color_mainmenu.tga" shadowx="-1" shadowy="1">
             주 메뉴로 돌아가기
          </font>
       </LOC_STRING>

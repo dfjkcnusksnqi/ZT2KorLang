@@ -1,2 +1,2 @@
-<BFDX9Renderer minimalGraphics="false" graphicsDetail="high" screenWidth="1920" screenHeight="1080" screenDepth="32" fullScreen="1" antiAliasing="true" backgroundRed="0.73" backgroundBlue="1.0" backGroundGreen="0.83" minScreenWidth="640" minScreenHeight="480" minScreenDepth="16" useTriShapes="true" />
+<BFDX9Renderer minimalGraphics="false" graphicsDetail="high" screenWidth="3840" screenHeight="2160" screenDepth="32" fullScreen="1" antiAliasing="true" backgroundRed="0.73" backgroundBlue="1.0" backGroundGreen="0.83" minScreenWidth="640" minScreenHeight="480" minScreenDepth="16" useTriShapes="true" />
 <!-- graphics detail values: high, med, low, lowest -->

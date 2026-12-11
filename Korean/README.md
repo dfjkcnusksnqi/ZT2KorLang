@@ -12,12 +12,12 @@
 - 기본판의 입력창 등 남은 글꼴 설정도 굴림으로 통일했습니다.
 - 기존 `lang`/`config` 패치(`ZZZZZZKorlang<날짜>.z2f`)에도 공식 확장팩(`Extinct Animals`·`Dino Danger Pack` 등)·어워드·크레딧 한국어 번역을 역이식했습니다(63개 파일, 교체 1,708건·추가 173건).
 - 보완판은 `Complete-Gulim` / `Complete-Pretendard` 이름으로 구분하며, 선택형 모듈 애드온 3종(`ZZZZZZZKorlang<날짜>-Addon-Bugfix-ModernPC.z2f`, `ZZZZZZZKorlang<날짜>-Addon-RR-Zoopedia.z2f`, `ZZZZZZZKorlang<날짜>-Addon-BluePlanet-Zoopedia.z2f`)과 최신 PC 최적화 스크립트(`ZT2-ModernPC-Optimizer.ps1`)를 함께 배포합니다.
-- 굴림판은 패키지의 BFFont와 `ui.xml`·`*_ui.xml`·`ui2.xml`·`ui_rr.xml`·`zzz_ui_patched_rr.xml`의 일반 font 내용을 빌드 단계에서 굵게 처리합니다(총 28개 파일). 기존 강조가 있거나 동적 서식 토큰을 포함한 font는 그대로 유지하여 추가 중첩을 피합니다. Pretendard판에는 이 굵기 변환을 적용하지 않습니다.
+- 굴림판은 패키지의 BFFont와 `ui.xml`·`*_ui.xml`·`ui2.xml`·`ui_rr.xml`·`zzz_ui_patched_rr.xml`의 일반 font 내용을 빌드 단계에서 굵게 처리합니다(총 28개 파일). Pretendard판은 제목·헤더·탭·주요 메뉴 버튼(`color_mainmenu` 및 14pt 이상)을 Bold로 통일하고 9~12pt 알림 티커·관람객 생각·안내·저작권 문구를 Regular로 정리해 2단계 굵기 체계를 맞춥니다. 또한 `ui/layout/ingameoptions.xml`의 하드코딩된 가짜 그림자 5개를 숨겨 인게임 글꼴 그림자 끄기 설정이 정상 반영되도록 수정했습니다.
 - **버그 수정 및 최신 PC 인게임 애드온 (`Addon-Bugfix-ModernPC`)**:
   - 화석 조립 해제 버그 3중 원인 해결: `freeform_mode.xml`·`challenge_mode.xml`·`campaign_mode.xml`의 `ZTPuzzleMgr` `saveable="true"` 및 `configData="config/puzzlemgr.xml"` 보존, `ui/modes/modes.xml` `ZTPuzzleMode` `snapDistance` `0.25 -> 0.45`·`autoExitDelay` `20 -> 2`(`ZTCloningGestureMode` `20 -> 4`), `ui/hotkeys/hotkeys.xml` `<puzzlemode>` 내 `Ctrl-R`(`ZT_RESET_PUZZLE`) 제거.
-  - 바닐라 버그 및 최신 GPU/카메라 개선: `RecyclingBin_df.xml` 재활용품 수거함 수익 버그(`type="debit" -> type="credit"`), `ui/options/settings.xml` >2GB VRAM 환경의 `lowmem` 저화질 강등 방지(`terrainTextureSize`/`objectTextureDetail` `lowmem="2"`) 및 세부 오브젝트(`detailObjects` `high="2"`)·`specularEffects`/`screenDetail`(`high="1"`) 프리셋 수정, `config/graphics.xml` 기본 1920x1080, `config/pathfindermgr.xml` 길찾기 예산 상향, `world/cameras/`(`overheadcam.xml`·`fpscam.xml`·`puzzlecam.xml`) 줌·시야 확장(명성 별 UI `<frustum>` 유지), Radical Remake·Blue Planet 비충돌.
+  - 바닐라 버그 및 최신 GPU/카메라 개선: `RecyclingBin_df.xml` 재활용품 수거함 수익 버그(`type="debit" -> type="credit"`), `ui/options/settings.xml` >2GB VRAM 환경의 `lowmem` 저화질 강등 방지(`terrainTextureSize`/`objectTextureDetail` `lowmem="2"`) 및 세부 오브젝트(`detailObjects` `high="2"`)·`specularEffects`/`screenDetail`(`high="1"`) 프리셋 수정, `config/graphics.xml` 기본 4K(`3840x2160`·32비트·안티앨리어싱 활성), `config/pathfindermgr.xml` 길찾기 예산 상향, `world/cameras/`(`overheadcam.xml`·`fpscam.xml`·`puzzlecam.xml`) 줌·시야 확장(명성 별 UI `<frustum>` 유지), Radical Remake·Blue Planet 비충돌.
 - **Windows 10/11 최신 PC 최적화 스크립트 (`ZT2-ModernPC-Optimizer.ps1`)**:
-  - 4GB Large Address Aware PE 패치, 16:9/21:9 와이드스크린 비율 제한 해제, High-DPI 마우스 오프셋 보정(`~ HIGHDPIAWARE`), 고성능 외장 GPU 우선 지정(`UserGpuPreferences`), 4K 등 초고해상도 모니터에서 UI 축소를 막는 `1920x1080` 권장 해상도 자동 조정(`-Width`/`-Height` 수동 지정 가능) 및 `options.xml` 최고 화질 설정, DXVK(`x32\d3d9.dll`, 기본 최대 120 FPS·2048MB VRAM `dxvk.conf`) 자동 설치, `zWidescreen.z2f` 공존 시 16:9 frustum 자동 호환 병합, `-InstallKoreanPatch` 및 `-Restore` 롤백 지원.
+  - 4GB Large Address Aware PE 패치, 16:9/21:9 와이드스크린 비율 제한 해제, High-DPI 마우스 오프셋 보정(`~ HIGHDPIAWARE`), 고성능 외장 GPU 우선 지정(`UserGpuPreferences`), 4K(`3840x2160`) 포함 모니터 원본 네이티브 해상도 자동 적용(`-Width`/`-Height` 수동 지정 가능) 및 `options.xml` 최고 화질·안티앨리어싱 설정(기존 `uiTextShadows` 보존), DXVK(`x32\d3d9.dll`, 기본 최대 120 FPS·2048MB VRAM·AF 16x·SampleRateShading `dxvk.conf`) 자동 설치, `zWidescreen.z2f` 공존 시 16:9 frustum 자동 호환 병합, `-Pretendard`·`-InstallKoreanPatch` 및 `-Restore` 롤백 지원.
 
 **굵기 보정은 전체 게임 UI나 모든 본문을 포괄하지 않습니다.** 패키지 밖 UI, 주피디아 본문, 기존 부분 강조 및 동적 서식은 기존 굵기가 남을 수 있습니다. 검증하지 않은 게임 리소스를 추가로 덮어쓰지는 않습니다.
 
@@ -52,7 +52,7 @@ powershell -ExecutionPolicy Bypass -File .\ZT2-ModernPC-Optimizer.ps1 -InstallKo
 powershell -ExecutionPolicy Bypass -File .\ZT2-ModernPC-Optimizer.ps1 -Restore
 ```
 
-- 기본 실행 시 게임 폴더(`zt.exe`)를 찾은 뒤 `zt.exe.bak`·`options.xml.bak`·`d3d9.dll.bak` 백업을 만들고 4GB LAA·와이드스크린 해제·High-DPI 보정·고성능 외장 GPU 우선 지정·4K/고해상도 UI 보호(`1920x1080` 권장)·최고 화질·DXVK 120FPS/2GB VRAM 래퍼 및 `zWidescreen.z2f` 호환 점검을 적용합니다.
+- 기본 실행 시 게임 폴더(`zt.exe`)를 찾은 뒤 `zt.exe.bak`·`options.xml.bak`·`d3d9.dll.bak` 백업을 만들고 4GB LAA·와이드스크린 해제·High-DPI 보정·고성능 외장 GPU 우선 지정·4K 포함 모니터 네이티브 해상도 적용·최고 화질·안티앨리어싱·DXVK 120FPS/AF 16x/SampleRateShading 래퍼 및 `zWidescreen.z2f` 호환 점검을 적용합니다.
 - `-InstallKoreanPatch`를 함께 주면 기존 `*Korlang*.z2f`를 `_backup_korlang` 폴더로 옮기고 최신 릴리즈의 보완판과 `Addon-Bugfix-ModernPC`(감지 시 RR/BP 주피디아 애드온 포함)를 자동 설치합니다.
 - `-Pretendard`를 함께 주면 공식 Pretendard 정적 TTF(`Regular`·`Bold`)를 Windows에 자동 설치하고 `Complete-Pretendard.z2f`를 선택합니다.
 - `-Restore`를 주면 백업한 원본 파일과 High-DPI·GPU 우선 지정 레지스트리 설정 및 호환 브리지를 원래대로 되돌립니다.

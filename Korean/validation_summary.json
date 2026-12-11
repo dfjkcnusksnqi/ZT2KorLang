@@ -4,9 +4,9 @@
   "status": "static_checks_passed_standalone_release_ready",
   "artifacts": {
     "ZZZZZZKorlang2026-10-11.z2f": "581bc1c77ffcd35487ae8d6ce3701bd48b2eede96d2515ac78dfe59354bfb232",
-    "ZZZZZZKorlang2026-10-11-Complete-Gulim.z2f": "d48eef0d00bcab5ed01c1d4a5f5642045ac2670716ce2403370cab41166e8463",
-    "ZZZZZZKorlang2026-10-11-Complete-Pretendard.z2f": "8d3eb9ebe4beccdaf62c280deeacba33c51237ebfcbb16ba1dd449172f52f2f7",
-    "ZZZZZZZKorlang2026-10-11-Addon-Bugfix-ModernPC.z2f": "56fe8969f623f0ccd0b8b08451c0bfdf864a5bfe03391a6635021e2f2ed88850",
+    "ZZZZZZKorlang2026-10-11-Complete-Gulim.z2f": "f3c22aca0a7013c3b5f87f779fde1e284e75951fbb777b0dd91b4eb47f418371",
+    "ZZZZZZKorlang2026-10-11-Complete-Pretendard.z2f": "34e668448e18e3709929c1dfea75b8a30707137e72f2a8de0a5dd6e1196a2a84",
+    "ZZZZZZZKorlang2026-10-11-Addon-Bugfix-ModernPC.z2f": "bccf5db1749f8b65ec55ef924e7642d06e4e50e236928a3fc9090ab688f75bfb",
     "ZZZZZZZKorlang2026-10-11-Addon-RR-Zoopedia.z2f": "907b13be0f9c5581c7471c0ca4fb71d277c0495ee057fe92cd9b58a28bce88bd",
     "ZZZZZZZKorlang2026-10-11-Addon-BluePlanet-Zoopedia.z2f": "d9bafcc40b67c0fbeb3f7f2c851cf1ac86dc3983652972b614eebe76bd9d6d4e"
   },

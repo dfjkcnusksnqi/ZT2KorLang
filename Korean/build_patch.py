@@ -33,6 +33,40 @@ LANGUAGE_UI_SUFFIXES = (
     "/ui_rr.xml",
     "/zzz_ui_patched_rr.xml",
 )
+PRETENDARD_UI_SUFFIXES = LANGUAGE_UI_SUFFIXES + (
+    "/mapselect.xml",
+    "/zoopedia.xml",
+    "/ztphotomode.xml",
+    "/error_messages.xml",
+    "/tools.xml",
+)
+PRETENDARD_REGULAR_LOCIDS = frozenset({
+    "messages:normal_format",
+    "messages:good_format",
+    "messages:bad_format",
+    "guestthoughtformat:thought_format",
+    "entityinfo:thought_format",
+    "entityinfo:text_format",
+    "entityinfo:species_label",
+    "entityinfo:filter_show_format",
+    "diseasemode:format",
+    "mainmenu:legalcopy1",
+    "mainmenu:motdtext",
+    "customer:welcome_text",
+    "customer:yes_text",
+    "customer:no_text",
+    "loadgame:prompt",
+    "savegame:prompt",
+    "photochal:intro_text_format",
+    "photochal:choice_text_format",
+    "scenario:intro_text_format",
+    "scenario:instant_format",
+    "zoostatus:award_text_format",
+    "zoostatus:months_label_format",
+    "zoostatus:misc_label_format",
+    "zoostatus:misc_label_green_format",
+    "zoostatus:misc_label_red_format",
+})
 EXPECTED_FILES = 431
 EXPECTED_LANGUAGE_FILES = 332
 EXPECTED_UI_FILES = 97
@@ -384,11 +418,52 @@ def load_addon_sources(edition):
 
 
 def apply_ui_weight(files, font):
-    """굴림 메뉴 UI만 보정합니다. 기존 강조를 유지하고 동적 서식의 중첩을 피합니다.
+    """글꼴별 UI 굵기 체계를 보정합니다.
 
-    소스 매니페스트 검증 후 수행되는 재현 가능한 변환입니다.
-    주피디아 본문 및 패키지 밖 게임 UI의 전체 굵기 보정은 아닙니다.
+    - system(굴림): 얇은 굴림 메뉴 UI를 보정합니다.
+    - pretendard: 제목·헤더·탭·주요 메뉴 버튼(color_mainmenu 디스플레이 및 14pt 이상)은 Bold로 통일하고,
+      9~12pt 알림 티커·관람객 생각·안내·저작권 문구는 Regular로 정리해 2단계 위계를 맞춥니다.
+    소스 매니페스트 검증 후 수행되는 재현 가능한 변환이며 기존 동적 서식 중첩을 피합니다.
     """
+    if font == 'pretendard':
+        def pretendard_loc(loc_match):
+            loc_id = loc_match.group(1).decode('utf-8')
+            block = loc_match.group()
+            if loc_id in PRETENDARD_REGULAR_LOCIDS:
+                def strip_bold(font_match):
+                    opening = font_match.group().index(b'>') + 1
+                    body = re.sub(rb'</?b\s*>', b'', font_match.group(1))
+                    return font_match.group()[:opening] + body + b'</font>'
+                return re.sub(rb'<font\b(?![^>]*/>)[^>]*>(.*?)</font>', strip_bold, block, flags=re.S)
+
+            def promote_heading(font_match):
+                full = font_match.group()
+                opening_end = full.index(b'>') + 1
+                open_tag = full[:opening_end]
+                body = font_match.group(1)
+                if re.search(rb'<b(?:\s|>|/)|<font\b|%[A-Za-z_][A-Za-z0-9_]*%', body):
+                    return full
+                has_display_img = bool(re.search(rb'\bimage\s*=\s*"[^"]+"', open_tag))
+                size_m = re.search(rb'\bsize\s*=\s*"(\d+)"', open_tag)
+                size_val = int(size_m.group(1)) if size_m else 0
+                if has_display_img or size_val >= 14:
+                    return open_tag + b'<b>' + body + b'</b></font>'
+                return full
+            return re.sub(rb'<font\b(?![^>]*/>)[^>]*>(.*?)</font>', promote_heading, block, flags=re.S)
+
+        result = []
+        for name, data in files:
+            lower = name.replace('\\', '/').lower()
+            if lower.startswith('lang/') and lower.endswith(PRETENDARD_UI_SUFFIXES):
+                data = re.sub(
+                    rb'<LOC_STRING\b[^>]*\b_locID="([^"]+)"[^>]*>.*?</LOC_STRING>',
+                    pretendard_loc,
+                    data,
+                    flags=re.S,
+                )
+            result.append((name, data))
+        return result
+
     if font != 'system':
         return files
     def bf(match):
@@ -456,12 +531,12 @@ def render_release_notes(release_date):
         "| 구분 | 파일명 | 설명 |",
         "|---|---|---|",
         f"| 보완판·굴림 (권장) | `{complete_gulim}` | 권장: 기본판 + 공식 확장팩·다운로드 팩 + UI/글꼴 크기·굵기 보정 (Windows 굴림 사용) |",
-        f"| 보완판·프리텐다드 | `{complete_pretendard}` | 선택: Pretendard 글꼴 사용 시 ([정적 TTF Regular·Bold](https://github.com/orioncactus/pretendard) 별도 설치 필요) |",
+        f"| 보완판·프리텐다드 | `{complete_pretendard}` | 선택: Pretendard 글꼴 + 제목/버튼 Bold·본문/알림 Regular 2단계 굵기 체계 ([정적 TTF Regular·Bold](https://github.com/orioncactus/pretendard) 별도 설치 또는 `-Pretendard` 자동 설치) |",
         f"| 기존판 | `{legacy_name}` | 기존판: `lang`/`config` 원본 기반 (Extinct Animals·Dino Danger Pack·크레딧 등 공식 번역 역이식 포함) |",
-        f"| 버그 수정·최신 PC 애드온 (권장 선택) | `{bugfix_name}` | 권장 선택: 화석 조립 해제 방지 + 바닐라 버그 수정 + 최신 PC 카메라/길찾기/VRAM 최적화 |",
+        f"| 버그 수정·최신 PC 애드온 (권장 선택) | `{bugfix_name}` | 권장 선택: 화석 조립 해제 방지 + 바닐라 버그 수정 + 최신 PC 4K/카메라/길찾기/VRAM 최적화 |",
         f"| 주피디아 애드온·RR 바위 | `{rr_name}` | 선택: Radical Remake 바위 8토픽 가나다순 주피디아 목차 (보완판 전용) |",
         f"| 주피디아 애드온·Blue Planet 등 | `{bp_name}` | 선택: Blue Planet 및 내장 비공식 모드 80토픽 가나다순 주피디아 목차 (보완판 전용) |",
-        f"| 최신 PC 최적화 스크립트 | `{optimizer_name}` | Windows 10/11 최신 PC 최적화 파워쉘 스크립트 (4GB LAA, 16:9/21:9 와이드스크린 해제, High-DPI 보정, 고성능 외장 GPU 우선 지정, 4K→1920x1080 UI 보호 해상도, DXVK 120FPS/2GB VRAM, `zWidescreen.z2f` 자동 호환, `-InstallKoreanPatch`·`-Restore` 지원) |",
+        f"| 최신 PC 최적화 스크립트 | `{optimizer_name}` | Windows 10/11 최신 PC 최적화 파워쉘 스크립트 (4GB LAA, 16:9/21:9 와이드스크린 해제, High-DPI 보정, 고성능 외장 GPU 우선 지정, 4K 포함 모니터 네이티브 해상도 자동 적용, 안티앨리어싱·DXVK 120FPS/AF 16x/SampleRateShading, `zWidescreen.z2f` 자동 호환, `-Pretendard`·`-InstallKoreanPatch`·`-Restore` 지원) |",
         "",
         "## 설치 방법",
         "",
@@ -469,7 +544,7 @@ def render_release_notes(release_date):
         "2. 기존 한국어 패치(`*Korlang*.z2f` 등)가 있다면 백업한 뒤 게임 설치 폴더에서 빼 둡니다.",
         f"3. 기본 패치(`{complete_gulim}`, `{complete_pretendard}`, `{legacy_name}` 중 **하나만**)와 필요한 애드온(`ZZZZZZZ*`)만 `zt.exe`가 있는 폴더에 복사합니다. **`.z2f` 파일은 압축을 풀지 마십시오.**",
         f"4. `{bugfix_name}`는 보완판·기존판 모두와 함께 사용할 수 있으며 Radical Remake·Blue Planet과 충돌하지 않습니다. 주피디아 목차 애드온(`{rr_name}`, `{bp_name}`)은 보완판(`Complete-*`)을 선택한 경우에만 필요에 따라 함께 배치합니다.",
-        f"5. `{complete_pretendard}`를 선택한 경우 [Pretendard 정적 TTF Regular·Bold](https://github.com/orioncactus/pretendard)를 Windows에 먼저 설치한 뒤 게임을 실행하십시오.",
+        f"5. `{complete_pretendard}`를 선택한 경우 [Pretendard 정적 TTF Regular·Bold](https://github.com/orioncactus/pretendard)를 Windows에 먼저 설치하거나 최적화 스크립트에 `-Pretendard` 옵션을 붙여 자동 설치하십시오.",
         "",
         "## 주요 버그 수정 및 최신 PC 최적화 요약",
         "",
@@ -478,13 +553,14 @@ def render_release_notes(release_date):
         "- **판정·완료 지연 보정**: `ui/modes/modes.xml`의 `ZTPuzzleMode` 스냅 거리(`snapDistance`)를 `0.25`에서 `0.45`로 넓혀 고해상도에서 고정 실패로 나가는 현상을 줄이고, 완료 후 `autoExitDelay`를 `20`초에서 `2`초(`ZTCloningGestureMode`는 `4`초)로 단축했습니다.",
         "- **초기화 단축키 오입력 방지**: `ui/hotkeys/hotkeys.xml`의 `<puzzlemode>`에서 확인창 없이 조립을 초기화하는 `Ctrl-R`(`ZT_RESET_PUZZLE`) 단축키를 제거했습니다.",
         "",
-        f"### 2. 바닐라 버그 수정 및 인게임 그래픽·길찾기 개선 (`{bugfix_name}`)",
+        f"### 2. 바닐라 버그 수정 및 인게임 그래픽·UI·길찾기 개선 (`{bugfix_name}` / 보완판)",
         "- **재활용품 수거함 수익 버그 수정**: `RecyclingBin_df.xml`의 `recycle` 거래가 돈을 차감(`type=\"debit\"`)하던 오류를 `type=\"credit\"`으로 바로잡았습니다.",
         "- **고용량 VRAM 저화질 강등(`lowmem`) 및 세부 오브젝트 프리셋 수정**: `ui/options/settings.xml`의 `terrainTextureSize`·`objectTextureDetail` `lowmem`을 `2`로 고정해 2GB 초과 GPU에서 저화질로 떨어지는 문제를 방지하고, `detailObjects` `high=\"2\"`, `specularEffects`·`screenDetail` `high=\"1\"`로 프리셋을 교정했습니다.",
-        "- **길찾기·카메라·기본 해상도 상향**: `config/pathfindermgr.xml` 탐색 예산을 상향하고, `config/graphics.xml` 기본 해상도를 `1920x1080`으로 조정했으며, `world/cameras/`(`overheadcam.xml`, `fpscam.xml`, `puzzlecam.xml`)의 줌 범위와 시야 거리를 넓혔습니다(명성 별 UI 정렬을 위해 `<frustum>`은 원본 유지).",
+        "- **길찾기·카메라·기본 해상도 상향**: `config/pathfindermgr.xml` 탐색 예산을 상향하고, `config/graphics.xml` 기본값을 4K(`3840x2160`, 32비트, 안티앨리어싱 활성)로 조정했으며, `world/cameras/`(`overheadcam.xml`, `fpscam.xml`, `puzzlecam.xml`)의 줌 범위와 시야 거리를 넓혔습니다(명성 별 UI 정렬을 위해 `<frustum>`은 원본 유지).",
+        "- **게임 옵션 메뉴 가짜 글꼴 그림자 제거 및 프리텐다드 굵기 체계 통일**: `ui/layout/ingameoptions.xml`의 하드코딩된 5개 가짜 그림자 위젯을 숨겨 인게임 글꼴 그림자 끄기 설정이 정상 반영되도록 수정했고, 프리텐다드판에 제목/버튼 Bold·본문/알림 Regular 2단계 굵기 체계를 적용했습니다.",
         "",
         f"### 3. Windows 10/11 최신 PC 최적화 (`{optimizer_name}`)",
-        "- **지원 기능**: `zt.exe` 4GB Large Address Aware PE 패치, 16:9·21:9 와이드스크린 비율 제한 해제, Windows High-DPI 마우스 오프셋 보정(`~ HIGHDPIAWARE`), 내장 그래픽 CPU 환경을 위한 고성능 외장 GPU 우선 지정(`UserGpuPreferences`), 4K 등 초고해상도 모니터에서 UI 축소를 막는 `1920x1080` 권장 해상도 자동 조정(`-Width`/`-Height` 수동 지정 가능) 및 `options.xml` 최고 화질 반영, 32비트 DXVK(`x32\\d3d9.dll`, 기본 최대 120 FPS·2048MB VRAM `dxvk.conf`), `zWidescreen.z2f` 공존 시 16:9 frustum 자동 호환 병합, `-Pretendard`(Pretendard 정적 TTF Regular/Bold 자동 설치 + 프리텐다드판 선택)·`-InstallKoreanPatch`·`-Restore` 지원.",
+        "- **지원 기능**: `zt.exe` 4GB Large Address Aware PE 패치, 16:9·21:9 와이드스크린 비율 제한 해제, Windows High-DPI 마우스 오프셋 보정(`~ HIGHDPIAWARE`), 내장 그래픽 CPU 환경을 위한 고성능 외장 GPU 우선 지정(`UserGpuPreferences`), 4K(`3840x2160`) 등 모니터 원본 네이티브 해상도 자동 적용(`-Width`/`-Height` 수동 지정 가능) 및 `options.xml` 최고 화질·안티앨리어싱 반영(기존 `uiTextShadows` 설정 보존), 32비트 DXVK(`x32\\d3d9.dll`, 기본 최대 120 FPS·2048MB VRAM·AF 16x·SampleRateShading `dxvk.conf`), `zWidescreen.z2f` 공존 시 16:9 frustum 자동 호환 병합, `-Pretendard`(Pretendard 정적 TTF Regular/Bold 자동 설치 + 프리텐다드판 선택)·`-InstallKoreanPatch`·`-Restore` 지원.",
         "- **실행 예시** (PowerShell):",
         "  ```powershell",
         f"  powershell -ExecutionPolicy Bypass -File .\\{optimizer_name}",

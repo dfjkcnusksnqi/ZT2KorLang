@@ -509,6 +509,84 @@ class ReleaseSeparationTests(unittest.TestCase):
         self.assertEqual(ui_weighted, b'<UIAspect><BFFont bold="1" name="Gulim"/></UIAspect>')
         ET.fromstring(ui_weighted)
 
+    def test_pretendard_typography_hierarchy_and_ingameoptions_shadows(self):
+        manifest, verified = builder.validate_sources()
+        selected = builder.select_font(verified, 'pretendard')
+        merged = builder.merge_base_sources(selected, manifest)
+        weighted = builder.apply_ui_weight(merged, 'pretendard')
+        # 멱등성 확인
+        self.assertEqual(builder.apply_ui_weight(weighted, 'pretendard'), weighted)
+
+        by_name = dict(weighted)
+        # ingameoptions.xml의 하드코딩된 5개 가짜 그림자 위젯이 숨겨졌는지 확인
+        igo = ET.fromstring(by_name['ui/layout/ingameoptions.xml'])
+        shadow_statics = [
+            node for node in igo.iter('UIStatic')
+            if 'shadow' in (node.get('name') or '').lower()
+        ]
+        self.assertEqual(len(shadow_statics), 5)
+        for node in shadow_statics:
+            state = node.find('UIState')
+            self.assertIsNotNone(state)
+            self.assertEqual(state.get('visible'), 'hidden', node.get('name'))
+
+        # ui.xml: 타이틀/메뉴 버튼은 Bold, 9~12pt 알림·생각·저작권은 Regular, 핵심 HUD 수치는 Bold 유지
+        ui_root = ET.fromstring(by_name['lang/1033/ui.xml'])
+        loc_map = {s.get('_locID'): s for s in ui_root.iter('LOC_STRING')}
+        for bold_id in (
+            'shell:pause_game_label',
+            'shell:ingameoptions_label',
+            'shell:ingameoptions_mainmenu',
+            'shell:ingameoptions_save',
+            'mainmenu:profile_label',
+            'options:videooptions',
+            'zoostatus:info_tab_label',
+            'shell:currentdatedisplay',
+            'shell:posformat',
+            'mainmenu:profile_name',
+        ):
+            node = loc_map[bold_id]
+            self.assertIsNotNone(node.find('.//b'), f'expected bold: {bold_id}')
+        for regular_id in (
+            'messages:normal_format',
+            'messages:good_format',
+            'messages:bad_format',
+            'guestthoughtformat:thought_format',
+            'mainmenu:legalcopy1',
+            'customer:welcome_text',
+        ):
+            node = loc_map[regular_id]
+            self.assertIsNone(node.find('.//b'), f'expected regular: {regular_id}')
+        for opt_id in (
+            'shell:ingameoptions_cancel',
+            'shell:ingameoptions_exit',
+            'shell:ingameoptions_load',
+            'shell:ingameoptions_save',
+            'shell:ingameoptions_mainmenu',
+        ):
+            font_node = loc_map[opt_id].find('font')
+            self.assertEqual(font_node.get('shadowx'), '-1', opt_id)
+            self.assertEqual(font_node.get('shadowy'), '1', opt_id)
+
+        # zoopedia.xml 및 mapselect.xml 대제목도 Bold로 통일되었는지 확인
+        zoo_root = ET.fromstring(by_name['lang/1033/zoopedia.xml'])
+        zoo_lbl = next(s for s in zoo_root.iter('LOC_STRING') if s.get('_locID') == 'zoopedia_label:label')
+        self.assertIsNotNone(zoo_lbl.find('.//b'))
+
+        map_root = ET.fromstring(by_name['lang/1033/mapselect.xml'])
+        map_play = next(s for s in map_root.iter('LOC_STRING') if s.get('_locID') == 'mapdata:play')
+        self.assertIsNotNone(map_play.find('.//b'))
+
+        # 변경된 모든 파일의 XML 구문·본문 텍스트·포맷 토큰·중첩 <b> 없음 확인
+        for (name, old), (_, new) in zip(merged, weighted):
+            if old == new:
+                continue
+            a, b = ET.fromstring(old), ET.fromstring(new)
+            self.assertEqual(''.join(a.itertext()), ''.join(b.itertext()), name)
+            self.assertEqual(builder.TOKEN_PATTERN.findall(old.decode('utf-8')),
+                             builder.TOKEN_PATTERN.findall(new.decode('utf-8')), name)
+            self.assertFalse(any(x.findall('.//b') for x in b.iter('b')), name)
+
     def test_weight_scope_and_idempotence(self):
         manifest, files = builder.validate_sources()
         files = builder.merge_base_sources(files, manifest)
@@ -657,6 +735,8 @@ class Wave3IntegrationTests(unittest.TestCase):
             self.assertEqual(node.get(attr), expected, f'{tag}@{attr}')
 
         gfx_root = ET.fromstring(files['config/graphics.xml'])
+        self.assertEqual(gfx_root.get('screenWidth'), '3840')
+        self.assertEqual(gfx_root.get('screenHeight'), '2160')
         self.assertEqual(gfx_root.get('antiAliasing'), 'true')
         self.assertEqual(gfx_root.get('screenDepth'), '32')
 
@@ -720,6 +800,9 @@ class Wave3IntegrationTests(unittest.TestCase):
             'GpuPreference=2;',
             '$MaxFps = 120',
             'Get-RecommendedGameResolution',
+            'Width = 3840',
+            'Height = 2160',
+            'HasAttribute("uiTextShadows")',
             'Sync-WidescreenCameraCompat',
             'ZZZZZZZZ_WidescreenCamCompat.z2f',
             'Install-PretendardFonts',

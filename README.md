@@ -24,12 +24,12 @@ https://cafe.naver.com/newzootycooncafe/187
 | 종류 | 파일명 (`<날짜>`는 `YYYY-MM-DD`) | 용도 |
 |---|---|---|
 | 공식 콘텐츠 보완판·굴림 (권장) | `ZZZZZZKorlang<날짜>-Complete-Gulim.z2f` | 기존 번역 + 공식 콘텐츠 보완 + UI/글꼴 크기·제한된 메뉴 굵기 보정 (Windows 굴림 사용) |
-| 공식 콘텐츠 보완판·프리텐다드 | `ZZZZZZKorlang<날짜>-Complete-Pretendard.z2f` | 같은 보완 콘텐츠, Pretendard 글꼴 사용 ([정적 TTF Regular·Bold](https://github.com/orioncactus/pretendard) 별도 설치 필요) |
+| 공식 콘텐츠 보완판·프리텐다드 | `ZZZZZZKorlang<날짜>-Complete-Pretendard.z2f` | 같은 보완 콘텐츠, Pretendard 글꼴 + 제목/버튼 Bold·본문/알림 Regular 2단계 굵기 체계 ([정적 TTF Regular·Bold](https://github.com/orioncactus/pretendard) 별도 설치 또는 `-Pretendard` 자동 설치) |
 | 기존 패치 | `ZZZZZZKorlang<날짜>.z2f` | 현재 `lang`/`config` 원본 기반 (`Extinct Animals`·`Dino Danger Pack`·크레딧 등 공식 번역 역이식 포함, 보완판 UI 미포함) |
-| 버그 수정·최신 PC 애드온 (권장 선택) | `ZZZZZZZKorlang<날짜>-Addon-Bugfix-ModernPC.z2f` | 선택 설치: 화석 조립 해제 방지, 재활용품 수거함 수익 버그 수정, >2GB VRAM `lowmem` 저화질 강등·세부 오브젝트 프리셋 수정, 카메라 줌/시야 및 길찾기 상향 (Radical Remake·Blue Planet 비충돌) |
+| 버그 수정·최신 PC 애드온 (권장 선택) | `ZZZZZZZKorlang<날짜>-Addon-Bugfix-ModernPC.z2f` | 선택 설치: 화석 조립 해제 방지, 재활용품 수거함 수익 버그 수정, >2GB VRAM `lowmem` 저화질 강등·세부 오브젝트 프리셋 수정, 4K 기본 그래픽·카메라 줌/시야 및 길찾기 상향 (Radical Remake·Blue Planet 비충돌) |
 | 주피디아 애드온·RR 바위 | `ZZZZZZZKorlang<날짜>-Addon-RR-Zoopedia.z2f` | 선택 설치: 보완판과 함께 넣어 Radical Remake 바위 8토픽 가나다순 목차 추가 |
 | 주피디아 애드온·Blue Planet 등 | `ZZZZZZZKorlang<날짜>-Addon-BluePlanet-Zoopedia.z2f` | 선택 설치: 보완판과 함께 넣어 Blue Planet 등 비공식 모드 80토픽 가나다순 목차 추가 |
-| 최신 PC 최적화 스크립트 | `ZT2-ModernPC-Optimizer.ps1` | Windows 10/11 최신 PC 최적화 PowerShell 스크립트 (4GB LAA, 16:9/21:9 와이드스크린 해제, High-DPI 보정, 고성능 외장 GPU 우선 지정, 4K→1920x1080 UI 보호 해상도, DXVK 120FPS/2GB VRAM, `zWidescreen.z2f` 자동 호환, `-InstallKoreanPatch`, `-Restore`) |
+| 최신 PC 최적화 스크립트 | `ZT2-ModernPC-Optimizer.ps1` | Windows 10/11 최신 PC 최적화 PowerShell 스크립트 (4GB LAA, 16:9/21:9 와이드스크린 해제, High-DPI 보정, 고성능 외장 GPU 우선 지정, 4K 포함 모니터 네이티브 해상도 자동 적용, 안티앨리어싱·DXVK 120FPS/AF 16x/SampleRateShading, `zWidescreen.z2f` 자동 호환, `-Pretendard`, `-InstallKoreanPatch`, `-Restore`) |
 
 게임을 종료하고 이전 한글패치·보충 파일을 백업 후 빼 둔 다음, **기존 패치와 두 보완판 중 하나만** 설치 폴더에 넣습니다. 보완판에는 기존 번역이 이미 포함되어 있어 기존판과 함께 설치할 필요가 없습니다. 함께 넣었을 때 로드 순서에 의존하는 설치는 지원하지 않습니다.
 
