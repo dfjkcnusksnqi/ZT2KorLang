@@ -29,7 +29,7 @@ https://cafe.naver.com/newzootycooncafe/187
 | 버그 수정·최신 PC 애드온 (권장 선택) | `ZZZZZZZKorlang<날짜>-Addon-Bugfix-ModernPC.z2f` | 선택 설치: 화석 조립 해제 방지, 재활용품 수거함 수익 버그 수정, >2GB VRAM `lowmem` 저화질 강등·세부 오브젝트 프리셋 수정, 카메라 줌/시야 및 길찾기 상향 (Radical Remake·Blue Planet 비충돌) |
 | 주피디아 애드온·RR 바위 | `ZZZZZZZKorlang<날짜>-Addon-RR-Zoopedia.z2f` | 선택 설치: 보완판과 함께 넣어 Radical Remake 바위 8토픽 가나다순 목차 추가 |
 | 주피디아 애드온·Blue Planet 등 | `ZZZZZZZKorlang<날짜>-Addon-BluePlanet-Zoopedia.z2f` | 선택 설치: 보완판과 함께 넣어 Blue Planet 등 비공식 모드 80토픽 가나다순 목차 추가 |
-| 최신 PC 최적화 스크립트 | `ZT2-ModernPC-Optimizer.ps1` | Windows 10/11 최신 PC 최적화 PowerShell 스크립트 (4GB LAA, 16:9/21:9 와이드스크린 해제, High-DPI 마우스 오프셋 보정, 모니터 해상도 자동 설정, DXVK 60FPS/2GB VRAM 래퍼, `-InstallKoreanPatch`, `-Restore`) |
+| 최신 PC 최적화 스크립트 | `ZT2-ModernPC-Optimizer.ps1` | Windows 10/11 최신 PC 최적화 PowerShell 스크립트 (4GB LAA, 16:9/21:9 와이드스크린 해제, High-DPI 보정, 고성능 외장 GPU 우선 지정, 4K→1920x1080 UI 보호 해상도, DXVK 120FPS/2GB VRAM, `zWidescreen.z2f` 자동 호환, `-InstallKoreanPatch`, `-Restore`) |
 
 게임을 종료하고 이전 한글패치·보충 파일을 백업 후 빼 둔 다음, **기존 패치와 두 보완판 중 하나만** 설치 폴더에 넣습니다. 보완판에는 기존 번역이 이미 포함되어 있어 기존판과 함께 설치할 필요가 없습니다. 함께 넣었을 때 로드 순서에 의존하는 설치는 지원하지 않습니다.
 
@@ -44,6 +44,6 @@ powershell -ExecutionPolicy Bypass -File .\ZT2-ModernPC-Optimizer.ps1 -Restore
 ```
 
 - `-InstallKoreanPatch`: 게임 폴더를 자동 탐지해 기존 패치를 `_backup_korlang`에 백업하고 최신 한국어 패치(`Complete-*`)·`Addon-Bugfix-ModernPC` 및 감지된 RR/BP 주피디아 애드온을 함께 내려받습니다.
-- `-Restore`: 백업된 `zt.exe.bak`·`options.xml.bak`·`d3d9.dll.bak`과 High-DPI 레지스트리 설정을 원래대로 복원합니다.
+- `-Restore`: 백업된 `zt.exe.bak`·`options.xml.bak`·`d3d9.dll.bak`과 High-DPI·GPU 우선 지정 레지스트리 설정 및 호환 브리지를 원래대로 복원합니다.
 
 수정 범위·빌드 방법과 검증 한계는 [패치 안내](Korean/README.md), 용어 기준은 [용어표](Korean/TERMINOLOGY.md)를 확인하십시오.

@@ -7,8 +7,10 @@
     - 4GB Large Address Aware PE 헤더 패치 (메모리 부족 크래시 완화)
     - 16:9 / 21:9 네이티브 와이드스크린 비율 제한 해제 패치
     - Windows High-DPI 스케일링 보정 (~ HIGHDPIAWARE)
-    - 모니터 물리 해상도 자동 감지 및 options.xml 최고 화질 설정
-    - 32비트 DXVK (x32\d3d9.dll) 및 dxvk.conf 설치
+    - Windows 고성능 외장 GPU 강제 지정 (내장 그래픽 탑재 CPU 환경에서 외장 GPU 우선)
+    - 모니터 해상도 감지 및 4K/고해상도 UI 축소 방지(1920x1080 자동 권장) + options.xml 최고 화질 설정
+    - 32비트 DXVK (x32\d3d9.dll) 및 dxvk.conf 설치 (기본 최대 120 FPS, 2048MB VRAM)
+    - zWidescreen.z2f 공존 시 카메라 16:9 frustum 자동 호환 병합
     - 선택적 한국어 패치(Complete-Gulim / Complete-Pretendard 및 애드온) 자동 설치
     - -Restore 스위치를 통한 원상 복구 지원
 
@@ -16,7 +18,7 @@
     .\ZT2-ModernPC-Optimizer.ps1
 
 .EXAMPLE
-    .\ZT2-ModernPC-Optimizer.ps1 -GameDir "D:\Games\Zoo Tycoon 2" -MaxFps 144 -InstallKoreanPatch
+    .\ZT2-ModernPC-Optimizer.ps1 -GameDir "D:\Games\Zoo Tycoon 2" -MaxFps 120 -InstallKoreanPatch
 
 .EXAMPLE
     .\ZT2-ModernPC-Optimizer.ps1 -Restore
@@ -27,7 +29,7 @@ param(
     [string]$GameDir = "",
     [int]$Width = 0,
     [int]$Height = 0,
-    [int]$MaxFps = 60,
+    [int]$MaxFps = 120,
     [switch]$SkipDxvk,
     [switch]$SkipWidescreenPatch,
     [switch]$InstallKoreanPatch,
@@ -369,6 +371,30 @@ function Invoke-RestoreMode {
         Write-Host "[건너뜀] AppCompatFlags\Layers 키가 없어 High-DPI 제거를 건너뜁니다." -ForegroundColor Yellow
     }
 
+    # 5. 고성능 GPU 우선 지정 레지스트리 항목 제거
+    $gpuPrefPath = "HKCU:\Software\Microsoft\DirectX\UserGpuPreferences"
+    if (Test-Path -LiteralPath $gpuPrefPath) {
+        $gpuPrefKey = Get-Item -LiteralPath $gpuPrefPath -ErrorAction SilentlyContinue
+        if ($null -ne $gpuPrefKey -and ($gpuPrefKey.Property -contains $ZtExePath)) {
+            Remove-ItemProperty -LiteralPath $gpuPrefPath -Name $ZtExePath -ErrorAction Stop
+            Write-Host "[복원] Windows 고성능 GPU 우선 지정 설정을 제거했습니다." -ForegroundColor Green
+        }
+        else {
+            Write-Host "[건너뜀] 등록된 고성능 GPU 레지스트리 항목이 없습니다." -ForegroundColor Yellow
+        }
+    }
+    else {
+        Write-Host "[건너뜀] DirectX\UserGpuPreferences 키가 없어 GPU 우선 지정 제거를 건너뜁니다." -ForegroundColor Yellow
+    }
+
+    # 6. zWidescreen 카메라 호환 브리지 제거
+    $wsCompatPath = Join-Path $TargetGameDir "ZZZZZZZZ_WidescreenCamCompat.z2f"
+    if (Test-Path -LiteralPath $wsCompatPath -PathType Leaf) {
+        Clear-ReadOnlyAttribute -FilePath $wsCompatPath
+        Remove-Item -LiteralPath $wsCompatPath -Force
+        Write-Host "[복원] ZZZZZZZZ_WidescreenCamCompat.z2f를 삭제했습니다." -ForegroundColor Green
+    }
+
     Write-Host "=== 복원 작업이 완료되었습니다. ===" -ForegroundColor Cyan
 }
 
@@ -493,6 +519,18 @@ function Set-HighDpiCompatibility {
     Write-Host "[완료] Windows High-DPI 스케일링 보정(~ HIGHDPIAWARE)을 등록했습니다." -ForegroundColor Green
 }
 
+function Set-HighPerformanceGpuPreference {
+    param([string]$ZtExePath)
+
+    $gpuPrefPath = "HKCU:\Software\Microsoft\DirectX\UserGpuPreferences"
+    if (-not (Test-Path -LiteralPath $gpuPrefPath)) {
+        New-Item -Path $gpuPrefPath -Force | Out-Null
+    }
+
+    Set-ItemProperty -LiteralPath $gpuPrefPath -Name $ZtExePath -Value "GpuPreference=2;" -Type String -ErrorAction Stop
+    Write-Host "[완료] Windows 고성능 외장 GPU 우선 실행(GpuPreference=2)을 등록했습니다." -ForegroundColor Green
+}
+
 function Get-MonitorResolution {
     # 1순위: C# P/Invoke GetDC(0) + GetDeviceCaps(DESKTOPHORZRES / DESKTOPVERTRES)
     try {
@@ -571,6 +609,44 @@ public static class ZT2DisplayHelper {
         Width = 1920
         Height = 1080
         Source = "기본값"
+    }
+}
+
+function Get-RecommendedGameResolution {
+    param(
+        [int]$PhysicalWidth,
+        [int]$PhysicalHeight
+    )
+
+    if ($PhysicalWidth -le 1920 -and $PhysicalHeight -le 1080) {
+        return @{
+            Width = $PhysicalWidth
+            Height = $PhysicalHeight
+            Adjusted = $false
+        }
+    }
+
+    $ratio = [double]$PhysicalWidth / [double]([math]::Max($PhysicalHeight, 1))
+    if ($ratio -ge 1.70 -and $ratio -le 1.85) {
+        $recWidth = 1920
+        $recHeight = 1080
+    }
+    elseif ($ratio -ge 1.55 -and $ratio -lt 1.70) {
+        $recWidth = 1920
+        $recHeight = 1200
+    }
+    else {
+        $recHeight = 1080
+        $recWidth = [int]([math]::Round((1080.0 * $ratio) / 8.0) * 8)
+        if ($recWidth -lt 1024) {
+            $recWidth = 1024
+        }
+    }
+
+    return @{
+        Width = $recWidth
+        Height = $recHeight
+        Adjusted = $true
     }
 }
 
@@ -966,14 +1042,160 @@ function Install-KoreanPatchFiles {
     }
 }
 
+function Sync-WidescreenCameraCompat {
+    param([string]$TargetGameDir)
+
+    $compatPath = Join-Path $TargetGameDir "ZZZZZZZZ_WidescreenCamCompat.z2f"
+    $allZ2f = @(Get-ChildItem -LiteralPath $TargetGameDir -Filter "*.z2f" -File -ErrorAction SilentlyContinue)
+    $widescreenMod = $allZ2f | Where-Object {
+        ($_.Name -like "*zWidescreen*.z2f") -and ($_.Name -ne "ZZZZZZZZ_WidescreenCamCompat.z2f")
+    } | Select-Object -First 1
+    $bugfixAddon = $allZ2f | Where-Object {
+        $_.Name -like "*Addon-Bugfix-ModernPC*.z2f"
+    } | Select-Object -First 1
+
+    if ($null -eq $widescreenMod -or $null -eq $bugfixAddon) {
+        if (Test-Path -LiteralPath $compatPath -PathType Leaf) {
+            Clear-ReadOnlyAttribute -FilePath $compatPath
+            Remove-Item -LiteralPath $compatPath -Force -ErrorAction SilentlyContinue
+            Write-Host "[정리] zWidescreen.z2f가 없어 기존 ZZZZZZZZ_WidescreenCamCompat.z2f를 제거했습니다." -ForegroundColor Gray
+        }
+        else {
+            Write-Host "[확인] zWidescreen.z2f 미사용 환경: 기본 4:3 frustum 정렬 및 확장 줌/시야 카메라를 유지합니다." -ForegroundColor Gray
+        }
+        return
+    }
+
+    try {
+        Add-Type -AssemblyName System.IO.Compression -ErrorAction Stop
+        Add-Type -AssemblyName System.IO.Compression.FileSystem -ErrorAction Stop
+
+        $cameraPaths = @(
+            "world/cameras/overheadcam.xml",
+            "world/cameras/fpscam.xml"
+        )
+        $mergedXmlMap = @{}
+
+        $wsZip = [System.IO.Compression.ZipFile]::OpenRead($widescreenMod.FullName)
+        $bfZip = [System.IO.Compression.ZipFile]::OpenRead($bugfixAddon.FullName)
+        try {
+            foreach ($camRelPath in $cameraPaths) {
+                $wsEntry = $wsZip.Entries | Where-Object { $_.FullName.Replace('\', '/') -ieq $camRelPath } | Select-Object -First 1
+                $bfEntry = $bfZip.Entries | Where-Object { $_.FullName.Replace('\', '/') -ieq $camRelPath } | Select-Object -First 1
+                if ($null -eq $wsEntry -or $null -eq $bfEntry) {
+                    continue
+                }
+
+                $wsDoc = New-Object System.Xml.XmlDocument
+                $wsStream = $wsEntry.Open()
+                try {
+                    $wsDoc.Load($wsStream)
+                }
+                finally {
+                    $wsStream.Dispose()
+                }
+
+                $bfDoc = New-Object System.Xml.XmlDocument
+                $bfStream = $bfEntry.Open()
+                try {
+                    $bfDoc.Load($bfStream)
+                }
+                finally {
+                    $bfStream.Dispose()
+                }
+
+                $wsFrustum = $wsDoc.SelectSingleNode("//frustum")
+                $bfFrustum = $bfDoc.SelectSingleNode("//frustum")
+                if ($null -eq $wsFrustum -or $null -eq $bfFrustum) {
+                    continue
+                }
+
+                $bfFrustum.Attributes.RemoveAll()
+                foreach ($attr in $wsFrustum.Attributes) {
+                    $bfFrustum.SetAttribute($attr.Name, $attr.Value)
+                }
+
+                $sw = New-Object System.IO.StringWriter
+                $settings = New-Object System.Xml.XmlWriterSettings
+                $settings.OmitXmlDeclaration = $true
+                $settings.Indent = $true
+                $settings.IndentChars = "   "
+                $settings.NewLineChars = "`n"
+                $xw = [System.Xml.XmlWriter]::Create($sw, $settings)
+                try {
+                    $bfDoc.Save($xw)
+                }
+                finally {
+                    $xw.Dispose()
+                }
+                $mergedXmlMap[$camRelPath] = ($sw.ToString() + "`n")
+                $sw.Dispose()
+            }
+        }
+        finally {
+            $bfZip.Dispose()
+            $wsZip.Dispose()
+        }
+
+        if ($mergedXmlMap.Count -eq 0) {
+            Write-Host "[참고] zWidescreen.z2f에서 병합할 카메라 frustum을 찾지 못해 호환 브리지를 생략합니다." -ForegroundColor Yellow
+            return
+        }
+
+        $compatTmp = $compatPath + ".tmp"
+        if (Test-Path -LiteralPath $compatTmp -PathType Leaf) {
+            Remove-Item -LiteralPath $compatTmp -Force -ErrorAction SilentlyContinue
+        }
+
+        try {
+            $outStream = [System.IO.File]::Open($compatTmp, [System.IO.FileMode]::Create)
+            try {
+                $outZip = New-Object System.IO.Compression.ZipArchive($outStream, [System.IO.Compression.ZipArchiveMode]::Create, $false)
+                try {
+                    $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+                    foreach ($entryPath in ($mergedXmlMap.Keys | Sort-Object)) {
+                        $zipEntry = $outZip.CreateEntry($entryPath, [System.IO.Compression.CompressionLevel]::Optimal)
+                        $entryStream = $zipEntry.Open()
+                        try {
+                            $xmlBytes = $utf8NoBom.GetBytes($mergedXmlMap[$entryPath])
+                            $entryStream.Write($xmlBytes, 0, $xmlBytes.Length)
+                        }
+                        finally {
+                            $entryStream.Dispose()
+                        }
+                    }
+                }
+                finally {
+                    $outZip.Dispose()
+                }
+            }
+            finally {
+                $outStream.Dispose()
+            }
+
+            Clear-ReadOnlyAttribute -FilePath $compatPath
+            Move-Item -LiteralPath $compatTmp -Destination $compatPath -Force
+            Write-Host "[완료] $($widescreenMod.Name) 감지됨 - 16:9 frustum과 확장 줌/시야를 병합한 ZZZZZZZZ_WidescreenCamCompat.z2f를 생성했습니다." -ForegroundColor Green
+        }
+        finally {
+            if (Test-Path -LiteralPath $compatTmp -PathType Leaf) {
+                Remove-Item -LiteralPath $compatTmp -Force -ErrorAction SilentlyContinue
+            }
+        }
+    }
+    catch {
+        Write-Host "[경고] zWidescreen.z2f 카메라 호환 병합 중 오류가 발생했습니다: $($_.Exception.Message)" -ForegroundColor Yellow
+    }
+}
+
 # === 메인 실행 흐름 ===
 Write-Host "=====================================================" -ForegroundColor Cyan
 Write-Host "  주타이쿤 2 (Zoo Tycoon 2) 최신 PC 최적화 도구" -ForegroundColor Cyan
 Write-Host "=====================================================" -ForegroundColor Cyan
 
 if ($MaxFps -lt 0) {
-    Write-Host "[경고] -MaxFps 값이 0보다 작아 기본값 60으로 조정합니다." -ForegroundColor Yellow
-    $MaxFps = 60
+    Write-Host "[경고] -MaxFps 값이 0보다 작아 기본값 120으로 조정합니다." -ForegroundColor Yellow
+    $MaxFps = 120
 }
 
 Enable-Tls12
@@ -1031,14 +1253,29 @@ Write-Host "--- 1. 실행 파일 패치 (4GB LAA / 와이드스크린) ---" -For
 Update-ZtExePatches -ZtExePath $ztExePath -SkipWidescreen $SkipWidescreenPatch.IsPresent
 
 Write-Host ""
-Write-Host "--- 2. Windows High-DPI 스케일링 보정 ---" -ForegroundColor Cyan
+Write-Host "--- 2. Windows High-DPI 보정 및 고성능 외장 GPU 우선 지정 ---" -ForegroundColor Cyan
 Set-HighDpiCompatibility -ZtExePath $ztExePath
+Set-HighPerformanceGpuPreference -ZtExePath $ztExePath
 
 Write-Host ""
 Write-Host "--- 3. 모니터 해상도 및 options.xml 화질 설정 ---" -ForegroundColor Cyan
 $targetWidth = $Width
 $targetHeight = $Height
-if ($targetWidth -le 0 -or $targetHeight -le 0) {
+if ($targetWidth -le 0 -and $targetHeight -le 0) {
+    $detected = Get-MonitorResolution
+    $recommended = Get-RecommendedGameResolution -PhysicalWidth $detected.Width -PhysicalHeight $detected.Height
+    $targetWidth = $recommended.Width
+    $targetHeight = $recommended.Height
+    if ($recommended.Adjusted) {
+        Write-Host "[감지] 물리 모니터 해상도: $($detected.Width)x$($detected.Height) (방식: $($detected.Source))" -ForegroundColor White
+        Write-Host "[조정] 고정 픽셀 UI 축소 방지를 위해 권장 해상도 ${targetWidth}x${targetHeight}로 설정합니다." -ForegroundColor Cyan
+        Write-Host "       (모니터 원본 해상도를 원하면 -Width $($detected.Width) -Height $($detected.Height) 옵션을 지정하세요.)" -ForegroundColor Gray
+    }
+    else {
+        Write-Host "[감지] 대상 해상도: ${targetWidth}x${targetHeight} (방식: $($detected.Source))" -ForegroundColor White
+    }
+}
+elseif ($targetWidth -le 0 -or $targetHeight -le 0) {
     $detected = Get-MonitorResolution
     if ($targetWidth -le 0) {
         $targetWidth = $detected.Width
@@ -1046,7 +1283,7 @@ if ($targetWidth -le 0 -or $targetHeight -le 0) {
     if ($targetHeight -le 0) {
         $targetHeight = $detected.Height
     }
-    Write-Host "[감지] 대상 해상도: ${targetWidth}x${targetHeight} (방식: $($detected.Source))" -ForegroundColor White
+    Write-Host "[지정] 사용자 부분 지정 해상도: ${targetWidth}x${targetHeight}" -ForegroundColor White
 }
 else {
     Write-Host "[지정] 사용자 지정 해상도: ${targetWidth}x${targetHeight}" -ForegroundColor White
@@ -1067,6 +1304,10 @@ if ($InstallKoreanPatch.IsPresent) {
     Write-Host "--- 5. 한국어 패치 및 애드온 설치 ---" -ForegroundColor Cyan
     Install-KoreanPatchFiles -TargetGameDir $resolvedGameDir
 }
+
+Write-Host ""
+Write-Host "--- 6. zWidescreen.z2f 카메라 호환성 점검 ---" -ForegroundColor Cyan
+Sync-WidescreenCameraCompat -TargetGameDir $resolvedGameDir
 
 Write-Host ""
 Write-Host "=====================================================" -ForegroundColor Cyan

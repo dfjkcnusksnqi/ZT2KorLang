@@ -17,7 +17,7 @@
   - 화석 조립 해제 버그 3중 원인 해결: `freeform_mode.xml`·`challenge_mode.xml`·`campaign_mode.xml`의 `ZTPuzzleMgr` `saveable="true"` 및 `configData="config/puzzlemgr.xml"` 보존, `ui/modes/modes.xml` `ZTPuzzleMode` `snapDistance` `0.25 -> 0.45`·`autoExitDelay` `20 -> 2`(`ZTCloningGestureMode` `20 -> 4`), `ui/hotkeys/hotkeys.xml` `<puzzlemode>` 내 `Ctrl-R`(`ZT_RESET_PUZZLE`) 제거.
   - 바닐라 버그 및 최신 GPU/카메라 개선: `RecyclingBin_df.xml` 재활용품 수거함 수익 버그(`type="debit" -> type="credit"`), `ui/options/settings.xml` >2GB VRAM 환경의 `lowmem` 저화질 강등 방지(`terrainTextureSize`/`objectTextureDetail` `lowmem="2"`) 및 세부 오브젝트(`detailObjects` `high="2"`)·`specularEffects`/`screenDetail`(`high="1"`) 프리셋 수정, `config/graphics.xml` 기본 1920x1080, `config/pathfindermgr.xml` 길찾기 예산 상향, `world/cameras/`(`overheadcam.xml`·`fpscam.xml`·`puzzlecam.xml`) 줌·시야 확장(명성 별 UI `<frustum>` 유지), Radical Remake·Blue Planet 비충돌.
 - **Windows 10/11 최신 PC 최적화 스크립트 (`ZT2-ModernPC-Optimizer.ps1`)**:
-  - 4GB Large Address Aware PE 패치, 16:9/21:9 와이드스크린 비율 제한 해제, High-DPI 마우스 오프셋 보정(`~ HIGHDPIAWARE`), 모니터 물리 해상도 자동 감지 및 `options.xml` 최고 화질 설정, DXVK(`x32\d3d9.dll`, 최대 60 FPS·2048MB VRAM `dxvk.conf`) 자동 설치, `-InstallKoreanPatch` 및 `-Restore` 롤백 지원.
+  - 4GB Large Address Aware PE 패치, 16:9/21:9 와이드스크린 비율 제한 해제, High-DPI 마우스 오프셋 보정(`~ HIGHDPIAWARE`), 고성능 외장 GPU 우선 지정(`UserGpuPreferences`), 4K 등 초고해상도 모니터에서 UI 축소를 막는 `1920x1080` 권장 해상도 자동 조정(`-Width`/`-Height` 수동 지정 가능) 및 `options.xml` 최고 화질 설정, DXVK(`x32\d3d9.dll`, 기본 최대 120 FPS·2048MB VRAM `dxvk.conf`) 자동 설치, `zWidescreen.z2f` 공존 시 16:9 frustum 자동 호환 병합, `-InstallKoreanPatch` 및 `-Restore` 롤백 지원.
 
 **굵기 보정은 전체 게임 UI나 모든 본문을 포괄하지 않습니다.** 패키지 밖 UI, 주피디아 본문, 기존 부분 강조 및 동적 서식은 기존 굵기가 남을 수 있습니다. 검증하지 않은 게임 리소스를 추가로 덮어쓰지는 않습니다.
 
@@ -51,9 +51,9 @@ powershell -ExecutionPolicy Bypass -File .\ZT2-ModernPC-Optimizer.ps1 -InstallKo
 powershell -ExecutionPolicy Bypass -File .\ZT2-ModernPC-Optimizer.ps1 -Restore
 ```
 
-- 기본 실행 시 게임 폴더(`zt.exe`)를 찾은 뒤 `zt.exe.bak`·`options.xml.bak`·`d3d9.dll.bak` 백업을 만들고 4GB LAA·와이드스크린 해제·High-DPI 보정·모니터 해상도 및 최고 화질·DXVK 60FPS/2GB VRAM 래퍼를 적용합니다.
+- 기본 실행 시 게임 폴더(`zt.exe`)를 찾은 뒤 `zt.exe.bak`·`options.xml.bak`·`d3d9.dll.bak` 백업을 만들고 4GB LAA·와이드스크린 해제·High-DPI 보정·고성능 외장 GPU 우선 지정·4K/고해상도 UI 보호(`1920x1080` 권장)·최고 화질·DXVK 120FPS/2GB VRAM 래퍼 및 `zWidescreen.z2f` 호환 점검을 적용합니다.
 - `-InstallKoreanPatch`를 함께 주면 기존 `*Korlang*.z2f`를 `_backup_korlang` 폴더로 옮기고 최신 릴리즈의 보완판과 `Addon-Bugfix-ModernPC`(감지 시 RR/BP 주피디아 애드온 포함)를 자동 설치합니다.
-- `-Restore`를 주면 백업한 원본 파일과 High-DPI 레지스트리 설정을 원래대로 되돌립니다.
+- `-Restore`를 주면 백업한 원본 파일과 High-DPI·GPU 우선 지정 레지스트리 설정 및 호환 브리지를 원래대로 되돌립니다.
 
 보완판에는 기존 번역이 포함됩니다. 기존판과 보완판을 함께 설치하지 마십시오. 기존판은 보완판의 목차·레이아웃·locale 변경을 포함하지 않으므로 주피디아 애드온이 필요하지 않습니다(기존판에서는 외부 모드 자체 목차가 그대로 사용됩니다). 파일 날짜는 KST 기준 빌드 날짜(`YYYY-MM-DD`)가 자동 적용됩니다.
 
