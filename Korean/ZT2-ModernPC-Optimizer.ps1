@@ -10,16 +10,18 @@
     - Windows 고성능 외장 GPU 강제 지정 (내장 그래픽 탑재 CPU 환경에서 외장 GPU 우선)
     - 4K(3840x2160) 포함 모니터 원본 네이티브 해상도 자동 적용 + options.xml 최고 화질·안티앨리어싱 설정(기존 uiTextShadows 유지)
     - 32비트 DXVK (x32\d3d9.dll) 및 dxvk.conf 설치 (기본 최대 120 FPS, 2048MB VRAM, AF 16x, SampleRateShading)
+    - -ReShade 스위치 지정 시 ReShade Vulkan 레이어 및 공식 SweetFX SMAA 후처리 안티앨리어싱 자동 설치
     - zWidescreen.z2f 공존 시 카메라 16:9 frustum 자동 호환 병합
     - -Pretendard 스위치 지정 시 Pretendard 정적 TTF(Regular/Bold) 자동 설치 및 프리텐다드판 선택
     - 선택적 한국어 패치(Complete-Gulim / Complete-Pretendard 및 애드온) 자동 설치
+    - 바탕화면 원클릭 최신 패치 적용 바로가기(ZT2 최신 패치 적용.lnk) 자동 생성 (-SkipDesktopUpdater로 생략 가능)
     - -Restore 스위치를 통한 원상 복구 지원
 
 .EXAMPLE
     .\ZT2-ModernPC-Optimizer.ps1
 
 .EXAMPLE
-    .\ZT2-ModernPC-Optimizer.ps1 -InstallKoreanPatch -Pretendard
+    .\ZT2-ModernPC-Optimizer.ps1 -InstallKoreanPatch -Pretendard -ReShade
 
 .EXAMPLE
     .\ZT2-ModernPC-Optimizer.ps1 -Restore
@@ -35,6 +37,8 @@ param(
     [switch]$SkipWidescreenPatch,
     [switch]$InstallKoreanPatch,
     [switch]$Pretendard,
+    [switch]$ReShade,
+    [switch]$SkipDesktopUpdater,
     [switch]$Restore
 )
 
@@ -210,6 +214,8 @@ function Invoke-SelfElevate {
         [bool]$SkipWidescreenFlag,
         [bool]$InstallKoreanFlag,
         [bool]$PretendardFlag,
+        [bool]$ReShadeFlag,
+        [bool]$SkipDesktopUpdaterFlag,
         [bool]$RestoreFlag
     )
 
@@ -265,11 +271,17 @@ function Invoke-SelfElevate {
     if ($BoundParameters.Contains("Pretendard") -and $PretendardFlag) {
         $argList.Add("-Pretendard")
     }
+    if ($BoundParameters.Contains("ReShade") -and $ReShadeFlag) {
+        $argList.Add("-ReShade")
+    }
+    if ($BoundParameters.Contains("SkipDesktopUpdater") -and $SkipDesktopUpdaterFlag) {
+        $argList.Add("-SkipDesktopUpdater")
+    }
     if ($BoundParameters.Contains("Restore") -and $RestoreFlag) {
         $argList.Add("-Restore")
     }
 
-    Write-Host "[안내] 게임 폴더 쓰기 권한을 위해 관리자 권한으로 다시 실행합니다..." -ForegroundColor Cyan
+    Write-Host "[안내] 필요한 쓰기·레지스트리 권한을 위해 관리자 권한으로 다시 실행합니다..." -ForegroundColor Cyan
     Start-Process -FilePath "powershell.exe" -Verb RunAs -ArgumentList $argList.ToArray() | Out-Null
 }
 
@@ -399,6 +411,50 @@ function Invoke-RestoreMode {
         Clear-ReadOnlyAttribute -FilePath $wsCompatPath
         Remove-Item -LiteralPath $wsCompatPath -Force
         Write-Host "[복원] ZZZZZZZZ_WidescreenCamCompat.z2f를 삭제했습니다." -ForegroundColor Green
+    }
+
+    # 7. 관리 중인 ReShade(SMAA) 설정 및 셰이더 제거 (타 게임 영향 없도록 게임 폴더 파일만 정리)
+    $reshadeIniPath = Join-Path $TargetGameDir "ReShade.ini"
+    if (Test-Path -LiteralPath $reshadeIniPath -PathType Leaf) {
+        $rsContent = [System.IO.File]::ReadAllText($reshadeIniPath, [System.Text.Encoding]::UTF8)
+        if ($null -ne $rsContent -and $rsContent.Contains("; Managed by ZT2-ModernPC-Optimizer")) {
+            foreach ($rsFile in @("ReShade.ini", "ReShadePreset.ini", "ReShade.log")) {
+                $rsTarget = Join-Path $TargetGameDir $rsFile
+                if (Test-Path -LiteralPath $rsTarget -PathType Leaf) {
+                    Clear-ReadOnlyAttribute -FilePath $rsTarget
+                    Remove-Item -LiteralPath $rsTarget -Force -ErrorAction SilentlyContinue
+                }
+            }
+            $rsShadersDir = Join-Path $TargetGameDir "reshade-shaders"
+            if (Test-Path -LiteralPath $rsShadersDir -PathType Container) {
+                Remove-Item -LiteralPath $rsShadersDir -Recurse -Force -ErrorAction SilentlyContinue
+            }
+            Write-Host "[복원] 게임 폴더의 ReShade(SMAA) 설정 및 셰이더를 삭제했습니다." -ForegroundColor Green
+        }
+        else {
+            Write-Host "[보존] ReShade.ini가 본 도구에서 생성된 파일이 아니므로 보존합니다." -ForegroundColor Yellow
+        }
+    }
+
+    # 8. 원클릭 업데이터 배치 및 바탕화면 바로가기 제거
+    $batPath = Join-Path $TargetGameDir "ZT2-OneClick-Update.bat"
+    if (Test-Path -LiteralPath $batPath -PathType Leaf) {
+        Clear-ReadOnlyAttribute -FilePath $batPath
+        Remove-Item -LiteralPath $batPath -Force -ErrorAction SilentlyContinue
+        Write-Host "[복원] ZT2-OneClick-Update.bat을 삭제했습니다." -ForegroundColor Green
+    }
+    try {
+        $desktopDir = [Environment]::GetFolderPath("Desktop")
+        if (-not [string]::IsNullOrWhiteSpace($desktopDir)) {
+            $lnkPath = Join-Path $desktopDir "ZT2 최신 패치 적용.lnk"
+            if (Test-Path -LiteralPath $lnkPath -PathType Leaf) {
+                Remove-Item -LiteralPath $lnkPath -Force -ErrorAction SilentlyContinue
+                Write-Host "[복원] 바탕화면 원클릭 업데이트 바로가기를 삭제했습니다." -ForegroundColor Green
+            }
+        }
+    }
+    catch {
+        # 바탕화면 경로 조회 실패 시 무시
     }
 
     Write-Host "=== 복원 작업이 완료되었습니다. ===" -ForegroundColor Cyan
@@ -1379,6 +1435,303 @@ function Sync-WidescreenCameraCompat {
     }
 }
 
+function Install-ReShadeVulkanSmaa {
+    param(
+        [string]$TargetGameDir,
+        [string]$ZtExePath
+    )
+
+    $d3d9Path = Join-Path $TargetGameDir "d3d9.dll"
+    if (-not (Test-Path -LiteralPath $d3d9Path -PathType Leaf)) {
+        Write-Host "[경고] DXVK(d3d9.dll)가 없어 ReShade Vulkan 모드를 설치할 수 없습니다. -SkipDxvk 없이 실행해 주세요." -ForegroundColor Yellow
+        return
+    }
+
+    if (-not (Test-IsAdministrator)) {
+        Write-Host "[경고] ReShade Vulkan 레이어 등록에는 관리자 권한이 필요합니다. 관리자 PowerShell에서 다시 실행해 주세요." -ForegroundColor Yellow
+        return
+    }
+
+    $tempDir = Join-Path ([System.IO.Path]::GetTempPath()) ("zt2_reshade_" + [Guid]::NewGuid().ToString("N"))
+    $prevProgress = $ProgressPreference
+
+    try {
+        $ProgressPreference = "SilentlyContinue"
+        New-Item -ItemType Directory -Path $tempDir -Force | Out-Null
+
+        # 1. 공식 crosire/reshade 최신 버전 조회 (실패 시 6.8.0 폴백)
+        $reshadeVer = "6.8.0"
+        try {
+            $ghHeaders = @{
+                "User-Agent" = "ZT2-ModernPC-Optimizer"
+                "Accept" = "application/vnd.github+json"
+            }
+            $tags = Invoke-RestMethod -Uri "https://api.github.com/repos/crosire/reshade/tags?per_page=10" -Headers $ghHeaders -TimeoutSec 20 -ErrorAction Stop
+            foreach ($tag in @($tags)) {
+                if ($null -ne $tag.name -and $tag.name -match '^v(\d+\.\d+\.\d+)$') {
+                    $reshadeVer = $Matches[1]
+                    break
+                }
+            }
+        }
+        catch {
+            Write-Host "[참고] ReShade 최신 태그 조회에 실패해 검증된 버전($reshadeVer)으로 진행합니다." -ForegroundColor Gray
+        }
+
+        $setupUrl = "https://reshade.me/downloads/ReShade_Setup_${reshadeVer}.exe"
+        $setupExe = Join-Path $tempDir "ReShade_Setup_${reshadeVer}.exe"
+        Write-Host "[진행] 공식 ReShade $reshadeVer 다운로드 중: $setupUrl" -ForegroundColor Cyan
+        Invoke-WebRequest -Uri $setupUrl -OutFile $setupExe -Headers @{ "User-Agent" = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) ZT2-ModernPC-Optimizer" } -TimeoutSec 120 -UseBasicParsing -ErrorAction Stop
+
+        $exeBytes = [System.IO.File]::ReadAllBytes($setupExe)
+        if ($exeBytes.Length -lt 500000 -or $exeBytes[0] -ne 0x4D -or $exeBytes[1] -ne 0x5A) {
+            throw "다운로드한 ReShade 설치 파일이 유효한 Windows 실행 파일이 아닙니다."
+        }
+
+        $reshadeIniPath = Join-Path $TargetGameDir "ReShade.ini"
+        $stateArg = if (Test-Path -LiteralPath $reshadeIniPath -PathType Leaf) { "--state update " } else { "" }
+        $setupArgString = "--headless --elevated --api vulkan ${stateArg}`"$ZtExePath`""
+
+        Write-Host "[진행] ReShade Vulkan 레이어 무인 설치 실행 중..." -ForegroundColor Cyan
+        $proc = Start-Process -FilePath $setupExe -ArgumentList $setupArgString -Wait -PassThru -WindowStyle Hidden
+
+        $commonReShadeDir = Join-Path ([Environment]::GetFolderPath("CommonApplicationData")) "ReShade"
+        $rs32Dll = Join-Path $commonReShadeDir "ReShade32.dll"
+        $rs32Json = Join-Path $commonReShadeDir "ReShade32.json"
+
+        if (-not ((Test-Path -LiteralPath $rs32Dll -PathType Leaf) -and (Test-Path -LiteralPath $rs32Json -PathType Leaf))) {
+            throw "ReShade Vulkan 레이어(ReShade32.dll / ReShade32.json) 설치를 확인하지 못했습니다(종료 코드: $($proc.ExitCode))."
+        }
+
+        # 2. 공식 SweetFX SMAA 셰이더 및 텍스처(6종) 설치
+        $shadersDir = Join-Path $TargetGameDir "reshade-shaders\Shaders"
+        $texturesDir = Join-Path $TargetGameDir "reshade-shaders\Textures"
+        New-Item -ItemType Directory -Path $shadersDir -Force | Out-Null
+        New-Item -ItemType Directory -Path $texturesDir -Force | Out-Null
+
+        $shaderAssets = @(
+            @{
+                Url = "https://raw.githubusercontent.com/crosire/reshade-shaders/slim/Shaders/ReShade.fxh"
+                Dest = Join-Path $shadersDir "ReShade.fxh"
+            },
+            @{
+                Url = "https://raw.githubusercontent.com/crosire/reshade-shaders/slim/Shaders/ReShadeUI.fxh"
+                Dest = Join-Path $shadersDir "ReShadeUI.fxh"
+            },
+            @{
+                Url = "https://raw.githubusercontent.com/CeeJayDK/SweetFX/master/Shaders/SweetFX/SMAA.fx"
+                Dest = Join-Path $shadersDir "SMAA.fx"
+            },
+            @{
+                Url = "https://raw.githubusercontent.com/CeeJayDK/SweetFX/master/Shaders/SweetFX/SMAA.fxh"
+                Dest = Join-Path $shadersDir "SMAA.fxh"
+            },
+            @{
+                Url = "https://raw.githubusercontent.com/CeeJayDK/SweetFX/master/Textures/SweetFX/AreaTex.png"
+                Dest = Join-Path $texturesDir "AreaTex.png"
+            },
+            @{
+                Url = "https://raw.githubusercontent.com/CeeJayDK/SweetFX/master/Textures/SweetFX/SearchTex.png"
+                Dest = Join-Path $texturesDir "SearchTex.png"
+            }
+        )
+
+        Write-Host "[진행] 공식 SMAA 셰이더 및 텍스처 다운로드 중..." -ForegroundColor Cyan
+        foreach ($asset in $shaderAssets) {
+            Clear-ReadOnlyAttribute -FilePath $asset.Dest
+            Invoke-WebRequest -Uri $asset.Url -OutFile $asset.Dest -Headers @{ "User-Agent" = "ZT2-ModernPC-Optimizer" } -TimeoutSec 60 -UseBasicParsing -ErrorAction Stop
+        }
+
+        # 3. ReShade.ini 및 ReShadePreset.ini(SMAA 전용) 작성
+        $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+        $reshadeIniLines = @(
+            "; Managed by ZT2-ModernPC-Optimizer",
+            "[GENERAL]",
+            "EffectSearchPaths=.\reshade-shaders\Shaders\**",
+            "TextureSearchPaths=.\reshade-shaders\Textures\**",
+            "PresetPath=.\ReShadePreset.ini",
+            "PerformanceMode=1",
+            "SkipLoadingDisabledEffects=1",
+            "PreprocessorDefinitions=RESHADE_DEPTH_LINEARIZATION_FAR_PLANE=1000.0,RESHADE_DEPTH_INPUT_IS_UPSIDE_DOWN=0,RESHADE_DEPTH_INPUT_IS_REVERSED=0,RESHADE_DEPTH_INPUT_IS_LOGARITHMIC=0",
+            "",
+            "[INPUT]",
+            "KeyOverlay=36,0,0,0",
+            "GamepadNavigation=0",
+            "",
+            "[OVERLAY]",
+            "TutorialProgress=4",
+            "ShowClock=0",
+            "ShowFPS=0",
+            "",
+            "[PROXY]",
+            "EnableProxyLibrary=0",
+            "ProxyLibrary="
+        )
+        $reshadeIniContent = ($reshadeIniLines -join "`r`n") + "`r`n"
+        Clear-ReadOnlyAttribute -FilePath $reshadeIniPath
+        [System.IO.File]::WriteAllText($reshadeIniPath, $reshadeIniContent, $utf8NoBom)
+
+        $presetPath = Join-Path $TargetGameDir "ReShadePreset.ini"
+        $presetLines = @(
+            "PreprocessorDefinitions=",
+            "Techniques=SMAA@SMAA.fx",
+            "TechniqueSorting=SMAA@SMAA.fx",
+            "",
+            "[SMAA.fx]",
+            "CornerRounding=25",
+            "DebugOutput=0",
+            "DepthEdgeDetectionThreshold=0.010000",
+            "EdgeDetectionThreshold=0.080000",
+            "EdgeDetectionType=1",
+            "MaxSearchSteps=32",
+            "MaxSearchStepsDiagonal=16",
+            "PredicationEnabled=0",
+            "PredicationScale=2.000000",
+            "PredicationStrength=0.400000",
+            "PredicationThreshold=0.010000"
+        )
+        $presetContent = ($presetLines -join "`r`n") + "`r`n"
+        Clear-ReadOnlyAttribute -FilePath $presetPath
+        [System.IO.File]::WriteAllText($presetPath, $presetContent, $utf8NoBom)
+
+        # 4. 일반 권한 게임 실행 시에도 로그/프리셋 저장이 가능하도록 Users(S-1-5-32-545) 쓰기 권한 부여
+        $icaclsExe = Join-Path $env:SystemRoot "System32\icacls.exe"
+        if (Test-Path -LiteralPath $icaclsExe -PathType Leaf) {
+            $rsLogPath = Join-Path $TargetGameDir "ReShade.log"
+            if (-not (Test-Path -LiteralPath $rsLogPath -PathType Leaf)) {
+                [System.IO.File]::WriteAllText($rsLogPath, "", $utf8NoBom)
+            }
+            $prevEap = $ErrorActionPreference
+            try {
+                $ErrorActionPreference = "Continue"
+                foreach ($permTarget in @($reshadeIniPath, $presetPath, $rsLogPath)) {
+                    & $icaclsExe $permTarget /grant "*S-1-5-32-545:(M)" /Q 2>$null | Out-Null
+                }
+            }
+            catch {
+                # 권한 부여 보조 단계 실패는 설치를 중단하지 않음
+            }
+            finally {
+                $ErrorActionPreference = $prevEap
+            }
+        }
+
+        Write-Host "[완료] ReShade $reshadeVer (Vulkan 모드) + SMAA 후처리 안티앨리어싱을 설치했습니다." -ForegroundColor Green
+        Write-Host "       게임 내 Home 키로 ReShade 오버레이를 열어 SMAA 효과를 바로 비교·조정할 수 있습니다." -ForegroundColor Gray
+    }
+    catch {
+        Write-Host "[경고] ReShade(Vulkan+SMAA) 자동 설치에 실패했습니다: $($_.Exception.Message)" -ForegroundColor Yellow
+        Write-Host "       https://reshade.me/ 에서 수동 설치 시 API는 반드시 Vulkan을 선택해 주세요." -ForegroundColor Yellow
+    }
+    finally {
+        $ProgressPreference = $prevProgress
+        if (Test-Path -LiteralPath $tempDir -PathType Container) {
+            Remove-Item -LiteralPath $tempDir -Recurse -Force -ErrorAction SilentlyContinue
+        }
+    }
+}
+
+function Install-OneClickDesktopUpdater {
+    param(
+        [string]$TargetGameDir,
+        [string]$ZtExePath,
+        [System.Collections.IDictionary]$BoundParameters,
+        [int]$WidthValue,
+        [int]$HeightValue,
+        [int]$MaxFpsValue,
+        [bool]$SkipDxvkFlag,
+        [bool]$SkipWidescreenFlag,
+        [bool]$InstallKoreanFlag,
+        [bool]$PretendardFlag,
+        [bool]$ReShadeFlag
+    )
+
+    try {
+        $psArgs = New-Object System.Collections.Generic.List[string]
+        $psArgs.Add('-GameDir "%~dp0."')
+        if ($BoundParameters.Contains("Width") -and $WidthValue -gt 0) {
+            $psArgs.Add("-Width $WidthValue")
+        }
+        if ($BoundParameters.Contains("Height") -and $HeightValue -gt 0) {
+            $psArgs.Add("-Height $HeightValue")
+        }
+        if ($BoundParameters.Contains("MaxFps")) {
+            $psArgs.Add("-MaxFps $MaxFpsValue")
+        }
+        if ($SkipDxvkFlag) {
+            $psArgs.Add("-SkipDxvk")
+        }
+        if ($SkipWidescreenFlag) {
+            $psArgs.Add("-SkipWidescreenPatch")
+        }
+        if ($InstallKoreanFlag) {
+            $psArgs.Add("-InstallKoreanPatch")
+        }
+        if ($PretendardFlag) {
+            $psArgs.Add("-Pretendard")
+        }
+        if ($ReShadeFlag) {
+            $psArgs.Add("-ReShade")
+        }
+        $argLine = ($psArgs.ToArray() -join " ")
+
+        $batLines = @(
+            "@echo off",
+            "setlocal",
+            "chcp 65001 >nul",
+            "title ZT2 Korean Patch + ModernPC One-Click Updater",
+            'set "ZT2_SELF=%~f0"',
+            "net session >nul 2>&1",
+            "if %errorlevel% neq 0 (",
+            '    powershell -NoProfile -ExecutionPolicy Bypass -Command "Start-Process -FilePath $env:ZT2_SELF -Verb RunAs"',
+            "    exit /b",
+            ")",
+            'set "ZT2_SCRIPT=%TEMP%\ZT2-ModernPC-Optimizer.ps1"',
+            "echo [ZT2] Downloading latest optimizer script from GitHub...",
+            'powershell -NoProfile -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; Invoke-WebRequest -UseBasicParsing -Uri ''https://raw.githubusercontent.com/dfjkcnusksnqi/ZT2KorLang/main/Korean/ZT2-ModernPC-Optimizer.ps1'' -OutFile $env:ZT2_SCRIPT"',
+            "if errorlevel 1 (",
+            "    echo [ERROR] Download failed. Check internet connection.",
+            "    pause",
+            "    exit /b 1",
+            ")",
+            "powershell -NoProfile -ExecutionPolicy Bypass -File `"%ZT2_SCRIPT%`" $argLine",
+            "echo.",
+            "pause"
+        )
+
+        $batPath = Join-Path $TargetGameDir "ZT2-OneClick-Update.bat"
+        Clear-ReadOnlyAttribute -FilePath $batPath
+        [System.IO.File]::WriteAllText($batPath, ($batLines -join "`r`n") + "`r`n", [System.Text.Encoding]::ASCII)
+
+        $desktopDir = [Environment]::GetFolderPath("Desktop")
+        if (-not [string]::IsNullOrWhiteSpace($desktopDir) -and (Test-Path -LiteralPath $desktopDir -PathType Container)) {
+            $lnkPath = Join-Path $desktopDir "ZT2 최신 패치 적용.lnk"
+            $wsh = New-Object -ComObject WScript.Shell
+            try {
+                $shortcut = $wsh.CreateShortcut($lnkPath)
+                $shortcut.TargetPath = $batPath
+                $shortcut.WorkingDirectory = $TargetGameDir
+                if (Test-Path -LiteralPath $ZtExePath -PathType Leaf) {
+                    $shortcut.IconLocation = "$ZtExePath,0"
+                }
+                $shortcut.Description = "Zoo Tycoon 2 One-Click Korean Patch & ModernPC Updater"
+                $shortcut.Save()
+            }
+            finally {
+                [System.Runtime.InteropServices.Marshal]::ReleaseComObject($wsh) | Out-Null
+            }
+            Write-Host "[완료] 바탕화면 원클릭 업데이터 바로가기를 생성했습니다: $lnkPath" -ForegroundColor Green
+            Write-Host "       앞으로 패치가 갱신되면 바탕화면 아이콘을 더블클릭하기만 하면 자동 적용됩니다." -ForegroundColor Gray
+        }
+        else {
+            Write-Host "[완료] 게임 폴더에 원클릭 업데이터를 생성했습니다: $batPath" -ForegroundColor Green
+        }
+    }
+    catch {
+        Write-Host "[경고] 바탕화면 원클릭 업데이터 생성에 실패했습니다: $($_.Exception.Message)" -ForegroundColor Yellow
+    }
+}
+
 # === 메인 실행 흐름 ===
 Write-Host "=====================================================" -ForegroundColor Cyan
 Write-Host "  주타이쿤 2 (Zoo Tycoon 2) 최신 PC 최적화 도구" -ForegroundColor Cyan
@@ -1407,7 +1760,8 @@ if ($null -ne $runningGame) {
 }
 
 $canWrite = Test-DirectoryWritable -TargetDir $resolvedGameDir
-if (-not $canWrite) {
+$needsAdminForReShade = ($ReShade.IsPresent -and (-not $Restore.IsPresent) -and (-not (Test-IsAdministrator)))
+if ((-not $canWrite) -or $needsAdminForReShade) {
     if (-not (Test-IsAdministrator)) {
         try {
             Invoke-SelfElevate `
@@ -1421,6 +1775,8 @@ if (-not $canWrite) {
                 -SkipWidescreenFlag $SkipWidescreenPatch.IsPresent `
                 -InstallKoreanFlag $InstallKoreanPatch.IsPresent `
                 -PretendardFlag $Pretendard.IsPresent `
+                -ReShadeFlag $ReShade.IsPresent `
+                -SkipDesktopUpdaterFlag $SkipDesktopUpdater.IsPresent `
                 -RestoreFlag $Restore.IsPresent
             exit 0
         }
@@ -1491,6 +1847,12 @@ else {
     Install-Dxvk -TargetGameDir $resolvedGameDir -TargetMaxFps $MaxFps
 }
 
+if ($ReShade.IsPresent) {
+    Write-Host ""
+    Write-Host "--- 4-1. ReShade (Vulkan) + SMAA 후처리 안티앨리어싱 설치 ---" -ForegroundColor Cyan
+    Install-ReShadeVulkanSmaa -TargetGameDir $resolvedGameDir -ZtExePath $ztExePath
+}
+
 if ($Pretendard.IsPresent) {
     Write-Host ""
     Write-Host "--- 5. Pretendard 정적 TTF 글꼴 설치 ---" -ForegroundColor Cyan
@@ -1512,6 +1874,23 @@ if ($InstallKoreanPatch.IsPresent) {
 Write-Host ""
 Write-Host "--- 7. zWidescreen.z2f 카메라 호환성 점검 ---" -ForegroundColor Cyan
 Sync-WidescreenCameraCompat -TargetGameDir $resolvedGameDir
+
+if (-not $SkipDesktopUpdater.IsPresent) {
+    Write-Host ""
+    Write-Host "--- 8. 바탕화면 원클릭 최신 패치 업데이터 생성 ---" -ForegroundColor Cyan
+    Install-OneClickDesktopUpdater `
+        -TargetGameDir $resolvedGameDir `
+        -ZtExePath $ztExePath `
+        -BoundParameters $PSBoundParameters `
+        -WidthValue $Width `
+        -HeightValue $Height `
+        -MaxFpsValue $MaxFps `
+        -SkipDxvkFlag $SkipDxvk.IsPresent `
+        -SkipWidescreenFlag $SkipWidescreenPatch.IsPresent `
+        -InstallKoreanFlag $InstallKoreanPatch.IsPresent `
+        -PretendardFlag $Pretendard.IsPresent `
+        -ReShadeFlag $ReShade.IsPresent
+}
 
 Write-Host ""
 Write-Host "=====================================================" -ForegroundColor Cyan
