@@ -677,8 +677,21 @@ function Update-OptionsXmlProfiles {
     $updatedCount = 0
 
     $graphicsAttributes = [ordered]@{
+        "graphicsDetail" = "high"
         "screenWidth" = [string]$ScreenWidth
         "screenHeight" = [string]$ScreenHeight
+        "screenDepth" = "32"
+        "antiAliasing" = "true"
+    }
+
+    $detailAttributes = [ordered]@{
+        "shadowsOn" = "true"
+        "terrainDetail" = "true"
+        "ambientsOn" = "true"
+        "skyboxQuality" = "2"
+        "physAnimOn" = "true"
+        "propAttachOn" = "true"
+        "textureReplaceOn" = "true"
         "environmentDetail" = "2"
         "lightingDetail" = "2"
         "shadowDetail" = "3"
@@ -732,6 +745,12 @@ function Update-OptionsXmlProfiles {
                     $xmlDoc.DocumentElement.AppendChild($graphicsNode) | Out-Null
                 }
 
+                # 이전 버전이 <Graphics>에 잘못 기록한 세부 슬라이더 속성 정리
+                foreach ($detailKey in $detailAttributes.Keys) {
+                    if ($graphicsNode.HasAttribute($detailKey)) {
+                        $graphicsNode.RemoveAttribute($detailKey)
+                    }
+                }
                 foreach ($key in $graphicsAttributes.Keys) {
                     $graphicsNode.SetAttribute($key, $graphicsAttributes[$key])
                 }
@@ -742,8 +761,9 @@ function Update-OptionsXmlProfiles {
                     $xmlDoc.DocumentElement.AppendChild($attributesNode) | Out-Null
                 }
 
-                $attributesNode.SetAttribute("shadowsOn", "true")
-                $attributesNode.SetAttribute("terrainDetail", "true")
+                foreach ($detailKey in $detailAttributes.Keys) {
+                    $attributesNode.SetAttribute($detailKey, $detailAttributes[$detailKey])
+                }
 
                 $writerSettings = New-Object System.Xml.XmlWriterSettings
                 $writerSettings.Encoding = New-Object System.Text.UTF8Encoding($false)
@@ -895,14 +915,15 @@ function Install-Dxvk {
             "d3d9.memoryTrackTest = True",
             "d3d9.maxFrameRate = $TargetMaxFps",
             "d3d9.presentInterval = 1",
-            "d3d9.numBackBuffers = 3"
+            "d3d9.samplerAnisotropy = 16",
+            "d3d9.forceSampleRateShading = True"
         )
         $dxvkConfContent = ($dxvkConfLines -join "`r`n") + "`r`n"
 
         Clear-ReadOnlyAttribute -FilePath $dxvkConfPath
         [System.IO.File]::WriteAllText($dxvkConfPath, $dxvkConfContent, (New-Object System.Text.UTF8Encoding($false)))
 
-        Write-Host "[완료] DXVK ($($release.tag_name), x32\d3d9.dll) 및 dxvk.conf(최대 ${TargetMaxFps} FPS)를 설치했습니다." -ForegroundColor Green
+        Write-Host "[완료] DXVK ($($release.tag_name), x32\d3d9.dll) 및 dxvk.conf(최대 ${TargetMaxFps} FPS, AF 16x, SampleRateShading)를 설치했습니다." -ForegroundColor Green
     }
     catch {
         Write-Host "[경고] DXVK 자동 설치에 실패했습니다(오프라인이거나 GitHub API 응답 오류일 수 있습니다): $($_.Exception.Message)" -ForegroundColor Yellow

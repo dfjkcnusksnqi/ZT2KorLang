@@ -656,6 +656,10 @@ class Wave3IntegrationTests(unittest.TestCase):
             self.assertIsNotNone(node, tag)
             self.assertEqual(node.get(attr), expected, f'{tag}@{attr}')
 
+        gfx_root = ET.fromstring(files['config/graphics.xml'])
+        self.assertEqual(gfx_root.get('antiAliasing'), 'true')
+        self.assertEqual(gfx_root.get('screenDepth'), '32')
+
     def test_validate_addon_path_rejects_disallowed_paths(self):
         for bad_path in (
             'config/locale.xml',
@@ -723,7 +727,10 @@ class Wave3IntegrationTests(unittest.TestCase):
             'Pretendard-Bold.ttf',
             'AddFontResourceW',
             '-Pretendard',
+            '"antiAliasing" = "true"',
             'd3d9.maxAvailableMemory = 2048',
+            'd3d9.samplerAnisotropy = 16',
+            'd3d9.forceSampleRateShading = True',
             '-Restore',
             '-InstallKoreanPatch',
         ):
