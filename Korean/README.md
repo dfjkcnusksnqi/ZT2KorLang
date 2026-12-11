@@ -48,11 +48,13 @@ GitHub Releases에서는 KST 빌드 날짜(`YYYY-MM-DD`)가 `<날짜>` 위치에
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\ZT2-ModernPC-Optimizer.ps1
 powershell -ExecutionPolicy Bypass -File .\ZT2-ModernPC-Optimizer.ps1 -InstallKoreanPatch
+powershell -ExecutionPolicy Bypass -File .\ZT2-ModernPC-Optimizer.ps1 -InstallKoreanPatch -Pretendard
 powershell -ExecutionPolicy Bypass -File .\ZT2-ModernPC-Optimizer.ps1 -Restore
 ```
 
 - 기본 실행 시 게임 폴더(`zt.exe`)를 찾은 뒤 `zt.exe.bak`·`options.xml.bak`·`d3d9.dll.bak` 백업을 만들고 4GB LAA·와이드스크린 해제·High-DPI 보정·고성능 외장 GPU 우선 지정·4K/고해상도 UI 보호(`1920x1080` 권장)·최고 화질·DXVK 120FPS/2GB VRAM 래퍼 및 `zWidescreen.z2f` 호환 점검을 적용합니다.
 - `-InstallKoreanPatch`를 함께 주면 기존 `*Korlang*.z2f`를 `_backup_korlang` 폴더로 옮기고 최신 릴리즈의 보완판과 `Addon-Bugfix-ModernPC`(감지 시 RR/BP 주피디아 애드온 포함)를 자동 설치합니다.
+- `-Pretendard`를 함께 주면 공식 Pretendard 정적 TTF(`Regular`·`Bold`)를 Windows에 자동 설치하고 `Complete-Pretendard.z2f`를 선택합니다.
 - `-Restore`를 주면 백업한 원본 파일과 High-DPI·GPU 우선 지정 레지스트리 설정 및 호환 브리지를 원래대로 되돌립니다.
 
 보완판에는 기존 번역이 포함됩니다. 기존판과 보완판을 함께 설치하지 마십시오. 기존판은 보완판의 목차·레이아웃·locale 변경을 포함하지 않으므로 주피디아 애드온이 필요하지 않습니다(기존판에서는 외부 모드 자체 목차가 그대로 사용됩니다). 파일 날짜는 KST 기준 빌드 날짜(`YYYY-MM-DD`)가 자동 적용됩니다.

@@ -11,6 +11,7 @@
     - 모니터 해상도 감지 및 4K/고해상도 UI 축소 방지(1920x1080 자동 권장) + options.xml 최고 화질 설정
     - 32비트 DXVK (x32\d3d9.dll) 및 dxvk.conf 설치 (기본 최대 120 FPS, 2048MB VRAM)
     - zWidescreen.z2f 공존 시 카메라 16:9 frustum 자동 호환 병합
+    - -Pretendard 스위치 지정 시 Pretendard 정적 TTF(Regular/Bold) 자동 설치 및 프리텐다드판 선택
     - 선택적 한국어 패치(Complete-Gulim / Complete-Pretendard 및 애드온) 자동 설치
     - -Restore 스위치를 통한 원상 복구 지원
 
@@ -18,7 +19,7 @@
     .\ZT2-ModernPC-Optimizer.ps1
 
 .EXAMPLE
-    .\ZT2-ModernPC-Optimizer.ps1 -GameDir "D:\Games\Zoo Tycoon 2" -MaxFps 120 -InstallKoreanPatch
+    .\ZT2-ModernPC-Optimizer.ps1 -InstallKoreanPatch -Pretendard
 
 .EXAMPLE
     .\ZT2-ModernPC-Optimizer.ps1 -Restore
@@ -33,6 +34,7 @@ param(
     [switch]$SkipDxvk,
     [switch]$SkipWidescreenPatch,
     [switch]$InstallKoreanPatch,
+    [switch]$Pretendard,
     [switch]$Restore
 )
 
@@ -207,6 +209,7 @@ function Invoke-SelfElevate {
         [bool]$SkipDxvkFlag,
         [bool]$SkipWidescreenFlag,
         [bool]$InstallKoreanFlag,
+        [bool]$PretendardFlag,
         [bool]$RestoreFlag
     )
 
@@ -258,6 +261,9 @@ function Invoke-SelfElevate {
     }
     if ($BoundParameters.Contains("InstallKoreanPatch") -and $InstallKoreanFlag) {
         $argList.Add("-InstallKoreanPatch")
+    }
+    if ($BoundParameters.Contains("Pretendard") -and $PretendardFlag) {
+        $argList.Add("-Pretendard")
     }
     if ($BoundParameters.Contains("Restore") -and $RestoreFlag) {
         $argList.Add("-Restore")
@@ -910,8 +916,190 @@ function Install-Dxvk {
     }
 }
 
+function Install-PretendardFonts {
+    $fontSpecs = @(
+        @{
+            FileName = "Pretendard-Regular.ttf"
+            RegName = "Pretendard (TrueType)"
+            RawUrl = "https://raw.githubusercontent.com/orioncactus/pretendard/main/packages/pretendard/dist/public/static/alternative/Pretendard-Regular.ttf"
+        },
+        @{
+            FileName = "Pretendard-Bold.ttf"
+            RegName = "Pretendard Bold (TrueType)"
+            RawUrl = "https://raw.githubusercontent.com/orioncactus/pretendard/main/packages/pretendard/dist/public/static/alternative/Pretendard-Bold.ttf"
+        }
+    )
+
+    $isAdmin = Test-IsAdministrator
+    $systemFontsDir = Join-Path $env:WINDIR "Fonts"
+    $userFontsDir = if (-not [string]::IsNullOrWhiteSpace($env:LOCALAPPDATA)) {
+        Join-Path $env:LOCALAPPDATA "Microsoft\Windows\Fonts"
+    }
+    else {
+        ""
+    }
+    $targetFontsDir = if ($isAdmin) { $systemFontsDir } else { $userFontsDir }
+    $targetRegPath = if ($isAdmin) {
+        "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts"
+    }
+    else {
+        "HKCU:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts"
+    }
+
+    $missingSpecs = New-Object System.Collections.Generic.List[hashtable]
+    foreach ($spec in $fontSpecs) {
+        $sysPath = Join-Path $systemFontsDir $spec.FileName
+        $usrPath = if (-not [string]::IsNullOrWhiteSpace($userFontsDir)) { Join-Path $userFontsDir $spec.FileName } else { "" }
+        $alreadyInstalled = (Test-Path -LiteralPath $sysPath -PathType Leaf) -or
+            ((-not [string]::IsNullOrWhiteSpace($usrPath)) -and (Test-Path -LiteralPath $usrPath -PathType Leaf))
+        if ($alreadyInstalled) {
+            Write-Host "[유지] $($spec.FileName) 글꼴이 이미 설치되어 있습니다." -ForegroundColor Gray
+        }
+        else {
+            $missingSpecs.Add($spec)
+        }
+    }
+
+    if ($missingSpecs.Count -eq 0) {
+        return $true
+    }
+
+    if ([string]::IsNullOrWhiteSpace($targetFontsDir)) {
+        Write-Host "[경고] Windows 글꼴 폴더를 확인할 수 없어 Pretendard 자동 설치를 건너뜁니다." -ForegroundColor Yellow
+        return $false
+    }
+
+    $tempDir = Join-Path ([System.IO.Path]::GetTempPath()) ("zt2_pretendard_" + [Guid]::NewGuid().ToString("N"))
+    $prevProgress = $ProgressPreference
+
+    try {
+        $ProgressPreference = "SilentlyContinue"
+        New-Item -ItemType Directory -Path $tempDir -Force | Out-Null
+
+        $downloadedPaths = @{}
+        $needZipFallback = New-Object System.Collections.Generic.List[hashtable]
+
+        foreach ($spec in $missingSpecs) {
+            $tmpFont = Join-Path $tempDir $spec.FileName
+            try {
+                Write-Host "[진행] Pretendard 정적 TTF 다운로드 중: $($spec.FileName)" -ForegroundColor Cyan
+                Invoke-WebRequest -Uri $spec.RawUrl -OutFile $tmpFont -Headers @{ "User-Agent" = "ZT2-ModernPC-Optimizer" } -TimeoutSec 120 -UseBasicParsing -ErrorAction Stop
+                $hdr = [System.IO.File]::ReadAllBytes($tmpFont)
+                if ($hdr.Length -gt 100000 -and $hdr[0] -eq 0x00 -and $hdr[1] -eq 0x01 -and $hdr[2] -eq 0x00 -and $hdr[3] -eq 0x00) {
+                    $downloadedPaths[$spec.FileName] = $tmpFont
+                }
+                else {
+                    $needZipFallback.Add($spec)
+                }
+            }
+            catch {
+                $needZipFallback.Add($spec)
+            }
+        }
+
+        if ($needZipFallback.Count -gt 0) {
+            Write-Host "[진행] orioncactus/pretendard 최신 릴리즈 압축 파일에서 정적 TTF를 추출합니다..." -ForegroundColor Cyan
+            $headers = @{
+                "User-Agent" = "ZT2-ModernPC-Optimizer"
+                "Accept" = "application/vnd.github+json"
+            }
+            $release = Invoke-RestMethod -Uri "https://api.github.com/repos/orioncactus/pretendard/releases/latest" -Headers $headers -TimeoutSec 30 -ErrorAction Stop
+            $zipAsset = $release.assets | Where-Object { $_.name -match '^Pretendard-[0-9].*\.zip$' } | Select-Object -First 1
+            if ($null -eq $zipAsset) {
+                throw "orioncactus/pretendard 릴리즈에서 Pretendard-*.zip을 찾지 못했습니다."
+            }
+            $zipPath = Join-Path $tempDir $zipAsset.name
+            Invoke-WebRequest -Uri $zipAsset.browser_download_url -OutFile $zipPath -Headers @{ "User-Agent" = "ZT2-ModernPC-Optimizer" } -TimeoutSec 180 -UseBasicParsing -ErrorAction Stop
+
+            Add-Type -AssemblyName System.IO.Compression -ErrorAction Stop
+            Add-Type -AssemblyName System.IO.Compression.FileSystem -ErrorAction Stop
+            $archive = [System.IO.Compression.ZipFile]::OpenRead($zipPath)
+            try {
+                foreach ($spec in $needZipFallback) {
+                    $entry = $archive.Entries | Where-Object { $_.Name -ieq $spec.FileName } | Select-Object -First 1
+                    if ($null -eq $entry) {
+                        throw "릴리즈 압축 파일에서 $($spec.FileName)을 찾지 못했습니다."
+                    }
+                    $tmpFont = Join-Path $tempDir $spec.FileName
+                    [System.IO.Compression.ZipFileExtensions]::ExtractToFile($entry, $tmpFont, $true)
+                    $downloadedPaths[$spec.FileName] = $tmpFont
+                }
+            }
+            finally {
+                $archive.Dispose()
+            }
+        }
+
+        if (-not ([System.Management.Automation.PSTypeName]"ZT2FontHelper").Type) {
+            $fontCsharp = @'
+using System;
+using System.Runtime.InteropServices;
+
+public static class ZT2FontHelper {
+    [DllImport("gdi32.dll", CharSet = CharSet.Unicode)]
+    public static extern int AddFontResourceW(string lpszFilename);
+
+    [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+    private static extern IntPtr SendMessageTimeoutW(
+        IntPtr hWnd, uint Msg, IntPtr wParam, IntPtr lParam,
+        uint fuFlags, uint uTimeout, out IntPtr lpdwResult);
+
+    public static void BroadcastFontChange() {
+        IntPtr result;
+        SendMessageTimeoutW(new IntPtr(0xFFFF), 0x001D, IntPtr.Zero, IntPtr.Zero, 2, 1000, out result);
+    }
+}
+'@
+            Add-Type -TypeDefinition $fontCsharp -Language CSharp -ErrorAction SilentlyContinue
+        }
+
+        if (-not (Test-Path -LiteralPath $targetFontsDir -PathType Container)) {
+            New-Item -ItemType Directory -Path $targetFontsDir -Force | Out-Null
+        }
+        if (-not (Test-Path -LiteralPath $targetRegPath)) {
+            New-Item -Path $targetRegPath -Force | Out-Null
+        }
+
+        $installedAny = $false
+        foreach ($spec in $missingSpecs) {
+            $srcPath = $downloadedPaths[$spec.FileName]
+            if ([string]::IsNullOrWhiteSpace($srcPath) -or (-not (Test-Path -LiteralPath $srcPath -PathType Leaf))) {
+                throw "$($spec.FileName) 다운로드 파일을 찾지 못했습니다."
+            }
+            $destPath = Join-Path $targetFontsDir $spec.FileName
+            Copy-Item -LiteralPath $srcPath -Destination $destPath -Force
+            $regValue = if ($isAdmin) { $spec.FileName } else { $destPath }
+            Set-ItemProperty -LiteralPath $targetRegPath -Name $spec.RegName -Value $regValue -Type String -ErrorAction Stop
+            if (([System.Management.Automation.PSTypeName]"ZT2FontHelper").Type) {
+                [ZT2FontHelper]::AddFontResourceW($destPath) | Out-Null
+            }
+            $installedAny = $true
+            Write-Host "[완료] Windows 글꼴 설치 및 등록됨: $($spec.FileName)" -ForegroundColor Green
+        }
+
+        if ($installedAny -and ([System.Management.Automation.PSTypeName]"ZT2FontHelper").Type) {
+            [ZT2FontHelper]::BroadcastFontChange()
+        }
+        return $true
+    }
+    catch {
+        Write-Host "[경고] Pretendard 정적 TTF 자동 설치에 실패했습니다: $($_.Exception.Message)" -ForegroundColor Yellow
+        Write-Host "       https://github.com/orioncactus/pretendard/releases 에서 정적 TTF(Regular/Bold)를 직접 설치해 주세요." -ForegroundColor Yellow
+        return $false
+    }
+    finally {
+        $ProgressPreference = $prevProgress
+        if (Test-Path -LiteralPath $tempDir -PathType Container) {
+            Remove-Item -LiteralPath $tempDir -Recurse -Force -ErrorAction SilentlyContinue
+        }
+    }
+}
+
 function Install-KoreanPatchFiles {
-    param([string]$TargetGameDir)
+    param(
+        [string]$TargetGameDir,
+        [bool]$ForcePretendard = $false
+    )
 
     $tempDir = Join-Path ([System.IO.Path]::GetTempPath()) ("zt2_korlang_" + [Guid]::NewGuid().ToString("N"))
     $prevProgress = $ProgressPreference
@@ -921,11 +1109,13 @@ function Install-KoreanPatchFiles {
         $allZ2f = @(Get-ChildItem -LiteralPath $TargetGameDir -Filter "*.z2f" -File -ErrorAction SilentlyContinue)
         $existingKorlang = @($allZ2f | Where-Object { $_.Name -like "*Korlang*" })
 
-        $usePretendard = $false
-        foreach ($item in $existingKorlang) {
-            if ($item.Name -like "*Pretendard*") {
-                $usePretendard = $true
-                break
+        $usePretendard = $ForcePretendard
+        if (-not $usePretendard) {
+            foreach ($item in $existingKorlang) {
+                if ($item.Name -like "*Pretendard*") {
+                    $usePretendard = $true
+                    break
+                }
             }
         }
 
@@ -1229,6 +1419,7 @@ if (-not $canWrite) {
                 -SkipDxvkFlag $SkipDxvk.IsPresent `
                 -SkipWidescreenFlag $SkipWidescreenPatch.IsPresent `
                 -InstallKoreanFlag $InstallKoreanPatch.IsPresent `
+                -PretendardFlag $Pretendard.IsPresent `
                 -RestoreFlag $Restore.IsPresent
             exit 0
         }
@@ -1299,14 +1490,26 @@ else {
     Install-Dxvk -TargetGameDir $resolvedGameDir -TargetMaxFps $MaxFps
 }
 
+if ($Pretendard.IsPresent) {
+    Write-Host ""
+    Write-Host "--- 5. Pretendard 정적 TTF 글꼴 설치 ---" -ForegroundColor Cyan
+    $fontOk = Install-PretendardFonts
+    if (-not $fontOk) {
+        Write-Host "[안내] Pretendard 정적 TTF가 설치되지 않으면 게임 내 글꼴이 기본 글꼴로 표시될 수 있습니다." -ForegroundColor Yellow
+    }
+    if (-not $InstallKoreanPatch.IsPresent) {
+        Write-Host "[안내] Complete-Pretendard.z2f까지 함께 설치하려면 -InstallKoreanPatch -Pretendard 옵션을 함께 지정하세요." -ForegroundColor Gray
+    }
+}
+
 if ($InstallKoreanPatch.IsPresent) {
     Write-Host ""
-    Write-Host "--- 5. 한국어 패치 및 애드온 설치 ---" -ForegroundColor Cyan
-    Install-KoreanPatchFiles -TargetGameDir $resolvedGameDir
+    Write-Host "--- 6. 한국어 패치 및 애드온 설치 ---" -ForegroundColor Cyan
+    Install-KoreanPatchFiles -TargetGameDir $resolvedGameDir -ForcePretendard $Pretendard.IsPresent
 }
 
 Write-Host ""
-Write-Host "--- 6. zWidescreen.z2f 카메라 호환성 점검 ---" -ForegroundColor Cyan
+Write-Host "--- 7. zWidescreen.z2f 카메라 호환성 점검 ---" -ForegroundColor Cyan
 Sync-WidescreenCameraCompat -TargetGameDir $resolvedGameDir
 
 Write-Host ""

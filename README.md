@@ -40,10 +40,12 @@ https://cafe.naver.com/newzootycooncafe/187
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\ZT2-ModernPC-Optimizer.ps1
 powershell -ExecutionPolicy Bypass -File .\ZT2-ModernPC-Optimizer.ps1 -InstallKoreanPatch
+powershell -ExecutionPolicy Bypass -File .\ZT2-ModernPC-Optimizer.ps1 -InstallKoreanPatch -Pretendard
 powershell -ExecutionPolicy Bypass -File .\ZT2-ModernPC-Optimizer.ps1 -Restore
 ```
 
 - `-InstallKoreanPatch`: 게임 폴더를 자동 탐지해 기존 패치를 `_backup_korlang`에 백업하고 최신 한국어 패치(`Complete-*`)·`Addon-Bugfix-ModernPC` 및 감지된 RR/BP 주피디아 애드온을 함께 내려받습니다.
+- `-Pretendard`: 공식 Pretendard 정적 TTF(`Regular`·`Bold`)를 Windows에 자동 설치하고, `-InstallKoreanPatch`와 함께 지정 시 `Complete-Pretendard.z2f`를 선택 설치합니다.
 - `-Restore`: 백업된 `zt.exe.bak`·`options.xml.bak`·`d3d9.dll.bak`과 High-DPI·GPU 우선 지정 레지스트리 설정 및 호환 브리지를 원래대로 복원합니다.
 
 수정 범위·빌드 방법과 검증 한계는 [패치 안내](Korean/README.md), 용어 기준은 [용어표](Korean/TERMINOLOGY.md)를 확인하십시오.
