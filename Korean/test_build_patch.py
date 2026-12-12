@@ -818,6 +818,10 @@ class Wave3IntegrationTests(unittest.TestCase):
             'Install-OneClickDesktopUpdater',
             'ZT2-OneClick-Update.bat',
             '-SkipDesktopUpdater',
+            '-UpscaleUi',
+            'Invoke-LocalHdUiUpscaler',
+            'ZT2-HD-UI-Upscaler.ps1',
+            'ZZZZZZZZ_LocalHD_UI.z2f',
             '"antiAliasing" = "true"',
             'd3d9.maxAvailableMemory = 2048',
             'd3d9.samplerAnisotropy = 16',
@@ -827,6 +831,43 @@ class Wave3IntegrationTests(unittest.TestCase):
         ):
             self.assertIn(token, text)
         self.assertRegex(text, r'(?s)0xFB.*0x40.*0x33.*0x33.*0x3F.*0x4F')
+        self.assertFalse(any(
+            0x1F300 <= ord(ch) <= 0x1FAFF or 0x2600 <= ord(ch) <= 0x27BF or ord(ch) == 0xFE0F
+            for ch in text
+        ))
+        banned_words = (
+            '\uc2dc\ubc1c', '\uc528\ubc1c', '\ubcd1\uc2e0',
+            '\uac1c\uc0c8\ub07c', '\uc874\ub098', '\uc9c0\ub784',
+        )
+        for bad_word in banned_words:
+            self.assertNotIn(bad_word, text)
+
+    def test_hd_ui_upscaler_ps1_integrity(self):
+        ps1_path = builder.PACKAGE / 'ZT2-HD-UI-Upscaler.ps1'
+        raw = ps1_path.read_bytes()
+        self.assertTrue(raw.startswith(b'\xef\xbb\xbf'))
+        self.assertIn(b'\r\n', raw)
+        self.assertNotIn(b'\n', raw.replace(b'\r\n', b''))
+        text = raw.decode('utf-8-sig')
+        self.assertNotIn('\ufffd', text)
+        self.assertNotIn('-flist', text)
+        for token in (
+            'realesrgan-x4plus-anime',
+            'BleedTransparentRgb',
+            'MergeUpscaledAlpha',
+            'Select-WorkingRealEsrganGpu',
+            'Update-UiXmlBFRects',
+            'Scale-BFRectNode',
+            'ZZZZZZZZ_LocalHD_UI.z2f',
+            '"-dx9"',
+            '"DXT5"',
+            '"-sepalpha"',
+            '-WorkingDirectory',
+            'skinUnsafePrefixes',
+            '$ForceRebuild',
+            '-Clean',
+        ):
+            self.assertIn(token, text)
         self.assertFalse(any(
             0x1F300 <= ord(ch) <= 0x1FAFF or 0x2600 <= ord(ch) <= 0x27BF or ord(ch) == 0xFE0F
             for ch in text

@@ -11,6 +11,7 @@
     - 4K(3840x2160) 포함 모니터 원본 네이티브 해상도 자동 적용 + options.xml 최고 화질·안티앨리어싱 설정(기존 uiTextShadows 유지)
     - 32비트 DXVK (x32\d3d9.dll) 및 dxvk.conf 설치 (기본 최대 120 FPS, 2048MB VRAM, AF 16x, SampleRateShading)
     - -ReShade 스위치 지정 시 ReShade Vulkan 레이어 및 공식 SweetFX SMAA 후처리 안티앨리어싱 자동 설치
+    - -UpscaleUi 스위치 지정 시 로컬 4배 AI HD UI 텍스처 업스케일러(ZT2-HD-UI-Upscaler.ps1)를 실행해 ZZZZZZZZ_LocalHD_UI.z2f 생성
     - zWidescreen.z2f 공존 시 카메라 16:9 frustum 자동 호환 병합
     - -Pretendard 스위치 지정 시 Pretendard 정적 TTF(Regular/Bold) 자동 설치 및 프리텐다드판 선택
     - 선택적 한국어 패치(Complete-Gulim / Complete-Pretendard 및 애드온) 자동 설치
@@ -21,7 +22,7 @@
     .\ZT2-ModernPC-Optimizer.ps1
 
 .EXAMPLE
-    .\ZT2-ModernPC-Optimizer.ps1 -InstallKoreanPatch -Pretendard -ReShade
+    .\ZT2-ModernPC-Optimizer.ps1 -InstallKoreanPatch -Pretendard -ReShade -UpscaleUi
 
 .EXAMPLE
     .\ZT2-ModernPC-Optimizer.ps1 -Restore
@@ -38,6 +39,7 @@ param(
     [switch]$InstallKoreanPatch,
     [switch]$Pretendard,
     [switch]$ReShade,
+    [switch]$UpscaleUi,
     [switch]$SkipDesktopUpdater,
     [switch]$Restore
 )
@@ -215,6 +217,7 @@ function Invoke-SelfElevate {
         [bool]$InstallKoreanFlag,
         [bool]$PretendardFlag,
         [bool]$ReShadeFlag,
+        [bool]$UpscaleUiFlag,
         [bool]$SkipDesktopUpdaterFlag,
         [bool]$RestoreFlag
     )
@@ -273,6 +276,9 @@ function Invoke-SelfElevate {
     }
     if ($BoundParameters.Contains("ReShade") -and $ReShadeFlag) {
         $argList.Add("-ReShade")
+    }
+    if ($BoundParameters.Contains("UpscaleUi") -and $UpscaleUiFlag) {
+        $argList.Add("-UpscaleUi")
     }
     if ($BoundParameters.Contains("SkipDesktopUpdater") -and $SkipDesktopUpdaterFlag) {
         $argList.Add("-SkipDesktopUpdater")
@@ -405,12 +411,19 @@ function Invoke-RestoreMode {
         Write-Host "[건너뜀] DirectX\UserGpuPreferences 키가 없어 GPU 우선 지정 제거를 건너뜁니다." -ForegroundColor Yellow
     }
 
-    # 6. zWidescreen 카메라 호환 브리지 제거
+    # 6. zWidescreen 카메라 호환 브리지 및 로컬 HD UI 팩 제거
     $wsCompatPath = Join-Path $TargetGameDir "ZZZZZZZZ_WidescreenCamCompat.z2f"
     if (Test-Path -LiteralPath $wsCompatPath -PathType Leaf) {
         Clear-ReadOnlyAttribute -FilePath $wsCompatPath
         Remove-Item -LiteralPath $wsCompatPath -Force
         Write-Host "[복원] ZZZZZZZZ_WidescreenCamCompat.z2f를 삭제했습니다." -ForegroundColor Green
+    }
+
+    $localHdUiPath = Join-Path $TargetGameDir "ZZZZZZZZ_LocalHD_UI.z2f"
+    if (Test-Path -LiteralPath $localHdUiPath -PathType Leaf) {
+        Clear-ReadOnlyAttribute -FilePath $localHdUiPath
+        Remove-Item -LiteralPath $localHdUiPath -Force
+        Write-Host "[복원] ZZZZZZZZ_LocalHD_UI.z2f를 삭제했습니다." -ForegroundColor Green
     }
 
     # 7. 관리 중인 ReShade(SMAA) 설정 및 셰이더 제거 (타 게임 영향 없도록 게임 폴더 파일만 정리)
@@ -1631,6 +1644,48 @@ function Install-ReShadeVulkanSmaa {
     }
 }
 
+function Invoke-LocalHdUiUpscaler {
+    param(
+        [string]$TargetGameDir,
+        [string]$CurrentScriptDir
+    )
+
+    $prevProgress = $ProgressPreference
+    $prevEap = $ErrorActionPreference
+    try {
+        $ProgressPreference = "SilentlyContinue"
+        $upscalerPath = $null
+
+        if (-not [string]::IsNullOrWhiteSpace($CurrentScriptDir)) {
+            $localCandidate = Join-Path $CurrentScriptDir "ZT2-HD-UI-Upscaler.ps1"
+            if (Test-Path -LiteralPath $localCandidate -PathType Leaf) {
+                $upscalerPath = $localCandidate
+            }
+        }
+
+        if ($null -eq $upscalerPath) {
+            $upscalerUrl = "https://raw.githubusercontent.com/dfjkcnusksnqi/ZT2KorLang/main/Korean/ZT2-HD-UI-Upscaler.ps1"
+            $upscalerPath = Join-Path ([System.IO.Path]::GetTempPath()) "ZT2-HD-UI-Upscaler.ps1"
+            Write-Host "[진행] 로컬 HD UI 업스케일러 스크립트 다운로드 중..." -ForegroundColor Cyan
+            Invoke-WebRequest -Uri $upscalerUrl -OutFile $upscalerPath -Headers @{ "User-Agent" = "ZT2-ModernPC-Optimizer" } -TimeoutSec 60 -UseBasicParsing -ErrorAction Stop
+        }
+
+        $ErrorActionPreference = "Continue"
+        & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $upscalerPath -GameDir $TargetGameDir
+        $exitCode = $LASTEXITCODE
+        if ($exitCode -ne 0) {
+            Write-Host "[경고] 로컬 4배 HD UI 업스케일러가 오류 코드($exitCode)로 종료했습니다. 게임 실행에는 영향이 없습니다." -ForegroundColor Yellow
+        }
+    }
+    catch {
+        Write-Host "[경고] 로컬 4배 HD UI 업스케일러 실행에 실패했습니다: $($_.Exception.Message)" -ForegroundColor Yellow
+    }
+    finally {
+        $ErrorActionPreference = $prevEap
+        $ProgressPreference = $prevProgress
+    }
+}
+
 function Install-OneClickDesktopUpdater {
     param(
         [string]$TargetGameDir,
@@ -1643,7 +1698,8 @@ function Install-OneClickDesktopUpdater {
         [bool]$SkipWidescreenFlag,
         [bool]$InstallKoreanFlag,
         [bool]$PretendardFlag,
-        [bool]$ReShadeFlag
+        [bool]$ReShadeFlag,
+        [bool]$UpscaleUiFlag
     )
 
     try {
@@ -1672,6 +1728,9 @@ function Install-OneClickDesktopUpdater {
         }
         if ($ReShadeFlag) {
             $psArgs.Add("-ReShade")
+        }
+        if ($UpscaleUiFlag) {
+            $psArgs.Add("-UpscaleUi")
         }
         $argLine = ($psArgs.ToArray() -join " ")
 
@@ -1776,6 +1835,7 @@ if ((-not $canWrite) -or $needsAdminForReShade) {
                 -InstallKoreanFlag $InstallKoreanPatch.IsPresent `
                 -PretendardFlag $Pretendard.IsPresent `
                 -ReShadeFlag $ReShade.IsPresent `
+                -UpscaleUiFlag $UpscaleUi.IsPresent `
                 -SkipDesktopUpdaterFlag $SkipDesktopUpdater.IsPresent `
                 -RestoreFlag $Restore.IsPresent
             exit 0
@@ -1875,6 +1935,12 @@ Write-Host ""
 Write-Host "--- 7. zWidescreen.z2f 카메라 호환성 점검 ---" -ForegroundColor Cyan
 Sync-WidescreenCameraCompat -TargetGameDir $resolvedGameDir
 
+if ($UpscaleUi.IsPresent) {
+    Write-Host ""
+    Write-Host "--- 7-1. 로컬 4배 AI HD UI 텍스처 업스케일 (ZZZZZZZZ_LocalHD_UI.z2f) ---" -ForegroundColor Cyan
+    Invoke-LocalHdUiUpscaler -TargetGameDir $resolvedGameDir -CurrentScriptDir $ScriptDir
+}
+
 if (-not $SkipDesktopUpdater.IsPresent) {
     Write-Host ""
     Write-Host "--- 8. 바탕화면 원클릭 최신 패치 업데이터 생성 ---" -ForegroundColor Cyan
@@ -1889,7 +1955,8 @@ if (-not $SkipDesktopUpdater.IsPresent) {
         -SkipWidescreenFlag $SkipWidescreenPatch.IsPresent `
         -InstallKoreanFlag $InstallKoreanPatch.IsPresent `
         -PretendardFlag $Pretendard.IsPresent `
-        -ReShadeFlag $ReShade.IsPresent
+        -ReShadeFlag $ReShade.IsPresent `
+        -UpscaleUiFlag $UpscaleUi.IsPresent
 }
 
 Write-Host ""
