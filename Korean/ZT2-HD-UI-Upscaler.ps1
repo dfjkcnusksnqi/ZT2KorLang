@@ -414,6 +414,294 @@ public static class ZT2HdUiImageHelper
         }
     }
 
+    private static byte ClampToByte(double v)
+    {
+        int iv = (int)Math.Round(v);
+        if (iv < 0) return 0;
+        if (iv > 255) return 255;
+        return (byte)iv;
+    }
+
+    private static byte[] BlurBgraRgb(byte[] src, int w, int h, int stride, int passes)
+    {
+        byte[] cur = new byte[src.Length];
+        byte[] tmp = new byte[src.Length];
+        Buffer.BlockCopy(src, 0, cur, 0, src.Length);
+
+        for (int p = 0; p < passes; p++)
+        {
+            // Horizontal [1, 4, 6, 4, 1] / 16
+            for (int y = 0; y < h; y++)
+            {
+                int row = y * stride;
+                for (int x = 0; x < w; x++)
+                {
+                    int x0 = Math.Max(0, x - 2) * 4 + row;
+                    int x1 = Math.Max(0, x - 1) * 4 + row;
+                    int x2 = x * 4 + row;
+                    int x3 = Math.Min(w - 1, x + 1) * 4 + row;
+                    int x4 = Math.Min(w - 1, x + 2) * 4 + row;
+                    for (int c = 0; c < 3; c++)
+                    {
+                        int s = cur[x0 + c] + 4 * cur[x1 + c] + 6 * cur[x2 + c] + 4 * cur[x3 + c] + cur[x4 + c];
+                        tmp[x2 + c] = (byte)((s + 8) >> 4);
+                    }
+                    tmp[x2 + 3] = cur[x2 + 3];
+                }
+            }
+            // Vertical [1, 4, 6, 4, 1] / 16
+            for (int y = 0; y < h; y++)
+            {
+                int r0 = Math.Max(0, y - 2) * stride;
+                int r1 = Math.Max(0, y - 1) * stride;
+                int r2 = y * stride;
+                int r3 = Math.Min(h - 1, y + 1) * stride;
+                int r4 = Math.Min(h - 1, y + 2) * stride;
+                for (int x = 0; x < w; x++)
+                {
+                    int xo = x * 4;
+                    for (int c = 0; c < 3; c++)
+                    {
+                        int s = tmp[r0 + xo + c] + 4 * tmp[r1 + xo + c] + 6 * tmp[r2 + xo + c] + 4 * tmp[r3 + xo + c] + tmp[r4 + xo + c];
+                        cur[r2 + xo + c] = (byte)((s + 8) >> 4);
+                    }
+                    cur[r2 + xo + 3] = tmp[r2 + xo + 3];
+                }
+            }
+        }
+        return cur;
+    }
+
+    // 본편 무압축 32비트 원본(UI.Z2F)의 손실 없는 윤곽·8비트 알파와 확장팩(X210 등) 재색칠 색상을 결합해 DXT3 4x4 블록 계단현상 복원
+    public static bool RestoreLosslessStructure(string activePngPath, string losslessBasePngPath)
+    {
+        byte[] actRaw = File.ReadAllBytes(activePngPath);
+        byte[] baseRaw = File.ReadAllBytes(losslessBasePngPath);
+        Bitmap actBmp;
+        Bitmap baseBmp;
+        using (var ms1 = new MemoryStream(actRaw))
+        using (var l1 = new Bitmap(ms1))
+        {
+            actBmp = new Bitmap(l1.Width, l1.Height, PixelFormat.Format32bppArgb);
+            using (var g = Graphics.FromImage(actBmp))
+            {
+                g.CompositingMode = CompositingMode.SourceCopy;
+                g.DrawImage(l1, 0, 0, l1.Width, l1.Height);
+            }
+        }
+        using (var ms2 = new MemoryStream(baseRaw))
+        using (var l2 = new Bitmap(ms2))
+        {
+            baseBmp = new Bitmap(l2.Width, l2.Height, PixelFormat.Format32bppArgb);
+            using (var g = Graphics.FromImage(baseBmp))
+            {
+                g.CompositingMode = CompositingMode.SourceCopy;
+                g.DrawImage(l2, 0, 0, l2.Width, l2.Height);
+            }
+        }
+
+        try
+        {
+            if (actBmp.Width != baseBmp.Width || actBmp.Height != baseBmp.Height)
+            {
+                return false;
+            }
+            int w = actBmp.Width;
+            int h = actBmp.Height;
+            Rectangle rect = new Rectangle(0, 0, w, h);
+            BitmapData abd = actBmp.LockBits(rect, ImageLockMode.ReadWrite, PixelFormat.Format32bppArgb);
+            BitmapData bbd = baseBmp.LockBits(rect, ImageLockMode.ReadOnly, PixelFormat.Format32bppArgb);
+            try
+            {
+                int stride = abd.Stride;
+                if (bbd.Stride != stride)
+                {
+                    return false;
+                }
+                int total = stride * h;
+                byte[] eBuf = new byte[total];
+                byte[] vBuf = new byte[total];
+                Marshal.Copy(abd.Scan0, eBuf, 0, total);
+                Marshal.Copy(bbd.Scan0, vBuf, 0, total);
+
+                // 알파 채널이 DXT3 양자화 오차(<=17) 범위 내에서 99% 이상 일치할 때만 동일 형상 재색칠로 판정
+                int mismatch = 0;
+                int maxMismatch = (w * h) / 100;
+                for (int y = 0; y < h; y++)
+                {
+                    int row = y * stride;
+                    for (int x = 0; x < w; x++)
+                    {
+                        int diffA = Math.Abs((int)vBuf[row + x * 4 + 3] - (int)eBuf[row + x * 4 + 3]);
+                        if (diffA > 17)
+                        {
+                            mismatch++;
+                            if (mismatch > maxMismatch)
+                            {
+                                return false;
+                            }
+                        }
+                    }
+                }
+
+                // 투명 영역의 배경색(예: DXT3 청회색 더미 배경)이 저주파 색차 블러에 섞이지 않도록 8회 색상 확장
+                byte[] ebBuf = new byte[total];
+                Buffer.BlockCopy(eBuf, 0, ebBuf, 0, total);
+                bool[] hasCol = new bool[w * h];
+                bool anyTrans = false, anyOpq = false;
+                for (int y = 0; y < h; y++)
+                {
+                    int row = y * stride;
+                    for (int x = 0; x < w; x++)
+                    {
+                        if (ebBuf[row + x * 4 + 3] > 20) { hasCol[y * w + x] = true; anyOpq = true; }
+                        else { anyTrans = true; }
+                    }
+                }
+                if (anyTrans && anyOpq)
+                {
+                    byte[] nBuf = new byte[total];
+                    bool[] nHas = new bool[w * h];
+                    for (int p = 0; p < 8; p++)
+                    {
+                        Buffer.BlockCopy(ebBuf, 0, nBuf, 0, total);
+                        Array.Copy(hasCol, nHas, hasCol.Length);
+                        bool chg = false;
+                        for (int y = 0; y < h; y++)
+                        {
+                            for (int x = 0; x < w; x++)
+                            {
+                                int idx = y * w + x;
+                                if (hasCol[idx]) continue;
+                                int sb = 0, sg = 0, sr = 0, cnt = 0;
+                                for (int dy = -1; dy <= 1; dy++)
+                                {
+                                    int ny = y + dy;
+                                    if (ny < 0 || ny >= h) continue;
+                                    int nRow = ny * stride;
+                                    for (int dx = -1; dx <= 1; dx++)
+                                    {
+                                        if (dx == 0 && dy == 0) continue;
+                                        int nx = x + dx;
+                                        if (nx < 0 || nx >= w) continue;
+                                        if (hasCol[ny * w + nx])
+                                        {
+                                            int no = nRow + nx * 4;
+                                            sb += ebBuf[no]; sg += ebBuf[no + 1]; sr += ebBuf[no + 2]; cnt++;
+                                        }
+                                    }
+                                }
+                                if (cnt > 0)
+                                {
+                                    int o = y * stride + x * 4;
+                                    nBuf[o] = (byte)(sb / cnt); nBuf[o + 1] = (byte)(sg / cnt); nBuf[o + 2] = (byte)(sr / cnt);
+                                    nHas[idx] = true; chg = true;
+                                }
+                            }
+                        }
+                        Buffer.BlockCopy(nBuf, 0, ebBuf, 0, total);
+                        Array.Copy(nHas, hasCol, hasCol.Length);
+                        if (!chg) break;
+                    }
+                }
+
+                byte[] vLow = BlurBgraRgb(vBuf, w, h, stride, 3);
+                byte[] eLow = BlurBgraRgb(ebBuf, w, h, stride, 3);
+
+                double[] hfVArr = new double[w * h];
+                for (int y = 0; y < h; y++)
+                {
+                    int row = y * stride;
+                    for (int x = 0; x < w; x++)
+                    {
+                        int o = row + x * 4;
+                        double yv = 0.114 * vBuf[o] + 0.587 * vBuf[o + 1] + 0.299 * vBuf[o + 2];
+                        double yvl = 0.114 * vLow[o] + 0.587 * vLow[o + 1] + 0.299 * vLow[o + 2];
+                        hfVArr[y * w + x] = yv - yvl;
+                    }
+                }
+
+                for (int y = 0; y < h; y++)
+                {
+                    int row = y * stride;
+                    for (int x = 0; x < w; x++)
+                    {
+                        int o = row + x * 4;
+                        byte va = vBuf[o + 3];
+
+                        double bv = vBuf[o], gv = vBuf[o + 1], rv = vBuf[o + 2];
+                        double cbv = -0.168736 * rv - 0.331264 * gv + 0.5 * bv + 128.0;
+                        double crv = 0.5 * rv - 0.418688 * gv - 0.081312 * bv + 128.0;
+
+                        double be = ebBuf[o], ge = ebBuf[o + 1], re = ebBuf[o + 2];
+                        double ye = 0.299 * re + 0.587 * ge + 0.114 * be;
+
+                        double bel = eLow[o], gel = eLow[o + 1], rel = eLow[o + 2];
+                        double yel = 0.299 * rel + 0.587 * gel + 0.114 * bel;
+                        double cbel = -0.168736 * rel - 0.331264 * gel + 0.5 * bel + 128.0;
+                        double crel = 0.5 * rel - 0.418688 * gel - 0.081312 * bel + 128.0;
+
+                        double hfV = hfVArr[y * w + x];
+                        double hfE = ye - yel;
+
+                        double vGrad = Math.Abs(hfV);
+                        for (int dy = -1; dy <= 1; dy++)
+                        {
+                            int ny = Math.Min(h - 1, Math.Max(0, y + dy));
+                            for (int dx = -1; dx <= 1; dx++)
+                            {
+                                int nx = Math.Min(w - 1, Math.Max(0, x + dx));
+                                double gVal = Math.Abs(hfVArr[ny * w + nx]);
+                                if (gVal > vGrad) vGrad = gVal;
+                            }
+                        }
+
+                        if (vGrad < 3.0 && Math.Abs(hfE) > 5.0)
+                        {
+                            // 확장팩에서 새로 추가된 구조물(예: 프로필 슬롯 박스)은 확장팩 픽셀 유지 + 8비트 알파 적용
+                            eBuf[o] = ebBuf[o];
+                            eBuf[o + 1] = ebBuf[o + 1];
+                            eBuf[o + 2] = ebBuf[o + 2];
+                            eBuf[o + 3] = va;
+                        }
+                        else
+                        {
+                            double yf = yel + hfV;
+                            double useCb = cbel;
+                            double useCr = crel;
+                            if (Math.Abs(cbv - cbel) + Math.Abs(crv - crel) < 16.0)
+                            {
+                                useCb = cbv;
+                                useCr = crv;
+                            }
+                            double cbShift = useCb - 128.0;
+                            double crShift = useCr - 128.0;
+                            eBuf[o + 2] = ClampToByte(yf + 1.402 * crShift);
+                            eBuf[o + 1] = ClampToByte(yf - 0.344136 * cbShift - 0.714136 * crShift);
+                            eBuf[o] = ClampToByte(yf + 1.772 * cbShift);
+                            eBuf[o + 3] = va;
+                        }
+                    }
+                }
+
+                Marshal.Copy(eBuf, 0, abd.Scan0, total);
+            }
+            finally
+            {
+                actBmp.UnlockBits(abd);
+                baseBmp.UnlockBits(bbd);
+            }
+
+            actBmp.Save(activePngPath, ImageFormat.Png);
+            return true;
+        }
+        finally
+        {
+            actBmp.Dispose();
+            baseBmp.Dispose();
+        }
+    }
+
     // Real-ESRGAN 실패 시 안전한 고품질 Bicubic 4배 폴백
     public static void UpscaleBicubicFallback(string inputPng, string outputPng, int scale)
     {
@@ -459,7 +747,14 @@ function Get-DdsHeaderDimensions {
     if ($width -le 0 -or $height -le 0) {
         return $null
     }
-    return @{ Width = $width; Height = $height }
+    $pfFlags = [BitConverter]::ToUInt32($Bytes, 80)
+    $rgbBitCount = [BitConverter]::ToInt32($Bytes, 88)
+    return @{
+        Width = $width
+        Height = $height
+        IsUncompressed32 = ((($pfFlags -band 0x40) -ne 0) -and ($rgbBitCount -eq 32))
+        IsFourCcCompressed = (($pfFlags -band 0x04) -ne 0)
+    }
 }
 
 function Get-Sha256Hex {
@@ -888,6 +1183,7 @@ if ($z2fFiles.Count -eq 0) {
 Write-Host "[진행] 설치된 .z2f 아카이브 $($z2fFiles.Count)개에서 활성 UI 리소스를 스캔하는 중..." -ForegroundColor Cyan
 $activeUiXmls = @{}
 $activeUiDds = @{}
+$uiDdsHistory = @{}
 
 foreach ($z2f in $z2fFiles) {
     try {
@@ -905,11 +1201,16 @@ foreach ($z2f in $z2fFiles) {
                     }
                 }
                 elseif ($norm.EndsWith(".dds")) {
-                    $activeUiDds[$norm] = @{
+                    $ddsInfo = @{
                         ZipPath = $z2f.FullName
                         EntryName = $entry.FullName
                         RelPath = $entry.FullName.Replace("\", "/")
                     }
+                    $activeUiDds[$norm] = $ddsInfo
+                    if (-not $uiDdsHistory.ContainsKey($norm)) {
+                        $uiDdsHistory[$norm] = New-Object System.Collections.Generic.List[object]
+                    }
+                    $uiDdsHistory[$norm].Add($ddsInfo)
                 }
             }
         }
@@ -930,7 +1231,8 @@ $coreReferencedDds = New-Object 'System.Collections.Generic.HashSet[string]'
 $dangerousTemplates = New-Object 'System.Collections.Generic.HashSet[string]'
 $templateDefaultImages = @{}
 $templateUnsafeDds = New-Object 'System.Collections.Generic.HashSet[string]'
-$skinUnsafePrefixes = New-Object 'System.Collections.Generic.HashSet[string]'
+$skinFilePrefixes = New-Object 'System.Collections.Generic.HashSet[string]'
+$skinSubdirPrefixes = New-Object 'System.Collections.Generic.HashSet[string]'
 
 $coreLayoutPatterns = @(
     "ui/layout/mainmenu",
@@ -1042,12 +1344,22 @@ foreach ($norm in $xmlBytesCache.Keys) {
         $ms = New-Object System.IO.MemoryStream(, $xmlBytesCache[$norm])
         try { $doc.Load($ms) } finally { $ms.Dispose() }
 
-        # 동적 <skin dir="..."> 치환 폴더는 런타임 이미지 스왑 시 BFRect 불일치 방지를 위해 제외
+        # 동적 <skin dir="..."> 치환: replaceType="directory"(예: ui/mainmenu/)는 하위 테마 폴더만 제외해
+        # 최상위 ui/mainmenu/back_pan.dds·paw_a_buttons.dds 등이 누락되지 않도록 분리 처리
         foreach ($skinNode in $doc.SelectNodes("//skin[@dir]")) {
             $skinDir = Normalize-UiPath $skinNode.GetAttribute("dir")
             if (-not [string]::IsNullOrEmpty($skinDir)) {
                 if (-not $skinDir.EndsWith("/")) { $skinDir = $skinDir + "/" }
-                $skinUnsafePrefixes.Add($skinDir) | Out-Null
+                $repType = ""
+                if ($skinNode.HasAttribute("replaceType")) {
+                    $repType = $skinNode.GetAttribute("replaceType").Trim().ToLowerInvariant()
+                }
+                if ($repType -eq "directory") {
+                    $skinSubdirPrefixes.Add($skinDir) | Out-Null
+                }
+                else {
+                    $skinFilePrefixes.Add($skinDir) | Out-Null
+                }
             }
         }
 
@@ -1118,8 +1430,16 @@ foreach ($kv in $activeUiDds.GetEnumerator()) {
     if ($templateUnsafeDds.Contains($norm)) { continue }
 
     $inSkinDir = $false
-    foreach ($sp in $skinUnsafePrefixes) {
+    foreach ($sp in $skinFilePrefixes) {
         if ($norm.StartsWith($sp)) { $inSkinDir = $true; break }
+    }
+    if (-not $inSkinDir) {
+        foreach ($sp in $skinSubdirPrefixes) {
+            if ($norm.StartsWith($sp) -and $norm.Substring($sp.Length).Contains("/")) {
+                $inSkinDir = $true
+                break
+            }
+        }
     }
     if ($inSkinDir) { continue }
 
@@ -1130,39 +1450,92 @@ foreach ($kv in $activeUiDds.GetEnumerator()) {
     $ddsByZip[$zp].Add(@{ Norm = $norm; Info = $kv.Value })
 }
 
-foreach ($zipEntryGroup in $ddsByZip.GetEnumerator()) {
-    $zip = [System.IO.Compression.ZipFile]::OpenRead($zipEntryGroup.Key)
-    try {
-        foreach ($item in $zipEntryGroup.Value) {
-            $ent = $zip.GetEntry($item.Info.EntryName)
-            if ($null -eq $ent) { continue }
-            $ms = New-Object System.IO.MemoryStream
-            $s = $ent.Open()
-            try {
-                $s.CopyTo($ms)
-                $rawBytes = $ms.ToArray()
-            }
-            finally {
-                $s.Dispose()
-                $ms.Dispose()
-            }
-            $dims = Get-DdsHeaderDimensions -Bytes $rawBytes
-            if ($null -eq $dims) { continue }
-            if ($dims.Width -lt 16 -or $dims.Height -lt 16) { continue }
-            if ($dims.Width -gt 1024 -or $dims.Height -gt 1024) { continue }
+$losslessCandidateCount = 0
+$openBaseZips = @{}
+try {
+    foreach ($zipEntryGroup in $ddsByZip.GetEnumerator()) {
+        $zip = [System.IO.Compression.ZipFile]::OpenRead($zipEntryGroup.Key)
+        try {
+            foreach ($item in $zipEntryGroup.Value) {
+                $ent = $zip.GetEntry($item.Info.EntryName)
+                if ($null -eq $ent) { continue }
+                $ms = New-Object System.IO.MemoryStream
+                $s = $ent.Open()
+                try {
+                    $s.CopyTo($ms)
+                    $rawBytes = $ms.ToArray()
+                }
+                finally {
+                    $s.Dispose()
+                    $ms.Dispose()
+                }
+                $dims = Get-DdsHeaderDimensions -Bytes $rawBytes
+                if ($null -eq $dims) { continue }
+                if ($dims.Width -lt 16 -or $dims.Height -lt 16) { continue }
+                if ($dims.Width -gt 1024 -or $dims.Height -gt 1024) { continue }
 
-            $targetDdsList.Add(@{
-                Norm = $item.Norm
-                RelPath = $item.Info.RelPath
-                Bytes = $rawBytes
-                Width = $dims.Width
-                Height = $dims.Height
-                Sha256 = (Get-Sha256Hex -Bytes $rawBytes)
-            })
+                # 확장팩에서 DXT 압축으로 재색칠하며 계단현상이 생긴 텍스처(예: back_pan.dds)는 본편 무압축 32비트 원본을 함께 참조
+                $losslessBaseBytes = $null
+                if ($dims.IsFourCcCompressed -and $uiDdsHistory.ContainsKey($item.Norm)) {
+                    $histList = $uiDdsHistory[$item.Norm]
+                    if ($histList.Count -gt 1) {
+                        for ($hi = $histList.Count - 2; $hi -ge 0; $hi--) {
+                            $prevInfo = $histList[$hi]
+                            try {
+                                if (-not $openBaseZips.ContainsKey($prevInfo.ZipPath)) {
+                                    $openBaseZips[$prevInfo.ZipPath] = [System.IO.Compression.ZipFile]::OpenRead($prevInfo.ZipPath)
+                                }
+                                $bZip = $openBaseZips[$prevInfo.ZipPath]
+                                $bEnt = $bZip.GetEntry($prevInfo.EntryName)
+                                if ($null -eq $bEnt) { continue }
+                                $bMs = New-Object System.IO.MemoryStream
+                                $bStream = $bEnt.Open()
+                                try {
+                                    $bStream.CopyTo($bMs)
+                                    $candBytes = $bMs.ToArray()
+                                }
+                                finally {
+                                    $bStream.Dispose()
+                                    $bMs.Dispose()
+                                }
+                                $bDims = Get-DdsHeaderDimensions -Bytes $candBytes
+                                if ($null -ne $bDims -and $bDims.IsUncompressed32 -and $bDims.Width -eq $dims.Width -and $bDims.Height -eq $dims.Height) {
+                                    $losslessBaseBytes = $candBytes
+                                    $losslessCandidateCount++
+                                    break
+                                }
+                            }
+                            catch {
+                                continue
+                            }
+                        }
+                    }
+                }
+
+                $cacheKey = Get-Sha256Hex -Bytes $rawBytes
+                if ($null -ne $losslessBaseBytes) {
+                    $cacheKey = $cacheKey + "_lossless_" + (Get-Sha256Hex -Bytes $losslessBaseBytes).Substring(0, 16)
+                }
+
+                $targetDdsList.Add(@{
+                    Norm = $item.Norm
+                    RelPath = $item.Info.RelPath
+                    Bytes = $rawBytes
+                    LosslessBaseBytes = $losslessBaseBytes
+                    Width = $dims.Width
+                    Height = $dims.Height
+                    Sha256 = $cacheKey
+                })
+            }
+        }
+        finally {
+            $zip.Dispose()
         }
     }
-    finally {
-        $zip.Dispose()
+}
+finally {
+    foreach ($bz in $openBaseZips.Values) {
+        try { $bz.Dispose() } catch { }
     }
 }
 
@@ -1171,7 +1544,7 @@ if ($targetDdsList.Count -eq 0) {
     exit 0
 }
 
-Write-Host "[확인] 4배 업스케일 대상 UI 텍스처: $($targetDdsList.Count)개 (템플릿 안전 보호 제외: $($templateUnsafeDds.Count)개)" -ForegroundColor White
+Write-Host "[확인] 4배 업스케일 대상 UI 텍스처: $($targetDdsList.Count)개 (무압축 32비트 원본 윤곽 복원 후보: ${losslessCandidateCount}개, 템플릿 보호 제외: $($templateUnsafeDds.Count)개)" -ForegroundColor White
 
 # 4. 로컬 캐시 점검 (%LOCALAPPDATA%\ZT2-ModernPC-Optimizer\hd_ui_cache_v1)
 $appCacheRoot = Join-Path ([Environment]::GetFolderPath("LocalApplicationData")) "ZT2-ModernPC-Optimizer"
@@ -1199,7 +1572,7 @@ foreach ($item in $targetDdsList) {
 
 Write-Host "[캐시] 재사용: $($finalDdsMap.Count)개 / 신규 4배 업스케일 필요: $($uncachedItems.Count)개" -ForegroundColor Cyan
 
-# 5. 미캐시 텍스처 업스케일 파이프라인: DDS -> PNG -> Alpha Bleed + 알파 마스크 분리 -> Real-ESRGAN(Vulkan) -> 알파 병합 -> DXT5 DDS
+# 5. 미캐시 텍스처 업스케일 파이프라인: DDS -> PNG -> 무압축 윤곽 복원 + Alpha Bleed + 알파 분리 -> Real-ESRGAN(Vulkan) -> 알파 병합 -> DXT5 DDS
 if ($uncachedItems.Count -gt 0) {
     $prevProgress = $ProgressPreference
     $workRoot = Join-Path ([System.IO.Path]::GetTempPath()) ("zt2_hdui_" + [Guid]::NewGuid().ToString("N"))
@@ -1231,6 +1604,10 @@ if ($uncachedItems.Count -gt 0) {
             $id = ("t{0:D4}" -f $idx)
             $inDdsFile = Join-Path $workInDds ($id + ".dds")
             [System.IO.File]::WriteAllBytes($inDdsFile, $item.Bytes)
+            if ($null -ne $item.LosslessBaseBytes) {
+                $baseDdsFile = Join-Path $workInDds ($id + "_base.dds")
+                [System.IO.File]::WriteAllBytes($baseDdsFile, $item.LosslessBaseBytes)
+            }
             $idMap[$id] = $item
         }
 
@@ -1252,14 +1629,27 @@ if ($uncachedItems.Count -gt 0) {
             throw "texconv.exe PNG 디코딩 결과가 비어 있습니다(종료 코드: $($decRes.ExitCode)): $($decRes.StdErr)"
         }
 
-        Write-Host "[진행] 2/4 투명 경계선 보정(Alpha Bleed) 및 AI 알파 실루엣 마스크 분리 중..." -ForegroundColor Cyan
+        Write-Host "[진행] 2/4 무압축 32비트 윤곽 복원·투명 경계 보정(16px Alpha Bleed) 및 AI 알파 마스크 분리 중..." -ForegroundColor Cyan
         $origLumMap = @{}
         $alphaMaskIds = New-Object 'System.Collections.Generic.HashSet[string]'
+        $restoredLosslessCount = 0
         $probePngPath = $null
         foreach ($kv in $decodedPngs.GetEnumerator()) {
             try {
+                $basePngPath = Join-Path $workInPng ($kv.Key + "_base.png")
+                if (Test-Path -LiteralPath $basePngPath -PathType Leaf) {
+                    try {
+                        if ([ZT2HdUiImageHelper]::RestoreLosslessStructure($kv.Value, $basePngPath)) {
+                            $restoredLosslessCount++
+                        }
+                    }
+                    finally {
+                        Remove-Item -LiteralPath $basePngPath -Force -ErrorAction SilentlyContinue
+                    }
+                }
+
                 $alphaMaskPath = Join-Path $workInPng ($kv.Key + "__alpha.png")
-                $wroteAlpha = [ZT2HdUiImageHelper]::BleedTransparentRgb($kv.Value, 3, $alphaMaskPath)
+                $wroteAlpha = [ZT2HdUiImageHelper]::BleedTransparentRgb($kv.Value, 16, $alphaMaskPath)
                 if ($wroteAlpha) {
                     $alphaMaskIds.Add($kv.Key) | Out-Null
                 }
@@ -1275,6 +1665,12 @@ if ($uncachedItems.Count -gt 0) {
             catch {
                 Write-Host "[참고] $($kv.Key) 전처리 건너뜀: $($_.Exception.Message)" -ForegroundColor Gray
             }
+        }
+        foreach ($leftoverBase in @(Get-ChildItem -LiteralPath $workInPng -Filter "*_base.png" -File -ErrorAction SilentlyContinue)) {
+            Remove-Item -LiteralPath $leftoverBase.FullName -Force -ErrorAction SilentlyContinue
+        }
+        if ($restoredLosslessCount -gt 0) {
+            Write-Host "[확인] 본편 무압축 32비트 윤곽·8비트 알파 복원 적용(DXT3 계단현상 제거): ${restoredLosslessCount}개" -ForegroundColor Green
         }
         if ($null -eq $probePngPath) {
             $probePngPath = ($decodedPngs.Values | Select-Object -First 1)

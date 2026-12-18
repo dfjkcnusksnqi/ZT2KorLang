@@ -863,7 +863,9 @@ class Wave3IntegrationTests(unittest.TestCase):
             '"DXT5"',
             '"-sepalpha"',
             '-WorkingDirectory',
-            'skinUnsafePrefixes',
+            'skinFilePrefixes',
+            'skinSubdirPrefixes',
+            'RestoreLosslessStructure',
             '$ForceRebuild',
             '-Clean',
         ):
