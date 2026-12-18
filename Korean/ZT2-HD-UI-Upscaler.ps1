@@ -134,22 +134,52 @@ public static class ZT2HdUiImageHelper
         }
     }
 
+    private static Bitmap LoadArgbBitmapRaw(string path)
+    {
+        byte[] raw = File.ReadAllBytes(path);
+        using (var ms = new MemoryStream(raw))
+        using (var loaded = new Bitmap(ms, false))
+        {
+            int w = loaded.Width;
+            int h = loaded.Height;
+            Rectangle rect = new Rectangle(0, 0, w, h);
+            var dst = new Bitmap(w, h, PixelFormat.Format32bppArgb);
+            BitmapData sbd = loaded.LockBits(rect, ImageLockMode.ReadOnly, PixelFormat.Format32bppArgb);
+            BitmapData dbd = dst.LockBits(rect, ImageLockMode.WriteOnly, PixelFormat.Format32bppArgb);
+            try
+            {
+                if (sbd.Stride == dbd.Stride && sbd.Stride > 0)
+                {
+                    int bytes = sbd.Stride * h;
+                    byte[] buf = new byte[bytes];
+                    Marshal.Copy(sbd.Scan0, buf, 0, bytes);
+                    Marshal.Copy(buf, 0, dbd.Scan0, bytes);
+                }
+                else
+                {
+                    int rowBytes = w * 4;
+                    byte[] rowBuf = new byte[rowBytes];
+                    for (int y = 0; y < h; y++)
+                    {
+                        Marshal.Copy(IntPtr.Add(sbd.Scan0, y * sbd.Stride), rowBuf, 0, rowBytes);
+                        Marshal.Copy(rowBuf, 0, IntPtr.Add(dbd.Scan0, y * dbd.Stride), rowBytes);
+                    }
+                }
+            }
+            finally
+            {
+                loaded.UnlockBits(sbd);
+                dst.UnlockBits(dbd);
+            }
+            return dst;
+        }
+    }
+
     // 완전 투명(alpha == 0) 픽셀에 인접 불투명 색상을 번지게 해 AI 업스케일 시 검은 테두리 번짐(halo)을 막고,
     // 투명/불투명이 섞인 텍스처는 알파 마스크도 별도 회색조 PNG로 추출해 AI 4배 업스케일 대상으로 넘김
     public static bool BleedTransparentRgb(string pngPath, int passes, string alphaMaskOutPath)
     {
-        byte[] rawFile = File.ReadAllBytes(pngPath);
-        Bitmap src;
-        using (var ms = new MemoryStream(rawFile))
-        using (var loaded = new Bitmap(ms))
-        {
-            src = new Bitmap(loaded.Width, loaded.Height, PixelFormat.Format32bppArgb);
-            using (var g = Graphics.FromImage(src))
-            {
-                g.CompositingMode = CompositingMode.SourceCopy;
-                g.DrawImage(loaded, 0, 0, loaded.Width, loaded.Height);
-            }
-        }
+        Bitmap src = LoadArgbBitmapRaw(pngPath);
 
         try
         {
@@ -288,30 +318,8 @@ public static class ZT2HdUiImageHelper
     // AI 업스케일된 알파 마스크를 최종 4배 RGB PNG의 알파 채널로 병합해 외곽 실루엣 계단현상 제거
     public static bool MergeUpscaledAlpha(string rgbOutPngPath, string alphaOutPngPath)
     {
-        byte[] rgbRaw = File.ReadAllBytes(rgbOutPngPath);
-        byte[] alphaRaw = File.ReadAllBytes(alphaOutPngPath);
-        Bitmap rgbBmp;
-        Bitmap alphaBmp;
-        using (var ms1 = new MemoryStream(rgbRaw))
-        using (var loaded1 = new Bitmap(ms1))
-        {
-            rgbBmp = new Bitmap(loaded1.Width, loaded1.Height, PixelFormat.Format32bppArgb);
-            using (var g = Graphics.FromImage(rgbBmp))
-            {
-                g.CompositingMode = CompositingMode.SourceCopy;
-                g.DrawImage(loaded1, 0, 0, loaded1.Width, loaded1.Height);
-            }
-        }
-        using (var ms2 = new MemoryStream(alphaRaw))
-        using (var loaded2 = new Bitmap(ms2))
-        {
-            alphaBmp = new Bitmap(loaded2.Width, loaded2.Height, PixelFormat.Format32bppArgb);
-            using (var g = Graphics.FromImage(alphaBmp))
-            {
-                g.CompositingMode = CompositingMode.SourceCopy;
-                g.DrawImage(loaded2, 0, 0, loaded2.Width, loaded2.Height);
-            }
-        }
+        Bitmap rgbBmp = LoadArgbBitmapRaw(rgbOutPngPath);
+        Bitmap alphaBmp = LoadArgbBitmapRaw(alphaOutPngPath);
 
         try
         {
@@ -372,14 +380,8 @@ public static class ZT2HdUiImageHelper
     // 불투명 영역 평균 밝기를 계산해 Real-ESRGAN 검은 화면 출력 버그 감지
     public static double MeasureVisibleLuminance(string pngPath)
     {
-        using (var loaded = new Bitmap(pngPath))
-        using (var bmp = new Bitmap(loaded.Width, loaded.Height, PixelFormat.Format32bppArgb))
+        using (var bmp = LoadArgbBitmapRaw(pngPath))
         {
-            using (var g = Graphics.FromImage(bmp))
-            {
-                g.CompositingMode = CompositingMode.SourceCopy;
-                g.DrawImage(loaded, 0, 0, loaded.Width, loaded.Height);
-            }
             Rectangle rect = new Rectangle(0, 0, bmp.Width, bmp.Height);
             BitmapData bd = bmp.LockBits(rect, ImageLockMode.ReadOnly, PixelFormat.Format32bppArgb);
             try
@@ -475,30 +477,8 @@ public static class ZT2HdUiImageHelper
     // 본편 무압축 32비트 원본(UI.Z2F)의 손실 없는 윤곽·8비트 알파와 확장팩(X210 등) 재색칠 색상을 결합해 DXT3 4x4 블록 계단현상 복원
     public static bool RestoreLosslessStructure(string activePngPath, string losslessBasePngPath)
     {
-        byte[] actRaw = File.ReadAllBytes(activePngPath);
-        byte[] baseRaw = File.ReadAllBytes(losslessBasePngPath);
-        Bitmap actBmp;
-        Bitmap baseBmp;
-        using (var ms1 = new MemoryStream(actRaw))
-        using (var l1 = new Bitmap(ms1))
-        {
-            actBmp = new Bitmap(l1.Width, l1.Height, PixelFormat.Format32bppArgb);
-            using (var g = Graphics.FromImage(actBmp))
-            {
-                g.CompositingMode = CompositingMode.SourceCopy;
-                g.DrawImage(l1, 0, 0, l1.Width, l1.Height);
-            }
-        }
-        using (var ms2 = new MemoryStream(baseRaw))
-        using (var l2 = new Bitmap(ms2))
-        {
-            baseBmp = new Bitmap(l2.Width, l2.Height, PixelFormat.Format32bppArgb);
-            using (var g = Graphics.FromImage(baseBmp))
-            {
-                g.CompositingMode = CompositingMode.SourceCopy;
-                g.DrawImage(l2, 0, 0, l2.Width, l2.Height);
-            }
-        }
+        Bitmap actBmp = LoadArgbBitmapRaw(activePngPath);
+        Bitmap baseBmp = LoadArgbBitmapRaw(losslessBasePngPath);
 
         try
         {
@@ -702,10 +682,241 @@ public static class ZT2HdUiImageHelper
         }
     }
 
+    private static byte[] BilateralLowpassBgra(byte[] target, byte[] guide, int w, int h, int stride)
+    {
+        int[] kw = new int[] { 1, 4, 6, 4, 1 };
+        byte[] dst = new byte[target.Length];
+        Buffer.BlockCopy(target, 0, dst, 0, target.Length);
+
+        for (int y = 0; y < h; y++)
+        {
+            int row = y * stride;
+            for (int x = 0; x < w; x++)
+            {
+                int go = row + x * 4;
+                int gb = guide[go];
+                int gg = guide[go + 1];
+                int gr = guide[go + 2];
+                double sb = 0.0, sg = 0.0, sr = 0.0, sw = 0.0;
+
+                for (int dy = -2; dy <= 2; dy++)
+                {
+                    int ny = y + dy;
+                    if (ny < 0) ny = 0;
+                    else if (ny >= h) ny = h - 1;
+                    int nRow = ny * stride;
+                    int wy = kw[dy + 2];
+
+                    for (int dx = -2; dx <= 2; dx++)
+                    {
+                        int nx = x + dx;
+                        if (nx < 0) nx = 0;
+                        else if (nx >= w) nx = w - 1;
+                        int wsp = wy * kw[dx + 2];
+                        int no = nRow + nx * 4;
+
+                        int db = guide[no] - gb;
+                        int dg = guide[no + 1] - gg;
+                        int dr = guide[no + 2] - gr;
+                        int dist2 = db * db + dg * dg + dr * dr;
+                        double wt = wsp / (1.0 + dist2 / 3072.0);
+
+                        sb += target[no] * wt;
+                        sg += target[no + 1] * wt;
+                        sr += target[no + 2] * wt;
+                        sw += wt;
+                    }
+                }
+
+                dst[go] = ClampToByte(sb / sw);
+                dst[go + 1] = ClampToByte(sg / sw);
+                dst[go + 2] = ClampToByte(sr / sw);
+            }
+        }
+        return dst;
+    }
+
+    // Real-ESRGAN GAN 특유의 색조·채도·명암 왜곡을 경계 보존(Joint Bilateral) 방식으로 제거:
+    // 어두운 외곽선과 밝은 금색 본체 경계에서도 후광(halo) 없이 원본 색감 100%와 4배 윤곽 선명도를 동시에 유지
+    public static bool PreserveOriginalColorTone(string orig1xPngPath, string ai4xPngPath)
+    {
+        Bitmap origBmp = LoadArgbBitmapRaw(orig1xPngPath);
+        Bitmap aiBmp = LoadArgbBitmapRaw(ai4xPngPath);
+
+        try
+        {
+            int w1 = origBmp.Width;
+            int h1 = origBmp.Height;
+            int w4 = aiBmp.Width;
+            int h4 = aiBmp.Height;
+            if (w1 < 2 || h1 < 2 || w4 != w1 * 4 || h4 != h1 * 4)
+            {
+                return false;
+            }
+
+            Rectangle rect1 = new Rectangle(0, 0, w1, h1);
+            Rectangle rect4 = new Rectangle(0, 0, w4, h4);
+            BitmapData obd = origBmp.LockBits(rect1, ImageLockMode.ReadOnly, PixelFormat.Format32bppArgb);
+            BitmapData abd = aiBmp.LockBits(rect4, ImageLockMode.ReadWrite, PixelFormat.Format32bppArgb);
+            try
+            {
+                int stride1 = obd.Stride;
+                int stride4 = abd.Stride;
+                byte[] oBuf = new byte[stride1 * h1];
+                byte[] aBuf = new byte[stride4 * h4];
+                Marshal.Copy(obd.Scan0, oBuf, 0, oBuf.Length);
+                Marshal.Copy(abd.Scan0, aBuf, 0, aBuf.Length);
+
+                // AI 4배 출력을 4x4 박스 평균으로 1배 해상도에 매핑
+                byte[] ai1x = new byte[stride1 * h1];
+                for (int y1 = 0; y1 < h1; y1++)
+                {
+                    int dstRow = y1 * stride1;
+                    int y4Base = y1 * 4;
+                    for (int x1 = 0; x1 < w1; x1++)
+                    {
+                        int x4Base = x1 * 4;
+                        int sb = 0, sg = 0, sr = 0;
+                        for (int dy = 0; dy < 4; dy++)
+                        {
+                            int r4 = (y4Base + dy) * stride4;
+                            for (int dx = 0; dx < 4; dx++)
+                            {
+                                int o4 = r4 + (x4Base + dx) * 4;
+                                sb += aBuf[o4];
+                                sg += aBuf[o4 + 1];
+                                sr += aBuf[o4 + 2];
+                            }
+                        }
+                        int dOff = dstRow + x1 * 4;
+                        ai1x[dOff] = (byte)((sb + 8) >> 4);
+                        ai1x[dOff + 1] = (byte)((sg + 8) >> 4);
+                        ai1x[dOff + 2] = (byte)((sr + 8) >> 4);
+                        ai1x[dOff + 3] = 255;
+                    }
+                }
+
+                // 1배 공간에서 경계 보존(Joint Bilateral) 저주파 색감 비교
+                byte[] guide1x = BilateralLowpassBgra(ai1x, ai1x, w1, h1, stride1);
+                byte[] oLow = BilateralLowpassBgra(oBuf, guide1x, w1, h1, stride1);
+                byte[] aLow = BilateralLowpassBgra(ai1x, guide1x, w1, h1, stride1);
+
+                int[] delta = new int[w1 * h1 * 3];
+                for (int y1 = 0; y1 < h1; y1++)
+                {
+                    int row1 = y1 * stride1;
+                    for (int x1 = 0; x1 < w1; x1++)
+                    {
+                        int sOff = row1 + x1 * 4;
+                        int dIdx = (y1 * w1 + x1) * 3;
+                        delta[dIdx] = (int)oLow[sOff] - (int)aLow[sOff];
+                        delta[dIdx + 1] = (int)oLow[sOff + 1] - (int)aLow[sOff + 1];
+                        delta[dIdx + 2] = (int)oLow[sOff + 2] - (int)aLow[sOff + 2];
+                    }
+                }
+
+                int[] x0Arr = new int[w4];
+                int[] x1Arr = new int[w4];
+                double[] txArr = new double[w4];
+                for (int x4 = 0; x4 < w4; x4++)
+                {
+                    double u = (x4 + 0.5) * 0.25 - 0.5;
+                    int x0 = u <= 0.0 ? 0 : (int)u;
+                    if (x0 >= w1) x0 = w1 - 1;
+                    int x1 = (x0 + 1 < w1) ? (x0 + 1) : (w1 - 1);
+                    double tx = u <= 0.0 ? 0.0 : (u - x0);
+                    if (tx > 1.0) tx = 1.0;
+                    x0Arr[x4] = x0;
+                    x1Arr[x4] = x1;
+                    txArr[x4] = tx;
+                }
+
+                for (int y4 = 0; y4 < h4; y4++)
+                {
+                    double v = (y4 + 0.5) * 0.25 - 0.5;
+                    int y0 = v <= 0.0 ? 0 : (int)v;
+                    if (y0 >= h1) y0 = h1 - 1;
+                    int y1 = (y0 + 1 < h1) ? (y0 + 1) : (h1 - 1);
+                    double ty = v <= 0.0 ? 0.0 : (v - y0);
+                    if (ty > 1.0) ty = 1.0;
+                    double ity = 1.0 - ty;
+
+                    int r0Base = y0 * w1;
+                    int r1Base = y1 * w1;
+                    int gRow0 = y0 * stride1;
+                    int gRow1 = y1 * stride1;
+                    int row4 = y4 * stride4;
+
+                    for (int x4 = 0; x4 < w4; x4++)
+                    {
+                        int x0 = x0Arr[x4];
+                        int x1 = x1Arr[x4];
+                        double tx = txArr[x4];
+                        double itx = 1.0 - tx;
+
+                        int o4 = row4 + x4 * 4;
+                        int pb = aBuf[o4];
+                        int pg = aBuf[o4 + 1];
+                        int pr = aBuf[o4 + 2];
+
+                        int idx00 = r0Base + x0;
+                        int idx10 = r0Base + x1;
+                        int idx01 = r1Base + x0;
+                        int idx11 = r1Base + x1;
+
+                        int g00 = gRow0 + x0 * 4;
+                        int g10 = gRow0 + x1 * 4;
+                        int g01 = gRow1 + x0 * 4;
+                        int g11 = gRow1 + x1 * 4;
+
+                        double db00 = pb - aLow[g00], dg00 = pg - aLow[g00 + 1], dr00 = pr - aLow[g00 + 2];
+                        double db10 = pb - aLow[g10], dg10 = pg - aLow[g10 + 1], dr10 = pr - aLow[g10 + 2];
+                        double db01 = pb - aLow[g01], dg01 = pg - aLow[g01 + 1], dr01 = pr - aLow[g01 + 2];
+                        double db11 = pb - aLow[g11], dg11 = pg - aLow[g11 + 1], dr11 = pr - aLow[g11 + 2];
+
+                        double w00 = (itx * ity) / (1.0 + (db00 * db00 + dg00 * dg00 + dr00 * dr00) / 3072.0);
+                        double w10 = (tx * ity) / (1.0 + (db10 * db10 + dg10 * dg10 + dr10 * dr10) / 3072.0);
+                        double w01 = (itx * ty) / (1.0 + (db01 * db01 + dg01 * dg01 + dr01 * dr01) / 3072.0);
+                        double w11 = (tx * ty) / (1.0 + (db11 * db11 + dg11 * dg11 + dr11 * dr11) / 3072.0);
+                        double wSum = w00 + w10 + w01 + w11;
+
+                        int d00 = idx00 * 3;
+                        int d10 = idx10 * 3;
+                        int d01 = idx01 * 3;
+                        int d11 = idx11 * 3;
+
+                        if (wSum > 0.0)
+                        {
+                            double invW = 1.0 / wSum;
+                            aBuf[o4] = ClampToByte(pb + (delta[d00] * w00 + delta[d10] * w10 + delta[d01] * w01 + delta[d11] * w11) * invW);
+                            aBuf[o4 + 1] = ClampToByte(pg + (delta[d00 + 1] * w00 + delta[d10 + 1] * w10 + delta[d01 + 1] * w01 + delta[d11 + 1] * w11) * invW);
+                            aBuf[o4 + 2] = ClampToByte(pr + (delta[d00 + 2] * w00 + delta[d10 + 2] * w10 + delta[d01 + 2] * w01 + delta[d11 + 2] * w11) * invW);
+                        }
+                    }
+                }
+
+                Marshal.Copy(aBuf, 0, abd.Scan0, aBuf.Length);
+            }
+            finally
+            {
+                origBmp.UnlockBits(obd);
+                aiBmp.UnlockBits(abd);
+            }
+
+            aiBmp.Save(ai4xPngPath, ImageFormat.Png);
+            return true;
+        }
+        finally
+        {
+            origBmp.Dispose();
+            aiBmp.Dispose();
+        }
+    }
+
     // Real-ESRGAN 실패 시 안전한 고품질 Bicubic 4배 폴백
     public static void UpscaleBicubicFallback(string inputPng, string outputPng, int scale)
     {
-        using (var src = new Bitmap(inputPng))
+        using (var src = LoadArgbBitmapRaw(inputPng))
         {
             int nw = src.Width * scale;
             int nh = src.Height * scale;
@@ -1546,11 +1757,16 @@ if ($targetDdsList.Count -eq 0) {
 
 Write-Host "[확인] 4배 업스케일 대상 UI 텍스처: $($targetDdsList.Count)개 (무압축 32비트 원본 윤곽 복원 후보: ${losslessCandidateCount}개, 템플릿 보호 제외: $($templateUnsafeDds.Count)개)" -ForegroundColor White
 
-# 4. 로컬 캐시 점검 (%LOCALAPPDATA%\ZT2-ModernPC-Optimizer\hd_ui_cache_v1)
+# 4. 로컬 캐시 점검 (%LOCALAPPDATA%\ZT2-ModernPC-Optimizer\hd_ui_cache_v2)
 $appCacheRoot = Join-Path ([Environment]::GetFolderPath("LocalApplicationData")) "ZT2-ModernPC-Optimizer"
 $toolsRoot = Join-Path $appCacheRoot "tools"
-$ddsCacheDir = Join-Path $appCacheRoot ("hd_ui_cache_v1_" + $Model)
+$ddsCacheDir = Join-Path $appCacheRoot ("hd_ui_cache_v2_" + $Model)
 New-Item -ItemType Directory -Path $ddsCacheDir -Force | Out-Null
+
+# 구버전(v1: 감마/색감 보정 전) 캐시 폴더가 남아 있으면 자동 정리
+foreach ($oldCacheDir in @(Get-ChildItem -LiteralPath $appCacheRoot -Filter "hd_ui_cache_v1_*" -Directory -ErrorAction SilentlyContinue)) {
+    Remove-Item -LiteralPath $oldCacheDir.FullName -Recurse -Force -ErrorAction SilentlyContinue
+}
 
 $uncachedItems = New-Object System.Collections.Generic.List[object]
 $finalDdsMap = @{}
@@ -1572,7 +1788,7 @@ foreach ($item in $targetDdsList) {
 
 Write-Host "[캐시] 재사용: $($finalDdsMap.Count)개 / 신규 4배 업스케일 필요: $($uncachedItems.Count)개" -ForegroundColor Cyan
 
-# 5. 미캐시 텍스처 업스케일 파이프라인: DDS -> PNG -> 무압축 윤곽 복원 + Alpha Bleed + 알파 분리 -> Real-ESRGAN(Vulkan) -> 알파 병합 -> DXT5 DDS
+# 5. 미캐시 텍스처 업스케일 파이프라인: DDS -> PNG(1:1 sRGB) -> 무압축 윤곽 복원 + Alpha Bleed -> Real-ESRGAN -> 알파 병합 + 원본 색감 고정 -> DXT5(--ignore-srgb)
 if ($uncachedItems.Count -gt 0) {
     $prevProgress = $ProgressPreference
     $workRoot = Join-Path ([System.IO.Path]::GetTempPath()) ("zt2_hdui_" + [Guid]::NewGuid().ToString("N"))
@@ -1611,9 +1827,9 @@ if ($uncachedItems.Count -gt 0) {
             $idMap[$id] = $item
         }
 
-        Write-Host "[진행] 1/4 원본 DDS -> 32비트 PNG 디코딩 중 ($($uncachedItems.Count)개)..." -ForegroundColor Cyan
+        Write-Host "[진행] 1/4 원본 DDS -> 32비트 sRGB PNG(1:1 무변환) 디코딩 중 ($($uncachedItems.Count)개)..." -ForegroundColor Cyan
         $decRes = Invoke-NativeTool -FilePath $texconvExe -WorkingDirectory $workInDds -Arguments @(
-            "-ft", "png", "-f", "R8G8B8A8_UNORM", "-l", "-y", "-nologo",
+            "-ft", "png", "-f", "R8G8B8A8_UNORM_SRGB", "-srgbi", "-l", "-y", "-nologo",
             "-o", "..\in_png", "*.dds"
         )
 
@@ -1706,10 +1922,11 @@ if ($uncachedItems.Count -gt 0) {
             }
         }
 
-        # 출력 PNG 전수 검증 (정확히 4배 크기 + 검은 화면 출력 가드 + AI 알파 병합) 및 실패 건 폴백 처리
+        # 출력 PNG 전수 검증 (정확히 4배 크기 + 검은 화면 가드 + AI 알파 병합 + 원본 색감 100% 복원) 및 실패 건 폴백 처리
         $validOutPngCount = 0
         $aiSuccessCount = 0
         $aiAlphaMergedCount = 0
+        $colorLockedCount = 0
         $fallbackCount = 0
 
         foreach ($kv in $decodedPngs.GetEnumerator()) {
@@ -1756,6 +1973,17 @@ if ($uncachedItems.Count -gt 0) {
                 }
             }
 
+            if ($aiUsed) {
+                try {
+                    if ([ZT2HdUiImageHelper]::PreserveOriginalColorTone($inPng, $outPng)) {
+                        $colorLockedCount++
+                    }
+                }
+                catch {
+                    # 색감 보정 실패 시에도 업스케일 결과 자체는 유지
+                }
+            }
+
             if (Test-Path -LiteralPath $outAlphaPng -PathType Leaf) {
                 Remove-Item -LiteralPath $outAlphaPng -Force -ErrorAction SilentlyContinue
             }
@@ -1784,12 +2012,12 @@ if ($uncachedItems.Count -gt 0) {
             Remove-Item -LiteralPath $extraAlpha.FullName -Force -ErrorAction SilentlyContinue
         }
 
-        Write-Host "[확인] 업스케일 완료 (Real-ESRGAN AI: $aiSuccessCount개, AI 알파 실루엣: $aiAlphaMergedCount개, Bicubic 폴백: $fallbackCount개)" -ForegroundColor Green
+        Write-Host "[확인] 업스케일 완료 (Real-ESRGAN AI: $aiSuccessCount개, 원본 색감 고정: $colorLockedCount개, AI 알파 실루엣: $aiAlphaMergedCount개, Bicubic 폴백: $fallbackCount개)" -ForegroundColor Green
 
         if ($validOutPngCount -gt 0) {
-            Write-Host "[진행] 4/4 레거시 DX9 DXT5 DDS(밉맵 포함) 인코딩 중 ($validOutPngCount개)..." -ForegroundColor Cyan
+            Write-Host "[진행] 4/4 레거시 DX9 DXT5 DDS(감마 무변환 --ignore-srgb, 밉맵 포함) 인코딩 중 ($validOutPngCount개)..." -ForegroundColor Cyan
             $encRes = Invoke-NativeTool -FilePath $texconvExe -WorkingDirectory $workOutPng -Arguments @(
-                "-ft", "dds", "-dx9", "-f", "DXT5", "-m", "0", "-sepalpha", "-l", "-y", "-nologo",
+                "-ft", "dds", "-dx9", "-f", "DXT5", "--ignore-srgb", "-m", "0", "-sepalpha", "-l", "-y", "-nologo",
                 "-o", "..\out_dds", "*.png"
             )
 
