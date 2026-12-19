@@ -1652,22 +1652,40 @@ function Invoke-LocalHdUiUpscaler {
 
     $prevProgress = $ProgressPreference
     $prevEap = $ErrorActionPreference
+    $downloadedTempUpscaler = $null
     try {
         $ProgressPreference = "SilentlyContinue"
         $upscalerPath = $null
+        $tempRootNorm = [System.IO.Path]::GetFullPath([System.IO.Path]::GetTempPath()).TrimEnd('\')
 
+        # 원클릭 업데이터는 %TEMP%\ZT2-ModernPC-Optimizer.ps1 에서 실행되므로,
+        # %TEMP% 에 남아 있는 구버전 ZT2-HD-UI-Upscaler.ps1 를 로컬 소스로 오인해 재사용하지 않도록 차단
         if (-not [string]::IsNullOrWhiteSpace($CurrentScriptDir)) {
-            $localCandidate = Join-Path $CurrentScriptDir "ZT2-HD-UI-Upscaler.ps1"
-            if (Test-Path -LiteralPath $localCandidate -PathType Leaf) {
-                $upscalerPath = $localCandidate
+            $curDirNorm = [System.IO.Path]::GetFullPath($CurrentScriptDir).TrimEnd('\')
+            $isUnderTemp = $curDirNorm.StartsWith($tempRootNorm, [System.StringComparison]::OrdinalIgnoreCase)
+            if (-not $isUnderTemp) {
+                $localCandidate = Join-Path $CurrentScriptDir "ZT2-HD-UI-Upscaler.ps1"
+                if (Test-Path -LiteralPath $localCandidate -PathType Leaf) {
+                    $upscalerPath = $localCandidate
+                }
             }
         }
 
         if ($null -eq $upscalerPath) {
-            $upscalerUrl = "https://raw.githubusercontent.com/dfjkcnusksnqi/ZT2KorLang/main/Korean/ZT2-HD-UI-Upscaler.ps1"
-            $upscalerPath = Join-Path ([System.IO.Path]::GetTempPath()) "ZT2-HD-UI-Upscaler.ps1"
-            Write-Host "[진행] 로컬 HD UI 업스케일러 스크립트 다운로드 중..." -ForegroundColor Cyan
-            Invoke-WebRequest -Uri $upscalerUrl -OutFile $upscalerPath -Headers @{ "User-Agent" = "ZT2-ModernPC-Optimizer" } -TimeoutSec 60 -UseBasicParsing -ErrorAction Stop
+            $cb = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
+            $upscalerUrl = "https://raw.githubusercontent.com/dfjkcnusksnqi/ZT2KorLang/main/Korean/ZT2-HD-UI-Upscaler.ps1?cb=$cb"
+            $downloadedTempUpscaler = Join-Path ([System.IO.Path]::GetTempPath()) ("ZT2-HD-UI-Upscaler-" + [Guid]::NewGuid().ToString("N") + ".ps1")
+            $staleSharedTemp = Join-Path ([System.IO.Path]::GetTempPath()) "ZT2-HD-UI-Upscaler.ps1"
+            if (Test-Path -LiteralPath $staleSharedTemp -PathType Leaf) {
+                Remove-Item -LiteralPath $staleSharedTemp -Force -ErrorAction SilentlyContinue
+            }
+            Write-Host "[진행] 최신 로컬 HD UI 업스케일러 스크립트 다운로드 중..." -ForegroundColor Cyan
+            Invoke-WebRequest -Uri $upscalerUrl -OutFile $downloadedTempUpscaler -Headers @{
+                "User-Agent" = "ZT2-ModernPC-Optimizer"
+                "Cache-Control" = "no-cache"
+                "Pragma" = "no-cache"
+            } -TimeoutSec 60 -UseBasicParsing -ErrorAction Stop
+            $upscalerPath = $downloadedTempUpscaler
         }
 
         $ErrorActionPreference = "Continue"
@@ -1681,6 +1699,9 @@ function Invoke-LocalHdUiUpscaler {
         Write-Host "[경고] 로컬 4배 HD UI 업스케일러 실행에 실패했습니다: $($_.Exception.Message)" -ForegroundColor Yellow
     }
     finally {
+        if (-not [string]::IsNullOrWhiteSpace($downloadedTempUpscaler) -and (Test-Path -LiteralPath $downloadedTempUpscaler -PathType Leaf)) {
+            Remove-Item -LiteralPath $downloadedTempUpscaler -Force -ErrorAction SilentlyContinue
+        }
         $ErrorActionPreference = $prevEap
         $ProgressPreference = $prevProgress
     }
@@ -1747,7 +1768,7 @@ function Install-OneClickDesktopUpdater {
             ")",
             'set "ZT2_SCRIPT=%TEMP%\ZT2-ModernPC-Optimizer.ps1"',
             "echo [ZT2] Downloading latest optimizer script from GitHub...",
-            'powershell -NoProfile -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; Invoke-WebRequest -UseBasicParsing -Uri ''https://raw.githubusercontent.com/dfjkcnusksnqi/ZT2KorLang/main/Korean/ZT2-ModernPC-Optimizer.ps1'' -OutFile $env:ZT2_SCRIPT"',
+            'powershell -NoProfile -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; $cb = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds(); Invoke-WebRequest -UseBasicParsing -Headers @{''Cache-Control''=''no-cache''} -Uri (''https://raw.githubusercontent.com/dfjkcnusksnqi/ZT2KorLang/main/Korean/ZT2-ModernPC-Optimizer.ps1?cb='' + $cb) -OutFile $env:ZT2_SCRIPT"',
             "if errorlevel 1 (",
             "    echo [ERROR] Download failed. Check internet connection.",
             "    pause",

@@ -820,6 +820,7 @@ class Wave3IntegrationTests(unittest.TestCase):
             '-SkipDesktopUpdater',
             '-UpscaleUi',
             'Invoke-LocalHdUiUpscaler',
+            '$isUnderTemp',
             'ZT2-HD-UI-Upscaler.ps1',
             'ZZZZZZZZ_LocalHD_UI.z2f',
             '"antiAliasing" = "true"',
